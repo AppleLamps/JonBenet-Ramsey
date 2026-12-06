@@ -12,4 +12,4 @@ Case documents relating to the death of JonBenet Ramsey in Boulder, Colorado, on
 - **02-Media** — Broadcast transcripts and other contemporaneous media records, including the CNN transcript collection.
 - **03-Suspects_and_Theories** — Documents relating to persons investigated and theories advanced, including the Gary Oliva warrant and affidavit and Lou Smit's intruder presentation.
 
-Secondary items, including contemporaneous reporting and source citations, are included where they carry the record of an official act or statement, and are labeled as reporting in their filenames. An acquisition manifest (MANIFEST.csv) records the source and status of the December 2026 additions.
+Secondary items, including contemporaneous reporting and source citations, are included where they carry the record of an official act or statement, and are labeled as reporting in their filenames. Acquisition manifests at the root (MANIFEST.csv and MANIFEST_acquisition_2026-12-06.csv) record the source and status of the December 2026 additions.

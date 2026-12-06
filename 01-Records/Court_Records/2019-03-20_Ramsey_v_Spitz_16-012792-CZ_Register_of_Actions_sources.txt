@@ -1,0 +1,101 @@
+TITLE: Burke H. Ramsey v. Werner U. Spitz, Wayne County Third Circuit Court Case No. 16-012792-CZ (CaseID 3560138), Register of Actions as displayed by Odyssey Public Access
+DOCUMENT DATE: 2019-03-20 (last event in register)
+SOURCE URL: https://cmspublic.3rdcc.org/CaseDetail.aspx?CaseID=3560138
+ARCHIVE URL:
+RETRIEVED: 2026-12-06 (read through TinyFish browser automation, run ac641458-8cef-4731-9e17-7caff749ba69; text written with the Write tool)
+STATUS: TRANSCRIPTION
+MISSING: The order documents themselves (including the 01/05/2018 Order Denying Motion and the 01/02/2019 Closed/Final Order of Dismissal) are not included; only the docket entries. Table layout is the automation tool's rendering of the page, not a page capture.
+==========
+Case No. 16-012792-CZ
+
+Parties:
+  Plaintiff: Ramsey, Burke H (Attorney: John A. Lesko)
+  Defendant: Spitz, Werner U. (Attorneys: Andrew Pauwels, James E. Stewart, Leonard M. Niehoff)
+  Respondent: CBS Radio, Inc. (Attorneys: David F. DuMouchel, Olivia Kaitlin Vizachero, Robin Luce Herrmann)
+  Respondent: WWJ-AM (Attorneys: David F. DuMouchel, Robin Luce Herrmann)
+
+Register of Actions:
+
+| Event Date | Event Description | Judicial Officer | Disposition |
+|---|---|---|---|
+| 10/06/2016 | Complaint, Filed | | |
+| 10/06/2016 | Service Review Scheduled | | |
+| 10/06/2016 | Status Conference Scheduled | | |
+| 10/06/2016 | Case Filing and Jury Trial Fee - Paid | | |
+| 10/21/2016 | Miscellaneous Motion, Filed | | |
+| 11/03/2016 | Order Extending Time, Signed and Filed | | |
+| 11/03/2016 | Appearance of Attorney, Filed | | |
+| 11/03/2016 | Appearance of Attorney, Filed | | |
+| 11/03/2016 | Appearance of Attorney, Filed | | |
+| 11/14/2016 | Order for Miscellaneous Action, Signed and Filed | | |
+| 12/01/2016 | Motion for Summary Judgment/Disposition, Filed | | |
+| 12/15/2016 | Praecipe, Filed | Macdonald, Kathleen | |
+| 01/03/2017 | Case Reassigned | | |
+| 01/31/2017 | Answer to Petition, Filed | | |
+| 02/02/2017 | Order for Miscellaneous Action, Signed and Filed | | |
+| 02/06/2017 | Notice of Hearing, Filed | | |
+| 02/16/2017 | Reply to Answer, Filed | | |
+| 03/08/2017 | Status Conference | Groner, David A. | Reset by Court to 01/13/2017; Reset by Court to 02/24/2017; Reset by Court to 03/08/2017; Reviewed by Court |
+| 03/08/2017 | Motion Hearing | Groner, David A. | Reset by Court to 03/08/2017; Held |
+| 03/22/2017 | Review Hearing | Groner, David A. | Reviewed by Court |
+| 04/07/2017 | Status Conference | Groner, David A. | Reviewed by Court |
+| 04/07/2017 | Status Conference Scheduling Order, Signed and Filed | | |
+| 04/17/2017 | Order Adjourning Mediation and Settlement Conference, S/F | | |
+| 05/05/2017 | Order Compelling Action, Signed and Filed | | |
+| 05/16/2017 | Appearance of Attorney, Filed | | |
+| 05/16/2017 | Notice of Filing, Filed | | |
+| 05/16/2017 | Notice of Appearance, Filed | | |
+| 05/16/2017 | Miscellaneous Response, Filed | | |
+| 05/19/2017 | Miscellaneous Pleadings, Filed | | |
+| 06/21/2017 | Motion to Amend, Filed | | |
+| 10/10/2017 | Case Evaluation - General Civil | | |
+| 10/10/2017 | Order Adjourning Mediation and Settlement Conference, S/F | | |
+| 12/05/2017 | Settlement Conference | Groner, David A. | CANCELED; Rescheduled; Case Disposed/Order Previously Entered |
+| 01/03/2018 | Review Hearing | Groner, David A. | Reset by Court to 11/15/2017; Reset by Court to 11/22/2017; Reset by Court to 12/19/2017; Reset by Court to 12/21/2017; Reset by Court to 01/03/2018; Reviewed by Court |
+| 01/05/2018 | Order Denying Motion, Signed and Filed | | |
+| 01/29/2018 | Order Extending Time, Signed and Filed | | |
+| 02/12/2018 | Answer to Complaint, Filed | | |
+| 02/12/2018 | Proof of Service, Filed | | |
+| 02/12/2018 | Answer to Complaint, Filed | | |
+| 02/12/2018 | Proof of Service, Filed | | |
+| 03/23/2018 | Motion to Consolidate, Filed | | |
+| 03/23/2018 | Proof of Service, Filed | | |
+| 03/23/2018 | Proof of Service, Filed | | |
+| 03/27/2018 | Order for Miscellaneous Action, Signed and Filed | | |
+| 04/03/2018 | Miscellaneous Motion, Filed | | |
+| 04/03/2018 | Proof of Service, Filed | | |
+| 04/04/2018 | Notice of Hearing, Filed | | |
+| 04/04/2018 | Proof of Service, Filed | | |
+| 04/05/2018 | Praecipe, Filed | Groner, David A. | |
+| 04/11/2018 | Order Adjourning Mediation and Settlement Conference, S/F | | |
+| 04/11/2018 | Proof of Service, Filed | | |
+| 05/03/2018 | Proof of Service, Filed | | |
+| 05/04/2018 | Review Hearing | Groner, David A. | Reset by Court to 02/08/2018; Reset by Court to 03/08/2018; Reset by Court to 03/22/2018; Reset by Court to 05/04/2018; Reviewed by Court |
+| 05/04/2018 | Motion Hearing | Groner, David A. | Reviewed by Court |
+| 05/04/2018 | Order for Miscellaneous Action, Signed and Filed | | |
+| 05/11/2018 | Appearance of Attorney, Filed | | |
+| 05/11/2018 | Proof of Service, Filed | | |
+| 05/11/2018 | Appearance of Attorney, Filed | | |
+| 05/11/2018 | Proof of Service, Filed | | |
+| 05/18/2018 | Witness List, Filed | | |
+| 05/18/2018 | Proof of Service, Filed | | |
+| 05/18/2018 | Witness List, Filed | | |
+| 05/18/2018 | Proof of Service, Filed | | |
+| 10/26/2018 | Miscellaneous Motion, Filed | | |
+| 10/26/2018 | Proof of Service, Filed | | |
+| 11/06/2018 | Praecipe, Filed | Groner, David A. | |
+| 11/09/2018 | Appearance of Attorney, Filed | | |
+| 11/09/2018 | Proof of Service, Filed | | |
+| 11/14/2018 | Motion Hearing | Groner, David A. | Reset by Court to 11/14/2018; Motion and/or Praecipe Dismissed |
+| 12/26/2018 | Proof of Service, Filed | | |
+| 01/02/2019 | Case Evaluation - General Civil | | |
+| 01/02/2019 | Closed/Final - Order of Dismissal, Signed and Filed | | |
+| 03/20/2019 | Settlement Conference | Groner, David A. | CANCELED; Case Disposed/Order Previously Entered |
+
+Document links listed on the page (CaseDocuments.aspx; not retrieved):
+Images: https://cmspublic.3rdcc.org/CaseDocuments.aspx?CaseID=3560138&CaseCategoryKeys=CV&NodeID=100,101,102,103,104,105,200,300
+Order Denying Motion, Signed and Filed (01/05/2018): https://cmspublic.3rdcc.org/CaseDocuments.aspx?CaseID=3560138&EventID=80185849&CaseCategoryKeys=CV&NodeID=100,101,102,103,104,105,200,300
+Closed/Final - Order of Dismissal, Signed and Filed (01/02/2019): https://cmspublic.3rdcc.org/CaseDocuments.aspx?CaseID=3560138&EventID=82821820&CaseCategoryKeys=CV&NodeID=100,101,102,103,104,105,200,300
+Motion for Summary Judgment/Disposition, Filed (12/01/2016): https://cmspublic.3rdcc.org/CaseDocuments.aspx?CaseID=3560138&EventID=77671507&CaseCategoryKeys=CV&NodeID=100,101,102,103,104,105,200,300
+Motion to Consolidate, Filed (03/23/2018): https://cmspublic.3rdcc.org/CaseDocuments.aspx?CaseID=3560138&EventID=80683214&CaseCategoryKeys=CV&NodeID=100,101,102,103,104,105,200,300
+Order for Miscellaneous Action, Signed and Filed (03/27/2018): https://cmspublic.3rdcc.org/CaseDocuments.aspx?CaseID=3560138&EventID=80703212&CaseCategoryKeys=CV&NodeID=100,101,102,103,104,105,200,300

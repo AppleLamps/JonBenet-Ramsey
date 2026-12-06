@@ -1,0 +1,27 @@
+TITLE: Boulder District Attorney Alex Hunter, statement to the media at the end of the Ramsey grand jury, 13 October 1999
+DOCUMENT DATE: 1999-10-13
+SOURCE URL: https://www.youtube.com/watch?v=GSGPPxiobxs (title "JonBenét Ramsey Case: DA Alex Hunter Speaks to the Media After the Grand Jury Departs", uploader Cottonstar (@cottonstarcrimescene), uploaded 2024-01-30, duration 2:11; upload description: "Alex Hunter's full speech after the conclusion of the Grand Jury. October, 13, 1999.")
+ARCHIVE URL: none
+RETRIEVED: 2026-12-06 (audio downloaded with yt-dlp, converted to 16 kHz mono WAV with ffmpeg)
+STATUS: TRANSCRIPTION. This is a transcription of the recording at the SOURCE URL, made on 2026-12-06 with faster-whisper (models small.en and medium.en, CPU, int8), the two runs compared line by line. It is not an official text. Where the two runs differ or the words are unclear, both readings are given in [unclear: ...]. Times in [mm:ss] are positions in the video.
+MISSING: No official or published full text of the statement was found. Whether the 2:11 upload contains the entire statement as delivered is not verified; the recording begins with the first sentence below and ends with "Thank you very much."
+==========
+[00:00] The Boulder Grand Jury has completed its work and will not return.
+
+[00:08] No charges have been filed.
+
+[00:12] The grand jurors have done their work extraordinarily well, bringing to bear all of their legal powers, life experiences, and shrewdness.
+
+[00:26] Yet I must report to you that I and my prosecution task force believe we do not have sufficient evidence to warrant the filing of charges against anyone who has been investigated at this time.
+
+[00:45] Under Colorado law, the proceedings of the grand jury are secret.
+
+[00:52] Under no circumstances will I or any of my advisors, prosecutors, the law enforcement officers working on this case, or the grand jurors discuss grand jury proceedings, today [unclear: small.en "or ever, unless"; medium.en "and less"; the AP "partial text" of the statement (Rocky Mountain News, http://denver.rockymountainnews.com/extra/ramsey/1013hunte.shtml, Wayback 20010624193247) prints "or forever, unless"] ordered by the court.
+
+[01:16] [unclear: both runs "However that might help in you and in the public understanding all of the events of today."]
+
+[01:24] I want to thank you for attending this speedily called press conference.
+
+[01:32] Tomorrow at 12:30 at an area that I think is either built or under construction or will be built tomorrow, I will have my team members present. I will have the DA's that have been my advisors [unclear: small.en "from the beginning or from February of 1997"; medium.en "from February of 1997"] including Bill Ritter, that is coming with special assistance since he just finished surgery a few days ago. At that time I plan to take your questions.
+
+[02:08] Thank you very much.
