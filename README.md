@@ -1,10 +1,15 @@
-# JonBenet Ramsey case documents
+# JonBenet Ramsey Case Documents
 
-A collection of documents from the JonBenet Ramsey case.
+Case documents relating to the death of JonBenet Ramsey in Boulder, Colorado, on December 26, 1996.
 
-| Folder | Contents |
-| --- | --- |
-| **01-Records** | Police reports and search warrants, forensic and laboratory reports, investigative interviews, court records, and official statements. Beside each PDF is a page-marked text copy (`.pages.txt`) and, for some records, a hand-checked transcription (`.verified.txt`). |
-| **02-Media** | Broadcast transcripts (including the CNN transcript corpus), interview transcripts and subtitles, floor plans, and house photographs and video. |
+## Contents
 
-This repository holds documents only. It contains no research notes, analysis, indexes, or working files.
+- **01-Records/Court_Records** — Court filings, depositions, rulings, and orders, including the Wolf v. Ramsey depositions and ruling, the Ramsey v. CBS complaint, the Karr arrest affidavit and motion to quash, the Hoffmann-Pugh litigation, Burke Ramsey v. Spitz, and the grand jury materials released in 2013.
+- **01-Records/Forensics** — The autopsy report, CBI and Bode Technology laboratory reports, and related forensic records.
+- **01-Records/Investigative_Interviews** — Recorded interviews of John and Patsy Ramsey and related interview material.
+- **01-Records/Official_Statements** — Statements, letters, and releases from the Boulder Police Department, the Boulder County District Attorney, and other officials, 1998 to 2026.
+- **01-Records/Police_Reports_and_Warrants** — Boulder Police reports, search warrant affidavits, the 911 call recording and transcript, and the ransom note transcription and page images.
+- **02-Media** — Broadcast transcripts and other contemporaneous media records, including the CNN transcript collection.
+- **03-Suspects_and_Theories** — Documents relating to persons investigated and theories advanced, including the Gary Oliva warrant and affidavit and Lou Smit's intruder presentation.
+
+Secondary items, including contemporaneous reporting and source citations, are included where they carry the record of an official act or statement, and are labeled as reporting in their filenames. An acquisition manifest (MANIFEST.csv) records the source and status of the December 2026 additions.
