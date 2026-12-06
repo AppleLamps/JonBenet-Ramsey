@@ -1,0 +1,213 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1996-12-29 Search Warrant - Det Byfield.pdf
+# source sha256: ec31c591d5d7d50f8039a924f104558a551744f77065eae29632dab19c0b4437 | builder 2
+# built: 2026-12-04 | pages: 8 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| Intte Cov Coon) Beforethe Honorable:
+p001| »
+p001| ‘County of Boulder )
+p001| “The People ofthe } pane RB. Neco’
+p001| State of Colorado )) Judge
+p001| SEARCH WARRANT
+p001| NO KNOCKYes No
+p001| ‘TO Detective James R-Byfield. ot any officer authorized by law to execute search warrants within the County of
+p001| Boulder, State of Colorado, having this date filed an affidavit for search warrant, which is incorporated herein by
+p001| reference and which states probable cause in conformity wit the provisions of Colorado Rules of Criminal Procedure
+p001| ‘ule 41), for the following described property, to-wit.
+p001| all locksor locking mechanisms on exterior entrances and exits, including windows, any exterior surfaces with pry
+p001| ‘marks o¢ tool marks which are on or near any entrances to the house, seize all computers, monitors, inpuv/ourpat
+p001| devices and removable computer storeage media, seize all video tapes and photographs depicting children,
+p001| believed to be situated at the place known as- 755 1Sth Steet, Cty and Couny of Boulder, State of Colorado including,
+p001| the premises, a 1995 Jaguar 4 door with Colaradn passenger license plates #MAN8301 which i located in atached
+p001| ‘garage, a 1996 Jeep Cherokee utility vehicle with Colorado license plate AMAHSE1S wich is located in the atached
+p001| garage, and the curtilage of the premises, The property is described as a mukiple story wood frame house with an
+p001| ‘attached garage which contains two vehicles, a 1995 Jaguar 4 door with Colorado passenger license AMANS30L, and
+p001| 2 1996 Jeep Cherokee utility vehicle with Colorado passenger license #MAHSGLS; the house has a brown brick
+p001| exterior with tan siding, with brown and white tim. The numbers *755" appear tothe left (south)side of the front
+p001| ddooe. It is the third house south of Cascade Street, on the west side of 15th Street, withthe fcont door facing east,
+p001| towatds 15th Street,
+p001| ‘County of Boulder, State of Colorado, Upon one or more of the grounds set forth in Rule 41,.Colorado Rules of
+p001| Criminal Procedure, namely: ~
+p001| Certain property which is designedor intended fr use or which is or has been used as a meansof committing @
+p001| criminal offense, or the possession of which is illegal, or which would be material evidence in a subsequent criminal
+p001| prosecution,
+p001| Lam satisfied that there is probable caute to believe that the property so described is located onthe premises above
+p001| described, YOU ARE THEREFORE COMMANDEDto search forthwith the place or person described for the
+p001| Property described uring the daytime) (a ary tne), and wo make ret of his warrant to the undersigned Judge with
+p001| Xen days theeot, and to deliver t the person from whom the property i taken or from the premises from which the
+p001| property is taken, a copy of this Warrant together with a receipt fr the property taken, of, in ie thereof, to leave
+p001| JZ copy of the Warrant aad receipt a the place from which the propery is taken, and to deliver to the undersigned
+p001| Judge a weinen inventory ofthe property taken with the return ofthis Warrant
+p001| Datedthis 14 day ofBomber, ee19, in the Counyy gmhalaof Boulter, Sate of Colorado.
+p001| ‘Signature of Judge
+=== p002 [layer] ===
+p002| SECOND ADDENDUM TO SEARCH WARRANT
+p002| ‘Your Affiant James Byfield, is a duly commissioned police officer with the Boulder Police
+p002| Department. After being duly sworn, Your Affiant states the following:
+p002| ‘Your Adiant is currently assigned to the Detective Division of the Boulder Police Department and
+p002| is currently involved in the investigation ofthe circumstances leadingto the death of JonBenet
+p002| Ramsey, a six year old girl whose death was discovered on December 26, 1996.
+p002| On December26, 1996, Your Affiant applied fora search warrant forthe premises of 755 15th
+p002| Street, City and County of Boulder, State of Colorado, The HonorableJudge Diane R.
+p002| ‘MacDonaldsigned the warrant.
+p002| On December27, 1996, Your Affiant applied for a second search warrant for the premises of 755
+p002| 15th Street, City and County of Boulder, State of Colorado, The Honorable Judge Diane R.
+p002| ‘MacDonaldsigned the second warrant. A copy of this second warrant, attachments, and the
+p002| ‘approved affidavit ae attached hereto and incorporated by reference herein, including its
+p002| corporation ofthe first warrant, its attachmentsand approved affidavit
+p002| On December 29, 1996, Your Affiant talked to Seargent Bob Whitson ofthe Boulder Police
+p002| Department. Seargent Whitson told Your Affiant that he responded to 755 1th Street,City and
+p002| County of Boulder, State of Colorado at approximately 0930 hours on December 25, 1996 in
+p002| response to the report ofa kidnapping. Seargent Whitson told Your Affiant that when he arrived
+p002| at the Ramsey residence, he entered through the rear exterior kitchen door. He told Your Affiant
+p002| that as he entered the residence he saw what appeared to be a pry-mark in the door jam of this
+p002| door He told Your Adiant that the mark he observed was on the extenor ofthe house near the
+p002| door knob and lock on the door, and that the damaged area appeared to have been less weathered
+p002| than the surrounding surfaces on the door and door jam. Seargent Whitson told Your Affant that
+p002| be spoke to John Ramsey who identified himselfas the owner of the residence and the father of
+p002| ‘TonBenet Ramsey who he reported was now mussing. Seargent Whitson told Your Affiant that
+p002| John Ramsey stated to him that ll the doors to the residence were locked when he and his family
+p002| ‘went to bed on the previous evening of December 25, 1996, Seargent Whitson told Your Affiant
+p002| that John Ramsey told him that the doors were still locked this morning when they discovered the
+p002| childwas missing, Detective Linda Amdt told Your Affiant that John Ramsey stated to her that
+p002| his daughter is six years old and that he last saw her at approximately 2200 hours on December
+p002| 25, 1996.
+p002| On December 28, 1996 Your Affiant observed that the Ramsey residencehas several exterior
+p002| doorsand windows, Your Affiant observed that many of these potential entrancesinto the house
+p002| are secured with locks or locking mechanisms. Your Affiant knows ffom personal experience and
+p002| {taining that tools commonly known as lock picks can open locks and locking mechanisms. Your
+p002| ‘Alfiant also knows from his personal experience and traning thatthe use of tools, such as lock
+p002| picks, can leave marks on the external surfaces or internal workings of a lock. Sinceall the doors
+p002| Were allegedly locked, an examination of any markings onthe internal workings oftheir locks
+p002| ‘would provide material evidence in a subsequent criminal prosecution
+=== p003 [layer] ===
+p003| On December 28, 1996 Your Affiant saw a computer, motitor, mouse, printer, and removable
+p003| computer storage media. Your Affant saw this equipment in the play room ares on the second
+p003| floor of the Ramsey residence at 755 15th Street, Boulder Colorado. Your Affant knows that
+p003| Officer Yamaguchi of the Boulder Police Department was helping inthe search of the Ramsey
+p003| residence. Officer Yamaguchi told Your Affiant that he saw a modem near the computer that was
+p003| inthe play room area ofthe residence. Officer Yamaguchi told Your Affiant that he saw a
+p003| ‘manual on Compuserve and Compuserve discs located in the office of the Ramsey residence.
+p003| Officer Yamaguchi told Your Affiant that he has several years experience inthe operation of
+p003| ‘and that he has five years experience as a consultant in the use of computers, software,
+p003| and the Internet. He further stated that, using his personal computer, he found that2 John
+p003| Ramsey in Boulder, Colorado was a subscriber to Compuserve, Officer Yamaguchi told Your
+p003| ‘Affiant that Compuserve isa company that provides access o the Internet, and that the Internet
+p003| ‘can be used to view text and images involving child pornography. Officer Yamaguchi stated to
+p003| ‘Your Affiant thatthe text or images of child pornography can be collected and saved on the bard
+p003| daves of computers and on removable computer storage media. He stated to Your Affiant that
+p003| ‘computers can make electronic records of Internet sites that were recently visited on that
+p003| ‘computer. With this information, Officer Yamaguchi told Your Afiant that an investigator can
+p003| determine ifthe computer was used to view text or images involving child pornography.
+p003| ‘On December28, 1996 Your Afiant saw a compact video camera, compact video tapes, and
+p003| standard size video tapes inside the Ramsey residence at 755 15th Street Boulder, Colorado.
+p003| ‘Your Affiant personally knows that Detective Linda Amndt's duties include the investigation of
+p003| ‘child sexual assaults and molestations, and that she has attended classes on the investigation of
+p003| child sexual assault cases. Detective Amdt told Your Affiant that, based on her training and
+p003| experience, some child molesters keep collections of photographs, computer images, oF videos of
+p003| children. She further stated that they can conceal such videos within commerciallylabeled video
+p003| tapes. ‘She further stated to Your Affiant that these images may or may not be obviously
+p003| pornographic in nature. Detective Amdt also told Your Affiant that child molesters have been
+p003| known to video tape the murder of their victim(s).
+p003| ‘Your Affiant is aware that Detective Steve Ainsworth ofthe Boulder County Sheriff's
+p003| Department was assisting inthe processing of the Ramsey residence on December 28, 1996.
+p003| Detective Ainsworth told Your Affiant thet the video inside the compact video camera depicted
+p003| children washing fruit in the kitchen, He suid this tape was dated August of 1996, He also told
+p003| Your Affant that there was another compact videotape located next to the compact video
+p003| ‘camera that is in the kitchen. Officer Yamaguchi told Your Affant that he saw a standard size
+p003| Betamax video camera, Betamax video tapes, and Betamax playee/recorder in the main floor
+p003| study of the residence.
+p003| Detective Amdt told Your Affiant that she witnessed the autopsy of JonBenet Ramsey which was
+p003| ‘conducted by Dr. John Meyer on December 27, 1996, Detective Amt told Your Affiant that she
+p003| ‘observed Dr. Meyer examine the vaginal area of the vitim and heard hi state thatthe victim had
+p003| receivedan injury consistent with digital penetration of her vagina. DetectiveAmdt told Your
+p003| “Aifiant that De. Meyer told her tha it was his opinion that the victim had been subjected to sexual
+p003| ‘contact. For further details on the autopsysee the attached document entitied Addendum To
+=== p004 [layer] ===
+p004| Search Warrant.
+p004| ‘Your Affiant believes that probable cause exists to amend the previously issued two search
+p004| ‘warrantsfor the premises of 755 15th Street Cty and County of Boulder, Colorado, as described
+p004| ‘on the face of the two previously issued search warrants for that premises (which are attached
+p004| hhereto and incorporated by reference) to search for and seize the following items of evidence
+p004| which may be of material ad in the investigation of the facts surrounding the death of JonBenet
+p004| Ramsey,to wit:
+p004| All locks or locking mechanisms on exterior entrances and exis, including windows.
+p004| ‘Any exterior surfaces with pry-marks or tool marks which are on or near any entrances to the
+p004| house.
+p004| Allcomputers, monitors, inpuvoutput devices, and removable computer storage media.
+p004| All video tapes and photographs depicting children
+p004| ‘Sworn to and subscribed in my presence this 29th day of December 1996, in Boulder, Coloredo
+p004| ‘ Jone 2 JeeDin eld
+=== p005 [layer] ===
+p005| RETURN AND IRVENTORY
+p005| COUNTY OF BOULDER
+p005| STATE OF COLORADO
+p005| 1, Names fh Gye received the within Search
+p005| Warrant on pec AF » Xo _, and duly executed ft as follows:
+p005| On Tree. AL Ble. at [1!0v, o'clock FM, I searched (the person)
+p005| (the premises) described in the search warrant and left a copy of the search warrant with
+p005| together with an fnventory of
+p005| Waneof person Searched, oF at the place oFsearch)
+p005| ‘the property.
+p005| The following 1s an invzntory of property taken pursuant to the search warrant:
+p005| pani LiceySep eng pera ae Ee
+p005| #ttlo This tnventory was mede by
+p005| eer
+p005| ~
+p005| in thethe presencepresence of of as ar ar Seca oF CTE FETT
+p005| and {5 a true and detafled account of all property taken pursuant to the search warrant.
+=== p006 [layer] ===
+p006| RETURN AND INVENTORY
+p006| COUNTY OF BOULDER
+p006| STATE OF COLORADO
+p006| 1 Newee A Oy prenn | » received the within Search
+p006| Warrant on “Dec. 24 » 19. Qle_, and duly executed ft as follows:
+p006| on ee + WGle, at\t@, o'clock PM, I searched (the person)
+p006| (the premises) described in the search warrant and left 2 copy of the search warrant with
+p006| together with an {nventory of
+p006| (Wane of person searched, oF at the place of search)
+p006| the property.
+p006| The following {s an inventory of property taken pursuant to the search warrant:
+p006| (4 Gans)
+p006| =o
+p006| Sree rere aod (oe ues ~
+p006| This inventory was made by ilo
+p006| Stonature or OG icer
+p006| in the presence of
+p006| (signature oF ast Sera TRETOTE POAT
+p006| and is a true and detailed account of all property taken pursuant to the search warrant.
+=== p007 [layer] ===
+p007| RETURN ANO INVENTORY
+p007| COUNTY OF BOULOER
+p007| STATE OF COLORADO
+p007| 1, Nemes As Qutian received the within Search
+p007| Warrant on Rec. 28 + 19.32, and duly executed ft as follows:
+p007| On mpsc. DG» 19Gle_. at wwe, o'clock © _M, I searched (the person)
+p007| (the premises} described in the search warrant and left a copy of the search warrant with
+p007| together with an frventory of
+p007| (Wane of person searched, oF Bt the place oF search)
+p007| the property.
+p007| ‘The following is an inventory of property taken pursuant to the search warrant:
+p007| sve_vss raAss Co.Ltsd.
+p007| This inventory was made by
+p007| in the presence of
+p007| Signature of Another Officer oF (e Parion)
+p007| and 15 a true and detailed account of all property taken pursuant to the search warrant.
+=== p008 [layer] ===
+p008| [RETURN AND INVENTORY
+p008| COUNTY OF BOULDER
+p008| STATE OF COLORADO
+p008| 1, Nywes Qresea » received the within Search
+p008| Narrant on mpec. 29 + 19. Q\o_, and duly executed tt as follows:
+p008| On pee, 3G » 199le_, at umn, o'clock QM, I searched (the person)
+p008| (the premises) described in the search warrant and left a copy of the search verrant with
+p008| together with an inventory of
+p008| (Wane of person searched, or at the place oF search)
+p008| the property.
+p008| The following {1s an inventory of property taken pursuant to the search warrant:
+p008| Ga Baie)Breraurs
+p008| Then ee Caste SOS BAH,
+p008| at at)
+p008| Tignatare of wie ‘or credible Person)
+p008| led account of a1] property taken pursuant to the search warrant.

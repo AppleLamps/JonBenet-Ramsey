@@ -1,0 +1,53 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: Grand_jury_released_pages.pdf
+# source sha256: a7b78b30822e4d22a78a8f82e492124065dc8c2e08137cb267b01032fa9ed503 | builder 2
+# built: 2026-12-04 | pages: 4 | OCRed pages: 4
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [ocr, confidence 95] ===
+p001| COUNT IV (a)
+p001| On or between December 25, and December 26, 1996, in Boulder County, Colorado, John
+p001| Bennett Ramsey did unlawfully, knowingly, recklessly and feloniously permit a child to be
+p001| unreasonably placed in a situation which posed a threat of injury to the child’s life or health,
+p001| which resulted in the death of JonBenet Ramsey, a child under the age of sixteen.
+p001| As to Count IV (a), Child Abuse Resulting in Death:
+p001| A-FRUE BILL
+p001| Signature Redacted
+p001| NO TRUE BILL
+p001| Forman
+=== p002 [ocr, confidence 95] ===
+p002| COUNT VII
+p002| On or about December 25, and December 26, 1996 in Boulder County, Colorado,
+p002| John Bennett Ramsey did unlawfully, knowingly and feloniously render assistance to a
+p002| person, with intent to hinder, delay and prevent the discovery, detention, apprehension,
+p002| prosecution, conviction and punishment of such person for the commission ofa crime,
+p002| knowing the person being assisted has committed and was suspected of the crime of
+p002| Murder in the First Degree and Child Abuse Resulting in Death.
+p002| As to Count VII, Accessory to a Crime:
+p002| A TRUE BILL
+p002| Signature Redacted
+p002| NO TRUE BILL
+p002| Foreman
+=== p003 [ocr, confidence 95] ===
+p003| COUNT IV (a)
+p003| On or between December 25, and December 26, 1996, in Boulder County, Colorado, Patricia
+p003| Paugh Ramsey did unlawfully, knowingly, recklessly and feloniously permit a child to be
+p003| unreasonably placed in a situation which posed a threat of injury to the child’s life or health,
+p003| which resulted in the death of JonBenet Ramsey, a child under the age of sixteen.
+p003| As to Count IV (a), Child Abuse Resulting in Death:
+p003| A PRYE BILL
+p003| Signature Redacted
+p003| NO TRUE BILL
+p003| Forman
+=== p004 [ocr, confidence 95] ===
+p004| COUNT VII
+p004| On or about December 25, and December 26, 1996 in Boulder County, Colorado,
+p004| Patricia Paugh Ramsey did unlawfully, knowingly and feloniously render assistance to a
+p004| person, with intent to hinder, delay and prevent the discovery, deterition, epptifiension,
+p004| prosecution, conviction and punishment of such person for the commission of a crime,
+p004| knowing the person being assisted has committed and was suspected of the crime of
+p004| Murder in the First Degree and Child Abuse Resulting in Death.
+p004| As to Count VII, Accessory to a Crime:
+p004| A TRUE BILL
+p004| Signature Redacted
+p004| NO TRUE BILL
+p004| Foreman

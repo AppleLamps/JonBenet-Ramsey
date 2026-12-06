@@ -1,0 +1,5 @@
+# Graphic autopsy photographs (S070) stay local and are not uploaded.
+02-Media/Autopsy_Images_Graphic/
+
+__pycache__/
+*.pyc

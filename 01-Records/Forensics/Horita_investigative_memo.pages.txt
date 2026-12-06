@@ -1,0 +1,626 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: Horita_investigative_memo.pdf
+# source sha256: e95a220d71f20b7053b5b799d075c6f33ae07ef25c5d2dd2d6f264edf354d4fc | builder 2
+# built: 2026-12-04 | pages: 15 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| Boulder District Attorney's Office
+p001| Investigative Memo
+p001| Chieflnv. Andy Horita Report#: DA 96-21871
+p001| Victim: JonBenet Ramsey Defendant: Unknown
+p001| NATURE OF REPORT:
+p001| Meeting with forensic scientists andre-submittal of evidence for DNA testing.
+p001| WITNESSES:
+p001| Name: Angela Louise Williamson, PhD
+p001| Title: Custom Casework/ Humanitarian Supervisor
+p001| Bus. Address: Bode Technology
+p001| 10430 Furnace Rd, Suite 107
+p001| Lorton, VA 22079
+p001| Bus. Phone 703-646-9825
+p001| email: angela.williamson@bodetech.com
+p001| Name: Amy M. Jeanguenat !..
+p001| Title: Customized Casework DNA An~yst IT
+p001| Bus. Address: Bode Technology
+p001| 10430 Furnace Rd, Suite 107
+p001| Lorton, VA 22079
+p001| .) Bus. Phone 703-646-9740
+p001| email: Amy.J eanguenat@bodetech.com
+p001| Name: Melissa Lucken
+p001| Title: Aviation Security Coordinator
+p001| Bus. Address: Frontier Center One
+p001| 7001 Tower Rd.
+p001| Denver, CO 80249
+p001| Bus. Phone 720-227-5377
+p001| email: mlucken@flyfrontier.com
+p001| Name: Victor Androvich
+p001| Title: Department of Homeland Security
+p001| Bus. Address: Denver International Airport
+p001| 8700 Pena Blvd, Suite 3111
+p001| Denver, CO 80249
+p001| Bus. Phone 303-919-8220
+p001| l
+p001| /
+p001| Page 1 ofl6
+p001| IOA11-0319I
+=== p002 [layer] ===
+p002| Boulder District Attorney's Office
+p002| Investigative Memo
+p002| Chieflnv. Andy Horita Report#: DA 96-21871
+p002| Victim: JonBenet Ramsey Defendant: Unknown
+p002| INVESTIGATIVE :MEMO:
+p002| The following is a summary of the events related to there-submittal of evidence items to Bode
+p002| Technology.
+p002| 11/1/07
+p002| On 1111107, I received a memo from Tom Bennett (then Chief Investigator for the Boulder
+p002| District Attorney's off~ce), requesting that several printed photographs be scanned, in color, in
+p002| preparation for the visit with forensic scientists at Bode Technology, located in Lorton, Virginia.
+p002| The memo explained that the lab's Case Submission Form had been completed and additional
+p002| documents had been prepared for inclusion with the submission.
+p002| Also on 1111/07, at approximately 0905 hours, I was informed that I would be designated to
+p002| accompany the First Assistant District Attorney with the Boulder District Attorney's office, Pete
+p002| Maguire on a trip to the Bode Technology laboratory in Lorton, Virginia. The rationale for my
+p002| involvement was that I had a working knowledge of current and historical DNA testing
+p002| methodologies and was familiar with the facts of the case.
+p002| 1112/07
+p002| )
+p002| On 11/2/07, at approximately 1422 hours, I met with Tom Bennett, Bill Nagel, (Assistant District
+p002| Attorney for the Boulder District Attorney's Office), and elected District Attorney Mary Lacy to
+p002| discuss the items of evidence that were to be submitted to Bode Technology for re-testing. Based
+p002| on budgetary limitations, 5-6 tests could be run. Bennett stated that he learned from the Colorado
+p002| Bureau of Investigation lab that they would not be willing to test the ropes/cords associated with
+p002| the victim, and that the known reference sample data would not be provided to our office.
+p002| 11/6/07
+p002| On Tuesday, 1116/07, I received an email message from Tom Bennett, regarding a meeting he
+p002| was coordinating with forensic scientists at Bode Technology laboratory, located in Lorton,
+p002| Virginia. I learned from conversations with Chief Investigator Bennett that this private lab, in
+p002| particular, was recommended by the Director ofthe Denver Police Department's Crime
+p002| Laboratory, Greggory LaBerge. Also, based on Bennett's conversations with Detective Sergeant
+p002| Tom Trujillo, from the Boulder Police Department, and Steve Adams, Criminalist with the
+p002| Arvada Police Department, Bode Technology was the recommended laboratory in the country
+p002| for its use of cutting-edge DNA analysis methods.
+p002| The email explained that items of evidence had been identified for re-submittal for possible trace
+p002| DNA analysis. In addition, a case summary and submittal packet were being prepared in advance
+p002| of a meeting, to be held at a later date, with (then Investigator) Andy Horita, and Pete Maguire.
+p002| Page2 ofl6
+p002| pA11~320 I
+=== p003 [layer] ===
+p003| Boulder District Attorney's Office
+p003| Investigative Memo
+p003| Chief Inv. Andy Horita Report#: DA96-21871
+p003| Victim: JonBenet Ramsey Defendant: Unknown
+p003| I began the process of identifying the most useful, relevant, and concise case presentation
+p003| possible in order to prepare a PowerPoint presentation for the meeting. Additionally, I was
+p003| involved with scanning any photographs that would be useful to the forensic scientists.
+p003| ll/13/07
+p003| On 11/13/07, I received another email message from Tom Bennett regarding the scheduling of a
+p003| meeting with forensic scientists from Bode Technology. The email indicated that Boulder PD
+p003| Sgt. Tom Trujillo was provided with a list of evidence items needed during the week of 11/5/07,
+p003| regarding the evidence items that were being requested. Bennett completed a memo describing
+p003| the case investigation and the history of the forensic testing of each of the items to be submitted.
+p003| Additionally, the autopsy report, floor plans, DA case summary draft, and Boulder PD case
+p003| sununary were to be provided.
+p003| At that point, I was in the process of completing the preparation of the PowerPoint presentation
+p003| and summarizing the DNA results. SpecificaUy, I created a color chart showing the STR DNA
+p003| profiles and incorporated that chart into the PowerPoint Presentation.
+p003| 11/16/07
+p003| ) On 11/16/07, airline reservations were made for Andy Horita and Pete Maguire, to depart via
+p003| Frontier Airlines on 12/2/07, at 0835 hours, and to arrive at Washington, DC's Reagan National
+p003| Airport at 1350 hours. The return leg of the flight was scheduled to leave Reagan national
+p003| Ahport on 12/4/07, at 1435 hours, and to arrive at Denver at 1636 hours.
+p003| Also on 11/16/07, I learned from District Attorney Administrative Deputy Susan Ingraham, that
+p003| two rooms at the Hampton Irm, in Woodbridge, Virginia had been booked for Maguire and I.
+p003| 11/27/07
+p003| On 11/27/07, at approximately 1147 hours, I spoke with Shannon Evenstad, at Bode Technology
+p003| regarding the logistics we would be requiring for our all-day meeting with the forensic scientists.
+p003| Specifically, I requested that a projector and speakers be reserved for use during our meeting. I
+p003| was advised that Maguire and I were to check in at the f{ont desk of the lab prior to our meeting,
+p003| and that we would be required to provide a buccal swab and sign a consent form prior to entry
+p003| into the lab.
+p003| 11129/07
+p003| On 11/29/07, I received an email message from Boulder PD Det. Sgt. Tom Trujillo, informing
+p003| me that the requested evidence items will be ready for my pickup on Friday, 11/30/07.
+p003| Additionally, Trujillo prepared photocopies ofCBI lab notes from Agents Joe Clayton in
+p003| serology and Kathy Dressel in the DNA section.
+p003| Page 3 of 16
+p003| pA11.0321 I
+=== p004 [layer] ===
+p004| Boulder District Attorney's Office
+p004| Investigative Memo
+p004| ) Chiefinv. Andy Horita Report#: DA96-21871
+p004| Victim: JonBenet Ramsey Defendant: Unknown
+p004| At approximately 1500 hours on 11/29/07, I presented a draft version of the PowerPoint
+p004| presentation to Tom Bennett, Bill Nagel, and Pete Maguire in order to benefit from their
+p004| feedback and make any necessary changes to the contents of the presentation. Nagel clarified
+p004| that it was his recollection that the father of the victim, John Ramsey, removed the wrist ligature
+p004| from the victim's left hand soon after discovering the body, and that Mr. Ramsey removed the
+p004| duct tape from the victim's mouth. Later, Fleet white picked up the duct tape and dropped it.
+p004| Nagel also mentioned that no cord or duct tape matching those found on the victim were found
+p004| within or around the Ramsey home.
+p004| 11/30/07
+p004| On 11/30/07, at approximately 1042 hours, Tom Bennett sent, via fax, the 2-page Bode
+p004| Technology Case Submission form, along with a 6-page case overview. The case submission
+p004| form listed the following items to be submitted for testing:
+p004| 1. Ligature from neck. BPD #22TET, CBI # 008
+p004| 2. Broken paintbrush handle (attached to #1 above)
+p004| 3. Ligature from right wrist. BPD #018TET, CBI #166
+p004| 4. Black duct tape. BPD # 010 KKY, CBI #15
+p004| ) 5. White long underwear bottoms. BPD #020, CBI #6
+p004| Although the 6-page case overview was prepared entirely by Bennett, he listed my name as the
+p004| author (see page 6), because I was to be the investigator accompanying the evidence to the lab
+p004| and providing the case overview presentation. I noted, after the fax had been sent, that the
+p004| sentence on page 3, which states, "The Boulder DA Office has not been provided the o~l ..."''·"'u'lf>
+p004| of the STR analysis of DNA obtained from the Ramsey family members," was not accurate. I
+p004| discovered the known profiles for the Ramsey family members within the materials prepared by
+p004| the Boulder Police Department, and delivered in electronic format, upon an earlier request by the
+p004| elected District Attorney, Mary Lacy (then Keenan), several years prior.
+p004| Also in the 6-page case overview that was prepared by Bennett (see page 3), was a reference to
+p004| "Colorado Bureau of Investigation Specimen number GSLDPD99178617," however it should be
+p004| noted that the Denver Police Department's Crime Laboratory completed the analysis of the
+p004| sample in question and developed the STR profile that was uploaded to the CODIS database.
+p004| Also, the specific profile that was developed by the DPD crime lab, and uploaded to CODIS, was
+p004| not the distal stain from CBI item number 7-2.
+p004| Bennett's case summary also notes that the Colorado Bureau of Investigation's lab declined to
+p004| conduct DNA analysis of the garrote "due to the high probability of a DNA mixture being
+p004| present on the garrote as a result of all persons who have handled the item from the point of
+p004| manufacture to present." It should also be noted that in the course of preparing the case overview
+p004| presentation for the Bode forensic scientists, I noticed that the forensic knot expert from the
+p004| Page4 of16
+p004| p A11.0322 I
+=== p005 [layer] ===
+p005| Boulder District Attorney's Office
+p005| Investigative Memo
+p005| Chieflnv. Andy Horita Report#: DA 96-21871
+p005| Victim: JonBenet Ramsey Defendant: Unknown
+p005| Royal Canadian Mounted Police, Corporal Van Tassel, appeared to not be wearing protective
+p005| gloves in photos depicting his analysis and reconstruction of the knots. Also, the paintbrush piece
+p005| that was used to construct the knot was depicted in the photographs of the un-gloved lmot expert.
+p005| Additionally, on page 6 of Bennett's swnmary, he states that the long underwear bottoms worn
+p005| by the victim had not been examined for DNA. My review of the case data indicates that cuttings
+p005| were taken from the elastic waistband of the long johns by the CBI and tested for the presence of
+p005| foreign DNA. The serology portion was completed by CBI agent Joe Clayton on 1/9/97. The
+p005| DNA testing was completed on 5/27/99, but an interpretable profile was not developed using
+p005| DQAI/PM kits.
+p005| The case summary mentions a rope that was found "on a bag on a chair" in the guest bedroom of
+p005| the Ramsey home. This item may or may not have been found on a chair from the guest
+p005| bedroom. The notations in the Boulder PD case file are not clear and the single photograph of the
+p005| area prior to the search does not provide sufficient detail to identify the presence or absence of a
+p005| bag.
+p005| On 11/30/07, I received an email message from Tom Bennett advising me that the case
+p005| submission fonn had been received by Bode, and that the evidence items will be ready for
+p005| pickup at the Boulder Police Department's Property and Evidence Section.
+p005| )
+p005| Also on 11/30/07, I received a.photocopy of Colorado Revised Statute section 24-72-305.5,
+p005| whi.ch refers to "Access to records- denial by custodian- use of records to obtain information
+p005| for solicitation." Bennett advised me that the statute should be discussed with representatives
+p005| from Bode and a signed statement should be obtained regarding the potential use of the
+p005| documents we were providing to them and the limitations created by the statute.
+p005| On 11/30/07, at approximately 1526 hours, I spoke with Boulder Police Department Property
+p005| and Evidence Teclmician Lucy Batton, and learned that the requested evidence items were ready
+p005| to be picked up. At approximately 1545 hours, I arrived at the BPD Property and Evidence
+p005| section to retrieve the requested evidence items. At approximately 1549 hours, I took possession
+p005| of the following items:
+p005| 022TET Neck Ligature
+p005| 018TET Wrist Ligature
+p005| OlOKKY Black Duct Tape
+p005| 020TET ·White Long Underwear Bottoms
+p005| 021TET Wednesday Panties
+p005| The items were transferred to a clean, dry, rolling suitcase. The items remained in their original
+p005| sealed packaging and were not exposed to extreme temperatures, excessive moisture, or
+p005| radiation. A zip tie was used to secure the zippers on the suitcase. The zip-tied suitcase remained
+p005| in my control continuously until the evidence items were delivered to Bode Technology.
+p005| Page 5 ofl6
+p005| p A11..0323 I
+=== p006 [layer] ===
+p006| Boulder District Attorney's Office
+p006| Investigative Memo
+p006| \ Chiefinv. Andy Horita Report#: DA 96-21871
+p006| Victim: JonBenet Ramsey Defendant: Unknown
+p006| 12/2/07
+p006| On 12/2/07, I arrived at the Frontier Airlines ticket COW1ter at the Denver International Airport
+p006| and presented my credentials to Frontier Aviation Security Coordinator Melissa Lucken and
+p006| Transportation Security Administration supervisor Victor Androvich. I explained to them that I
+p006| was in possession of items of evidence in a sealed rolling suitcase and would prefer that the seal
+p006| not be broken during the trip. Androvich advised me that the contents of the suitcase would have
+p006| to be searched in some way, and I agreed to allow it to go though the normal carry-on screening,
+p006| rather than breaking the chain of custody and potentially c~mtaminating the evidence.
+p006| 12/3/07
+p006| On 12/3/07, at approximately 0900 hours, Maguire and I arrived at the Bode Technology
+p006| reception desk (10430 Furnace Road, Suite 107, Lorton, Virginia). We were provided with a
+p006| security fonn, issued visitor credentials, and submitted two reference DNA samples (using a
+p006| sterile cotton swab and a proprietary Bode collection kit).
+p006| At the entrance, we were met by Casework Supervisor Angela Williamson, who escorted us to
+p006| the second-floor conference room where the meeting was to take place. We then met Casework
+p006| Analyst Amy Jeanguenat, and briefly spoke with Maureen Loftus (then president of the
+p006| company). During the conversation with Loftus, we were assured that media contacts would be
+p006| referred back to our office until such time as other arrangements were made. In the meantime,
+p006| Bode would "say nothing" either confinning or denying that their lab had received evidence
+p006| associated with the Ramsey investigation. I provided Loftus with the form letter outlining the
+p006| statutory provisions of 24. 72.305.5, C.R.S., limiting the use of criminal justice records for
+p006| soliciting business for pecuniary gain. Loftus and I signed the form and Loftus excused herself r
+p006| from the meeting. I
+p006| During the initial phase of the meeting, Williamson and Jeanguenat briefly described the history I of Bode Technology and noted the work that the company did to identify the remains of the
+p006| victims of the 9/11/01 attacks.
+p006| Over the approximately three hours from 0900 hours to 1200 hours, I presented Williamson and
+p006| Jeanguenat with a PowerPoint presentation summarizing the facts and controversies surrollllding
+p006| the Ramsey case. The overview of the presentation consisted of the following:
+p006| • Overview of crime scene, key people
+p006| • Ransom Note
+p006| • Autopsy Report
+p006| • Knot Analysis
+p006| • DNA Summary
+p006| • Items to be Analyzed
+p006| Page 6 ofl6
+p006| IDA11-0324 l
+=== p007 [layer] ===
+p007| Boulder District Attorney's Office
+p007| Investigative Memo
+p007| Chieflnv. Andy Horita Report#: DA 96-21871
+p007| Victim: JonBenet Ramsey Defendant: Unknown
+p007| A video clip was used to illustrate the geographical location ofthe Ramsey home and the
+p007| surrounding Boulder landmarks.
+p007| Next, a video clip was shown from a Court TV docwnentary that aired in July of2006.
+p007| Photographs and brief biographical infonnation regarding the four individuals who were known
+p007| to be in the Ramsey home on the night of the murder were shown. A brief mention was made of
+p007| some ofthe extended family members, as well.
+p007| An overview of the crime scene was provided, including the approximate square footage of the
+p007| levels ofthe home and photographs of the scene taken by the Boulder Police Department shortly
+p007| after the scene was secured. It was noted that the photographs address one of the controversies
+p007| regarding the absence of"footprints in the snow."
+p007| The next series of slides depicted floor plan diagrams with hyperlinked photographs depicting
+p007| the different areas of the crime scene.
+p007| A brief discussion of the ransom note and the forensic analysis completed on it was next. The
+p007| three pages of the ransom note were displayed.
+p007| )
+p007| A second video clip from the Court TV documentary discussed the ransom note further. A 3-d
+p007| computer animation of the floor plan was included in the clip.
+p007| The autopsy report was discussed next, including the official cause of death statement.
+p007| Four photographs from the autopsy were included, along with a photograph from the CBI
+p007| showing the Wednesday underwear and the cutting that was removed from it.
+p007| A third video clip from the Court TV documentary was played. The clip included a discussion of
+p007| the autopsy report, the garrote, skull fracture, skull fracture, Dr. Werner Spitz's interpretation as a
+p007| patterned injury, the flashlight recovered from the Ramsey home, the broken paintbrush handle,
+p007| the stun gun hypothesis, Dr. Michael Doberson's opinions, a discussion of the basement window,
+p007| the black duct tape, and the fact that no ropes or cords were found in the home that matched the
+p007| ones used to construct the garrote or wrist ligatures.
+p007| A discussion and analysis of the types of knots used was next. The presentation included video
+p007| clips produced by Corporal John Van Tassel from the Royal Canadian Mounted Police, and still
+p007| images that I took of myself illustrating the step-by-step construction of the knots using a much-
+p007| larger diameterrope. Fo1lowing the discussion and illustration of the knot construction,
+p007| photographs depicting Corporal John Van Tassel's 11/11/97 knot analysis appeared to show an
+p007| un-gloved band and bare arms in the photographs. We briefly discussed cross-contamination
+p007| issues.
+p007| Page 7 ofl6
+p007| jOA11-0325j
+=== p008 [layer] ===
+p008| Boulder District Attorney's Office
+p008| Investigative Memo
+p008| Chief Inv. Andy Horita Report#: DA 96-21871
+p008| Victim: JonBenet Ramsey Defendant: Unknown
+p008| A general summary of the DNA testing was next. It should be noted that although the slide
+p008| summarizing the Denver Police Department's DNA results and possible interpretation issues
+p008| raised by the mixture profile referred to the "distal portion of stain 2" (slide 45), the actual profile
+p008| that was developed by Denver PD's lab did not rely on the distal stain. Rather, the profile was
+p008| developed from the 7~2 stain. Therefore, the word .. distal" was erroneously included in the
+p008| presentation and a note of this error was made during the presentation.
+p008| Following the PowerPoint presentation, I presented Williamson and Jeanguenat with a chart
+p008| sununarizing: the mixture profile data developed by Gregg LaBerge at the Denver Police
+p008| Department crime lab, the victim's known profile, and the interpreted suspect's contribution to
+p008| the mixture (per the uploaded COD IS forensic Wlknown profile). The two analysts briefly
+p008| examined the chart and made markings on the interpreted suspect's contribution to the profile as
+p008| they discussed whether they agreed with or had questions about the interpretations that were
+p008| made.
+p008| Generally speaking, Williamson and Jeanguenat stated that they would not feel comfortable
+p008| reporting that an individual was a major or minor contributor to a mixture when the ratio of the
+p008| two suspected profiles was less than 3: 1. It would be possible to "condition out" the victim's
+p008| contribution to a profile if the circumstances justified it.
+p008| • J\
+p008| When asked, Jeanguenat stated that she saw no indication that a third party contributed to the
+p008| mixture and would "testify in court" to that effect. They noted that the imbalance at the
+p008| arnelogenin locus was "not surprising." Further, it was their opinion, based on a cursory look at
+p008| the chart, that the 29 allele call was "iffY." It was their suggestion that the proflle be searched at
+p008| that locus with (31.2, "'). Similarly, the analysts indicated a question regarding the 12 allele call
+p008| at the D5S818locus. When asked about the apparent lack of concordance atD7S820,
+p008| Williamson and Jeanguenat both stated that the result was not surprising based on their
+p008| experience and training. Despite their questions regarding the two allele calls, Williamson noted
+p008| that the interpretation might have either left off those alleles or that they "might be right
+p008| anyway."
+p008| They noted that a relatively new testing kit called Identifiler, made by Applied Biosystems, could
+p008| be used in lieu of the same company's two kits (Profiler Plus or COfiler kits). The benefits of
+p008| using the Identifiler kit include the fact that all 13 core COD IS loci can be amplified using a
+p008| single kit and a smaller amount of input sample is necessary. Williamson stated that
+p008| approximately 80% of Bode's casework is done using the Identifiler kit. One difference with the
+p008| Identifiler kit is that it amplifies two additional STR loci, namely D2S1338 and D19S433.
+p008| Similarly, a newer testing kit, also made by Applied Biosystems, called MiniFiler, was designed
+p008| to amplify the larger STR loci, thus improving the chances of developing a profile from degraded
+p008| DNA samples. While the Identifiler kit has been used in court and Jeanguenat bas testified
+p008| regarding its use, the MiniFiler kit has not yet undergone trial Court scrutiny.
+p008| j
+p008| Page 8 ofl6
+p008| IDA11..0326 I
+=== p009 [layer] ===
+p009| Boulder District Attorney's Office
+p009| Investigative Memo
+p009| )
+p009| Chieflnv. Andy Horita Report#: DA96-21871
+p009| Victim: JonBenet Ramsey Defendant: Unknown
+p009| Williamson mentioned that the flashlight recovered from the Ramsey home could be swabbed
+p009| for the presence of "touch DNA," and that the presence of fingerprint powder would not inhibit
+p009| the amplification. She noted that she has had success using the "touch DNA" method to recover
+p009| the male offender's DNA profile from a swab of the female victim's pubic hair shaft in a sexual
+p009| assault case. She described the "touch DNA" collection procedure as: stretching the fabric
+p009| substrate to be tested, using a sterile scalpel blade to scrape the surface material, and coUecting
+p009| the fiber for analysis. Williamson noted that she has had a roughly 80% success rate with the
+p009| technique when used on the exterior surface of victim's clothing, and has used the technique to
+p009| develop a profile of a "serial groper" in Queensland, Australia (where Williamson previously
+p009| worked as a forensic scientist).
+p009| The analysts discussed the different serological tests that could be used to test for different
+p009| biological material and noted that fluid sources were generally more DNA-rich than non-fluid
+p009| sources. Williamson asked about the specific test that was used by the Colorado Bureau of
+p009| Investigation to screen for the presence of amylase, a protein commonly found in saliva. The
+p009| testing method used would determine the best course of action with respect to subsequent "touch
+p009| DNA 11 testing. In one method, an adhesive screen is placed over the substrate. If such a method
+p009| were used, touch DNA testing would not have a high likelihood of success.
+p009| On 12/3/07, at approximately 1339 hours, I reached the Colorado Bureau of Investigation
+p009| ) Laboratory Agent in Charge, Ron Arndt, and spoke with him via speakerphone. Arndt stated that
+p009| the CBI lab was in the process of evaluating the use of either the Identifiler kit, or a similar kit
+p009| made by a different manufacturer, Promega Corporation's PowerPlex 16 kit. At that point, Arndt
+p009| had not determined which kit is "better." I asked Arndt to describe the serological testing
+p009| methods in place at his lab around 1997. He stated that cuttings would have been taken of
+p009| clothing that tested presumptively positive for saliva, semen, or other fluids. When asked, he
+p009| stated that his lab would not have used the Phadebas test kit, which would have obliterated any
+p009| touch DNA.
+p009| At approximately 1315 hours on 12/3/07, the evidence-containing rolling suitcase was opened by
+p009| cutting through the zip tie securing the zipper pulls. The following items were then turned over
+p009| to the Bode Technology evidence technician, Joann Topacio:
+p009| Bode Item Number BPD Item Number Description
+p009| 2S07~101-01 022TET Neck Ligature
+p009| 2807-101-02 (packaged with above) Paintbrush handle
+p009| 2S07-101-03 018TET Wrist Ligature
+p009| 2807-101-05 020TET White Long Underwear Bottoms
+p009| 2S07-101-04 021TET Wednesday Panties
+p009| Not that although BPD evidence item OlOI<KY, the black duct tape, was transported to the Bode
+p009| Technology laboratory along with the other evidence items lis.ted above, it was determined that it
+p009| )
+p009| Page 9 ofl6
+p009| IDA11~327 I
+=== p010 [layer] ===
+p010| Boulder District Attorney's Office
+p010| Investigative Memo
+p010| Chieflnv. Andy Horita Report #: DA 96-21871
+p010| Victim: JonBenet Ramsey Defendant: Unlalown
+p010| was not as suitable for DNA testing as the other items. Therefore, item OlOKKY was returned to
+p010| the zip-tied rolling suitcase, maintained within my custody and control, and ultimately returned
+p010| to the Boulder Police Department's Evidence section.
+p010| Next, Williamson went into the forensic serology room within the Bode Technology lab. After
+p010| doruting a clean lab coat, hair net, gloves, mask, eye protection, and undergoing footwear
+p010| decontamination, Maguire and I followed Williamson into the small, secure room. Maguire and I
+p010| observed from an approximate distance of three feet from the evidence items as Williamson
+p010| removed item 021 TET from the seated, intact packaging. She noted that the cutting from that
+p010| item was not contained within the packaging. Next, Williamson examined the evidence items
+p010| packaged together as 022TET. It was noted that the brush end of the paintbrush was not
+p010| packaged with the neck ligature and paintbrush handle (middle section). The items were then re-
+p010| sealed, and Williamson, J eanguenat, Maguire and I returned to the conference room to discuss a
+p010| plan of action.
+p010| Williamson stated that the cutting from item OlOKKY should be located and sent to the Bode
+p010| laboratory via Fed.Ex shipping. Re-testing the underwear would be the first priority. She decided
+p010| to test the long underwear bottoms for possible touch DNA as the second priority. A third
+p010| priority would be to test the brush end of the paintbrush (which was not included among the
+p010| items I provided to Bode).
+p010| )
+p010| At approximately 1700 hours, Maguire and I left the Bode Technology facility and returned to
+p010| our hotel.
+p010| 12/13/07
+p010| On 12/13/07, I received an email message from Bode Technology Forensic Casework Supervisor
+p010| Angela Williamson regarding several issues that were identified as needing to be addressed prior
+p010| to the start of the testing. Specifically, Williamson wanted to know if their lab would be
+p010| authorized to use either the Applied Biosystems Identifiler STR DNA test kit, or Promega's
+p010| PowerPlex 16 kit. Similarly, a question arose about the potential use of Applied Biosystem's
+p010| MiniFiler STR DNA kit, which has been shown to be useful with degraded DNA samples.
+p010| Williamson also noted that the cutting from the crotch of the underwear that had been submitted
+p010| was not included with the underwear itself The brush-bearing end of the paintbrush was also
+p010| requested. Additionally, Williamson requested the known reference samples related to the case
+p010| and the raw data from the Colorado Bureau of Investigation and the Denver Police Department's
+p010| Crime Laboratory.
+p010| 1/7/08
+p010| On 117/08, at approximately 1638 hours, I spoke with Boulder PD Detective Sergeant Tom
+p010| Trujillo about acquiring the cutting from the crotch of the underwear (item OlOKKY), and item
+p010| )
+p010| Page 10 of16
+p010| loA11.()32e l
+=== p011 [layer] ===
+p011| Boulder District Attorney's Office
+p011| Investigative Memo
+p011| Chief Inv. Andy Horita Report#: DA 96-21871
+p011| Victim: JonBenet Ramsey Defendant: Unknown
+p011| 021KKY, the brush end of the paintbrush. Trujillo informed me that be would research the
+p011| matter and get back with me.
+p011| I
+p011| 1118/08 Ij.
+p011| !!
+p011| On 1/18/08, at approximately 1112 hours, Trujillo infonned me that the cutting from the crotch
+p011| of the underwear (item OIOK.KY), was packaged with the extract material. Trujillo said that he
+p011| will be in contact with. me to arrange the release ofthis item from the Boulder PD Evidence
+p011| section.
+p011| 1/22/08
+p011| On 1/22/08, at approximately 1131 hours, I spoke with Trujillo about the cutting from the crotch
+p011| of the underwear (item 11 OKKY), and item 021KKY, the brush end of the paintbrush. Trujillo
+p011| stated that the cutting from the crotch of the underwear was located within the Boulder PD
+p011| Evidence section. The brush end of the paintbrush, however, appeared to be housed at "a private
+p011| lab" where attempts had been made to match the wood material to the material found in the
+p011| victim.
+p011| On 1/22/08, at approximately 1556 hours, I returned evidence item 01 OKK.Y, the black duct tape,
+p011| ) to the Boulder PD Evidence section. The evidence item had been maintained within a locked
+p011| evidence cabinet, and further secured with a zip tie, since it was re-secured at the Bode
+p011| laboratory on 12/3/07.
+p011| Also on l/22/08, at approximately 1556 hours, I collected evidence item llOK.K.Y, the cutting
+p011| from the crotch of the Wednesday underwear (the underwear item is identified as item 021TBT).
+p011| Item 11 OKKY was then packaged in a clean FedBx box and sent to Bode Technology along with
+p011| the required Case Submission Fonn.
+p011| 1/30/08 -.2/1/08
+p011| On 1/30/08, I sent an email to Williamson requesting a status update on the testing. In reply,
+p011| Williamson explained that their lab had been engaged in an ISO audit, and outlined the plan for
+p011| testing. The plan was to use the Applied Biosystems Identifiler STR DNA test kit to examine the
+p011| cutting from the crotch of the Wldezwear and, as a second step, the waistband areas of the long
+p011| johns. ·
+p011| 3/25/08
+p011| On 3/25/08, I received via FedEx envelope containing the Bode Teclmology case file relating to
+p011| the testing of the "White long underwear bottoms. BPD020TET, CBI #6," identified by Bode as
+p011| item 2S07-101-05. Four samples were collected from this item and individually identified by
+p011| appending a letter (from A-D) to the end of their sample number. The samples were taken from
+p011| )
+p011| Page 11 of16
+p011| IDA11~329I
+=== p012 [layer] ===
+p012| Boulder District Attorney's Office
+p012| Investigative Memo
+p012| ) Chieflnv. Andy Horita Report#: DA 96-21871
+p012| Victim: JonBenet Ramsey Defendant: Unknown
+p012| the (A) exterior top right half oflongjohns, (B) exterior top left half oflong johns, (C) interior
+p012| top right half of long johns, (D) interior top left half of long johns. The report indicates that DNA
+p012| analysis of the exterior top right and left portions of the long johns reveal the presence of a
+p012| mixture that includes the victim and one or more male contributors. Notably, the profile
+p012| developed by the Denver PD, and previously uploaded to the COD IS database as a forensic
+p012| unknown profile and the profiles developed from the exterior top right and left portions of the
+p012| long johns were consistent. Therefore, the male contributor to the COD IS profile could not be
+p012| excluded from having contributed to the mixture developed from these samples.
+p012| 3/27/08
+p012| On 3/27/08, at approximately 0845 hours, I spoke to Williamson about the laboratory report I
+p012| received on 3/25/08. It was her opinion that the serological source of the profile developed from
+p012| the two samples that matched the COD IS profile was probably not a fluid, but the result of touch
+p012| contact with those areas of the item. When asked about the possibility of testing for the male
+p012| contributor's racial background, Williamson noted that due to the fact that the profile obtained
+p012| was a mixture it may not be possible to perform such a test.
+p012| I then asked Williamson about the history of "touch DNA" testing. She stated that she introduced
+p012| the technique to the Bode laboratory in July of2007. Prior to that, she had used it successfully in
+p012| ) Australia. She noted that in a particular case involving a "serial groper" she was able to develop
+p012| the suspect's profile from touch DNA analysis of the victims' clothing. The success of the
+p012| technique depends on how long the contact was made and how much DNA the depositor sheds.
+p012| She explained that the touch DNA technique involves shaving the outer swface of a substrate
+p012| (such as clothing), rather than cutting out a sample of the material. With the cutting method, the
+p012| wearer of the clothing's DNA proftle often overwhelms or masks the profile of the touch
+p012| depositor.
+p012| Williamson suggested that a database search be conducted to compare the unknown male profile
+p012| to deceased victims of homicides or suspicious suicides. She noted that such searches have
+p012| resulted in database matches in Baltimore, Maryland.
+p012| 4/9/08
+p012| On 4/9/08, at approximately 1112 hours, I spoke with Bode Technology Casework analyst Amy
+p012| Jeanguenat regarding submitting additional items of evidence for DNA testing. It was agreed that
+p012| the hem area of the Barbie nightgown, found near the victim's body, could be tested for touch
+p012| DNA.
+p012| On 4/9/08, at approximately 1148 hours, I requested the Barbie nightgown from Boulder PD Det.
+p012| Sgt. Tom Trujillo. This item was previously identified as BPD item number 12KKY, and CBI
+p012| number 17.
+p012| ' I.
+p012| ) l
+p012| Page 12 of16
+p012| IDA11..0330 I
+=== p013 [layer] ===
+p013| Boulder District Attorney's Office
+p013| Investigative Memo
+p013| Chief Inv. Andy Horita Report#: DA 96·21871
+p013| Victim: JonBenet Ramsey Defendant: Unknown
+p013| 4/17/08
+p013| On 4/17/08, at approximately 1358 hours, I received Boulder PD evidence item 12KKY, the
+p013| Barbie nightgown, in a sealed, intact evidence bag, from BPD Property and Evidence Teclmician
+p013| Lucy Batton. The evidence item was then placed into a clean, unused, Fed.Ex Pak and shippe-d
+p013| via FedEx Priority Overnight to the Evidence Department of Bode Teclmology in Lorton,
+p013| Virginia. Also included in the package was the 2-page Case Submission fonn and color
+p013| photographs of the front and back of the evidence item that were taken by the CBI after cuttings
+p013| from the item were taken and analy.ted by that lab approximately 10 years prior.
+p013| 5115/08
+p013| On 5/15/08, I received the case report and invoice from Bode Technology regarding the testing
+p013| of the Barbie nightgown (BPD evidence item 12KKY).
+p013| 5/21/08
+p013| On 5/21/08, at approximately 0933hours, I spoke with Williamson about the serological source
+p013| of the touch DNA profile she developed from the exterior right and left sides of the white long
+p013| johns worn by the victim. She stated that the scraping technique she used avoided any area of
+p013| staining. She did not attempt to determine the serological source of the samples, but did not
+p013| believe that the source was saliva. Williamson did not believe that the DNA profiles from the
+p013| exterior right and left portions of the victim's long johns and the profile from the inside of the
+p013| crotch of the underwear were both deposited via contamination from the autopsy table.
+p013| She noted that she believed the serological source of the DNA profile developed from the
+p013| underwear was "probably saliva."
+p013| 6/12/08
+p013| On 6/12/08, at approximately 1444 hours, I spoke to Williamson and requested that she complete
+p013| a statistical analysis of the profile she developed from the long underwear bottoms.
+p013| 6/24/08
+p013| On 6/24/08, 1 received a report from Bode regarding the statistical probability of selecting a
+p013| random, unrelated individual who would be included as a possible contributor to the mixture
+p013| found on the exterior top right half of the white long underwear bottoms at four of the COD IS
+p013| loci.
+p013| 9/11/08
+p013| Page 13 ofl6
+p013| PA1H331 [
+=== p014 [layer] ===
+p014| Boulder District Attorney's Office
+p014| Investigative Memo
+p014| Chiefinv. Andy Horita Report#: DA 96-21871
+p014| Victim: JonBenet Ramsey Defendant: Unlmown
+p014| On 9/11/08, at approximately 0858 hours, I received a FedEx package from Bade Technology. I
+p014| then placed the sealed box into a locked evidence cabinet in the Investigations Unit of the
+p014| Boulder District Attorney's Office.
+p014| 9/26/08
+p014| On 9/26/08, at approximately 1305 hours, I removed the Fed.Ex package from Bode Technology
+p014| and photographed the contents of the box. Contained within the box was a Chain of Custody
+p014| form listing the following evidence items:
+p014| Bode Item Number BPD Item Number Description
+p014| 2807-101-01 022TET Neck Ligature
+p014| 2807-101-02 (packaged with above) broken paintbrush handle
+p014| 2807~101-03 018TET Wrist Ligature
+p014| 2807-101-04 021TET Wednesday Panties
+p014| 2807-101-0S 020TET White Long Underwear Bottoms
+p014| 2807-101-06 110KKY Cutting from crotch of underwear
+p014| 2807-101-07 12KKY Barbie Nightgown
+p014| I verified that each of the above items were contained within the box and photographed their
+p014| ) condition. In addition to the evidence items were 12 small plastic vials containing the dried DNA
+p014| extracts. A memorandum was included with the packaging stating that, "The dried down extracts
+p014| may be stored at room temperature."
+p014| On 9/26/08, at approximately 1357 hours, I re-sealed the box after removing BPD evidence items
+p014| 022TET (the neck ligature), and 018TET (the wrist ligature). The sealed evidence box, and
+p014| aforementioned evidence items were then returned to the locked evidence storage cabinet.
+p014| 10/9/08
+p014| On 10/9/08, at approximately 1143 hours, the following evidence items were returned to the
+p014| Boulder Police Department's Property and Evidence Section:
+p014| BPD Item Number Description
+p014| 021TET Wednesday Panties
+p014| 020TET White Long Underwear Bottoms
+p014| llOKKY Cutting from crotch of underwear
+p014| 12KKY Barbie Nightgown
+p014| }
+p014| Page 14 of16
+p014| [DA11-0332 l
+=== p015 [layer] ===
+p015| Boulder District Attorney's Office
+p015| Investigative Memo
+p015| Chiefinv. Andy Horita Report#: DA 96-21871
+p015| Victim: JonBenet Ramsey Defendant: Unknown
+p015| A ITACHED:
+p015| Att.# Description Date pages
+p015| 1. memo from Tom Bennett re: photos 11/1/07 1
+p015| 2. email from Tom Bennett re: meeting with Bode 11/6/07 1
+p015| 3. email from Tom Bennett re: scheduling of Bode meeting 11113/07 1
+p015| 4. flight reservation 11/16/07 1
+p015| 5. email from Sgt. Trujillo re: evidence 11/29/07 1
+p015| 6. Bode Case Submission Form 11/30/07 11
+p015| 7. email from Bennett re: confirmation of m~ting 11/30/07 1
+p015| 8. photocopy of24-72-305.5, C.R.S. 11/30/07 1
+p015| 9. BPD Custody Receipt 11/30/07 1
+p015| 10. Agreement pursuant to 24-72-305.5, C.R.S. 12/1/07 1
+p015| 11. DNA summary chart 12/3/07 1
+p015| 12. CD ofPowerPoint Presentation 12/3/07 1
+p015| 13. Bode Chain of Custody Form 12/3/07 1
+p015| 14. Bode Case Submission Fonn 12/3/07 1
+p015| 15. email from Williamson re: pre-testing issues 12/13/07 3
+p015| ) 16. BPD Custody Receipts, FedEx documents 1/22/08 5
+p015| 17. email from Williamson re: items to be tested 1/30/08 2
+p015| 18. Bode invoice, Case Report, CD data 3/24/08 136
+p015| 19. Barbie nightgown case submission documents 4/17/08 8 I
+p015| 20. Bode Case Report regarding Barbie Nightgown, invoice 5/14/08 6 1
+p015| 21. Bode case report regarding statistical weight 6/23/08 5 ' l 22. FedEx documents, inventory/Chain of Custody, CD photos 9/11/08 6 1 I 10/9/08 23. BPD Custody Receipt
+p015| 24. CV's for Angela Williamson and Amy Jeanguenat 8
+p015| f ' I
+p015| ''
+p015| I
+p015| ,J
+p015| Page 15 of16
+p015| [DA11..0:m l

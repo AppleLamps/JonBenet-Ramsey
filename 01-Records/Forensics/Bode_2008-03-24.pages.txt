@@ -1,0 +1,150 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: Bode_2008-03-24.pdf
+# source sha256: bacfd04bd7123c97091b3ac17392325700e79f2abf5ddd5607ff2b62cef90400 | builder 2
+# built: 2026-12-04 | pages: 4 | OCRed pages: 4
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [ocr, confidence 89] ===
+p001| . Bodeg Technology.
+p001| 10430 Furnace Road, Suite 107 ~
+p001| Lorton, VA 22079
+p001| Phone: 703-646-9740
+p001| Forensic Case Report
+p001| March 24, 2008
+p001| To: :
+p001| Andy Horita- , . . BODE Case #: 2807-101;
+p001| Boulder District Attorney's Office Agency Case #: 96DA21871
+p001| 1777 6" Street
+p001| “Boulder, CO 80302
+p001| List of Evidence Received on December 3, 2007 for possible DNA analysis:
+p001| BODE Sample # Agency Description
+p001| 2S07-101-01 Labeled as “Ligature from neck. BPD# 022TET, CBI# 008”
+p001| 2807-101-02 Labeled as “Broken paintbrush handle (attached to #1 above)”
+p001| 2807-101-03 Labeled as “Ligature from wrist. BPD # O18TET, CBI # 166”
+p001| 2807-101-04 Labeled as “"Wednesday” panties. BPD #021TET, CBI# 7”
+p001| 2807-101-05 Labeled as “White long underwear bottoms. BPDO20TET, CBI #6”
+p001| 2807-101-05A — — exterior top right half of long johns.
+p001| 2507-101-05B exterior top left half of long johns
+p001| 2S807-101-05C interior top right half of long johns
+p001| 2807-101-05D interior top left half of long johns
+p001| List of Evidence Received on January 23, 2008 for possible DNA analysis:
+p001| BODE Sample # Agency Description
+p001| 2S07-101-06 Labeled as “Cutting from crotch of underwear. BPD# 110KKY"
+p001| 2807-101-06A cutting from top layer
+p001| 2807-101-06B cutting from top layer opposite of -O6A
+p001| 2807-101-06C cutting from bottom layer same edge as -06A
+p001| Table One contains Profiler Plus and Cofiler data submitted on March 12, 2008 for the following
+p001| samples:
+p001| BPD # CBI Description
+p001| 001BP 14B Blood standard JonBenet-Victim
+p001| 5RTG 36B-2 Blood Standards Burke Ramsey-Brother
+p001| 4RTG/O69TET . 35B-2 Blood Standards Patricia Ramsey-Mother
+p001| 3RTG/O68TET 34B-2 Blood Standards John B. Ramsey-Father |
+p001| 2RTG/72TET 33B-2 Blood Standard Melinda Ramsey- % Sister (Common Father)
+p001| iRTG 32B-2 Blood Standards John Andrew Ramsey- :
+p001| % Brother (Common Father)
+p001| DNA PROCESSING, RESULTS, and CONCLUSIONS:
+p001| The evidence items were processed for DNA typing by analysis of the 13 CODIS Short Tandem Repeat
+p001| _ loci, the D2S1338 locus, the D19S433 locus, and the gender determining locus Amelogenin using the
+p001| AmpFLSTR® Identifiier® kit. Appropriate positive and negative controls were used concurrently
+p001| throughout the analysis. The DNA profiles reported in this case were determined by procedures that
+p001| have been validated according to standards established by the Scientific Working Group on DNA Analysis
+p001| - Methods (SWGDAM) and adopted as Federal Standards.
+p001| 1. The DNA profile obtained from sample 2S07-101-05A contains a mixture of at least two
+p001| individuals including the victim and at least one male contributor. The.profiles associated with the
+p001| following individuals are excluded as possible contributors to the mixture DNA profile obtained
+p001| from sample 2S07-101-05A: Burke Ramsey, Patricia Ramsey, John B. Ramsey, Melinda
+p001| Ramsey, and John Andrew Ramsey.
+p001| Page 1 of 4 DS 135
+=== p002 [ocr, confidence 92] ===
+p002| BODE Case #: 2807-101 Date: March 24, 2008
+p002| Agency Case #: 96DA21871
+p002| DNA PROCESSING, RESULTS, and CONCLUSIONS ({cont.):
+p002| 2. The partial DNA profile obtained from sample 2S07-101-05B contains a mixture of at least two
+p002| individuals including the victim and at least one male contributor. The profiles associated with the
+p002| following individuals are excluded as possible contributors to the mixture DNA profile obtained
+p002| from sample 2S07-101-05B: John B. Ramsey, Melinda Ramsey, and John Andrew Ramsey. The
+p002| profiles associated with Burke Ramsey and Patricia Ramsey cannot be included or excluded from
+p002| the mixture DNA profile obtained from 2S07-101-05B.
+p002| 3. The partial DNA profile obtained from sample 2S07-101-05C contains a mixture of at least two
+p002| individuals including a major component victim profile and at least one additional minor
+p002| -contributor, The minor contributor is low level, contains allelic drop-out, and therefore i is not
+p002| suitable for comparison.
+p002| 4. The DNA profile obtained from sample 2S07-101-05D contains a mixture of at least three
+p002| individuals including the victim and at least one male contributor. Due to the complexity of this
+p002| mixture it was deemed unsuitable for any further comparison purposes.
+p002| 5. Samples 2S07-101-06A, -06B, and -06C were combined and processed as -06X. The: ‘partial
+p002| DNA profile obtained from sample 2S07-101-06X is consistent with the victim.
+p002| See Table Two for summary of alleles reported for these samples.
+p002| NOTES:
+p002| 1. itis Known that the victim was wearing item 2S07-101-05 the night of the crime; therefore it is
+p002| expected that the victim would be present in the samples associated with 2S07-101-05.
+p002| Assuming the victim, JonBenet Ramsey is a contributor, the remaining DNA contribution is
+p002| provided in Table Two for samples 2S07-101-05A and 2S07-101-05B. Based on the results it is
+p002| likely more than two people contributed to the mixtures observed in 2S07-101-05A and 2S07-
+p002| 101-05B therefore, the remainirig DNA contribution should not be considered a single: ‘source
+p002| profile.
+p002| 2. Samples 2S07-101-01, -02, -03, and -04 were not processed at this time.
+p002| 3. The DNA extracts and submitted evidence will be returned to Andy Horita at the Boulder District
+p002| Attorney's Office.
+p002| Report submitted by:
+p002| Any WT
+p002| Amy Jeanguenat, MFS
+p002| DNA Analyst Ui
+p002| Page 2 of 4 Po, 134
+=== p003 [ocr, confidence 77] ===
+p003| BODE Case #: 2507-101
+p003| Agency Case #: 96DA21871
+p003| Table One: Analysis of Short Tandem Repeat Loci
+p003| Date: March 24, 2008
+p003| ‘Patricia "Melinda on Andrew
+p003| Ramsey ' Ramsey: | ‘Ramsey
+p003| XX : XX xy
+p003| 44,17 16,18 15,18 15,18
+p003| 16,16 16,17 16,16 : 16,17
+p003| 20,21 23,24 21,23 “) 19,24
+p003| 12,14 13,13 13,13 » 13,14
+p003| 29,32.2 29,32.2 32.2,32.2 | © 29,31.2
+p003| 13,14 14,16 16,16 - 42,14
+p003| 11,12 12,13. 13,13 11,12
+p003| 11,11 12,12 9,12
+p003| 8,8 40,12 9,9 9,10
+p003| 114,12 9,12 12,13 9,12
+p003| 7,9.3 7,9.3
+p003| 8,9 8,8 9,11 8,9
+p003| 10,13 12,13 10,11 ~ 10,12
+p003| inc- inconclusive, no results
+p003| np- not performed
+p003| *- faint results
+p003| Page 3 of 4
+p003| 13%
+=== p004 [ocr, confidence 71, rotated 90] ===
+p004| BODE Case #:.2S07-101
+p004| Agency Case #: 96DA21871
+p004| ‘Date: March 24, 2008
+p004| Table Two: Analysis of Short Tandem Repeat Loci__
+p004| | NO RESULTS
+p004| 07-101-05B1|. -
+p004| naining DNA/ 280: 101-05D4
+p004| conttibution |. : .
+p004| (12),13,(14) (12),13,(44) 13,14 12,13,(14) (11),12,13,14 12,13
+p004| 29, (31.2),32.2 31.2 29,31.2,32.2 | 31.2 29* (29),30,31.2,(32.2)) 29,32.2
+p004| " 840(12) 12 42* 12 8,10 8,9,10,12 10*
+p004| . 10,12,13 12 10,12 42 NO RESULTS 10,(11),12 NO RESULTS
+p004| |) (15),16,17,(18) 15,16,18 | (15),16,(17) 15,16 (15),16,17,(18) |(44),15,16,17,(18) {16,17}
+p004| : THOT 1 (6),(7),(9),9.3 6,7,9 7,9.3 7 9.3" 6,(7),9,9.3 9.3,9.3
+p004| -pt3s347} —11,12,(13) 13 11,12,13 13 41,12 11,(12),(13) 41,12
+p004| ‘ptess3e.} — 9,(11),12 11 9,12 [INCONCLUSIVE] 9,12 9,10,11,12,13 9,12
+p004| 1925 25° is 18,25 25"
+p004| 14,15 = 14,(15) : cee 14,15 (42),14,(15) 14,15
+p004| 16,(18) 48 16,(49) “49 16* (44), 16,(18) 16,16 -
+p004| TPOX - 8,9 INC 8,9 INCONCLUSIVE 8* 8,(9) 8,9
+p004| D18S54 (11),14,(16) 11,16 14* INCONCLUSIVE 14* 14,15,16 NO RESULTS
+p004| | Amel: X,(Y) XY XX XY xe X,(Y) XX
+p004| DSS818-|° (10),11,12 10 42* INCONCLUSIVE 41,12 10,114,(12) 11*
+p004| FGA: 20,23 INC NO RESULTS | NO RESULTS | NO RESULTS 20°
+p004| Key: () - Minor aliete, * ~ Allele below threshold for homozygosity, {} - imbalanced alleles
+p004| ‘INC—inconclusive, shaded wells represent locations not tested in the victim standard
+p004| _
+p004| GS
+p004| \N Page 4 of 4
+p004| LSSO-LL LGN]

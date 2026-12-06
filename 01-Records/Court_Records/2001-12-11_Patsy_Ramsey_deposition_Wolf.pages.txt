@@ -1,0 +1,2304 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 2001-12-11_Patsy_Ramsey_deposition_Wolf.pdf
+# source sha256: 58f7586528b3173cb577328a7d7c80aa74d4201397c6bb7033f7af8fe3081635 | builder 2
+# built: 2026-12-04 | pages: 75 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| YOUTUBE:
+p001| https://www.youtube.com/watch?v=7YROdRPPP48
+p001| https://www.youtube.com/watch?v=tCN2uQIUkHM
+p001| https://www.youtube.com/watch?v=KkfLrh0VJY8
+p001| https://www.youtube.com/watch?v=4xzwxyPEb14
+p001| TRANSCRIPT
+p001| Videotaped deposition of Patricia P. Ramsey transcript
+p001| December 11, 2001
+p001| THE VIDEOGRAPHER: We are on the video record at 9:14.
+p001| MR. HOFFMAN: Good morning, Mrs. Ramsey, Lin Wood.
+p001| This is the deposition of Patricia Ramsey in the case of Robert Christian Wolf versus John
+p001| Bennett Ramsey and Patricia Paugh Ramsey.
+p001| Do you need the index number for that for the tape?
+p001| Mrs. Ramsey, have you ever attended a deposition before.
+p001| MR. WOOD: Maybe we ought to have --
+p001| MR. HOFFMAN: So we have a record of everybody that is here.
+p001| MR. WOOD: -- so we have an understanding, we might want to make sure we have a record of
+p001| who is here and then a couple of other stipulations.
+p001| I am Lin Wood. I represent John and Patsy Ramsey.
+p001| MR. RAWLS: I am Jim Rawls, co-counsel with Mr. Wood for John and Patsy Ramsey.
+p001| MR. RAMSEY: I am John Ramsey.
+p001| MS. PAULK: Mahaley Paulk.
+p001| MR. BAUER: Derek Bauer.
+p001| MR. SCHROEDER: Eric Schroeder.
+=== p002 [layer] ===
+p002| MR. ALTMAN: Evan Altman, co-counsel with Darnay Hoffman on behalf of Mr. Wolf.
+p002| MR. HOFFMAN: Yes. And, of course, Darnay Hoffman, lead counsel on the Chris Wolf case.
+p002| MR. WOOD: And I think we have agreed that this deposition is taken pursuant to the Federal
+p002| Rules of Civil Procedure and that the deposition is taken pursuant to agreement of counsel.
+p002| Mrs. Ramsey will read and sign, and I am sure that can be undertaken before any notary public.
+p002| MR. HOFFMAN: Certainly.
+p002| Also, this is a deposition that is being taken subject to a so-ordered, stipulated protective order
+p002| also and confidentiality agreement between counsel.
+p002| MR. WOOD: It is. And in that regard, I want to make just one statement, if I may, on the record.
+p002| MR. HOFFMAN: Sure.
+p002| MR. WOOD: Federal Rule of Civil Procedure 26(b)(1) states that the scope of discovery is as
+p002| follows, and I quote: "Parties may obtain discovery regarding any matter not privileged that is
+p002| relevant to the claim or defense of any party."
+p002| And it goes on to state: "For good cause, the Court may order discovery of any matter relevant to
+p002| the subject matter involved in the action."
+p002| As you know, Darnay, that represents the change that was effectuated in the scope of discovery
+p002| with the December 2000 amendments to the Federal Rules of Civil Procedure. And in the
+p002| stipulation and protective order in paragraph 2, the parties, including the plaintiff, and you, on
+p002| behalf of the plaintiff, have agreed that, and I quote from the protective order, "Consistent with
+p002| the amendments to the Federal Rules of Civil Procedure, which became effective December 1,
+p002| 2000, the parties recognize the right of parties' counsel to issue appropriate instructions to parties
+p002| during their depositions in order to maintain the appropriate scope of discovery as defined in the
+p002| rules."
+p002| I make that observation solely because I do not want there to be any subsequent
+p002| misunderstanding or misrepresentation as to why it may be necessary, during the course of this
+p002| deposition, for me, as counsel for the Ramseys, to instruct Mrs. Ramsey that a subject that you
+p002| are inquiring about is beyond the scope of the Federal Rules of Civil Procedure. That is to say,
+p002| you may inquire into something that is relevant to the subject matter, but since there has not been
+p002| good cause shown and a court order entered, as we have noted in our protective order, the parties
+p002| have agreed that we would instruct the witness not to answer because it would go beyond the
+p002| claim or the defense in this action and it would not be in any way a matter of Mrs. Ramsey being
+p002| unwilling to answer a question. It would simply be a matter of, as you and I know, we don't
+p002| make the rules. We are simply obligated to play by the rules, and so, therefore, we will obviously
+=== p003 [layer] ===
+p003| play by the rules today. And if we do get outside the relevant scope of discovery, I will exercise
+p003| my obligation as recognized by you to make an instruction to her not to answer the question.
+p003| Agreed?
+p003| MR. HOFFMAN: Absolutely.
+p003| MR. WOOD: Okay.
+p003| MR. HOFFMAN: And, in fact, what I thought we would do is that, if we run into a roadblock
+p003| with respect to what is, in fact, relevant or not relevant, what we could do is just simply make a
+p003| notation for the record, and then I thought that the most prudent thing for everybody to do is, as
+p003| we are coming to the close of discovery, that almost in like an omnibus motion, both parties
+p003| could present Judge Carnes with anything that they wanted in the way of an instruction to
+p003| compel an answer, if appropriate.
+p003| So if we need to get a judge's ruling on issues or whatever, we will just simply reserve it --
+p003| preserve it in the deposition record; and then what we would do is at some future date, just
+p003| simply go before Judge Carnes and just have her make a one-time ruling on all of our issues and
+p003| claims and whatever else with respect to discovery, which I think is probably the most
+p003| economical way to do it, and maybe I think Judge Carnes would probably appreciate it if we
+p003| handled it that way.
+p003| MR. WOOD: Well, I just don't want the record to be misconstrued that, obviously, we
+p003| understand that there may be, obviously, a need to, in this deposition, to make the instruction.
+p003| And it is not to be used against the witness. It is simply a matter of trying to properly follow the
+p003| rules.
+p003| And then, if necessary, if someone believes that the witness should have answered, then
+p003| obviously that party has a right, as that party deems appropriate, to file a motion with Judge
+p003| Carnes and get a ruling. I think we agree on what we stipulated to, and I think we agree on the
+p003| scope of the deposition. I don't really think we are going to have a problem. I think you will stay
+p003| to the issue of the claims made by Mr. Wolf and the defenses made by the Ramseys. And if we
+p003| don't go beyond that, we are not going to have a problem, I don't believe, on that particular issue.
+p003| MR. HOFFMAN: Just for the record, so there is no misunderstanding later on in the deposition,
+p003| what precisely do you see the claims as Mr. Wolf is representing them in the complaint for the
+p003| purposes of establishing relevance here?
+p003| MR. WOOD: Mr. Wolf has made a claim, as I understand it, that the Ramseys published certain
+p003| statements in their book that were false pertaining to him, that they published certain statements
+p003| in their book that were also defamatory with regard to Mr. Wolf. That makes up the first part of
+p003| his libel claim.
+=== p004 [layer] ===
+p004| And then he contends that they published those statements, false and defamatory, with actual
+p004| malice. And as I understand the claim, that actual malice is based on the allegation that Patsy
+p004| Ramsey killed JonBenet and that Mr. Ramsey has been part of a cover-up.
+p004| The second part of the case, as I understand it, is that, subject to the statute of limitations
+p004| problems, Mr. Wolf is asserting that the Ramseys hired investigators to give the Boulder police
+p004| information about Mr. Wolf which inflicted emotional distress upon him. Those are your claims,
+p004| as I think I clearly understand them. Have I got them right?
+p004| MR. HOFFMAN: Absolutely. The only reason I am asking you to articulate them for the record
+p004| is so that, if I go into any of these claim areas, you will at least deem them relevant for the
+p004| purposes of the deposition.
+p004| MR. WOOD: I will have to deal with that on a question-by-question basis.
+p004| MR. HOFFMAN: I understand that, but you do understand that if, in fact, one of the claims is
+p004| that Mrs. Ramsey was somehow involved in either the authorship of the ransom note or in the
+p004| death of her daughter, that questions involving that are, in fact, relevant for the purposes of the
+p004| rules?
+p004| MR. WOOD: I don't have any problem with acknowledging that issues regarding ransom note
+p004| authorship by Mrs. Ramsey, and the issue of whether she, as contended by you and Mr. Wolf,
+p004| killed her daughter, are clearly part of Mr. Wolf's lawsuit. And that is part of the burden that Mr.
+p004| Wolf has to carry to prove that beyond clear and convincing evidence.
+p004| The point being, though, that there are a host of matters that would go to the subject matter but
+p004| are not specifically confined to those claims and the defenses, the basic defense being truth, that
+p004| published statements were true, and that, in fact, Mrs. Ramsey was not involved in the criminal
+p004| death of her daughter. I think the only other defense we have is not something you would be
+p004| questioning
+p004| Mrs. Ramsey about, and that might go to the issue of I think the 13th defense and the issue of
+p004| publicity of the plaintiff. I don't think we are going to have a problem; but, for example, personal
+p004| private information about the Ramseys' life at present certainly would not be relevant to the
+p004| claims made.
+p004| MR. HOFFMAN: No. I agree.
+p004| MR. WOOD: That is just one example. I want to make sure we protect that on the record. I
+p004| think we understand where we are headed, so let's get going and get there.
+p004| PATRICIA RAMSEY, having been first duly sworn, was examined and testified as follows:
+p004| MR. HOFFMAN: Good afternoon -- actually, good morning, Mrs. Ramsey. Thank you for
+p004| being here.
+=== p005 [layer] ===
+p005| A. Good morning.
+p005| Q. You just heard your attorney explain, basically, the claims in this action. Is there anything that
+p005| you need clarified with respect to what he said before we go forward?
+p005| MR. WOOD: I don't think she can answer that question.
+p005| MR. HOFFMAN: Okay. I just want to give her the opportunity to --
+p005| MR. WOOD: We would have to send her to law school and let her go 2 years of practice before
+p005| we would ask her if she could understand anything I might say.
+p005| Q. (By Mr. Hoffman) Mrs. Ramsey, I believe that you were the coauthor on a book called "the
+p005| Death of Innocence"; is that correct?
+p005| A. Yes, sir.
+p005| Q. And I would just like to ask you, in your own words, though I know there is discussion in the
+p005| book, why it is that you wrote the book "Death of Innocence"?
+p005| A. My husband and I wrote the book so that we could make sure that the truth was presented
+p005| accurately from our own hearts and lips.
+p005| Q. Were there any other reasons?
+p005| A. No, sir.
+p005| Q. I am going to -- there is a reference on page 408 of your book. I am going to show that to Mr.
+p005| Lin first.
+p005| MR. WOOD: Do you want to mark this?
+p005| MR. HOFFMAN: No. I just simply want to refresh her memory with respect to that.
+p005| MR. WOOD: This is page 408 of the paperback?
+p005| MR. HOFFMAN: Yes, with respect to the paperback.
+p005| Q. (By Mr. Hoffman) Where there is --
+p005| MR. WOOD: Are you asking her to look at the highlighted portion?
+p005| MR. HOFFMAN: The highlighted portion there, just to refresh her memory with respect to
+p005| maybe another reason why the book was written.
+p005| MR. WOOD: You are not representing that this paragraph talks about why the book was
+p005| written?
+=== p006 [layer] ===
+p006| MR. HOFFMAN: Well, it is one of the express reasons for going into the material that was
+p006| gone into there with the hope that the killer will be caught; the truth being that the Ramseys,
+p006| contrary to media reports, were not responsible for their daughter's death, and that this book, in
+p006| fact, not only shows that, but also the book contains a chapter on the murderer, meaning that
+p006| there is a profile of the potential murderer. And I wanted to know from Mrs. Ramsey whether the
+p006| purpose of the book was something more than just a general, you wanted the truth out.
+p006| Q. (By Mr. Hoffman) Was the purpose of the book also to present information to the public who
+p006| might then be able to come forward as to who the murderer was in this particular case?
+p006| MR. WOOD: That doesn't have anything to do with page 408.
+p006| MR. HOFFMAN: Well, it is mentioned there. That is one of the stated goals.
+p006| MR. WOOD: We may just be parsing words. This talks about their goals, bringing the killer to
+p006| justice.
+p006| MR. HOFFMAN: Right.
+p006| Q. (By Mr. Hoffman) Was this part of your goal?
+p006| MR. WOOD: Was the book consistent with part of your goals? I think that is a fair question.
+p006| THE WITNESS: So could you repeat the question?
+p006| Q. (By Mr. Hoffman) You will be asking me to do a lot of that today. Believe me.
+p006| Was one of the goals of writing the book to help in the solution of this crime, identifying the
+p006| possible murderer; meaning that if you put this information before the public, that maybe
+p006| someone would have information that could then come forward --
+p006| MR. WOOD: Objection.
+p006| MR. HOFFMAN: You object?
+p006| MR. WOOD: I object to the form of the question, but go ahead and finish. I thought you were
+p006| through.
+p006| MR. HOFFMAN: I would like Mrs. Ramsey to explain whether or not that was part of the goal
+p006| of the book was basically to assist in finding the killer of JonBenet Ramsey.
+p006| THE WITNESS: Well, I believe there was a section of the book that talks about the profile of the
+p006| killer, as we have been told about him. So that information, yes, was included in the book to be
+p006| brought forth to the public in the event that that would assist in someone remembering things that
+p006| would lead us to leads that would lead us to the killer.
+=== p007 [layer] ===
+p007| Q. (By Mr. Hoffman) So would it be fair to say that the purpose of the book was to do something
+p007| other than just simply tell the truth about the case, that there was -- that you were trying to assist
+p007| the investigation in some way by including certain information in the book, such as the profile of
+p007| the murderer?
+p007| A. The reason that I wrote the book is so that there is in one place, in black and white, an
+p007| accurate account of what happened. I mean, when I was writing it, I was thinking of my children
+p007| and my grandchildren. There are so many stories out there that are false and misleading and
+p007| untrue, I wanted -- you know, I was thinking of this as a historical document to give to my
+p007| children.
+p007| Q. Could you explain, to the best that you remember, the process by which you wrote the book?
+p007| I mean, did you sit down with a pen and pad or did you use a Dictaphone? How was the book
+p007| written, given that both you and John are listed as authors, the actual writing process?
+p007| MR. WOOD: I object to the form of the question. You may answer the question, if you
+p007| understand it. The problem is you kind of sometimes ask two or three questions within one.
+p007| MR. HOFFMAN: I understand.
+p007| MR. WOOD: I want her to be clear on exactly what the question is. I think, correct me if I am
+p007| wrong, I think he is trying to find out whether you actually physically typed on a computer,
+p007| dictated into a tape, made handwritten notes. Is that what you are asking?
+p007| MR. HOFFMAN: Exactly.
+p007| MR. WOOD: Do you understand that?
+p007| THE WITNESS: I think we did some of all of that.
+p007| Q. (By Mr. Hoffman) Did you and Mr. Ramsey sit physically together and write the book, or did
+p007| you write it in separate, you know, environments, meaning you are in one part of the house and
+p007| he is in another part? Did you compose it that way?
+p007| A. Some of all of that. We were living in an apartment at the time, so it was a small living space.
+p007| So we were --
+p007| Q. At some point, I believe there was -- well, I will withdraw that question. Did anyone else
+p007| assist you in writing the book?
+p007| A. We had an editor that was provided by the publisher and a ghost writer, if you want to call it
+p007| that, who helped us with some of the structure and organization.
+p007| Q. Who is the ghost writer?
+=== p008 [layer] ===
+p008| A. I think his name is in the book there somewhere. Let's see. Oh, Robert Wise, Reverend Robert
+p008| Wise.
+p008| Q. When you looked at the final manuscript of the book, was it very different from what you had
+p008| originally prepared and given to Mr. Wise, or Reverend Wise?
+p008| MR. WOOD: Are you assuming they prepared a manuscript and gave to it Wise and then got
+p008| back a manuscript?
+p008| MR. HOFFMAN: At some point, I am assuming that their work product was turned into a
+p008| manuscript of some sort and that Mr. Wise worked with it in some way.
+p008| MR. WOOD: Well, I am not sure that is right. It may have been given to him piecemeal,
+p008| Darnay. I think you need to figure that out first.
+p008| Q. (By Mr. Hoffman) I will withdraw that question and ask you very simply, explain exactly
+p008| how you worked with Reverend Wise on writing the book.
+p008| A. Well, he would sit, and we would talk. I had some things that I had written, and sometimes he
+p008| would ask questions about things. It was kind of a back and forth. Sometimes he would take
+p008| something I had written and edit, and then would -- I mean, it was kind of an evolving process.
+p008| Q. Did he use a tape recorder to tape any of the things you were saying?
+p008| A. I believe so, yes.
+p008| Q. Did you give him written notes to look at?
+p008| A. I can't remember exactly. I don't --
+p008| Q. Did you prepare notes for the book, written notes?
+p008| A. Yes. Sometimes -- I mean, I had some things I had written and some things we just talked
+p008| about.
+p008| Q. Did you keep copies of your notes?
+p008| A. No, I did not.
+p008| Q. Do you know what happened to your notes?
+p008| A. They were thrown away as I finished with that part of the writing.
+p008| Q. You threw them away?
+p008| A. Yes.
+=== p009 [layer] ===
+p009| Q. Were you shown a copy of what we would call the rough draft of the book before it was sent
+p009| to the publisher?
+p009| A. There were many drafts, yes, that we would keep reviewing.
+p009| Q. Who would prepare the drafts?
+p009| A. A typist, I think, or the editor, perhaps. She kept a main manuscript going.
+p009| Q. A main file?
+p009| A. I am not sure how she did it, but she would keep it.
+p009| Q. Were you given an opportunity to review the final manuscript before it was sent to the
+p009| publisher?
+p009| A. I believe so. I believe so.
+p009| Q. Do you remember reviewing?
+p009| A. Not specifically. I mean, there were so many iterations, I can't remember exactly
+p009| which.
+p009| Q. When was the first time you had an opportunity to read the book from beginning to end as it
+p009| was published?
+p009| MR. WOOD: After it was published?
+p009| MR. HOFFMAN: In the form in which it was published.
+p009| MR. WOOD: Like the galleys?
+p009| MR. HOFFMAN: It could have been a galley. I don't know at what point --
+p009| THE WITNESS: You mean the hardback book?
+p009| Q. (By Mr. Hoffman) The hardback book, yes.
+p009| A. Probably when it was completely published in March of 2000.
+p009| Q. Did you see anything that looked like what they call galleys?
+p009| A. I don't think I saw galleys.
+p009| Q. So the first time you actually were able to read the book, then, is when it appeared in hard
+p009| cover in the actual bound, hard-covered issue?
+p009| A. Well, I read the manuscript. I don't know if you call that the book.
+=== p010 [layer] ===
+p010| Q. So there was a manuscript, a completed manuscript that you were able to read before it was
+p010| sent to the printer; is that correct?
+p010| A. I believe so.
+p010| Q. Did you review it?
+p010| A. I believe I did.
+p010| Q. And did you look at portions of it in terms of statements that were accurate or not accurate?
+p010| A. Well, I primarily -- the way the book is written, I speak, John speaks, I speak, John speaks.
+p010| And I was mainly concentrating on what I had put in the book.
+p010| Q. Do you remember, in the book, whether or not there is a theory of the crime that was -- as you
+p010| believed it may have been committed talked about in the book, written about?
+p010| A. I am not sure what you mean.
+p010| Q. The book contains a theory of the crime. Do you remember what the theory of the crime was
+p010| in the book?
+p010| MR. WOOD: Why don't you show her what you are talking about in the book.
+p010| THE WITNESS: I mean, the whole book is --
+p010| MR. WOOD: There may be a number of different theories that are discussed in whole or 5 in
+p010| part.
+p010| MR. HOFFMAN: I just want to see what she remembers.
+p010| MR. WOOD: We are not here to engage in a memory contest about what is or is not in the book.
+p010| If you have a question about something that is in the book, I think, fairly, you are required to put
+p010| it in front of her, give her the opportunity to look at it, put it into context, 1and then respond to
+p010| your question. So if there is something in the book, be it theory or whatever, show her what you
+p010| want her to look at, and she will be glad to answer your question.
+p010| MR. HOFFMAN: I am going to test her memory right now.
+p010| MR. WOOD: We are not going to engage in a memory contest of what is in the book.
+p010| MR. HOFFMAN: It is not a memory contest. I have a right to see what, if anything, Mrs.
+p010| Ramsey currently remembers about the theory of the crime.
+p010| MR. WOOD: That is a different question. You are asking her about what is in the book, and she
+p010| is entitled, and you know she is entitled, to see what you are referencing in the book, put it into
+p010| context, and then answer your question.
+=== p011 [layer] ===
+p011| MR. HOFFMAN: Mrs. Ramsey, I am going to withdraw the question.
+p011| Q. (By Mr. Hoffman) I would like you to tell me what, if anything, you can remember about the
+p011| theory of the crime that you may have developed over time.
+p011| A. Someone was in our home the night of December 25th and murdered our daughter while we
+p011| slept.
+p011| Q. Is there anything more about that theory that you remember or have developed?
+p011| A. Well, that is basically it. There was someone who is not a member of our family in our home
+p011| that night, took JonBenet from her bed, and murdered her.
+p011| Q. With respect to that theory of the crime, is there anything else that you can remember about
+p011| it?
+p011| MR. WOOD: What do you mean is there anything else she can remember about it?
+p011| MR. HOFFMAN: Remember about that night as far as it leading to developing that
+p011| theory.
+p011| MR. WOOD: I am going to have to -- that is a question that is either so vague or so broad -- you
+p011| are asking her now to say, is there anything she can remember about that night that would lead to
+p011| her developing that theory? Why don't you ask her a specific question, Darnay. That is too broad
+p011| and too vague.
+p011| MR. HOFFMAN: All right.
+p011| Q. (By Mr. Hoffman) What is it about the events of that evening and the next day that has led
+p011| you to this theory of the crime?
+p011| A. I found a ransom note. I found my daughter missing from her bedroom. And several hours
+p011| later, our daughter was found dead in our home. That is pretty clear to make one draw the
+p011| conclusion that someone came into our home and murdered her.
+p011| Q. And you don't feel it was a member of your own family; is that correct?
+p011| A. No, sir.
+p011| MR. WOOD: I think your answer is really "yes, sir." "Is that correct" would require a "yes"
+p011| response, so that the record is clear. Don't we agree, Darnay?
+p011| MR. HOFFMAN: Yes, that is fine.
+p011| THE WITNESS: It was not a member of my family.
+=== p012 [layer] ===
+p012| Q. (By Mr. Hoffman) I am going to take just a short break because I am going to go into another
+p012| areA. I just wanted to sort of generally establish it. So let's take a one- or two-minute break. I
+p012| know people can't hop up or whatever.
+p012| MR. WOOD: We don't mind moving.
+p012| MR. HOFFMAN: No need to. Just a natural break.
+p012| MR. WOOD: Off the video, too?
+p012| MR. HOFFMAN: Yes.
+p012| THE VIDEOGRAPHER: We are off the video record at 9:39.
+p012| (A recess was taken.)
+p012| THE VIDEOGRAPHER: We are on the video record at 9:49.
+p012| MR. HOFFMAN: Mrs. Ramsey, Lin, I want to proceed when you are ready.
+p012| MR. WOOD: Absolutely. Go right ahead.
+p012| Q. (By Mr. Hoffman) Okay. Mrs. Ramsey, I would like you to look at page 40 of the paperback
+p012| edition of your book, "the Death of Innocence." I have highlighted a section I would like you to
+p012| read, which begins number and then, "The ransom note." Could you read that, please, for the
+p012| record.
+p012| A. "4. The ransom note. Considered earlier and throughout the book, the note was written by the
+p012| killer and remains an extremely important clue. An adequate amount of handwriting samples
+p012| from the killer should conclusively tie him to the long and rambling note."
+p012| Q. Mrs. Ramsey, do you still agree with that statement?
+p012| A. I am not sure which statement.
+p012| Q. The statement you just read in your book, do you still agree with it?
+p012| A. Well, it is my belief that whoever wrote the ransom note probably had something to do with
+p012| her murder. Is that what you are asking me?
+p012| Q. Yes, I am. I just want to know -- I know this book was written a couple of years ago, and I
+p012| just want to determine whether it is still your belief, that this statement is still your belief, that
+p012| you believe this statement to be true today?
+p012| A. Yes, I believe that. Yes, I believe that.
+=== p013 [layer] ===
+p013| Q. Now I would like you to turn to page 145 of "the Death of Innocence," the paperback edition
+p013| of it, and I would like you to please read out loud starting where it is highlighted "A week and a
+p013| half after the first of February." If you could, read that, please.
+p013| A. "A week and a half after the first of February, the Denver Post ran an interesting observation
+p013| on the handwritten ransom note that Douglas had spoken about on Dateline. The paper said:
+p013| 'Leaving a handwritten document at the
+p013| scene of the crime, in most cases, is tantamount to leaving one's calling card. Bradley and other
+p013| forensic document examiners say that it is nearly impossible for a person to disguise handwriting
+p013| so that an expert can't link a suspect to a document, such as the note found in the Ramsey home.
+p013| The older a person is, the more automatic and difficult it becomes to conceal the clues. And the
+p013| longer a document is, the harder it becomes to disguise one's writing.'"
+p013| Q. Thank you. Do you agree with that statement?
+p013| MR. WOOD: For clarification, does she agree that that is what the Denver Post said, or 1are you
+p013| asking her --
+p013| MR. HOFFMAN: I am not asking her if that is what the Denver Post said because they are
+p013| indicating in the book.
+p013| MR. WOOD: Right.
+p013| MR. HOFFMAN: I just want to know if she agrees -- just because the statement is in here
+p013| doesn't necessarily mean she agrees with it.
+p013| Q. (By Mr. Hoffman) I would just like, for clarification, do you agree with that statement?
+p013| MR. WOOD: Or has any understanding of who Bradley is, for example.
+p013| MR. HOFFMAN: I am not really concerned whether she knows who Bradley is. I just want to
+p013| know if she agrees with the statement that "leaving a handwritten document at the scene of the
+p013| crime in most cases is tantamount to leaving one's calling card." And also, the --
+p013| MR. WOOD: Do them one at a time.
+p013| Q. (By Mr. Hoffman) Start with that. Do you agree with that statement?
+p013| A. Well, I have been told that this is the ransom note of ransom notes, the longest that people
+p013| have ever seen, and that it is a lot of information for discovering someone's handwriting, so I
+p013| don't know if it "is tantamount to leaving a calling card."
+p013| Q. I was wondering why you had put this statement in this book, if you don't agree with it?
+p013| A. I didn't say I didn't agree with it.
+=== p014 [layer] ===
+p014| MR. WOOD: I am not sure that is her statement. Again, going back, looking in context to who
+p014| writes this.
+p014| THE WITNESS: This was something that was in the newspaper.
+p014| Q. (By Mr. Hoffman) I know, but it was included in the book for some purpose, and I am
+p014| assuming, reading it -- and I don't want to make an assumption, but I can only assume reading it
+p014| that it is put here because you agree with the basic premise of the article, or at least the basic
+p014| premise of the section that is excerpted for this.
+p014| MR. WOOD: What is the question?
+p014| MR. HOFFMAN: I just want to know if she agrees with the first sentence, "Leaving a
+p014| handwriting document at the scene of the crime in most cases is tantamount to leaving one's
+p014| calling card."
+p014| Q. (By Mr. Hoffman) Do you agree with that statement?
+p014| MR. WOOD: With all due respect, I think she has given you an answer to that exact question.
+p014| MR. HOFFMAN: I wasn't certain that she had.
+p014| MR. WOOD: Let me make sure. I don't want you to not get an answer.
+p014| MR. HOFFMAN: I mean, it would be consistent with the earlier statement on page 407 about
+p014| "an extremely important clue."
+p014| MR. WOOD: I thought she did answer that. She said: "I had been told that this is the ransom
+p014| note of ransom notes, the longest that people have seen, that it is a lot of information for
+p014| discovering someone's handwriting, so I don't know if it is tantamount to leaving a calling card."
+p014| I mean, that is what she said.
+p014| MR. HOFFMAN: Well, if she could say yes or no, it would be very helpful.
+p014| MR. WOOD: That would be, but it would only be if it were the only answer she could give. I
+p014| think she is entitled to give you her full answer, including an explanation. I think she told you
+p014| she doesn't disagree with it, but the use of the phrase "leaving a calling card" she is not in the
+p014| position to comment on.
+p014| THE WITNESS: A calling card would have been better because it would have had the person's
+p014| name, address, and phone number.
+p014| Q. (By Mr. Hoffman) I was curious as to why this had been put in the book, if you remember.
+p014| Do you know why this statement was included in the book, the one you just read, "Leaving a
+p014| handwritten document at the scene of a crime"?
+=== p015 [layer] ===
+p015| A. Well, I don't remember exactly. It has been a couple of years.
+p015| Q. If you remember.
+p015| A. Well, I don't remember exactly why we put it in here. I believe this is a section that John
+p015| wrote, so you might want to ask him that.
+p015| Q. Were you ever asked to give handwriting exemplars at any time by anyone after your
+p015| daughter's death?
+p015| A. Yes, I was.
+p015| Q. Can you tell me who asked you to do that, not violating any attorney-client privilege?
+p015| A. The Boulder Police Department.
+p015| Q. Did anyone else ask you to give handwriting exemplars besides the Boulder Police
+p015| Department?
+p015| A. I gave several of them. I believe it all had to do with the Boulder Police Department. Whether
+p015| it was the CBI or --
+p015| Q. But nobody other than law enforcement asked you to give them handwriting exemplars; is
+p015| that true?
+p015| A. I don't remember anyone else asking me.
+p015| Q. I just want to clarify. Do you remember how many times you were asked to give handwriting
+p015| exemplars by the law enforcement people, authorities? And I am assuming it is in Colorado.
+p015| A. Yes. I -- five or six, I think. Something like that.
+p015| Q. In the back of the book, Appendix A, page 428 -- actually, you can identify it as 429. It
+p015| doesn't have 428 in the upper left-hand corner. It is called "A Chronicle of Cooperation." The
+p015| paragraph that is second from the bottom, there is an indication when handwriting samples were
+p015| given by John, and there are dates, and then Patsy, and there are dates, and then Burke, and there
+p015| are dates. Would you just review that and see if that refreshes your recollection with respect to
+p015| the dates? Are those dates accurate or substantially accurate, if you can remember?
+p015| A. I am sure they probably are.
+p015| Q. And I am counting them. There is a date "December 28, January 4, February 28, April 12, and
+p015| May 20." That is one, two, three, four -- it looks like five. Is that what you remember --
+p015| A. That seems to be fairly --
+p015| Q. -- as to the number of times?
+=== p016 [layer] ===
+p016| A. -- fairly accurate, yes.
+p016| Q. Were you ever given an explanation by law enforcement authorities as to why they were
+p016| asking you to come in so many times to give exemplars, why they needed you to give exemplars
+p016| over a period of five different dates?
+p016| A. I don't remember them really saying why they needed more.
+p016| Q. Did anyone else, without telling me what was actually said, give you a reason as to why you
+p016| were being asked for so many exemplars?
+p016| MR. WOOD: And here you are not to give him, nor is he asking you to give him any
+p016| information about any discussion you had between yourself and your attorneys, if there was any
+p016| such discussion. He is not entitled to know that, and he is not asking you about that.
+p016| Q. (By Mr. Hoffman) Was there anybody else?
+p016| For instance, maybe Lou Smit may have asked you, maybe somebody from Alex Hunter's office
+p016| might have asked you or told you or whatever, something that is not a privileged communication
+p016| between you and your attorneys, if you remember.
+p016| A. No. Just every time they asked me to do it, I willingly gave it.
+p016| Q. Now I am going to ask you about your reaction to it. Were you surprised that you were asked
+p016| for so many exemplars, to come back five times, in fact? Were you surprised by that?
+p016| A. Somewhat, yes.
+p016| Q. Were you concerned about that?
+p016| A. I was not concerned, particularly.
+p016| Q. Do you know if anybody at any time expressed an opinion as to whether you were the author
+p016| of the ransom note while you were doing this?
+p016| A. During the handwriting exemplar process?
+p016| Q. Yes. When you were being asked to give handwriting exemplars, did anybody in law
+p016| enforcement express the opinion that they thought you were the ransom note writer?
+p016| A. I don't recall them ever saying that.
+p016| Q. Do you know whether or not anybody ever expressed the opinion in front of you that John
+p016| was the ransom note writer?
+p016| A. I never heard anyone say that.
+=== p017 [layer] ===
+p017| Q. Now, what I am going to do is I need some -- we are going to go through a little
+p017| housekeeping. I am sorry. I just have to do this for purposes of laying foundations.
+p017| MR. HOFFMAN: I am going to ask you to mark these as exhibits. And, Lin, I am going to give
+p017| you a copy.
+p017| MR. WOOD: Okay.
+p017| MR. HOFFMAN: This is for identification purposes. Lin, if you want to look at that.
+p017| MR. WOOD: Is there a way to relate this to the exhibits that we have --
+p017| MR. HOFFMAN: What I am going to do is, basically, I would like to show these to Mrs.
+p017| Ramsey at this time and ask her in a foundational way, one, whether she recognizes what she is
+p017| being shown, can she identify it, and can she identify the handwriting.
+p017| MR. WOOD: Are these the exhibits that are attached to the first set of --
+p017| MR. HOFFMAN: Uh-huh (affirmative).
+p017| MR. WOOD: Do you have them by exhibit number so I can correlate?
+p017| MR. HOFFMAN: No, I don't. Right now I am doing it in a particular order, which doesn't relate
+p017| to that. Whether these are ultimately used or not is another matter, but right now I would like to
+p017| mark this as Exhibit 1. (Plaintiff's Exhibit-was marked for identification.)
+p017| Q. (By Mr. Hoffman) Mrs. Ramsey, I am going to show you a document that has been marked
+p017| Plaintiff's Exhibit for identification. I would like you to look at it and take your time. I am going
+p017| to ask you if you recognize the photograph.
+p017| MR. WOOD: Let me just say this for the record, Darnay. I think you have given her an enlarged
+p017| copy of what was possibly one of the exhibits to one of the reports that you filed early in the case
+p017| with respect to your mandatory responses. And I think she has answered in request for
+p017| admissions to her best ability whether she could decipher from those copies whether she was the
+p017| author of the handwriting. To the extent that you are giving her the same exhibits but in a
+p017| different form, either larger or in color versus black and white, etcetera, I just want to make sure
+p017| that, if there is any confusion down the road between her ability to try to decipher it now and
+p017| what she looked at then, that that might be the explanation. So that is why I had asked if you
+p017| wanted to present her with the actual exhibits; that would, I think, help us be able to look at the
+p017| same thing.
+p017| MR. HOFFMAN: I basically want her to be able to see what it is. I am looking for content, not -
+p017| -
+p017| MR. WOOD: Not comparison with other copies of those from other sources.
+=== p018 [layer] ===
+p018| MR. HOFFMAN: I want her to indicate whether she recognizes the photograph.
+p018| MR. WOOD: That is fair.
+p018| THE WITNESS: I think I have seen this photograph before.
+p018| Q. (By Mr. Hoffman) Can you identify, without naming anybody in the photograph, can you
+p018| identify any of the individuals in the photograph?
+p018| A. Just JonBenet.
+p018| Q. I would like you to now look at the handwriting below the photograph. Do you recognize the
+p018| handwriting?
+p018| A. Not particularly.
+p018| Q. You say "not particularly." You don't recognize this as being your handwriting; is that
+p018| correct?
+p018| A. I don't remember writing it. Is that what you mean? I mean, I don't know. I may have, but --
+p018| Q. Do you recognize the handwriting as being your handwriting?
+p018| A. No.
+p018| Q. Okay. Now we are going to go to another exhibit. (Plaintiff's Exhibit-2 was marked for
+p018| identification.)
+p018| Q. (By Mr. Hoffman) Mrs. Ramsey, I would like you to examine a document I have given you
+p018| that has been labeled Plaintiff's Exhibit 2 for identification and ask you if you recognize any of
+p018| the photographs in the document.
+p018| A. Yes.
+p018| Q. I am going to ask you if you recognize any of the handwriting in the document.
+p018| A. Recognize it as mine or someone else's or just --
+p018| Q. I will go to the next question. Do you recognize any of the handwriting as being your
+p018| handwriting?
+p018| A. Not particularly.
+p018| Q. So you couldn't say, with any degree of certainty, that that was your handwriting?
+p018| A. No.
+p018| Q. Thank you.
+=== p019 [layer] ===
+p019| MR. HOFFMAN: Lin, I don't know what you are doing with those.
+p019| MR. WOOD: You took the last one back.
+p019| MR. HOFFMAN: Fine. Sorry about this. This is one of the more boring parts of depositions.
+p019| (Plaintiff's Exhibit-was marked for identification.)
+p019| Q. (By Mr. Hoffman) Now, Mrs. Ramsey, I am going to ask you to look at Plaintiff's Exhibit
+p019| marked for identification and ask you whether or not you recognize this document.
+p019| A. Yes, I do.
+p019| Q. What do you recognize it to be?
+p019| A. An entry form for the Boulder Christmas parade.
+p019| Q. Have you ever seen this entry form before today?
+p019| A. Yes.
+p019| Q. Could you tell me when you have seen it, if you remember?
+p019| A. Well, I obviously saw it to fill it out.
+p019| Q. Okay. That was my next question. Do you recognize the handwriting in this entry form?
+p019| A. Yes, I do.
+p019| Q. Can you tell me whose handwriting you recognize it to be?
+p019| A. My handwriting.
+p019| Q. So all of the handwriting on both pages is your handwriting; is that correct? I mean, no one
+p019| else --
+p019| A. Well, this on the second page is pretty blurry, but I believe it is mine.
+p019| Q. So nobody at this event filled in part of it for you?
+p019| A. No.
+p019| Q. You filled this in completely yourself; is that correct?
+p019| A. Yes, I did.
+p019| Q. Now I am going to show you another document which I am going to have the reporter mark
+p019| as Plaintiff's Exhibit for identification.
+=== p020 [layer] ===
+p020| (Plaintiff's Exhibit-was marked for identification.)
+p020| Q. (By Mr. Hoffman) Now, Mrs. Ramsey, I am going to ask you to look at a document that I
+p020| handed you which has been marked Plaintiff's Exhibit for identification. I am going to ask you
+p020| whether or not you recognize this document.
+p020| A. No, I don't.
+p020| Q. I am going to ask you if you recognize the handwriting on the document.
+p020| A. I recognize my signature.
+p020| Q. Do you recognize any other written part of the document as being your handwriting?
+p020| A. It looks similar, but I can't say for sure.
+p020| Q. So are you uncertain as to whether the additional handwriting is yours or not, outside of the
+p020| signature?
+p020| A. I am uncertain.
+p020| Q. Okay. Thank you.
+p020| MR. HOFFMAN: I am going to ask the reporter to mark this as Plaintiff's Exhibit 5 for
+p020| identification.
+p020| (Plaintiff's Exhibit-5 was marked for identification.)
+p020| Q. (By Mr. Hoffman) Now, Mrs. Ramsey, I am going to ask you to look at a document which
+p020| has been labeled Plaintiff's Exhibit 5 for identification. And I am going to ask you whether or not
+p020| you recognize it.
+p020| A. Yes, I do.
+p020| Q. What do you recognize it to be?
+p020| A. It looks like a greeting written on the inside of a Christmas card.
+p020| Q. Do you remember writing a Christmas card like this?
+p020| A. Yes.
+p020| Q. I am going to ask you whether or not you can identify the handwriting.
+p020| A. Yes, I can.
+p020| Q. Can you tell me whose handwriting you believe it to be?
+=== p021 [layer] ===
+p021| A. Mine.
+p021| Q. Thank you very much.
+p021| MR. HOFFMAN: I am going to ask the reporter to please mark this document Plaintiff's
+p021| Exhibit for identification. It is two pages, I believe.
+p021| (Plaintiff's Exhibit-was marked for identification.)
+p021| Q. (By Mr. Hoffman) I am going to ask you, Mrs. Ramsey, whether or not you can identify the
+p021| document that I have handed you, which is marked Plaintiff's Exhibit for identification.
+p021| A. Yes.
+p021| Q. Can you tell me what the document is?
+p021| A. It is a handwritten note.
+p021| Q. Can you identify the handwriting?
+p021| A. Yes. It is my handwriting.
+p021| Q. Thank you very much.
+p021| MR. HOFFMAN: Now I am going to ask the reporter to please mark this as Plaintiff's Exhibit
+p021| for identification.
+p021| (Plaintiff's Exhibit-was marked for identification.)
+p021| Q. (By Mr. Hoffman) Mrs. Ramsey, I would like to know if you could identify the document or,
+p021| actually, the image or figure on Plaintiff's Exhibit marked for identification.
+p021| A. No, I can't.
+p021| Q. I am going to ask you to look at the handwriting and tell me if you can recognize the
+p021| handwriting.
+p021| A. This is such a bad copy. Do you have the original?
+p021| Q. No, I don't. If you can't recognize the handwriting, you simply say you cannot.
+p021| A. I cannot.
+p021| Q. Thank you very much.
+p021| MR. HOFFMAN: I am going to ask the court reporter to mark this document Plaintiff's Exhibit
+p021| 8 for identification.
+=== p022 [layer] ===
+p022| (Plaintiff's Exhibit-8 was marked for identification.)
+p022| Q. (By Mr. Hoffman) I am going to direct Mrs. Ramsey's attention to the writing that looks like
+p022| it is on a box that says "Ramsey Xmas" and also, it looks like, some writing on the lower right-
+p022| hand side which just says "Ramsey." I am going to ask you to look at that carefully, and I am
+p022| going to ask her, first of all, if she can identify to the best of her ability what is in this
+p022| photograph.
+p022| A. It looks like pictures of boxes taken through a window pane.
+p022| Q. Now, I am going to ask you if you can recognize any of the handwriting.
+p022| A. This lower one may be mine, but I am not sure.
+p022| Q. And the upper left, which says, "Ramsey Xmas"?
+p022| A. I don't know.
+p022| Q. So you don't recognize it as being your handwriting?
+p022| A. Not specifically, no.
+p022| Q. Thank you. Coming to the end.
+p022| MR. HOFFMAN: I would like the reporter to mark that as Plaintiff's Exhibit 9 for
+p022| identification.
+p022| (Plaintiff's Exhibit-9 was marked for identification.)
+p022| Q. (By Mr. Hoffman) Mrs. Ramsey, I am going to ask you -- I am not going to even try to ask
+p022| you what you are looking at. I am going to ask you if you can see any of the handwriting in this
+p022| document.
+p022| MR. WOOD: Is that an admission that nobody can even determine what the object is?
+p022| MR. HOFFMAN: Well, the objects would be subject -- one looks like a box on the lower part,
+p022| but I am not going to ask Mrs. Ramsey to determine it. I am going to ask Mrs. Ramsey if she can
+p022| make out the handwriting. And if she can, can she, with any degree of certainty, tell me if she
+p022| recognizes any of the handwriting.
+p022| THE WITNESS: It is pretty hard to tell.
+p022| Q. (By Mr. Hoffman) You can simply say no or you are not certain.
+p022| A. No.
+p022| Q. All right. Thank you.
+=== p023 [layer] ===
+p023| A. If I can see the original, maybe.
+p023| Q. I understand, but based on this document, you are not able to determine?
+p023| A. No.
+p023| Q. Thank you very much.
+p023| MR. HOFFMAN: I am going to ask the reporter to mark this as Plaintiff's Exhibit 10 for
+p023| identification.
+p023| (Plaintiff's Exhibit-10 was marked for identification.)
+p023| Q. (By Mr. Hoffman) Mrs. Ramsey, what I am showing you is a series of letters. I am not
+p023| identifying their source. I am just simply showing you a series of letters. I would like you to look
+p023| at them carefully. Again, this is Plaintiff's Exhibit 10 for identification. Can you, without
+p023| knowing the source or where these letters are from, identify any of them?
+p023| A. No, sir.
+p023| Q. Now, I would like you to also look at the letters and ask me if you see any similarities in the
+p023| way in which these letters are written. And we will just start from the bottom. Looking at the B.
+p023| A. Ask you if I see any similarities?
+p023| Q. No. I am going to ask you to comment on whether you see any similarities in the handwriting.
+p023| MR. WOOD: Let me just ask you, Darnay, Patsy Ramsey is not a questioned document
+p023| examiner.
+p023| MR. HOFFMAN: I just want her personal observation.
+p023| MR. WOOD: We don't know what alterations have been done to these documents. I know
+p023| where these documents came from. They came from one of your experts.
+p023| MR. HOFFMAN: I would prefer you don't identify the source --
+p023| MR. WOOD: Why not? She is entitled to be --
+p023| MR. HOFFMAN: -- for the purpose of this.
+p023| MR. WOOD: We are not here to play games.
+p023| MR. HOFFMAN: No, no.
+p023| MR. WOOD: Let me finish, Darnay.
+p023| MR. HOFFMAN: Mr. Wood --
+=== p024 [layer] ===
+p024| MR. WOOD: Let me finish, please.
+p024| MR. HOFFMAN: Mr. Wood, you can't have a standing objection where you basically counsel,
+p024| give information to your client in your objection, which is what you are doing right now. I would
+p024| like you to stop it.
+p024| MR. WOOD: Darnay.
+p024| MR. HOFFMAN: I have a right to show her a document. For all you know, I am trying to test
+p024| her perception. You don't know what I am doing in this.
+p024| MR. WOOD: Her perception --
+p024| MR. HOFFMAN: I am not saying that this means anything. I am asking her to look at these
+p024| letters, ask her if she recognizes any of them, and then after doing that, asking her if she can
+p024| perceive any similarities in these letters. That is all. Just as a lay person, her personal
+p024| observation. And I have a right to do that. And I am going to ask her to do it.
+p024| MR. WOOD: I am not --
+p024| MR. HOFFMAN: I don't have to identify the source. This could be an eye chart, for all you
+p024| know.
+p024| MR. WOOD: Darnay --
+p024| MR. HOFFMAN: For all you know, I am testing her perception.
+p024| MR. WOOD: Darnay, it is not an eye chart. It is a document that you --
+p024| MR. HOFFMAN: No, it is not. Don't identify the document, Mr. Wood.
+p024| MR. WOOD: Are you going to let me finish, Darnay?
+p024| MR. HOFFMAN: Not if you are going to identify --
+p024| MR. WOOD: Let's take a break.
+p024| MR. HOFFMAN: Not if you are going to have a standing objection.
+p024| MR. WOOD: We are going to take a break now, and then I'll come back. And when I get a
+p024| chance to make my statement on the record to perfect the record, we will start again. But if are
+p024| you not going to give me that fundamental right, then we are not going to start again, Darnay. Do
+p024| you understand me? Because you are not the judge.
+p024| MR. HOFFMAN: If you want to stop the deposition --
+p024| MR. WOOD: Let me finish.
+=== p025 [layer] ===
+p025| MR. HOFFMAN: If you want to stop the --
+p025| MR. WOOD: If you don't stop interrupting me, we are going to have to stop.
+p025| MR. HOFFMAN: I have to interrupt you if you are, in fact, going to give your client
+p025| information that you are not supposed to give your client while I am asking her a specific
+p025| question, which is what you are trying to do right now, at least in my opinion.
+p025| MR. WOOD: No, I am not.
+p025| MR. HOFFMAN: Yes, you are.
+p025| MR. WOOD: You don't know what I am trying to do, because you won't let me do it.
+p025| MR. HOFFMAN: You are trying to identify the source of this, and I don't want you to do that
+p025| for the purposes of this question.
+p025| MR. WOOD: We are going to take a break now, and when I have the ability to make my record
+p025| without interruption and instruction from you --
+p025| MR. HOFFMAN: I would like you to make the colloquy.
+p025| MR. WOOD: You are not going to stop interrupting; are you?
+p025| MR. HOFFMAN: I am not going to basically let you give your client information in a standing
+p025| objection.
+p025| MR. WOOD: Darnay, Darnay, if I make a statement on the record that is inappropriate, you
+p025| may take that up with Judge Carnes, and Judge Carnes can determine whether I have
+p025| inappropriately instructed my client through an objection. But you are not the judge, and you are
+p025| not going to make that decision today. You have the right to say what you want to on this record.
+p025| I have that right, also. So when you decide that we are going to play on that level playing field,
+p025| let's get started again. But you are not going to sit here and be the judge and tell me what I am
+p025| going to do or not do, whether you like it or agree with it or not.
+p025| MR. HOFFMAN: Mr. Wood --
+p025| MR. WOOD: So we are now going to go off the record and take a break.
+p025| MR. HOFFMAN: Mr. Wood, for the purposes of -- before we go off the record and take a
+p025| break, I foresaw this as a possible stumbling block or speed bump, and as a result, Evan Altman
+p025| was kind enough to call Judge Carnes' office, and she is willing, in a phone call, to make an
+p025| immediate ruling on whether or not what I am asking Mrs. Ramsey to do is proper and whether
+p025| or not your objection is proper. She is in her office. She is available for an immediate conference.
+=== p026 [layer] ===
+p026| MR. WOOD: I have not been allowed to make my statement. And if we want to address with
+p026| Judge Carnes at this point --
+p026| MR. HOFFMAN: Yes.
+p026| MR. WOOD: Excuse me. If the issue to be addressed with Judge Carnes is whether I am
+p026| allowed to make an objection without interruption from you, then I will be happy to take that up
+p026| with Judge Carnes. If we are going to take up an objection of mine with Judge Carnes, I think I
+p026| fairly ought to have the right to state it on the record.
+p026| MR. HOFFMAN: But I would like you to make the statement to Judge Carnes before you make
+p026| a statement in front of your client on the record basically notifying your client of precisely what
+p026| it is that I am doing with respect to this, which I don't want you to do.
+p026| MR. WOOD: I don't know what you are doing with this. I am not trying to make a
+p026| representation of that.
+p026| MR. HOFFMAN: Let's talk to Judge Carnes. Because we went through enough trouble to
+p026| establish, to call her office yesterday and see if she was available for a conference, because I
+p026| foresaw this problem precisely coming
+p026| up.
+p026| MR. WOOD: I yet to understand what you want to take up with Judge Carnes.
+p026| MR. HOFFMAN: Let's call her. I will tell her. Quite frankly, I am going to ask her whether or
+p026| not -- I am going to have you state your objection that you are going to give on the record to her
+p026| on the phone, and we are going to find out whether or not she thinks it is proper for you to make
+p026| that objection. And then if she rules it is proper to make it in that form, you can make it in that
+p026| form.
+p026| MR. WOOD: So you want me to state my objection for the first time on the phone with Judge
+p026| Carnes?
+p026| MR. HOFFMAN: That is correct.
+p026| MR. WOOD: So you are going to call Judge Carnes -- excuse me. You are going to call Judge
+p026| Carnes to address with her an objection that you think is inappropriate that I haven't even been
+p026| allowed to
+p026| make yet?
+p026| MR. HOFFMAN: No. You started to make it, and it was clear from your making it what you
+p026| were trying to do, which is basically make the equivalent of a standing -- you were trying to give
+p026| your client information improperly in order to influence her answer.
+=== p027 [layer] ===
+p027| MR. WOOD: That is just pure bunk, Darnay.
+p027| MR. HOFFMAN: Sorry, but that is what I see it to be. That is why we have Judge Carnes
+p027| waiting by the phone for us.
+p027| MR. WOOD: If you have an issue to take up with Judge Carnes, you have a right to do
+p027| whatever you want to do. I don't have an issue with Judge Carnes yet.
+p027| MR. HOFFMAN: Well, you may have it if you don't get on the phone with us and talk to her.
+p027| MR. WOOD: I am going to participate. I am not going to allow you to ex parte a conversation
+p027| with Judge Carnes.
+p027| MR. HOFFMAN: No judge would allow an ex parte communication. You know better than
+p027| that.
+p027| MR. WOOD: Why don't we define, so we can read the record to her, exactly what the
+p027| controversy is at the moment because I still don't understand it because I haven't been allowed to
+p027| state an objection. I might not even have an objection.
+p027| MR. HOFFMAN: Well, in fact, I would like you to read back what you were about to state as
+p027| an objection, in fact.
+p027| MR. WOOD: Okay. I started off and said -- you said, the question to Ms. Ramsey: "I am going
+p027| to ask you to comment on whether you see any similarities in the handwriting, and that is on this
+p027| Exhibit 10, without identifying it for her." And I said: "Let me just ask you, Darnay, Patsy
+p027| Ramsey is not a questioned document examiner. "MR. HOFFMAN: I just want her personal
+p027| observation. "MR. WOOD: We don't know what alterations have been done to these documents.
+p027| I know where these documents came from. They came from one of your excerpts. "MR.
+p027| HOFFMAN:" --
+p027| MR. HOFFMAN: That is the point at which you are starting to give her information.
+p027| MR. WOOD: Excuse me. "MR. HOFFMAN: I would prefer you don't identify the source.
+p027| "MR. WOOD: Why not? She is entitled to," and then you interrupted, and I don't think we ever
+p027| got any further.
+p027| MR. HOFFMAN: This is the area that --
+p027| MR. WOOD: So the question is whether or not, when you give her a document, is she entitled
+p027| to know the source of the document before she answers questions about it --
+p027| MR. HOFFMAN: No.
+p027| MR. WOOD: -- let's put that issue before Judge Carnes.
+=== p028 [layer] ===
+p028| MR. HOFFMAN: Okay. Yup.
+p028| THE VIDEOGRAPHER: We are off the video record.
+p028| MR. HOFFMAN: We are going to read that statement. That is what I am objecting to, what you
+p028| are doing there. So we will read that to Judge Carnes.
+p028| MR. WOOD: I think I understand what we want to do with Judge Carnes, and that is to ask her,
+p028| when you question her about a document, if she is entitled to know what the document is.
+p028| MR. HOFFMAN: No. A particular type of document. Okay? Not all documents.
+p028| MR. WOOD: She is entitled to know what the document is.
+p028| THE VIDEOGRAPHER: We are off the video record at 10:24.
+p028| MR. HOFFMAN: And I would like to have this colloquy with the judge so that we don't,
+p028| basically, just sort of undermine the whole purpose of this, which is to keep you from giving
+p028| information to your client. If your client is present during this colloquy, it defeats the whole
+p028| purpose. Okay.
+p028| MR. WOOD: Darnay, I don't know what you are up to, and the game here --
+p028| MR. HOFFMAN: It is not a game, Mr. Wood.
+p028| MR. WOOD: It is not a game. I think if you put a document in front of my client, she is entitled
+p028| to know what --
+p028| MR. HOFFMAN: This is what the document is. It is a series of letters. Any person can see what
+p028| this is.
+p028| MR. WOOD: It is a series of letters that is --
+p028| MR. HOFFMAN: That is all. I asked her to look at it, asked her if she recognized any of it, and
+p028| then I asked her if she could make any comment on whether she recognizes any similarities in
+p028| the lettering of it. That is all. It is a very simple thing. I don't have to identify the source or
+p028| anything else.
+p028| MR. WOOD: Let me address this issue with Mr. Rawls off the record, and we will come back
+p028| and see if we can solve the problem in a different fashion.
+p028| MR. HOFFMAN: Okay.
+p028| (A recess was taken.)
+p028| THE VIDEOGRAPHER: We are on the video record at 10:33.
+=== p029 [layer] ===
+p029| Q. (By Mr. Hoffman) Mrs. Ramsey, I am going to show you a document that has been marked
+p029| Plaintiff's Exhibit 10 for identification. And I would like you to look at the document. Please
+p029| look at it carefully. What you -- this document, for the record, contains eight letters that are side
+p029| by side vertically on the page. The letter D, what looks like the letter S, what looks like letters R
+p029| and O, what looks like an N, what looks like an O, what looks like an exclamation point, what
+p029| looks like a G, and what looks like a B. I am going to ask you, Mrs. Ramsey, if you can identify
+p029| any of these letters as being your handwriting.
+p029| A. No, sir.
+p029| Q. Now I am going to ask you to look at these letters and tell me -- in fact, I withdraw the
+p029| question. I would like you to look at the lower letter B, what looks like could be a letter B at the
+p029| bottom.
+p029| MR. WOOD: Left or right? There is a mark with some sort of funny mark over it.
+p029| MR. HOFFMAN: That looks like a little hat.
+p029| Q. (By Mr. Hoffman) Those letters, for the purposes of this discussion, look like they might be
+p029| the letter B. I am going to ask you whether you see any similarity in the two letters, any visual
+p029| similarity, you as a lay person, not as an expert, just looking at it visually, do you see any
+p029| similarities?
+p029| MR. WOOD: And if I might have my objection for the record --
+p029| MR. HOFFMAN: Sure, at this point please.
+p029| MR. WOOD: -- is simply that I object to the form of the question. I do not believe it is
+p029| appropriate to ask a lay person a question that goes to what you might believe to be a question
+p029| document issue from an expert, particularly when you have not identified the source of the
+p029| writings before the witness, you have not identified in answer whether these documents have
+p029| been in any way altered, blown up, enlarged, positioned differently. So I object to the form of the
+p029| question for those reasons. You may answer the question.
+p029| MR. HOFFMAN: Also, for the purposes, I would like to state that this answer would not be
+p029| used for any evidentiary purpose, realizing that there is no proper foundation as to source, as to
+p029| how these letters came to be what they are. But I will just say one thing for the record, that lay
+p029| people are, under Article 9 of the Federal Rules of Evidence, are occasionally allowed to identify
+p029| handwriting as lay people. Frequently, letters are shown to lay people, and they are allowed to
+p029| authenticate handwriting to that degree, if they have familiarity, which is one of the reasons why
+p029| I asked you if you were familiar with any of the letters.
+p029| MR. WOOD: And I did not object when you asked her whether she believed that to be her
+p029| handwriting.
+=== p030 [layer] ===
+p030| MR. HOFFMAN: That is all I am asking.
+p030| MR. WOOD: But now you are asking her whether there is similarity from a lay perspective, and
+p030| I will accept your stipulation that you will not use that answer for any evidentiary purpose. And
+p030| with that stipulation, you may answer the question.
+p030| Q. (By Mr. Hoffman) I would like you to look at the letter B and tell me if those Bs look at all
+p030| similar to you.
+p030| A. Well, they are both lower case Bs.
+p030| Q. Is there anything about the Bs that to you looks similar beside the fact they are lower case?
+p030| The way they are drawn?
+p030| A. No, not particularly.
+p030| Q. I am going to ask you to look above the letter that we identified as being B at what looks like
+p030| it could be a G. I am going to ask you to look at the G. I am going to ask you whether you see
+p030| any similarities between the Gsand what those similarities are.
+p030| MR. WOOD: Same stipulation?
+p030| MR. HOFFMAN: Same stipulation.
+p030| THE WITNESS: Well, they are both lower case G. They are both more of the same size than the
+p030| Bs are.
+p030| Q. (By Mr. Hoffman) Is there anything -- what about the way in which what looks like could be
+p030| described as a tail with the G, is there any similarity with respect to that?
+p030| A. It swings to the left.
+p030| Q. Do they look similar, the tails to the G?
+p030| A. Somewhat. I mean, a G, you make a G with the tail to the left. Is that what you mean?
+p030| Q. Those look similar, like similar tails?
+p030| MR. WOOD: You are talking about -- well, again, I think she answered your question.
+p030| THE WITNESS: One is squiggly, and one is smoother. But, I mean, it depends on how many
+p030| things you want to --
+p030| Q. (By Mr. Hoffman) Just looking for whatever points of similarity that you, as a lay person --
+p030| A. I would say they are both similar in size.
+=== p031 [layer] ===
+p031| MR. WOOD: Or dissimilar, in fairness.
+p031| MR. HOFFMAN: Or dissimilar.
+p031| Q. (By Mr. Hoffman) You can make whatever visual observations you want about it. I simply
+p031| want your reaction.
+p031| A. The one on the right is more shaky, it looks like.
+p031| Q. What about the one on the left?
+p031| A. It is not as shaky. And the one on the right has a little swoop up on the tail, and the one on the
+p031| left does not. The one on the left has a thicker circle for the part of the G than the one on the
+p031| right.
+p031| Q. Now I am going to ask you to -- before I -- withdraw that question. Do you have any other
+p031| observations, similarities or dissimilarities, that you would like to express?
+p031| A. No.
+p031| Q. I am going to ask you to look to what looks like exclamation points, and I am going to ask
+p031| you if you see any points of similarity or dissimilarity.
+p031| MR. WOOD: Same stipulation?
+p031| MR. HOFFMAN: Same stipulation.
+p031| MR. WOOD: Thank you.
+p031| THE WITNESS: One is thick. One is thin. One has a bigger dot than the other. That is fat. That
+p031| is little.
+p031| Q. (By Mr. Hoffman) Anything about the slope or angle or anything else that is similar or
+p031| dissimilar?
+p031| A. I don't know what "slope or angle" means.
+p031| Q. The way in which it is going up and down.
+p031| A. Well, that is how you make an exclamation point is straight down with a dot
+p031| under it.
+p031| Q. Do they look similar or dissimilar with respect to how vertical they are?
+p031| A. Well, the one on the left is squigglier and leans at the top a little bit.
+p031| Q. Any other similarities or dissimilarities, before I move to the next one?
+=== p032 [layer] ===
+p032| A. I don't think they look alike.
+p032| Q. The next object or letters look like they might be Os, the letter O. Or they could be a zero
+p032| from a number. But in any case, a zero or an O.
+p032| MR. WOOD: Or it could be even an attempt to make a Q.
+p032| MR. HOFFMAN: Could be.
+p032| Q. (By Mr. Hoffman) But you can identify it any way you would like, Mrs. Ramsey. And please
+p032| point out any similarities or dissimilarities that you see.
+p032| MR. HOFFMAN: And, Mr. Wood, the same stipulation.
+p032| MR. WOOD: Same stipulation. Thank you.
+p032| THE WITNESS: I don't think they look a thing alike.
+p032| Q. (By Mr. Hoffman) So you would say they are just dissimilar. Would you point out their
+p032| dissimilarities?
+p032| A. The dissimilarities?
+p032| Q. Yes. The dissimilarities.
+p032| A. One is large. One is small. One is really heavy and feathered, kind of, and one is smoother.
+p032| Q. Any other similarities or dissimilarities before I move on that you would like to make?
+p032| A. They both have an opening in the middle.
+p032| Q. All right. The hole in the doughnut?
+p032| A. Yes.
+p032| Q. I would like you to look up to the next letter. Now, that can be an N. That could be a
+p032| truncated R. It is hard to say. I would like you to look at that and just tell me what similarities or
+p032| dissimilarities you see between the two.
+p032| MR. WOOD: It could be an N, too.
+p032| THE WITNESS: It could be a pi.
+p032| MR. HOFFMAN: Could be. For all we know, it is a little horse or something that is truncated,
+p032| or poodle, actually.
+p032| THE WITNESS: A poodle?
+=== p033 [layer] ===
+p033| MR. HOFFMAN: One of those show poodles.
+p033| MR. WOOD: I am not seeing the poodle here, Darnay.
+p033| THE WITNESS: This is a psych test.
+p033| MR. HOFFMAN: Rorschach for attorneys.
+p033| Q. (By Mr. Hoffman) If you could, look at that, those two letters.
+p033| MR. HOFFMAN: With the same -- Lin, what is it, the same stip?
+p033| MR. WOOD: Same stipulation.
+p033| THE WITNESS: One is shorter than the other one. The one on the right is shorter than the one
+p033| on the left. The one on the left has like a little triangle thing over the top of it.
+p033| Q. (By Mr. Hoffman) I want to draw your attention to the fact that they seem to merge. There
+p033| seems to be -- whatever it is, it seems like one thing is running into another, or there is something
+p033| hanging off of it. It is an awkward looking letter. It could be an R and an O. It could be any other
+p033| number of configurations.
+p033| A. Which one are we looking at? Are you looking at this one?
+p033| Q. Oh, no. I am sorry. Are we still at the poodle? I thought we were going to move on after the
+p033| poodle.
+p033| MR. WOOD: I thought we were still at the poodle.
+p033| THE WITNESS: I never saw a poodle, for the record.
+p033| MR. WOOD: Neither did I. That is why I am staying there.
+p033| MR. HOFFMAN: Not going to go there; right?
+p033| THE WITNESS: So you are at the third one down now?
+p033| Q. (By Mr. Hoffman) Before I finish that, I want to give you the opportunity, do you have any
+p033| other observation between similarity or dissimilarity between the --
+p033| A. The little pi one?
+p033| Q. Yeah, the little pi.
+p033| A. I mean pi, like a Greek letter pi, pi R squared.
+=== p034 [layer] ===
+p034| Q. Now we will move to the next configuration, whatever that is. I see it as an R and an O, but
+p034| that is just the way I look at it. I would like you to tell me what you see and similarities and
+p034| dissimilarities between the letter.
+p034| MR. WOOD: Same stip?
+p034| MR. HOFFMAN: Same stip.
+p034| THE WITNESS: I just -- that doesn't look like anything in the alphabet that I have ever seen. I
+p034| mean, it doesn't look like a letter to me.
+p034| Q. (By Mr. Hoffman) Okay. Fair enough.
+p034| Any specific dissimilarities besides it just doesn't look like a letter between the two non --
+p034| A. Well, the one on the right seems to be heavier and has a little piece sticking out the left side.
+p034| And the one on the left has a little bird over the top of it or something mark.
+p034| Q. All right.
+p034| A. It looks like they were made with different weights of pencil or something.
+p034| Q. If you have no further observations, we will move to the next letter, what looks like it could
+p034| be an S.
+p034| A. Or it looks like it could be a 5.
+p034| Q. It could be a 5, too. Any similarities or dissimilarities between the two?
+p034| A. The one on the left is larger than the one on the right. The one on the right looks more like an
+p034| S than the one on the left. The one on the left is more circular, kind of, on the bottom. The one on
+p034| the right is -- the bottom portion looks more angular.
+p034| MR. WOOD: We have the same stip on this?
+p034| MR. HOFFMAN: Same stipulations.
+p034| Q. (By Mr. Hoffman) Any other observations of either similarities or dissimilarities before I
+p034| move on, Mrs. Ramsey?
+p034| A. No.
+p034| Q. I will ask you to look at the top and final one, what I would identify as a D, but that doesn't
+p034| mean it is a D. I would like you to look at that and tell me what similarities or dissimilarities that
+p034| you see there.
+p034| MR. HOFFMAN: And, Lin, of course, we have the same stip.
+=== p035 [layer] ===
+p035| MR. WOOD: Thank you.
+p035| THE WITNESS: The left one looks like an A to me, and the right one looks like a D. It looks
+p035| like maybe a shaky or older person might have written it. Kind of squiggly. This one has a higher
+p035| -- the one on the right has a higher stick on the side than the one on the left.
+p035| Q. (By Mr. Hoffman) Right.
+p035| A. And the open space, the doughnut hole is bigger on the one on the right than the left.
+p035| I don't think they look alike.
+p035| Q. Okay. Fair enough.
+p035| A. They look like two different letters to me.
+p035| Q. Thank you for putting up with that exercise.
+p035| MR. HOFFMAN: And, Mr. Wood, thank you also.
+p035| Q. (By Mr. Hoffman) You remember earlier I had you read about the handwriting from your
+p035| book. And I would say that maybe we both concede that the handwriting is an important part of
+p035| the evidence in this crime.
+p035| MR. WOOD: She can speak for herself, but we are not going to have her speaking for you.
+p035| Concessions are one thing. She has answered your questions about that with respect to her
+p035| belief.
+p035| MR. HOFFMAN: I am just using that foundationally to move on --
+p035| MR. LIN: That's okay. I wanted to make sure.
+p035| MR. HOFFMAN: -- to move on so that there is no question why I am moving into a particular
+p035| area.
+p035| Q. (By Mr. Hoffman) It goes to the issue of why Mr. Wolf is here in this lawsuit with respect to
+p035| some elements of it, why in the complaint there is what may appear to you to be an extremely
+p035| unfair accusation or representation of you as author of the ransom note, as the person who killed
+p035| her daughter, or whatever. And a lot of this is to try and determine the degree to which the
+p035| handwriting experts that Mr. Wolf is using in this case can accurately determine whether you are,
+p035| in fact, the author of the ransom note or not, which is part of why we have been doing this. I just
+p035| want to show you something that is -- I just want you to look at it. It, again, is why, so to speak,
+p035| why -- I would like you to mark this as Plaintiff's Exhibit 11. I am going to show this. Now, I am
+p035| not making any representations in this document as to whether, in fact, its submission means
+p035| anything other than this was prepared by two handwriting experts. This document is not being
+=== p036 [layer] ===
+p036| submitted to prove the truth of anything in the document. So if you could, mark that. Lin, we will
+p036| stipulate to that effect. Would you mark this document, please, as Plaintiff's Exhibit 11.
+p036| (Plaintiff's Exhibit-1was marked for identification.)
+p036| Q. (By Mr. Hoffman) Now, Mrs. Ramsey, I am going to tell you that that document, along with
+p036| reports, handwriting reports, were prepared by document examiners Cina Wong and David
+p036| Leadman. And other handwriting was prepared -- other handwriting was used in the form of the
+p036| police exemplars that were given to my office by Mr. Wood pursuant to discovery requests. And
+p036| those documents are, without a doubt, your handwriting because they were identified by Mr.
+p036| Wood as being the handwriting exemplars that you personally gave to law enforcement in
+p036| Colorado at their request during that five-day period.
+p036| Now, the problem for Mr. Wolf in this case is the fact that not one of the experts -- Cina Wong,
+p036| David Leadman, an expert known as Gideon Epstein, Larry F. Siegler, and an expert known as
+p036| Don Lacey have all identified you as the ransom note writer. It is not a close call, as far as they
+p036| are concerned. They have identified you. One of them, in fact, said, without doubt you are the
+p036| author of the ransom note. So in order to be certain that they are, in fact, correct in what they are
+p036| looking at as examples of your handwriting, I wanted you to look at some of the documents that I
+p036| gave you. Now I want you to look at the document there and see why, in fact, this, the issue of
+p036| your authorship, is such a problem.
+p036| MR. WOOD: Do you have a question?
+p036| MR. HOFFMAN: Yes.
+p036| MR. WOOD: Let's ask the question.
+p036| Q. (By Mr. Hoffman) Okay. Mrs. Ramsey, did you write the ransom note?
+p036| MR. WOOD: Before you answer that, I want to object to the form of the question. And I want to
+p036| specifically object to each and every one of the prefatory comments with respect to that question
+p036| which started off a long time ago, where you said: "-- to move on, so there was no question why
+p036| I am moving into a particular area." "By MR. HOFFMAN: It goes to the issue of why Mr. Wolf
+p036| is here in this lawsuit" -- beginning at that point down through and including everything except
+p036| for your stipulation, which we will accept. I want to move to strike all of the prefatory comments
+p036| from that beginning down through where you said and ended, "Now I want you to look at the
+p036| document there and see why, in fact, this, the question of your authorship, I believe, is a
+p036| problem." All of those are improper as to form. I move to strike each and every one of them with
+p036| the exception of your stipulation. I also want to tell you that I was very courteous in letting you
+p036| sit here and, in effect, lecture my client. That is your one and only lecture, Mr. Hoffman. You are
+p036| here to ask questions. Now, your question, as I understand it, if you would like to restate it, is,
+p036| Did Patsy Ramsey write the ransom note. Is that the question?
+=== p037 [layer] ===
+p037| MR. HOFFMAN: Yes, it is.
+p037| MR. WOOD: Why don't you restate that because I don't think the other question isn't worth the
+p037| paper it is written on or the time you have taken up to ask it because it is totally improper as to its
+p037| form. Now, ask her a question.
+p037| MR. HOFFMAN: First of all, I am going to respond to your ad hominem attack.
+p037| MR. WOOD: It is not an ad hominem attack.
+p037| MR. HOFFMAN: It is an ad hominem attack, and it is done for the purposes grandstanding,
+p037| which, you know, seems to be the way you are operating, sir.
+p037| MR. LIN: Take that up with Judge Carnes. Why don't you just ask your question.
+p037| MR. HOFFMAN: No. I am going to respond to your ad hominem colloquy, which was, in
+p037| effect, an attack on me. I was not lecturing Mrs. Ramsey. And, Mrs. Ramsey, I apologize if I --
+p037| MR. WOOD: You don't have to respond to that. Do you have a question?
+p037| MR. HOFFMAN: No, Mr. Wood. I am going to respond to your ad hominem attack, which is
+p037| what I consider it to be. The fact is, I was not lecturing Mrs. Ramsey. I was explaining to Mrs.
+p037| Ramsey, prefatory to asking her a question which could be regarded as very insensitive, which is
+p037| simply, Did you write the ransom note?, as to why I was asking that question. And, quite frankly,
+p037| I don't think it was improper of me to show a certain sensitivity to a mother whose daughter has
+p037| died rather brutally.
+p037| MR. WOOD: Darnay, Darnay, you have not shown this family any sensitivity since March of
+p037| 1997.
+p037| MR. HOFFMAN: That's not --
+p037| MR. WOOD: Let me stop you here.
+p037| MR. HOFFMAN: That's not before --
+p037| MR. WOOD: Let me stop you here. No, sir. Let me stop you here. I am not going to sit here and
+p037| have you go back and forth and talk with my client or lecture my client. You are here under the
+p037| Federal Rules of Civil Procedure to ask questions. I have the right to make an objection. If you
+p037| deem my objection to be an ad hominem attack, take it up with Judge Carnes.
+p037| MR. HOFFMAN: Same here.
+p037| MR. WOOD: I believe my objection is 100 percent good. Now, ask your question, let's get
+p037| answers, and let's move on. We don't need the back-and-forth every time I make an objection.
+p037| Okay. Please, let's get going.
+=== p038 [layer] ===
+p038| MR. HOFFMAN: You are responsible, to some degree, for the back-and-forth. Quite frankly,
+p038| under the Federal Rules, I don't think you have the right to interfere and try to control my
+p038| deposition.
+p038| MR. WOOD: I have the right to make an objection, I did make an objection, and I asked you to
+p038| state your question.
+p038| MR. HOFFMAN: But not an attack on counsel, which is, in fact, what this was. This was an ad
+p038| hominem attack. You characterized what I was doing with your client as lecturing her.
+p038| MR. WOOD: I think the record will speak for itself.
+p038| MR. HOFFMAN: And also, I think you spoke outside of anything that was going on here,
+p038| which was to conduct that you considered to be improper on my part outside of this deposition.
+p038| MR. WOOD: I don't know what you are talking about now.
+p038| MR. HOFFMAN: You just made a reference -- you can read it back -- to my lack of sensitivity
+p038| to the Ramsey family in general.
+p038| MR. WOOD: You are the one making representations on the record about being concerned.
+p038| MR. HOFFMAN: No. I am not making representations. I am explaining.
+p038| MR. WOOD: You are wasting all of our time now.
+p038| MR. HOFFMAN: No. This is my time.
+p038| MR. WOOD: Okay. If you want to waste it.
+p038| MR. HOFFMAN: This is my deposition time, and I am going to make a record responding to
+p038| your ad hominem attack on counsel.
+p038| MR. WOOD: Why don't you go ahead and make that record.
+p038| MR. HOFFMAN: I just have been making it. I have been making it.
+p038| MR. WOOD: When you are through, she will come back and she will answer questions. You
+p038| don't have to sit here and listen to this, Mrs. Ramsey.
+p038| MR. HOFFMAN: If she doesn't want to, that is fine.
+p038| MR. WOOD: You don't have to. You can take a break, and you can go ahead and make your
+p038| response. And when you have a question, we will bring her back in here, and we will answer all
+p038| your questions that are properly formed.
+=== p039 [layer] ===
+p039| MR. HOFFMAN: All right. What we will do is this, I am going to ask Mrs. Ramsey a very
+p039| simple question.
+p039| MR. WOOD: Thank you.
+p039| Q. (By Mr. Hoffman) Mrs. Ramsey, did you write the ransom note that was discovered by
+p039| yourself on December 26, 1996, at your home?
+p039| A. No, sir, I did not.
+p039| MR. HOFFMAN: Okay. Thank you. Now, at this point, I think we will take a break. I think this
+p039| would be an appropriate time to take a break. Thank you.
+p039| THE VIDEOGRAPHER: We are off the video record at 10:55.
+p039| (A recess was taken.)
+p039| MR. HOFFMAN: Just for the purposes of taking up briefly before we left off, I believe Mr.
+p039| Wood made a motion to strike or will do so with respect to that, and I just want to formally say
+p039| that I would object and I do object to any motion to strike any of the material he referred to
+p039| earlier. That is all. I simply want to be on record as objecting to that. And that is all.
+p039| THE VIDEOGRAPHER: Ready to go on the video record?
+p039| MR. HOFFMAN: Oh, I want to put that on the video record. Sorry.
+p039| THE VIDEOGRAPHER: We are on the video record at 11:07.
+p039| MR. HOFFMAN: At this point, I would like to move on to another topic area, but just for the
+p039| purposes of making a record, Mr. Wood earlier in the deposition said that he was going to object
+p039| to or asked to strike statements that I had made prefatory to a question that I asked
+p039| Mrs. Ramsey concerning the authorship of the ransom note. And just for the record, I object to
+p039| any attempt to have that stricken from the record. That is all I want to say with respect to that.
+p039| Mr. Wood, if you want to add anything to that.
+p039| MR. WOOD: Next question.
+p039| Q. (By Mr. Hoffman) Now I am just going to go into -- I am going to ask for some clarification
+p039| of things that are in the book, things that I didn't understand. I am going to turn your attention to
+p039| page 378. It is chapter -- in fact, I can let you look at that. There are two statements there. In fact,
+p039| Mrs. Ramsey, if you will just give me your book, I will just quickly highlight it. I am sorry about
+p039| not having done this beforehand. All right. I would like you to read the highlighted portions on
+p039| page 378 in your book "the Death of Innocence." That is the paperback
+p039| edition.
+=== p040 [layer] ===
+p040| A. "The Boulder grand jury said no to an indictment."
+p040| Q. And then the next statement that I highlighted.
+p040| A. "The grand jury's secret decision."
+p040| Q. Do you have any personal knowledge as to whether or not the grand jury did, in fact, make a
+p040| decision based on that statement?
+p040| A. Well, the district attorney, I believe, made a public statement that said there would not be an
+p040| indictment.
+p040| Q. There is a reference here to the grand jury's secret decision. Do you have any knowledge of a
+p040| secret decision by the grand jury, any personal knowledge? Are you referring to that?
+p040| A. Well, I think all of the grand jury information is under wraps or under seal or something.
+p040| Q. But do you know whether or not the grand jury, in fact, made a decision in your case?
+p040| A. Just going from what the district attorney said, that there was no indictment.
+p040| Q. Okay. But this doesn't indicate -- the reason I am asking you this question is -- withdraw. Is
+p040| Patrick -- is it Patrick Furman, was he an attorney of yours at one point?
+p040| A. Yes, he was.
+p040| Q. Were you aware that Mr. Furman made a statement that was published in the Boulder papers
+p040| to the effect that there was a rumor that the grand jury had taken a straw poll and had decided not
+p040| to indict?
+p040| MR. WOOD: Object to the form of the question in that I think you have inadvertently, perhaps,
+p040| made reference to the wrong lawyer; but if you have a statement to show her, that might be
+p040| helpful.
+p040| MR. HOFFMAN: I don't have that statement. I am just asking her if she has heard that.
+p040| THE WITNESS: I am not aware of a statement by Mr. Furman in the paper.
+p040| Q. (By Mr. Hoffman) Then I will ask you, by any of your attorneys --
+p040| A. No, I am not.
+p040| Q. -- to the effect that the grand jury -- that there was a rumor that the grand jury had taken a
+p040| secret straw poll and had decided or voted not to indict?
+p040| MR. WOOD: You are talking about public statements, not anything attorneys may have said to
+p040| her?
+=== p041 [layer] ===
+p041| Q. (By Mr. Hoffman) No. No attorney. I don't want you to reveal anything that is an
+p041| attorney/client.
+p041| A. No, I am not aware of any such statement.
+p041| Q. So the statement "The grand jury's secret decision" is not referring to any personal knowledge
+p041| that you have about what went on in the grand jury room with respect to any decision to indict or
+p041| not indict; is that correct?
+p041| A. I think that adjective was used just referring to grand jury as a whole does everything behind
+p041| closed doors.
+p041| Q. So it is just a figure of speech; is that correct?
+p041| A. Actually, I did not write this section. John wrote this. So you might want to ask him that
+p041| question.
+p041| Q. Okay. Thank you. Now, there is an incident in the book on page 19 which you might
+p041| remember. It is fairly lengthy. I just want you to review it. I am not asking you to read it. It
+p041| involves the alarm system that apparently failed when you came home. I think you were in your
+p041| home in Charlevoix. Is that it? It is the next-to-last paragraph on 191. If you could, just look at
+p041| that to refresh your memory generally.
+p041| A. Where it says, "John put in an alarm system"?
+p041| Q. System, yes.
+p041| MR. WOOD: And you can read anything you need to to put that into context.
+p041| MR. HOFFMAN: Yeah.
+p041| THE WITNESS: Okay.
+p041| Q. (By Mr. Hoffman) Do you remember that incident?
+p041| A. About putting the alarm system in?
+p041| Q. No. That incident where -- no. Your feelings with respect to security and whatever. It is not
+p041| an incident. I am going to refer to another part of the book in a minute. Just simply your state of
+p041| mind in security systems.
+p041| A. I guess I am unclear about what you are asking me.
+p041| Q. What I am going to ask you is this: Do you know whether or not -- first of all, when you were
+p041| living in Boulder at the time of the death of your daughter, did you have a security system in
+p041| your home?
+=== p042 [layer] ===
+p042| A. Yes, we did.
+p042| Q. Was that a security system that you used at the time you went out that night, December 25th,
+p042| as you would explain it in your book? When you went out visiting people, did you have the
+p042| security alarm on that night?
+p042| A. No, we did not.
+p042| Q. When you moved to Atlanta, did you install a security system in your homes, any of
+p042| them?
+p042| A. Yes, we did.
+p042| Q. Did you have a security system in the home that has been identified as the Atlanta -- not
+p042| mansion, but that -- I don't have the address. The house where John was assaulted in May of, I
+p042| think it was, 2001. Do you know if there was a security alarm in that facility, that home, in
+p042| Atlanta?
+p042| A. There was. When we moved in, we installed a very elaborate security system. And subsequent
+p042| to that, we had some extensive remodeling done, and the security system was dismantled and
+p042| was subsequently reinstalled.
+p042| Q. Who was in charge of, in Boulder, with turning the security system on or off? Was that you or
+p042| was that John, normally?
+p042| A. We normally did not use the security system in Boulder.
+p042| Q. Why was that?
+p042| A. Because we felt safe in Boulder.
+p042| Q. In Atlanta, I believe the security system was not on when John was assaulted. Do you know if
+p042| that was true or not?
+p042| A. I don't believe that it was on.
+p042| Q. Do you know why it wasn't on?
+p042| A. I don't know why it wasn't on.
+p042| Q. Were you concerned that it hadn't been left on?
+p042| MR. WOOD: You are assuming it was not dismantled at that time?
+p042| MR. HOFFMAN: I actually ought to go back to that, because you did mention "dismantling."
+=== p043 [layer] ===
+p043| MR. WOOD: I am trying to be lenient with you. We have had a few back-and-forths, Darnay,
+p043| but I have a lot of trouble understanding what this has to do with Chris Wolf and the allegations
+p043| in his claim or the defenses to this case.
+p043| MR. HOFFMAN: Do you want me to explain?
+p043| MR. WOOD: If you feel like you need to, it might be helpful.
+p043| MR. HOFFMAN: Fine. Oftentimes, a jury or a trier of fact, as the case may be, is allowed to
+p043| consider something other than forensic evidence in determining whether somebody is involved in
+p043| a crime or not, or just in any event. And sometimes it is the demeanor of the witness on the
+p043| stand, whether a witness is, in fact, telling the truth or not telling the truth, or whether there are
+p043| inconsistencies in the story which are such that a jury would have a right to draw what we call an
+p043| inference; and from that inference, what we call consciousness of guilt. So the theory is that, if a
+p043| person is thought to be not telling the truth or just simply the story is so implausible or
+p043| inconsistent that it indicates that there is a consciousness of guilt, which a jury can use, at least in
+p043| a criminal case, to determine guilt or innocence, it can be an element in it.
+p043| MR. WOOD: Talk to me.
+p043| MR. HOFFMAN: I hope I am stating the law correctly. And that is one of the areas I am going
+p043| into in the deposition for the purpose -- depositions, from what I understand, Lin, from the
+p043| federal rules, allow you to go into areas where you might be able to impeach a witness later on.
+p043| And so sometimes the questions don't appear to be relevant except for the impeachment
+p043| purposes. So that is one of the reasons why I am going into this area.
+p043| MR. WOOD: Well, I am not going to make a statement about whether I agree or disagree with
+p043| your statement of the law. It is your right to make that statement. I understand impeachment. I
+p043| understand that it has to go to a relevant and material issue. I have grave doubts about whether an
+p043| incident in 2000 that occurred in the Ramseys' home here where Mr. Ramsey was assaulted
+p043| when he got in and found someone that had broken in and stolen a number of items from his
+p043| home has anything whatsoever to do, from a relevancy standpoint or from an impeachment
+p043| standpoint, with the issues raised in Chris Wolf's libel lawsuit. But I am going to let her answer
+p043| the question because I don't think it is -- you know, it is one of those things we don't need to
+p043| come back and do later. You can get the answer, but I just think that -- you know, just keep in
+p043| mind that I think you are pushing the envelope here, if not going beyond it.
+p043| MR. HOFFMAN: For the purposes in case you raise an objection, I will just simply explain --
+p043| MR. WOOD: I will let her answer. You do what you got to do.
+p043| MR. HOFFMAN: -- briefly why I am doing this, and what it is about the security system that I
+p043| find intriguing in this case. And it is the fact that there were concerns expressed in the book
+p043| about the security of the Ramsey family and the fact that the Ramsey family felt insecure. And,
+=== p044 [layer] ===
+p044| naturally, one of the areas that you would think would concern a family is the fact that a night
+p044| when their daughter had been murdered, the security system had not been working. And if there
+p044| was any --
+p044| THE WITNESS: I believe in the book --
+p044| MR. WOOD: No. Hold on. This is where we don't need to go. The security system was not
+p044| turned on. And I think if you are familiar with the book, they made it very clear why they didn't
+p044| use it in Boulder.
+p044| MR. HOFFMAN: Right.
+p044| MR. WOOD: The point is, you are asking about an incident that occurred, you say, in 2000
+p044| where Mr. Ramsey came home while his house was under renovation with construction workers
+p044| there and found someone in his home stealing items, and there was a physical altercation. And
+p044| you are asking about the security system here in 2001. And I am just simply letting you know,
+p044| Darnay, I am going to let her answer questions about that, but I think you are over the line on
+p044| relevancy to the claims and defenses in this case. But I am trying to be lenient because I want
+p044| you to have the opportunity to push the envelope out, but I would just ask you to keep in mind
+p044| that we are stretching this, in my view, and I would ask you to --
+p044| MR. HOFFMAN: I am trying to --
+p044| MR. WOOD: No explanations are needed. Your theory of the case is not needed. Just ask the
+p044| question, and I am going to let her answer.
+p044| MR. HOFFMAN: I am just trying to enlarge the envelope so you see the envelope isn't being
+p044| stretched.
+p044| MR. WOOD: The envelope, to be enlarged, is supposed to be under the rules by you making a
+p044| showing of good cause and getting a court order.
+p044| MR. HOFFMAN: I am trying to do that. I am trying to prevent you from having to go in front
+p044| of --
+p044| MR. WOOD: I am letting you ask it. Just ask the question.
+p044| MR. HOFFMAN: Okay.
+p044| Q. (By Mr. Hoffman) Mrs. Ramsey, were you at all concerned with the fact that your husband
+p044| was attacked in your Atlanta home -- I don't know if you have one or two -- Atlanta home, and
+p044| the security system had not been turned on?
+p044| MR. WOOD: I object to the form of the question. You may answer the question.
+=== p045 [layer] ===
+p045| THE WITNESS: I was concerned when I learned that my husband had been physically attacked,
+p045| yes.
+p045| Q. (By Mr. Hoffman) Were you concerned that the alarm system had not been turned on?
+p045| A. I did not know -- I was not at the home when all this happened, so I didn't know whether the
+p045| alarm system was on or not.
+p045| Q. Do you know, were you told by anyone if the alarm system was or wasn't on at the time of
+p045| Mr. Ramsey's assault?
+p045| A. I don't believe that it was on. You would have to ask him that.
+p045| Q. But that is your belief; is that correct?
+p045| A. Yes. It was midday.
+p045| Q. There was -- also I believe in your book you described an incident where you came back to
+p045| your home in Charlevoix, and everyone was waiting in front of the house. I think Mr. Ramsey, in
+p045| fact, describes this incident.
+p045| MR. WOOD: What page?
+p045| MR. HOFFMAN: I don't know if I marked that. What I may have to do is go back to this
+p045| question after lunch, because I think that this may be one page that I didn't mark, and I will go
+p045| back to it. I was just going to ask her if she recalled that particular event without having to
+p045| reference it to the book. If she needs to --
+p045| THE WITNESS: Which event is that?
+p045| Q. (By Mr. Hoffman) In Charlevoix, there, I believe, is an incident where you recount where
+p045| something happened to the alarm system, and I believe you and your mother and maybe other
+p045| members of your family were waiting nervously outside for the alarm system people to arrive,
+p045| and they didn't. And I believe John went looking through the -- I believe it was the Charlevoix
+p045| home to see if there was an intruder. And I was just curious as to how that alarm system had
+p045| failed, that security system.
+p045| A. I don't recall that part in the book.
+p045| Q. Well, after the lunch break, I just may bring you back very briefly to ask you if you have any
+p045| memory of that by referring to it in your book there.
+p045| A. Okay. Thank you.
+=== p046 [layer] ===
+p046| Q. Did you ever at any time make a statement to anyone, other than your attorneys, that you had
+p046| written the phrase "Mr. and Mrs. Ramsey," which had appeared on one of the pads that the police
+p046| found in your home, and has been referred to as the so-called "practice ransom note"?
+p046| MR. WOOD: Let me just, for the record -- are you stipulating that you have evidence that the
+p046| phrase "Mr. and Mrs. Ramsey" was written on what has been called a "practice note"?
+p046| MR. HOFFMAN: No, I am not going to stipulate to that.
+p046| MR. WOOD: I think, if you are going to ask her about something, we ought to know exactly
+p046| what you are referring to, because I am not sure that is correct at all.
+p046| MR. HOFFMAN: Fair enough. I didn't want to have to bring it in in a long-winded way. In
+p046| order to properly ask this question, I am going to have to ask her a couple of foundational
+p046| questions.
+p046| MR. WOOD: Sure.
+p046| Q. (By Mr. Hoffman) Mrs. Ramsey, did it ever come to your attention, through whatever source
+p046| that is not privileged, like attorney-client privilege, that there may have been what the police
+p046| have identified as "a practice ransom note" being written?
+p046| A. Yes, I have heard of "a practice ransom note."
+p046| Q. Now, can you tell me what it is that you heard was on that practice ransom note?
+p046| A. I don't know that I ever heard exactly what was on the practice ransom note.
+p046| Q. Did you at any time ever say to anyone, say, Pam Griffin, or someone like that, somebody
+p046| you knew, that you, in fact, had written whatever was on the practice ransom note?
+p046| A. No, sir.
+p046| Q. Now I am going to ask you to look at your book here. And at page 210, it is right by the
+p046| photographs. Right down here, you will see: "By now, anyone who knows John and me" -- just
+p046| read the two sentences out loud.
+p046| A. "By now, anyone who knows John and me will agree that, if there is anything we avoid, it is
+p046| the tabloids. When I pass the magazine rack in the grocery store, I literally try to look the other
+p046| way."
+p046| Q. Is that an accurate statement of how you feel?
+p046| A. Yes, it is.
+=== p047 [layer] ===
+p047| Q. Now I am going to ask the -- in fact, let me make sure. That was from page 210 of "the Death
+p047| of Innocence," the paperback edition, that Mrs. Ramsey just read.
+p047| MR. HOFFMAN: I am going to have the reporter please mark this as Plaintiff's Exhibit for
+p047| identification. And I am going to show you this.
+p047| (Plaintiff's Exhibit-12 was marked for identification.)
+p047| Q. (By Mr. Hoffman) Mrs. Ramsey, can you identify Plaintiff's Exhibit 12?
+p047| A. It looks like a Xerox copy of Editor & Publisher magazine.
+p047| Q. Can you tell me if you recognize the people in the photograph?
+p047| A. I certainly do. Lin Wood, my husband John, and myself.
+p047| Q. Do you remember sitting for that photograph?
+p047| A. Yes, I do.
+p047| Q. Do you know why that photograph was taken?
+p047| A. Yes, I do.
+p047| Q. Can you tell me why?
+p047| A. For this publication.
+p047| Q. For the purposes of being on the cover of the publication; is that correct?
+p047| A. I didn't know at the time it was going to be on the cover, necessarily, but yes.
+p047| Q. Did you have any idea of what the substance of the article in the publication would be about?
+p047| A. I believed it to be an article about Lin Wood.
+p047| Q. And did you have an opportunity to read the article when it came out?
+p047| A. When it came out, yes, I did.
+p047| Q. Do you remember what the article was about?
+p047| A. It was just about Mr. Wood's law practice.
+p047| Q. And would you say that this article is consistent with an attorney who challenges the media
+p047| for misrepresentation?
+p047| MR. WOOD: I have got to ask you, Darnay, what does this have to do with anything in turn --
+=== p048 [layer] ===
+p048| MR. HOFFMAN: Oh, it does. A lot -- I will --
+p048| MR. WOOD: Why don't you tell us succinctly what this article has to do with Chris Wolf's
+p048| claims or the defenses to his claims in this libel action.
+p048| MR. HOFFMAN: Okay. It has to do with statements made in "the Death of Innocence," which I
+p048| just had Mrs. Ramsey read.
+p048| MR. WOOD: We will answer questions about that.
+p048| Q. (By Mr. Hoffman) Because the next question is, given the fact that clearly you gave your
+p048| support to your attorney for the purposes of this photo to appear on the cover of Editor &
+p048| Publisher --
+p048| MR. WOOD: Don't. I asked them if they would have the photograph made because the request
+p048| was made to me. Darnay, this is ridiculous. We don't need to go into this. Ask her about "the
+p048| Death of Innocence." Is there a claim, Chris Wolf claim that he was libeled by this article or
+p048| anything said in it?
+p048| MR. HOFFMAN: No.
+p048| MR. WOOD: Let's go to something else that has relevance.
+p048| MR. HOFFMAN: It goes to the issue of one of the stated purposes in the book. You have to
+p048| understand, I have a right to know what purposes were involved in this book.
+p048| MR. WOOD: Why Editor & Publisher chose to write an article about my law practice and my
+p048| cases has nothing to do with the purposes of John and Patsy Ramsey in writing the book "the
+p048| Death of Innocence."
+p048| MR. HOFFMAN: Okay.
+p048| MR. WOOD: So let's move on to something that is relevant.
+p048| MR. HOFFMAN: I will try to connect 1it up. Please mark that Plaintiff's Exhibit 1for
+p048| identification.
+p048| (Plaintiff's Exhibit-1was marked for identification.)
+p048| Q. (By Mr. Hoffman) Now, Mrs. Ramsey, I am going to ask you to look at what I have marked
+p048| as Plaintiff's Exhibit 1 for identification and ask you if you recognize it.
+p048| A. No, I don't.
+p048| Q. I am going to ask you if at any time you ever gave an interview with The National Enquirer.
+=== p049 [layer] ===
+p049| A. We spoke with a representative from The National Enquirer as part of some litigation we
+p049| were involved with for Burke.
+p049| Q. Did you ever agree to be interviewed by The National Enquirer for publication?
+p049| MR. WOOD: Hold on. Tell me how this is relevant to the libel claims of Chris Wolf, whether
+p049| John and Patsy Ramsey were interviewed by The National Enquirer.
+p049| MR. HOFFMAN: Because I am going to ask her about statements that were made in The
+p049| National Enquirer which relate to the murder and the case. That is why I am asking her.
+p049| MR. WOOD: Ask her about the statements.
+p049| MR. HOFFMAN: I am going to first lay the foundation that, in fact, she --
+p049| MR. WOOD: I let you say she gave the interview. Why she gave the interview is not relevant.
+p049| MR. HOFFMAN: I want to ask her why.
+p049| MR. WOOD: I told you that is not relevant to any claim.
+p049| MR. HOFFMAN: You can't make that objection.
+p049| MR. WOOD: In the stipulation --
+p049| MR. HOFFMAN: You can direct her not to answer. I want you to direct her not to answer.
+p049| MR. WOOD: If you let me finish. Why do you want me to do that? You mean you came here
+p049| with a plan to ask irrelevant questions?
+p049| MR. HOFFMAN: No, not at all. Quite simply because it is the proper form. I am going to ask
+p049| the question to Mrs. Ramsey and ask her if she will answer it despite counsel's objection.
+p049| MR. WOOD: Let's set the ground rules right now. Mrs. Ramsey is going to follow the
+p049| instructions of her counsel, and you are not going to ask her whether she will or will not.
+p049| MR. HOFFMAN: Oh, no, I will, and I will tell you why, Mr. Wood.
+p049| MR. WOOD: You may --
+p049| MR. HOFFMAN: I will tell you why, Mr. Wood.
+p049| MR. WOOD: You know, Darnay, you --
+p049| MR. HOFFMAN: I don't think you understand procedure.
+p049| MR. WOOD: I don't think you understand courtesy. Down here in the south, we don't interrupt
+p049| people. You have interrupted me repeatedly.
+=== p050 [layer] ===
+p050| MR. HOFFMAN: You are using manners as a ploy to avoid things.
+p050| MR. WOOD: Interruptions are interruptions.
+p050| MR. HOFFMAN: You have interrupted me many times.
+p050| MR. WOOD: Not repeatedly or intentionally.
+p050| MR. HOFFMAN: If you want to go back and count my interruptions of you, or Mr. Rawls in
+p050| Mr. Wolf's deposition --
+p050| MR. WOOD: You weren't even there except by telephone.
+p050| MR. HOFFMAN: Yes. But the fact is that no counsel interrupted you --
+p050| MR. WOOD: This man asked proper questions. There was no need to have to go through all this
+p050| kind of back-and-forth.
+p050| MR. HOFFMAN: You are wrong. You are out of order here, sir. You are out of order.
+p050| MR. WOOD: Darnay, Darnay, I am being patient with you.
+p050| MR. HOFFMAN: No, no, no. I am being patient with you. This is my deposition. This is not a
+p050| forum for you to grandstand to look like a big shot in front of your clients. That is not what this
+p050| is.
+p050| MR. WOOD: Darnay, Darnay, Darnay, I am not going to sit here and listen to that. You are not
+p050| going to characterize what my efforts are for my clients in a deposition as grandstanding or
+p050| otherwise. That is totally inappropriate. Look, I am trying to make an objection, and, if
+p050| necessary, an instruction which at the beginning of this deposition we all agreed was appropriate
+p050| if you went outside of areas relevant to the claims and defenses in the lawsuit. I happen to
+p050| believe that, if the question you are trying to get to is why did John and Patsy Ramsey agree in
+p050| the year 2000 or 2001 to an interview with The National Enquirer, that that is not relevant to the
+p050| claims or defenses in this libel lawsuit. That was the question. I am going to instruct them not to
+p050| answer. So why don't you just ask the question and leave off all this back-and-forth, and what I
+p050| do think might be better to describe now as somewhat of an ad hominem attack, which is okay if
+p050| you want to do it, but it is just a waste of all of our time.
+p050| MR. HOFFMAN: Mr. Wood, just to clarify one thing. I believe that, in the event that the judge
+p050| were to issue an order for Mrs. Ramsey to compel her to answer certain questions, that the record
+p050| must reflect the fact that she has refused to answer it, not that her counsel, because the judge will
+p050| not be ordering you to answer it. They will be ordering Mrs. Ramsey. And unless the court is
+p050| clear that it is Mrs. Ramsey who is refusing to answer the question and not yourself, I have to
+p050| make that as a record. And that is the law, sir.
+=== p051 [layer] ===
+p051| MR. WOOD: Darnay, please ask your question, and then I am going to instruct my client
+p051| appropriately; and, if necessary, Judge Carnes will determine the law. Just ask the question, for
+p051| gosh sakes. Let's get going.
+p051| Q. (By Mr. Hoffman) Mrs. Ramsey, do you know why you agreed to a National Enquirer
+p051| interview?
+p051| MR. WOOD: I instruct you not to answer on the grounds that that issue is not relevant to any
+p051| claim or defense in this lawsuit.
+p051| Q. (By Mr. Hoffman) Mrs. Ramsey, will you still answer the question?
+p051| MR. WOOD: I instruct you not to respond to that question. She will, in fact, follow her lawyer's
+p051| instructions just as any client should appropriately follow her lawyer's instruction so that she
+p051| does not waive any right she has to have Judge Carnes review this issue and rule appropriately.
+p051| MR. HOFFMAN: Can I take that as a no from your witness, that she will not --
+p051| MR. WOOD: You can take that exactly for what it is, my statement on this record. Next
+p051| question, please.
+p051| Q. (By Mr. Hoffman) All right. Mrs. Ramsey, I am looking at this interview; and, actually, since
+p051| we have two interviews, what I would like to do is give you an opportunity to review this
+p051| interview because I am going to ask you questions about statements that you allegedly made in
+p051| the interview. And since we have only a minute to go before we change, I think this would be an
+p051| appropriate time to break and give you an opportunity to read the interview.
+p051| MR. WOOD: Whatever you would like to do.
+p051| MR. HOFFMAN: Okay.
+p051| THE VIDEOGRAPHER: We are off the video record at 11:35.
+p051| (A recess was taken.)
+p051| THE VIDEOGRAPHER: We are on the video record at 11:43.
+p051| Q. (By Mr. Hoffman) Mrs. Ramsey, I have shown you what has been marked Plaintiff's Exhibit,
+p051| I believe, No. 13. Has it been marked? Yes. Plaintiff's Exhibit 1for identification. Have you had
+p051| an opportunity to review the document that I have handed you?
+p051| A. Yes, I have.
+p051| Q. I am now going to ask you again, do you remember giving an interview for The National
+p051| Enquirer?
+=== p052 [layer] ===
+p052| A. I remember talking with them as part of litigation we had with them concerning Burke.
+p052| Q. Now, I just want to ask you --
+p052| MR. HOFFMAN: Do we need to do that again?
+p052| THE VIDEOGRAPHER: No.
+p052| MR. HOFFMAN: Did you pick up the answer?
+p052| THE VIDEOGRAPHER: I picked it up. I picked it up.
+p052| Q. (By Mr. Hoffman) Just simply, I am going to hand you another copy, and I've highlighted just
+p052| statements that The National Enquirer claimed you made just simply for the purposes of asking
+p052| you whether or not you made that statement. I am not going to go beyond that. I just want to see
+p052| if the Enquirer quotes are, in fact, accurate where you are quoted. If you will, look at the bottom
+p052| of the first page. You will see they, quote, have you say, "He has never -- we have never talked
+p052| about anything." Is that an accurate quote?
+p052| A. Who is the "he" they are talking about?
+p052| Q. Burke. I will read the paragraph before. The Ramseys were asked whether Burke, now 14,
+p052| ever asked for details of JonBenet's death. Quote, He has never -- we have never talked about
+p052| anything, said Patsy, who wore a purple suit and a white blouse.
+p052| MR. WOOD: What is the question?
+p052| Q. (By Mr. Hoffman) The question is, did you, in fact, say that, "He has never -- we have never
+p052| talked about anything"?
+p052| MR. LIN: In that context?
+p052| Q. (By Mr. Hoffman) Is this quote accurate?
+p052| MR. WOOD: They may have spoken to her in an interview and taken bits and pieces out of
+p052| context. I don't know --
+p052| Q. (By Mr. Hoffman) Is --
+p052| A. I don't remember whether I said that in conjunction with having talked to Burke or not.
+p052| Q. Substantively, is that accurate? Have you ever talked to Burke about anything regarding the
+p052| JonBenet murder as they have stated here? I want to determine if that is accurate.
+p052| A. Yes, we talked about some things.
+p052| Q. So is the substance of that quote accurate or inaccurate?
+=== p053 [layer] ===
+p053| A. Well, I may have said that, but it may not have been about talking to Burke or not. I don't -- I
+p053| would have to see -- they take things out of context a lot.
+p053| Q. I just want to know what it is that they are taking out of context here. So again, I don't mean
+p053| to belabor this. Did you or did you not, in substance, say that you never talked to Burke about
+p053| anything to The National Enquirer?
+p053| A. I don't remember saying that.
+p053| Q. Now, turn to the next page, and you will see highlighted on the right, "When children are
+p053| really tired and they don't go potty before they go to bed, sometimes they have accidents." One,
+p053| do you remember making that statement to the Enquirer?
+p053| A. That sounds like something I may have said.
+p053| Q. Is it substantively correct then?
+p053| A. Yes, I believe so.
+p053| Q. Thank you. I draw your attention down a little but further where, quote -- I am going to read
+p053| the paragraph just prior to your quote to put it in context. "Patsy, who is naturally right-handed,
+p053| was asked if she can write with her left hand." "Can I write with my left hand," she said,
+p053| pondering the question. A smile crossed her face, and she replied, "I can, but not very well." Did
+p053| you make that statement to the Enquirer?
+p053| A. It sounds like something I might have said, yes.
+p053| Q. Is it substantively correct that you can write with your left hand, though not very well?
+p053| A. Well, I am not left-handed. If push came to shove, I could probably write something if I had
+p053| broken my right arm, but I am not in the manner of writing with my left hand all the time, no.
+p053| Q. Have you ever told anybody at any time that you were ambidextrous?
+p053| A. No.
+p053| Q. That is all with respect to that. Thank you. Now, with respect to your book, I am going to ask
+p053| you to turn to page 283. In fact, what I am going to do is I am going to exchange this and just
+p053| show you the highlighted portion there. If you wouldn't mind, I would like you to read it to
+p053| yourself and then read it out loud.
+p053| A. Okay.
+p053| Q. If you don't mind reading it out loud.
+=== p054 [layer] ===
+p054| A. "For the first time I learned that someone had drawn a heart on JonBenet's hand. Who had
+p054| drawn that heart? The killer? JonBenet? I doubted that my daughter had done so. Certainly, as a
+p054| younger child, she might have drawn things on her hand, but at almost seven years old, she was
+p054| beyond that stage, in my opinion. She cared about her appearance and was not likely to have
+p054| done so. And if she had, she would have had to have drawn it with her right hand. Which hand
+p054| was the heart on? I don't know the answer to that."
+p054| Q. I am going to ask you whether that was John or yourself making that statement in the book. Is
+p054| that information from John or from you? Sometimes it becomes confusing as to one voice is and
+p054| another is leaving off. It is for the purposes of asking --
+p054| MR. WOOD: Let me see if I can help cut to the chase. This is talking about the June 1998
+p054| interrogation or interview. Lou Smit interviewed John. Did he ever interview you?
+p054| THE WITNESS: No. It looks like maybe this was John's.
+p054| MR. WOOD: Looking at the next paragraph, it talks about, Darnay, the other people's picture
+p054| was crossed out, but mine was circled. I think that is John's picture, so I think that probably
+p054| answers it.
+p054| THE WITNESS: I think that is John.
+p054| Q. (By Mr. Hoffman) I am going to ask you whether or not you know personally whether or not
+p054| JonBenet ever drew hearts on her hand or hands at any time when she was a small child.
+p054| A. When she was much younger, she did, but not in recent years, no.
+p054| Q. So would it be fair to say that you would be surprised if JonBenet had drawn a heart in her
+p054| hand the day before?
+p054| A. Yes.
+p054| Q. Do you know whether or not JonBenet had either washed her hands or had either bathed or
+p054| showered prior to going to bed that night at any time on December 25th?
+p054| A. I can't recall.
+p054| Q. If she had drawn a heart in her hand, do you think you might have seen it sometime during the
+p054| day?
+p054| A. I may have. I don't remember seeing a heart.
+p054| Q. Are you surprised that the autopsy apparently indicates that there might have been a heart
+p054| drawn in her hands?
+p054| A. Yes.
+=== p055 [layer] ===
+p055| Q. Did you ever at any time tell anybody that you were in the habit or practice of drawing hearts
+p055| in JonBenet Ramsey's hand --
+p055| A. No.
+p055| Q. -- just as a sign of affection?
+p055| A. No.
+p055| Q. I am going to give this back to you, and I will take that back. I would like to ask you, with
+p055| respect to the beauty pageants regarding JonBenet Ramsey, were those pageants frequent or
+p055| infrequent?
+p055| MR. WOOD: I am going to ask you to tell me what beauty pageants that JonBenet participated
+p055| in have to do with this lawsuit. We have responded to your request for production of documents
+p055| where you asked for, in number 21, "all documents concerning JonBenet Ramsey's involvement
+p055| and participation in child beauty pageants," and we have stated in our response that we object
+p055| because it was limitless in time and scope, unreasonable, and seeks documents with no relevance
+p055| to the claims or defenses made in this lawsuit as JonBenet Ramsey's participation in beauty
+p055| pageants is not at issue. You have not made any attempt to compel or respond to that or taken
+p055| any issue with our position. I don't believe that JonBenet Ramsey's involvement in beauty
+p055| pageants has anything to do with Chris Wolf or any of the claims that you make in your lawsuit.
+p055| MR. HOFFMAN: Are you objecting to the question, then?
+p055| MR. WOOD: If you want to do one of your explanations of how JonBenet Ramsey's
+p055| participation in beauty pageants has anything to do relevancy-wise, if you could point me to the
+p055| claim in your lawsuit or the defense that it is relevant to, that would help. Just give me a simple -
+p055| -
+p055| MR. HOFFMAN: It goes to the issue, again, of consciousness of guilt, impeachment for the
+p055| purposes of witness testimony at trial. It would basically give us an opportunity if there is, in
+p055| fact, contradictions in the answer. Basic things that all trial lawyers are trying to do when they
+p055| are having depositions.
+p055| MR. WOOD: Hold on one second. I am going to give you some leeway on this issue in terms of
+p055| questioning. Your question as I understand it is now asking her whether the pageants were
+p055| frequent or infrequent. We will do it on a question-by-question basis, understanding that I think
+p055| the relevancy here is tenuous at best. But I am going to give you the opportunity to go through it
+p055| a little bit, please.
+p055| Q. (By Mr. Hoffman) I simply want to know whether or not, as her mother, you felt that the level
+p055| of activity in beauty pageants was high or low, in your mind?
+p055| A. Low.
+=== p056 [layer] ===
+p056| Q. Did you keep a room in the house known as the pageant room in your home in Boulder?
+p056| A. No.
+p056| Q. Did you keep a room where you kept all your trophies and all of JonBenet's pageant trophies
+p056| in your home in Boulder?
+p056| A. She had some in her room, some in the play room and different places.
+p056| Q. I just have one other question. Did you at any time tell anyone that JonBenet was going to be
+p056| the next Ms. America, or that she was being groomed to be the next Ms. America?
+p056| A. Well, she could hardly be the next Ms. America since she was only six years old.
+p056| Q. I understand. But at the time you were taking her to the beauty pageants, did you at any time
+p056| say to anybody that you were grooming JonBenet to be the next Ms. America?
+p056| A. I don't know. I may have said something like that.
+p056| Q. If you don't know, fine.
+p056| MR. HOFFMAN: How are we doing with the time, gentleman?
+p056| MR. WOOD: A little before 12:00. We can push on if you want.
+p056| MR. HOFFMAN: How much before 12:00 are we?
+p056| MR. WOOD: Just a few minutes.
+p056| MR. HOFFMAN: Why don't we break.
+p056| MR. WOOD: If that is what you want to do.
+p056| MR. HOFFMAN: Is an hour adequate? We are not going to run more than, tops, two hours past
+p056| the lunchtime, and it may not even be that much.
+p056| MR. WOOD: So 3:00. Whatever. We are here as long as you want us here.
+p056| MR. HOFFMAN: I understand. I am just giving you a rough idea so that everybody can be
+p056| mentally out the door around that hour.
+p056| MR. WOOD: Is there any chance you would like to go ahead and take John to see if there is a
+p056| chance you can finish him later today.
+p056| MR. HOFFMAN: I haven't finished my preparation. I would like to start fresh in the morning
+p056| and just review the answers.
+p056| MR. WOOD: I just want to make that offer to you. Okay.
+=== p057 [layer] ===
+p057| MR. HOFFMAN: Thank you very much. It will be just a little bit longer than just a couple of
+p057| hours before the end of today.
+p057| MR. WOOD: Okay.
+p057| MR. HOFFMAN: And thank you very much.
+p057| MR. WOOD: All right.
+p057| THE VIDEOGRAPHER: Off the video record at 11:55.
+p057| (A recess was taken.)
+p057| THE VIDEOGRAPHER: We are on the video record at 1:03.
+p057| Q. (By Mr. Hoffman) Mrs. Ramsey, I am going to ask you if you can tell me who Chris Wolf is.
+p057| Do you know who Chris Wolf is?
+p057| A. Yes. He -- yes, I can tell you who he is. He is a suspect in the murder of our daughter.
+p057| Q. When you say "a suspect," how do you know he is a suspect in the murder of your daughter?
+p057| A. Well, I understand that the police had him as a suspect early in 1997, and his girlfriend is, I
+p057| believe, the way we came by his name.
+p057| Q. Do you know why his girlfriend came to your attention?
+p057| A. Yes. She called and said that she believed that he was the murderer.
+p057| Q. Do you know who she called?
+p057| A. She called my parent's home.
+p057| Q. And do you --
+p057| A. I believe she had tried to call the Boulder Police Department, but they had not returned her
+p057| calls.
+p057| Q. And do you know who it was that she spoke to in your family with respect to --
+p057| A. I think initially she spoke with my mother and then I believe my sister.
+p057| Q. Do you know the substance of what she said to your mother?
+p057| A. Generally, she said that she was his girlfriend. She -- he came home to her residence.
+p057| Apparently, they were living together. He came home late in the middle of the night, changed his
+p057| clothes, and acted very strangely the next morning when he saw the things were being reported.
+=== p058 [layer] ===
+p058| Q. Now, did you just say earlier in your answer that she had been attempting to contact the
+p058| Boulder police but had been unsuccessful, and, therefore, was contacting your parents for that
+p058| reason?
+p058| MR. WOOD: I object to the form of the question. It misstates the witness' testimony.
+p058| MR. HOFFMAN: Can I have a read back with respect to the answer?
+p058| MR. WOOD: I can tell you. "I believe she had tried to call the Boulder Police Department, but
+p058| they had not returned her calls." I don't think that means she had not ever spoken with them or
+p058| been unsuccessful.
+p058| MR. HOFFMAN: I see. I was about to ask her if she could clarify whether she knew the calls
+p058| were being returned because they had never spoken to her.
+p058| THE WITNESS: I don't know. I just know that she apparently had made an attempt to reach
+p058| them.
+p058| Q. (By Mr. Hoffman) Do you know what your parents did with the information that -- or the
+p058| person that spoke to her on the phone, your parents' phone, what they did with that information?
+p058| Did they call anybody?
+p058| A. Well, I think they told us about it.
+p058| Q. Do you know who they told? Not revealing any attorney-client privilege.
+p058| A. Well, I don't -- somehow in the chain of events, we found out about it, alerted our
+p058| investigators about it, and then I don't know what happened after that.
+p058| Q. Do you remember when you first heard about Chris Wolf as a potential murder suspect; you
+p058| personally?
+p058| A. I can't remember exactly, no.
+p058| Q. Was there any discussion when you wrote your book, "the Death of Innocence," over Chris
+p058| Wolf being included in the book? Do you know if you had any discussions about that, you,
+p058| yourself, with any of the people that were writing the book with you?
+p058| A. Yes.
+p058| Q. Can you give me the substance of what those discussions were?
+p058| A. I remember Janet Toma, the editor, saying that she thought we should speak to a lot of the
+p058| untruths that had been imparted in other books or -- like, specifically, Steve Thomas' book, and
+p058| "The Perfect Murder, Perfect Town," or something like that. That book. And she said Chris Wolf
+=== p059 [layer] ===
+p059| had been mentioned a lot in the media, and she felt like we needed to speak to that as well as
+p059| other myths.
+p059| Q. Did you agree with that suggestion, you personally?
+p059| A. Well, I remember -- I remember John 1and I both saying that, you know, that -- we kind of
+p059| said, Well, are you sure we should really go into all that detail? And she said, Absolutely. She
+p059| felt the readers wanted to know any untruths that we knew of and could refute.
+p059| Q. What was the untruth in the issues involving -- or the Chris Wolf's involvement in the case
+p059| that you were trying to clarify? What was the untruth in reporting that Chris Wolf was a suspect?
+p059| What was your editor and what were you trying to clarify by reporting that in your book?
+p059| A. Well, I don't know that that was an untruth. I think she was just saying that he, his name, had
+p059| been brought up quite a number of times, as had Bill McReynolds and Linda Hoffman-Pugh.
+p059| Those were kind of the names being bantered about in the media and other publications, and she
+p059| felt like we needed to
+p059| speak to those, talk about Fleet White, talk about just names and incidents that were sort of the
+p059| no footprints in the snow, all those little urban legends we called them.
+p059| Q. What was the urban legend about Chris Wolf that you were trying to clarify?
+p059| MR. WOOD: I am going to object to the form. I think you all may be missing each other. I think
+p059| she is talking about dealing with myths and urban legends and addressing individuals that had
+p059| been talked about, and you are saying that it is one in the same. That may be what she is saying,
+p059| but I don't think she means that. If you are misunderstanding, maybe you all can clarify what you
+p059| are talking about, Patsy.
+p059| MR. HOFFMAN: Okay.
+p059| THE WITNESS: Well, the editor said that she felt like we should -- that anything that had been
+p059| already out there in the public, that we should talk about anything that we knew about that so that
+p059| there wasn't -- I mean, Chris Wolf's name was not an urban legend. That was a true statement,
+p059| that he had been a suspect, you know.
+p059| Q. (By Mr. Hoffman) Do you feel like he was fairly a suspect?
+p059| A. Was he "fairly a suspect"?
+p059| Q. Yes. Do you feel it was fair that he was a murder suspect or had been discussed as one?
+p059| A. From what I know about his background, yes, I do.
+=== p060 [layer] ===
+p060| Q. Do you feel that, in the other media that your editor was referring to, like "Perfect Murder,
+p060| Perfect Town," whatever, that there was anything you needed to correct in the way of
+p060| misinformation?
+p060| A. I had never read that book, so I don't know. I can't say that specifically. She just said that his
+p060| name had been mentioned, so we just -- you know, she wanted us to address that.
+p060| Q. Were you ever given an opportunity to look at any evidence that would implicate Chris Wolf
+p060| in this crime; you, personally, given any evidence or an opportunity to look at any evidence,
+p060| without telling me what it was, did your investigators come to you and say, We have evidence
+p060| concerning Chris Wolf?
+p060| MR. WOOD: You are asking her now to go into what would constitute attorney-client privilege
+p060| or work product privilege, I think. Anything other than what you may have learned from your
+p060| attorneys' investigators or your attorneys, he is entitled to know; otherwise, I think he would
+p060| agree it is privileged.
+p060| Q. (By Mr. Hoffman) I want to know if you were ever shown any evidence, without identifying
+p060| who showed it. Just from the group of people you are associated with in helping you solve the
+p060| crime, did anyone within your own group show you evidence of Chris Wolf's involvement,
+p060| without identifying who the people were that showed it to you? Just in a general way, did you
+p060| ever see a file involving -- about Chris Wolf's involvement in the crime that may have been
+p060| prepared for you by somebody working for you?
+p060| MR. WOOD: Or that might have been prepared by someone working for her regardless of who
+p060| it was prepared for.
+p060| MR. HOFFMAN: Yes.
+p060| MR. WOOD: Do you understand what he is asking you?
+p060| THE WITNESS: Not quite.
+p060| Q. (By Mr. Hoffman) I have to tread a fine line here.
+p060| A. You are saying the evidence --
+p060| Q. Did you ever see anything, any writing --
+p060| A. I had seen some of his effects; is that what you are saying? Yes, I have.
+p060| Q. Or anything that was purported to be evidence pointing to Chris Wolf as a potential murder
+p060| suspect, have you ever actually physically seen any of that yourself?
+p060| A. I have seen some of his personal effects, yes.
+=== p061 [layer] ===
+p061| Q. Were these personal effects meant to show that he might, in fact, be a murder suspect or be
+p061| someone who could have killed your daughter?
+p061| A. I believe so.
+p061| Q. I have one sort of quick question here. Did your sister Pam ever tell you that she knew who
+p061| the killer of JonBenet Ramsey was?
+p061| A. No, she didn't.
+p061| Q. Never made a statement like that to you?
+p061| A. Not emphatically like that. She has given me her opinion of who she thought might be this or
+p061| that.
+p061| Q. Did she tell you who, in her opinion, she thought was the killer?
+p061| A. Yes.
+p061| Q. Can you name the person in question or persons that she thought were the killer, was or were
+p061| the killers?
+p061| A. Could I?
+p061| Q. Yes.
+p061| A. Yes, I could.
+p061| Q. Would you?
+p061| A. Well, she has named several people.
+p061| Q. Could you just give me their names?
+p061| THE WITNESS: Is that appropriate?
+p061| MR. WOOD: Let me ask you, Darnay, what possible relevance could it have? I don't know if
+p061| Chris Wolf is one of them or not. You could ask that, I think, but what possible relevance could
+p061| it have to your claims to go into the issue of who her sister says she believes might be the killer?
+p061| MR. HOFFMAN: Well, because her sister actually made statements that got reported in the
+p061| media to the effect that she knew who the killer was, in fact, had seen that person only recently,
+p061| and I was wondering whether or not she had ever made that statement around Patsy, a statement
+p061| like that, and then identify --
+p061| MR. WOOD: Why don't you take her deposition to find out what she was talking about. I think
+p061| that would be more appropriate.
+=== p062 [layer] ===
+p062| MR. HOFFMAN: I will take that under advisement. Thank you.
+p062| Q. (By Mr. Hoffman) Okay. Back to the issue of Chris Wolf. Do you know whose decision it
+p062| was, when your book "the Death of Innocence" was bound in hard cover and ready to sort of be
+p062| given to the media, who decided to issue press releases to the effect that the book would name
+p062| murder suspects, your group of murder suspects?
+p062| MR. WOOD: When you use the phrase "would name murder suspects," are you equating that
+p062| with the book stating the identities of individuals who had previously been identified as murder
+p062| suspects? Because I don't know of anyone who was, quote/unquote, named a murder suspect as if
+p062| that was the first mention of that person in that book. Do you understand the difference I am
+p062| asking?
+p062| MR. HOFFMAN: I understand.
+p062| MR. WOOD: Because I think it is a fair question to clarify.
+p062| MR. HOFFMAN: Absolutely.
+p062| MR. WOOD: Thank you.
+p062| MR. HOFFMAN: I am going to try and ask it. I may have to ask it in multiple parts with a yes
+p062| or no.
+p062| Q. (By Mr. Hoffman) When you were preparing your book, did you think there might come a
+p062| time when the book was released that the names of the people that were discussed as possible
+p062| murder suspects, either by yourself or by law enforcement authorities, might actually become
+p062| public knowledge in the publication of this book?
+p062| A. Well, if their names are in the book, it was going to be public knowledge.
+p062| Q. Do you know who made the decision to advertise this book as naming -- well, actually, I
+p062| think the colloquial is, The Ramseys name their murder suspects.
+p062| MR. WOOD: Where is this?
+p062| MR. HOFFMAN: Not in here. It was in media that was circulating around the time.
+p062| MR. WOOD: I don't think we can speak to whatever media was circulating. The bottom line is,
+p062| Darnay, they identified people that had already been identified as suspects, and they discussed
+p062| them. Let me finish. And you are trying to ask her about some, perhaps, misinterpretation or
+p062| some interpretation circulating in the media that they were for the first time going to identify
+p062| suspects. And I don't think it is fair to do that unless you show her what you are talking about,
+p062| and then she can answer the question, and then she will answer the question.
+=== p063 [layer] ===
+p063| Q. (By Mr. Hoffman) Actually, really all I want to know is who was responsible for deciding
+p063| how to promote this book in the media when it came out. Do you know who the individual was
+p063| that made that decision?
+p063| A. I would say the people at Thomas Nelson publishers.
+p063| Q. Was there any specific person that you know of personally that was going to be making those
+p063| decisions or did make those decisions on how to promote the book?
+p063| A. It is a large company. They have a marketing department. I don't know.
+p063| Q. So you were never introduced to anybody in the marketing or promotional part of Thomas
+p063| Nelson who discussed the promotion of this book with you, you, personally, that said, This is
+p063| what we are going to do or not going to do?
+p063| A. I don't remember having those specific discussions, no.
+p063| Q. So you weren't actually asked for your advice with respect to any of the marketing of the
+p063| book; there was no discussion between author and the marketing or promotion part of it?
+p063| A. Not that I remember, no.
+p063| Q. Thank you. Now, with respect to Steve Thomas --
+p063| MR. WOOD: Hold on.
+p063| (Deponent and her counsel confer.)
+p063| MR. WOOD: Let me ask you, Darnay, because I don't think Patsy understood. When you used
+p063| the term "marketing and promotion," I interpret that as meaning you are including, perhaps,
+p063| discussing with them the interviews that they were either considering or actually being -- or
+p063| actually giving.
+p063| MR. HOFFMAN: Just an overall.
+p063| MR. WOOD: I don't think she got that part because --
+p063| THE WITNESS: I was thinking like advertising.
+p063| MR. WOOD: Like advertising in the newspaper and things. You may want to rephrase that
+p063| again including press interviews.
+p063| THE WITNESS: We had discussions about where we were doing press interviews, but not about
+p063| print advertising or something like that.
+p063| Q. (By Mr. Hoffman) Then did there really ever come a time when you were preparing your
+p063| book for publication that you had occasion to talk at Thomas Nelson, or with anyone Thomas
+=== p064 [layer] ===
+p064| Nelson might have hired to help in this area involving media interviews such as print interviews,
+p064| radio interviews, television interviews, anything like that? Were you brought into any
+p064| discussions involving that?
+p064| A. Yes.
+p064| Q. Were you given approval, the right to approve or disapprove of any of those interview
+p064| vehicles?
+p064| A. I think the final decision fell with Thomas Nelson, probably.
+p064| Q. In your media interviews or whatever, were you ever told that there were areas that you could
+p064| go into or not go into by anybody at Thomas Nelson when you talked in your interviews?
+p064| A. No.
+p064| Q. So that if you chose in an interview to name an individual or not name an individual who
+p064| appeared in this book and who may or may not have been named as a source in other books, that
+p064| the discussion of that individual, you weren't told not to talk about anybody that was named in
+p064| the book, meaning that no one said, Don't talk about Chris Wolf in your interviews, or, Don't talk
+p064| about anybody that is a potential murder suspect?
+p064| MR. WOOD: Object to the form of the question as being multiple in nature.
+p064| MR. HOFFMAN: Okay.
+p064| THE WITNESS: Did they tell me? What are you asking me? Did they tell me what to say or not
+p064| to say?
+p064| Q. (By Mr. Hoffman) Did they say there were areas you really shouldn't discuss --
+p064| A. No.
+p064| Q. -- in your media interviews? So any decision to, say, discuss Chris Wolf or Linda Hoffman-
+p064| Pugh, or mention in your interviews, that was a decision you made for yourself in doing the
+p064| interview?
+p064| A. During the interview?
+p064| Q. Yes, during the interview.
+p064| A. Yes.
+p064| Q. So no one coached you or encouraged you to make statements like that; they were made
+p064| voluntarily by yourself?
+p064| A. In answer to an interviewer's question, yes.
+=== p065 [layer] ===
+p065| Q. That is all I wanted to establish. Thank you. Now, this may be one of the last topic areas I go
+p065| into today with respect to your deposition. I am going to ask you if you are familiar with Steve
+p065| Thomas' book, "JonBenet"?
+p065| A. I know he wrote the book. I have not read it.
+p065| Q. And this may be a subject of discussion for Lin and I. He may or may not object to it. We will
+p065| see. Since you haven't read it, what I wanted you to do was to have an opportunity to read -- you
+p065| can review it. You can take whatever time you want to just simply read three or four pages of his
+p065| book where he, in effect, outlines his theory of what happened that night. Because then I would
+p065| like to be able to ask you, for the record, whether or not any of these statements are true or false.
+p065| A. You can go ask me the questions. I generally know his theories.
+p065| MR. WOOD: Let me say this to you, Darnay. Are you referring to --
+p065| MR. HOFFMAN: In the paperback, it is 318.
+p065| MR. WOOD: Excuse me. In your client's request for admission number 108, you set forth, I
+p065| thought, in verbatim quotations, Steve Thomas' description or theory of the case and asked my
+p065| clients to admit or deny whether that was an accurate statement of the passages from the book,
+p065| which they admitted. What I would say is we know they have been forced to look at that by
+p065| virtue of responding to your request for admissions, even though they didn't look at it in the book
+p065| proper. Why don't you just go ahead and ask her specific questions, and let's leave Steve Thomas'
+p065| book to Steve Thomas' lawsuit because he has enough to answer for that himself without her
+p065| answering for him.
+p065| MR. HOFFMAN: No. I understand. All I wanted to do is just simply, because it is one thing to
+p065| simply say yes, you admit for the purposes of request to admit that these statements were made
+p065| in the book.
+p065| MR. WOOD: Sure. She read it. She has a general familiarity with it because you included it in
+p065| your request to admit. So I would ask you to go ahead and ask her specific questions. And, like I
+p065| said, let's leave Steve Thomas' book to his lawyers to worry about. As I say, they have their
+p065| hands full on that one. We don't need to get into that today. Why don't you ask her specific
+p065| questions about the murder of her daughter, the death of her daughter, factual questions about
+p065| what may or may not have been done, et ceterA. She will answer any question you have in that
+p065| regard.
+p065| MR. HOFFMAN: I had just basically wanted her to review it before I asked her --
+p065| MR. WOOD: I don't believe it is necessary because we are not going to test to the truth or
+p065| falsity of Mr. Thomas' book. We will test her knowledge about factual issues related to the death
+=== p066 [layer] ===
+p066| of her daughter. That is why I don't want to put it in the context of Mr. Thomas' book, which we,
+p066| as you know, clearly contend to be libelous.
+p066| MR. HOFFMAN: Okay. I am just going to need a minute to make sure I go into relevant areas
+p066| rather than irrelevant areas.
+p066| MR. HOFFMAN: All right. What I am going to do, rather than -- because I think most of what
+p066| he talks about is not factual. It is more his subjective interpretation of evidence, and I can't ask
+p066| her whether his subjective interpretation is true or false. I am going to ask her if she read the
+p066| complete statement. And then ask her whether or not she, in fact, was involved in any way in the
+p066| murder of her daughter, as Steve Thomas -- because I think these statements speak for
+p066| themselves as far as his hypothesis. She doesn't know how to test a hypothesis. I am not really
+p066| asking her to do that.
+p066| MR. WOOD: The question of whether Steve Thomas' statements or hypothesis are factual,
+p066| capable of being proven true or false, is not an issue for us to debate today, and I think you
+p066| understand that.
+p066| MR. HOFFMAN: That's right. Yes.
+p066| MR. WOOD: She is not here to test Steve Thomas' hypothesis or factual representations --
+p066| MR. HOFFMAN: I agree with that.
+p066| MR. WOOD: -- whatever the case may be. She is here to answer any question. And I want to
+p066| say this to you without any doubt in your mind of what I am telling you, Darnay. She is here to
+p066| answer any question, any question that you have that asks her about factual information relevant
+p066| to the death of her daughter. So you have the opportunity today for however many hours you
+p066| have left under the federal rules to ask her anything about that. She is prepared, ready, and
+p066| willing and able to answer any of those questions. So that is what I would like you to do. Let's go
+p066| at it that way. You fire away, and she will answer them.
+p066| Q. (By Mr. Hoffman) One of the most controversial pieces of evidence is a red Boy Scout knife
+p066| or a whittling knife. I don't know if it is a Swiss Army knife. Do you know whether or not Burke
+p066| owned a red knife at any time?
+p066| A. He had a couple of them.
+p066| Q. He had more than one?
+p066| A. I believe so.
+p066| Q. Do you know if he had more than one at one time?
+p066| A. Yes.
+=== p067 [layer] ===
+p067| Q. So it wasn't like he owned one and then lost it and then owned another one?
+p067| A. Oh, well, I don't know that exactly. I guess he has had a couple of them in his life. I don't
+p067| know that.
+p067| Q. Do you know the whereabouts of that knife on Christmas day?
+p067| MR. WOOD: Which one?
+p067| MR. HOFFMAN: The red knife that I was just referring to.
+p067| MR. WOOD: She said he had a couple.
+p067| Q. (By Mr. Hoffman) Do you know the whereabouts of either one of those knifes?
+p067| A. No.
+p067| Q. There is apparently a kitchen knife found.
+p067| MR. WOOD: Kitchen knife found where?
+p067| MR. HOFFMAN: Found at the scene of the crime somewhere in the kitchen, or whatever.
+p067| MR. WOOD: That would be news to me.
+p067| MR. HOFFMAN: Okay. All right.
+p067| MR. WOOD: I don't know what you are talking about. If you can, help me. If the question is,
+p067| Did you have kitchen knives --
+p067| MR. HOFFMAN: I know she has kitchen knives.
+p067| MR. WOOD: But when you represent, please, when you represent something as being evidence,
+p067| I just have to make sure that that is just not --
+p067| MR. HOFFMAN: I am not saying any of this is evidence.
+p067| MR. WOOD: -- made up out of whole cloth because the tabloids said it was evidence. Most of
+p067| that doesn't exist.
+p067| MR. HOFFMAN: I want to know what she knows is and isn't.
+p067| Q. (By Mr. Hoffman) Let me ask you this question. Are you a coffee or a tea drinker, generally?
+p067| A. I drink both.
+p067| Q. In the mornings, when you prepare yourself for the day, generally what do you have, coffee
+p067| or tea?
+=== p068 [layer] ===
+p068| A. Usually coffee.
+p068| Q. Could you just describe what would be a typical weekday for you when you get up in the
+p068| morning?
+p068| MR. WOOD: Now or back in 1996?
+p068| MR. HOFFMAN: I am sorry. In 1996.
+p068| Q. (By Mr. Hoffman) Just a typical weekday morning. Who would normally get up first in the
+p068| morning? Was John generally an early riser? Did you get up beforehand, that sort of thing, go
+p068| down and make coffee?
+p068| MR. WOOD: Are we talking about a typical Monday through Friday where the kids are in
+p068| school?
+p068| MR. HOFFMAN: Right, nobody on vacation.
+p068| MR. WOOD: John was going to work?
+p068| MR. HOFFMAN: Uh-huh (affirmative).
+p068| MR. WOOD: Can you do that, Patsy? Do you understand what he is asking you?
+p068| Q. (By Mr. Hoffman) Can you describe it?
+p068| A. Just in general, get up, get the kids ready for school. He would go to work. I would do things
+p068| around the house or shopping or school volunteer work and pick up the kids. And that was about
+p068| it.
+p068| Q. When you would get up in the morning, would you just generally dress first and go down and
+p068| start preparing meals for the family, or would you go down, prepare the meals first, and then go
+p068| get dressed?
+p068| A. It was probably no set pattern, but usually I would dress first.
+p068| Q. I am sorry, you would dress?
+p068| A. I would usually get dressed.
+p068| Q. Before you would go down to the kitchen to prepare meals?
+p068| A. Yes. Usually. I can't say for sure, but --
+p068| Q. But --
+p068| A. Usually.
+=== p069 [layer] ===
+p069| Q. Your best recollection. And then after you had dressed and gone downstairs, normally what
+p069| was the meal preparation like for your family?
+p069| A. The kids would usually have cereal, I think, before school. Oatmeal sometimes, fruit, Pop
+p069| Tarts, whatever was around.
+p069| Q. And you were generally dressed for the day by that time; and when that was done, then I just
+p069| take it that you would just go about your business for the rest of the day, whatever that was?
+p069| A. Yes.
+p069| Q. Did you ever prepare meals in a more informal way in the morning, like go down in like, say,
+p069| a black housecoat with something that might have like rose color flowers on it, that sort of thing?
+p069| Ever prepare meals in the morning informally?
+p069| A. Oh, I probably -- I don't know about the rose color robe you are talking about, but --
+p069| Q. The black robe with rose colors, or anything like that.
+p069| MR. WOOD: Or anything like that?
+p069| MR. HOFFMAN: Or any type of clothing like that.
+p069| MR. WOOD: What do you mean when you say any clothing like --. Like a black robe with red
+p069| roses, pink roses?
+p069| MR. HOFFMAN: Linda Hoffman-Pugh once identified her as --
+p069| MR. WOOD: Why don't you just be direct and ask her the question did she own such a robe and
+p069| had she ever worn it. Go right ahead.
+p069| Q. (By Mr. Hoffman) Did you ever own a black housecoat with pink roses on it, or a black robe?
+p069| I don't know if it was a housecoat or how you would describe it. I don't know how women
+p069| identify these types of informal garments.
+p069| A. I can't remember. I know I have a white one with pink roses. I may have. I can't remember. I
+p069| had a lot of robes.
+p069| Q. With respect to JonBenet, was pineapple a favorite meal of hers?
+p069| A. She liked fruit, in general.
+p069| Q. No particular fruit?
+p069| A. Just most any fruit.
+p069| Q. And was that a preference for Burke also, fruit, like his sister?
+=== p070 [layer] ===
+p070| A. He liked it -- he likes fruit, but not as much as she did.
+p070| Q. Do you know if JonBenet would play in the basement area?
+p070| A. She did not play much in the basement.
+p070| Q. Did she ever express an aversion to playing in the basement area?
+p070| A. An aversion?
+p070| Q. Yes.
+p070| A. No.
+p070| Q. What was the basement area generally used for in the house?
+p070| A. Burke had a train set up in one area of the basement. There was -- and generally the rest of it
+p070| was for storage of seasonal decorations, art supplies, school project supplies, that kind of thing.
+p070| Q. So if you didn't know what to do with something in the house, you would just take it down,
+p070| have it sent down to the basement. Was that the general storage area for things?
+p070| A. Largely, yes.
+p070| Q. Because Linda Hoffman-Pugh told me that if you didn't know what to do with something in
+p070| the house, you would always say, Take it to the basement; that was a favorite phrase of yours?
+p070| MR. WOOD: Are you asking her whether Linda Hoffman-Pugh told you that or --
+p070| MR. HOFFMAN: No. Whether that is, in fact, a favorite phrase of hers.
+p070| MR. WOOD: Let me ask you so that the record is clear, would you rephrase it so she will know
+p070| exactly what you are asking her.
+p070| Q. (By Mr. Hoffman) Was the phrase "Take it to the basement" a favorite phrase of yours if
+p070| there was something in the house that you didn't know what to do with?
+p070| A. I can't say what is a favorite phrase or not. I am sure I don't know what that is.
+p070| Q. Frequently, the solution to any problem about where to take or store anything in the house.
+p070| A. Probably so.
+p070| Q. With respect to the day in question, whose decision was it to call the police when you found
+p070| the ransom note? Do you remember?
+p070| A. John and I, we just said, "What do we do? Call the police." I don't know if it was specifically
+p070| one's decision or the other.
+=== p071 [layer] ===
+p071| Q. Whose idea was it to call all the people that eventually arrived, your friends, your whatever,
+p071| that came afterwards?
+p071| A. Oh, I did that.
+p071| Q. Can you tell me why you did that?
+p071| A. It just seemed instinctive. It was just kind of a very stressful time, and I just called on friends.
+p071| Q. Had you read the ransom note by that time?
+p071| A. I don't think I had read all of it, no.
+p071| Q. Were you aware that there was a part in the ransom note where you were told not to contact
+p071| authorities?
+p071| A. I think I read that later.
+p071| Q. Did you think that there might be a chance that, if you called a group of people over to the
+p071| house and it was being observed, that the kidnappers might, in fact, see that you had disobeyed
+p071| the condition of their ransom note?
+p071| A. Well, that just didn't go through my mind at that time.
+p071| Q. Were there any -- I am going to withdraw that. I don't know if it is going to be relevant. What
+p071| I am going to do, because I don't think there is very much more about that particular day that I
+p071| really want to go into that you haven't already given in the way of statements that I have
+p071| received. I just want to clarify a few things. Lin has been very forthcoming in giving me
+p071| discovery and whatever, so rather than rehash all that, I just wanted to address a few questions. I
+p071| am going to close the deposition by asking you one question. It is just I feel I am obligated to do
+p071| it, and then we are going to end the deposition unless there is something Lin wants to add. I am
+p071| just going to ask you a question. Mrs. Ramsey, did you write the ransom note that was found on
+p071| December 26 at your Boulder home?
+p071| A. I believe you have already asked me that, and I said I did not write the ransom note, no.
+p071| Q. I am just asking. Did you have anything to do with the death of your daughter?
+p071| A. No, sir, I did not.
+p071| MR. HOFFMAN: Thank you. I am finished.
+p071| MR. WOOD: For the record, I mentioned to you, Darnay, during the break that I think there has
+p071| been, correct me if I am wrong, one instruction on my part to Mrs. Ramsey not to answer a
+p071| question. Am I right?
+=== p072 [layer] ===
+p072| MR. HOFFMAN: Yes.
+p072| MR. WOOD: That question went to making inquiry of her as to why she and her husband
+p072| granted an interview to The National Enquirer. Since the last thing I want to do is to fight a
+p072| motion battle over that, and because I have been consistent throughout in my representation of
+p072| the Ramseys, as I think they have been even before I was involved in terms of trying to answer
+p072| every question, if you will agree that we are not waiving any right to the question of relevancy in
+p072| allowing her to answer that question, I am going to let her answer it, and effectively withdraw
+p072| with that understanding my objection and instruction. Is that okay?
+p072| MR. HOFFMAN: That is fine.
+p072| MR. WOOD: So with that agreement, if you would like to ask her; and if, Patsy, you would
+p072| answer the question for him, please.
+p072| MR. HOFFMAN: I am going to formally ask it.
+p072| Q. (By Mr. Hoffman) Mrs. Ramsey, I showed you a document that was identified as Plaintiff's
+p072| Exhibit 13. I am going to show that document to you again. Could you identify what it is that
+p072| that document purports to be?
+p072| A. They are copies from a tabloid article, National Enquirer tabloid article.
+p072| Q. Would you characterize the statements that you made in this article as being statements that
+p072| were made in the course of an interview, formal interview with The National Enquirer?
+p072| A. It was an interview in conjunction with some litigation for Burke that we were involved with.
+p072| Q. If it was --
+p072| MR. HOFFMAN: See, this is why it is a tricky area because for litigation, I don't want to go
+p072| into what the litigation was about, and, naturally, if she gave it for the purposes of the litigation,
+p072| then she is required to by law.
+p072| MR. WOOD: No, it was not given as a requirement of the litigation as a matter of law.
+p072| MR. HOFFMAN: Oh, okay.
+p072| MR. WOOD: But I think what she is saying is that the issue about the interview came up in
+p072| connection with actually the resolution of some of Burke's claims.
+p072| MR. HOFFMAN: Because I don't want to get into it if this is part of the settlement. If that is
+p072| really what she is going to say, that she agreed to this interview because it was part of a
+p072| settlement agreement --
+p072| MR. WOOD: I don't think that is what she said.
+=== p073 [layer] ===
+p073| THE WITNESS: I agreed to the interview because, I mean, we are not afraid to face even our
+p073| most vile opponent, of which I consider The National Enquirer to be one of the most vile. And,
+p073| you know, we have faced Steve Thomas. We have faced The National Enquirer. We have
+p073| nothing to hide. And I am facing you today, Mr. Hoffman. I did not kill my daughter, I did not
+p073| write the ransom note, and I don't know who
+p073| 1did either of those things. And I am not afraid
+p073| 1to answer any questions from either you or from
+p073| them or from the police department or from anyone
+p073| 1else, for that matter. And that is why the
+p073| 1interview was taken.
+p073| MR. HOFFMAN: Okay.
+p073| Q. (By Mr. Hoffman) The only reason I had asked it was in relation to a statement that was made
+p073| in the book about how disapproving you were of the tabloids, and --
+p073| A. And to this day I disapprove of the tabloids.
+p073| Q. And also, I believe Mr. Ramsey once stated that it was his intention to see that, if anything
+p073| came out of this case, it would be a change in the way in which the media reported certain news.
+p073| And I was just wondering why, after these strong statements of principle, that you basically were
+p073| willing to give a tabloid an interview. That is all, my only reason for asking that.
+p073| A. Because we wanted to prove that we have nothing to hide and that we can sufficiently face
+p073| our most vile opponent.
+p073| MR. HOFFMAN: Okay. Thank you very much. Lin, I have no further questions.
+p073| MR. WOOD: One second. So that we are clear, because you have obviously done a good job of
+p073| economically handling the time, despite some of the colloquy earlier in the day, it is clear on this
+p073| record that you are completing well within the maximum seven hours allowed by --
+p073| MR. HOFFMAN: Yes.
+p073| MR. WOOD: -- the Federal Rules of Civil Procedure. You understand we are willing to sit here
+p073| for the remainder of the afternoon --
+p073| MR. HOFFMAN: I understand.
+p073| MR. WOOD: -- for however many hours and answer any questions?
+p073| MR. HOFFMAN: Absolutely.
+=== p074 [layer] ===
+p074| MR. WOOD: Now that we made our one change of heart, you understand, Mr. Hoffman, that
+p074| we have answered every question, Patsy Ramsey has answered any question you have put to her
+p074| and expressed a willingness to stay for several more hours and answer any other questions; right?
+p074| MR. HOFFMAN: Well, I do know that I would have to review the transcript. You made certain
+p074| objections over and above the objection with respect to that, and there was an ongoing colloquy
+p074| between the two of us.
+p074| MR. WOOD: We have that transcript available on this computer, and I want to make sure,
+p074| because you have come a long way from New York, and there are a lot of lawyers that are here
+p074| today to make sure that Chris Wolf and his attorneys have had every opportunity to ask any
+p074| question relevant to the claims or defenses in this case. And if you are representing that you have
+p074| now done so to your satisfaction, then the deposition is, in fact, complete.
+p074| MR. HOFFMAN: Again, it is subject to --
+p074| MR. WOOD: If there is any --
+p074| MR. HOFFMAN: -- any review.
+p074| MR. WOOD: -- issue you want to look at now, we don't mind taking a break, turn my computer
+p074| around, you can scroll through the entire deposition, and if there is a question, she is here. We
+p074| can come back after the break, and you can clarify it.
+p074| THE WITNESS: Let's do that to make sure.
+p074| MR. WOOD: I would rather take the time today to make sure that you are done and not take any
+p074| chance that we would have to come back and put together this type of a force of people.
+p074| MR. HOFFMAN: I really don't foresee that there is any area.
+p074| MR. WOOD: That is all I wanted to know.
+p074| MR. HOFFMAN: And, Mr. Wood, I wanted to tell you that at lunchtime, in light of our earlier
+p074| discussion, I felt that, given -- I had a chance to review all of the, which was quite substantial,
+p074| the discovery documentation, and in doing that, I realized that a lot of what I would be asking
+p074| had been an asked-and-answered situation, and there was simply no reason to subject Mrs.
+p074| Ramsey to answer questions and answers that she has already given on other occasions.
+p074| MR. WOOD: In fact, you have been provided with complete transcripts of the April 1999 police
+p074| interviews, of the June 1998 police 1and district attorney interviews, and of the August 2000
+p074| police interviews; we have given those to you.
+p074| MR. HOFFMAN: Yes, absolutely.
+=== p075 [layer] ===
+p075| MR. WOOD: And I think you would acknowledge, as she did today for you, she did in every
+p075| one of those, she answered every question; didn't she?
+p075| MR. HOFFMAN: I believe she did, to the best of her ability.
+p075| MR. WOOD: All right. Deposition concluded. Thank you very much.
+p075| MR. HOFFMAN: Thank you, Mrs. Ramsey, for coming.
+p075| MR. WOOD: Let's go back on. Are we back on? One thing I do want to make clear, because
+p075| this has come up in other depositions, in whole or in part, and I want to state it now so that there
+p075| is no doubt about it being something that even has to take a moment's reflection. Subject to the
+p075| court reporter's need to coordinate the videotape with the stenographic transcript, the written
+p075| transcript, which I understand takes some time in order to ensure complete accuracy, I want to
+p075| state that, on behalf of the Ramseys, this deposition shall not be deemed confidential. No part of
+p075| this deposition will be deemed confidential. My clients are perfectly willing for this entire
+p075| deposition, either in the written stenographic form or in the videotape form, in its entirety, to be
+p075| made public. And we make that statement unlike any other witness in this case. Every other
+p075| witness has claimed confidentiality in whole or in part. We claim no such confidentiality. We are
+p075| willing to let anyone that wants to see it in its entirety see it. So with that statement, then we are
+p075| completed.
+p075| MR. HOFFMAN: With that statement, that means that when the videotapes are -- do you need
+p075| to review the videotapes before?
+p075| MR. WOOD: No. I have made my statement without the necessity of reflection or review. The
+p075| Ramseys are willing to allow this deposition to be made public in its entirety. The only delay, as
+p075| I understand it, in being able to do that is for the videographer and the stenographer to review the
+p075| transcript in writing and the videotape to make sure that there is a coordinated and accurate
+p075| transcript. Once that process is done, whoever would like to see this deposition in video or to
+p075| read it in writing, the Ramseys make no claim to confidentiality.
+p075| MR. HOFFMAN: Fine. Thank you. And thank you once again, Mrs. Ramsey.
+p075| THE VIDEOGRAPHER: We are off the video record at 1:45.

@@ -1,0 +1,98 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1997-01-05 Michigan Search Warrant - Det Harmer.pdf
+# source sha256: 83234fc8a2e15500fff2ee4933d2524767d2661075a3d3f709cbf4e87023f717 | builder 2
+# built: 2026-12-04 | pages: 3 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| ‘STATE OF michIGAN ‘CASE NO,
+p001| ‘0m DISTRICT COURT “SEANCH WARRANT
+p001| Polloe Agency
+p001| Peper Number: P98-20871_
+p001| ‘TO THE SHERIFF OF ANY PEACE OFFICER:
+p001| tone Harmer ns swoin tothe attached olfisutragucing te fling:
+p001| 1 Tho person, pce, oF thing to be searched i described as and ie ocatod at
+p001| ‘Anawns looted at 112 Batvedere Avene, mae fly desrbud a8 visto to story Vetonan style oma with 2
+p001| ‘Combination ef lopp ond cader sizing with tn stated two ear gerage with two goroge doors and feta ont doo
+p001| ‘van angle focng Hurbut Stret in the ey of Chaleves
+p001| 2. Tho PROPERTY to be saerched for and seed i founds epelfcaly dese ae: Any aX apes tom ay ae
+p001| {it answering macinnes inthe homo. sny e0dal elec ientiesUon devs or other formsof tlocommoncatan
+p001| ‘Reording type device, ony and ef mal, cortespondonce or abt documentation Wom any person, group of factor
+p001| Comanun of luting to Muoote to any member of exe Romsey fro apd any and al physlaleeidance ndcting tht
+p001| b brenting and entaing or unlerulorry egal airy or survellance has occured in the homo
+p001| (NVTHE MAME OF THE PEOPLE OF THE STATE OF MICHIGAN: Ihave found thar probeble ens exists a you are
+p001| ‘Commanded to maka the sareh nd seo the described property. Leave copy of th warrant wih offen techies
+p001| Sa tabuinson (0 wt(on verter) ofa propery taken wrt the porn fom whom the property wae ken or Bt
+p001| {ho pramiaod. You are further commanded fo promoly return te warant end abution to the eBUr.
+p001| ves fbYb _
+p001| Cron i
+p001| [AGTURN AND TABULATION
+p001| Seach wos made SCS" SA___ and me follwing propery wos seized:
+p001| woe Ree
+p001| — Concnuad on rovere side
+p001| oe ee
+p001| ee
+p001| ‘copy of aida, warrant, and tabulation served ons RESO
+p001| Noe
+p001| ‘Tebuain tod. - °“OS= 43
+=== p002 [layer] ===
+p002| STATE OF MICHIGAN caseno
+p002| Som oiratcr COURT Arnon ron
+p002| ane WARRANT
+p002| oes Agency
+p002| [Report Number .P96.21871. cory
+p002| tune Hames atta, states tha
+p002| 1 The person, place, ef thing to be searched le dacrbed on ands loco at
+p002| ‘ame loosted ot 112 Gavedere Avenue, mate ‘aly dosctved as a white two slory Veteran style hemo with9
+p002| omnaion of app and coda siding wi atached two cat garage with vo gage dooce and 8 cs ont door
+p002| ‘an ange fecing Marbut Street inthe cy of Chev.
+p002| 2. Tho PROPERTYtobe aovche (0 apd sttd, ound, apecifiety deneribed as: Any and al pes tm sy and
+p002| {iv answoting mochinae in the homo, aay an ai eale Kentcation daviee oF other form of teecommaeaton
+p002| coring tyne devices, ony ond stat, comespondance of other documentsvon fom any peton, group ofan
+p002| {ontenng ot ehucing fo toate to ay nama ct he Ramesy tomy and any Se ak plea vince nesting Mat
+p002| 2 breaking and antriog or uniawt enty, Meal eetyor suvallanceee occured in tha home
+p002| 3. The FACTS ostblhing probsble cause of the ground fr search are
+p002| ‘Thot your sient a detective withthe Bouldar, Colrado poles department with 11 years experience ws opotice
+p002| Tinsel "Hoe custent assignment ia in tho Family Caner Unit. she i ossistng In the invostgaton ot Ue
+p002| ideappingimurdo of Jondonat Ramsey. im the Cty of Borde, Colored.
+p002| ‘thaton Decembae 26, 1898, officers fram the Boulder Polos Department, lated inthe city and county of Beuldce
+p002| Gnd tio State of Colorado, responded tothe tetence of John and Patay Rameoy ot 758 TSih Steetthe cy ot
+p002| ‘Seutdr, Colrodo.on» Teper of» wrapping, Officers svar advice tho the tim, six yeor OM JonBanet Ramsey
+p002| ‘wos musing em the rstocace She was later dscoveved deed i the besomant of 76D 18th Steet The Boulder
+p002| County cordate ofie ruled tht the death vss 9 Romi. ransom nota was found in tho Ramsey since. Tre
+p002| Soto centenedo statement that sd tht JonBenetwas being hala by 2 group of aiidvleossocited wah "ssa
+p002| on” and give detalog snstustons demanding mony in exchange forth chi
+p002| tnvessgaton bas rovosled Uist the perpetrators would have had to have had persenal knowledge conoctning the
+p002| Romsey home or homos nnd of the femios sehoaulo snd wing strnpoments. Factors that would suppor hs
+p002| iazerton oo as folowe!
+p002| 1. The Ramsey home fs approximately8600 squat fet end nas» qumberof etwas
+p002| —
+p002| ‘ato const of 2 ao = _ eS
+p002| ‘itane
+p002| Reviewed on 125" 97. ‘Subscribed pnd awotnto before ma onLLIZED Les
+p002| » Ya rtfn Fo aya |
+p002| Aner
+p002| 1C-291 (6194) AFFIDAVIT FOR SEARCH WARRANT
+=== p003 [layer] ===
+p003| ae eae
+p003| STATE OF MICHIGAN AFROAVIT FOR ‘CASE NO.
+p003| ‘90% DISTRICT COURT SEARCH WARRANT
+p003| Pago 2, 02.6008
+p003| “Te body wns foun in «basement vel cle room. TR (0m 8 ocated in avery obscure section ofthe Basement
+p003| {nd ste funteet room from the one and only saree Teadng tothe basement,
+p003| 2 The ransom nota wos found by Mao. Ramnacy an th bottom sep of 6 epaleaireasa next tote Kchen
+p003| ‘ss, Ramey une tis partoulsrstiway every morning f go 1m het ream tothe kitchen
+p003| 13, Tmece wars no alg of forced arty inte the Famney home. Onl hrc people outside of tho Famy has
+p003| toys.
+p003| 4, Inial Ineriaws ofMe and Mrs, Ramey roveled thot nolher heardoF noice any unusus nseot
+p003| sounds duving ne night of Oscember 28 and the eaiy Moning hoursof Oseember 26, 1990.
+p003| “Tos Ramsey ent ovine0 home at 112 Beevedere Avenue in Chavon, Michigan where dey vacation on Hoays
+p003| and in tho aanmar. Posy Ramsay (ld the feat fer on tho kceno 3 that home thatthe reagan thot she Wes UB
+p003| Soca on te moving of tho 26th was because the famly was going to Chaavolxthet day.
+p003| “That based on the conten ef the anwar mae staig a he perpetrators ware» group repesorting« sll forign
+p003| Teton" and on the vince adeating tht tho betpavotorsware family with the Ramsey's home and routine your
+p003| ‘Shinar not razon to balove tot there maybe evidence of thrents tthe fey contained on an answering mechine
+p003| tino famirs Ghatevone Michigan home Your affonttlepbonedhe Ramsey's Cheol, Michigan home and tho
+p003| ina was anawored by an anaweerg machine. Your fflent also beloves that there may be evidence that tho Chtiavoix
+p003| oma may neve been watchod by the perpetrators ond thot tho peretaters mey have made contect with ce
+p003| Charevots nome by telephone or by malin erdr te moniter the comings and goings ofthe Remady foray. Aton,
+p003| ‘She atoves that the security of thw Chalavox hare may have been comeromited by the perpetrators

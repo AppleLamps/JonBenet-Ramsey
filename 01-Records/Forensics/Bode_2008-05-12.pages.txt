@@ -1,0 +1,138 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: Bode_2008-05-12.pdf
+# source sha256: 1f1865b1eeb2ad5cfef7d215c81016cae30fad7d24f1ac61af8a5c43d7386235 | builder 2
+# built: 2026-12-04 | pages: 4 | OCRed pages: 4
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [ocr, confidence 92] ===
+p001| »
+p001| Bode« Technology.
+p001| 40430 Furnace Road, Suite 107
+p001| Lorton, VA 22079
+p001| Phone: 703-646-9740
+p001| Supplemental Forensic Case Report
+p001| May 12, 2008
+p001| To: .
+p001| Andy Horita BODE Case #: 2807-101
+p001| Boulder District Attorney's Office Agency Case #; 96DA21871
+p001| 1777 6" Street
+p001| Boulder, CO 80302
+p001| List of Evidence Received on April 18, 2008 for possible DNA analysis:
+p001| BODE Sample # Agency Description
+p001| 23807-101-07 Labeled as “Barbie Nightgown BPD#12KKY, CBHA17"
+p001| 2S807-101-O07A exterior and interior of the bottom front of nightgown
+p001| 2807-101-07B exterior of the left shoulder region front and back of nightgown
+p001| 2807-101-07C exterior of the right shoulder region front and back of nightgown
+p001| 2807-101-07D exterior and interior of the bottom back of nightgown
+p001| Table One contains Profiler Plus and Cofiler data submitted on March 12, 2008 for the following
+p001| samples:
+p001| BPD # CBI Description
+p001| 001BP 14B Blood standard JonBenet-Victim
+p001| 5RTG 36B-2 Blood Standards Burke Ramsey-Brother
+p001| 4RTG/069TET 35B-2 Blood Standards Patricia Ramsey-Mother
+p001| SRTG/O68TET 34B-2 Blood Standards John B. Ramsey-Father
+p001| 2RTG/72TET 33B-2 Blood Standard Melinda Ramsey- % Sister (Common Father)
+p001| IRTG 32B-2 Blood Standards John Andrew Ramsey-
+p001| % Brother (Common Father)
+p001| DNA PROCESSING, RESULTS, and CONCLUSIONS:
+p001| item 2507-101-07 was processed for DNA typing by analysis of the 13 CODIS Short Tandem Repeat loci,
+p001| the D251338 locus, the D19S433 locus, and the gender determining locus Amelogenin using the
+p001| AmpFLSTR® Identifiler® kit. Appropriate positive and negative controls were used concurrently
+p001| throughout the analysis. The DNA profiles reported in this case were determined by procedures that
+p001| have been validated according to standards established by the Scientific Working Group on DNA Analysis
+p001| Methods (SWGDAM) and adopted as Federal Standards.
+p001| 1. The DNA profile obtained from sample 2807-101-07A contains a mixture of at least two
+p001| individuals including the victim and at least one male contributor. The individuals associated with
+p001| samples John B. Ramsey, John Andrew Ramsey, and Melinda Ramsey are excluded as possible
+p001| contributors to the mixture profile obtained from sample 2S07-101-07A. The individuals
+p001| associated with Burke Ramsey and Patricia Ramsey cannot be excluded as possible contributors
+p001| to the mixture DNA profile obtained from sample 2S07-101-07A.
+p001| The probability of randomly selecting an unrelated individual who would be included as a possible
+p001| contributor to this mixture at the core CODIS loci (excluding CSF1PO, D138317, D5S818, and
+p001| FGA) is:
+p001| 1 in 50.0 Thousand in the US Caucasian Population
+p001| 1 in 220.0 Thousand in the US African American Population
+p001| 1 in 43.0 Thousand in the US Southwest Hispanic Population
+p001| 1 in 58.0 Thousand in the US Southeast Hispanic Population
+p001| Page 1 of 4
+=== p002 [ocr, confidence 92] ===
+p002| BODE Case #: 2807-101 Date: May 12, 2008:
+p002| Agency Case #: 96DA21871 .
+p002| 2. The DNA profile obtained from sample 2S07-101-07B contains a mixture of at least two
+p002| individuals including the victim. The individuals associated with sampies John B. Ramsey, John
+p002| Andrew Ramsey, and Melinda Ramsey are excluded as possible coniributors to the mixture
+p002| profile obtained from sample 2S07-101-07B. The individuals associated with Burke Ramsey and
+p002| Patricia Ramsey cannot be included or excluded as possible contributors to the rmibxtuite DNA
+p002| profile obtained from sample 2S07-101-07B.
+p002| 3. The DNA profile obtained from sample 2S07-101-07C contains a mixture of at least two
+p002| individuals including the victim and at least one male contributor. The individuals associated with
+p002| samples John B. Ramsey, John Andrew Ramsey, and Melinda Ramsey are excluded as possible
+p002| contributors to the mixture profile obtained from sample 2S07-101-07C. The individuals
+p002| associated with Burke Ramsey and Patricia Ramsey cannot be included or excluded a as possible
+p002| contributors to the mixture DNA profile obtained from sample 2S07-101-07C.
+p002| 4, The DNA profile obtained from sample 2S07-101-07D contains a mixture of at least two
+p002| individuals including the victim and at least one male contributor. The individuals associated with
+p002| samples Patricia Ramsey, John B. Ramsey, John Andrew Ramsey, and Melinda Ramsey are
+p002| excluded as possible contributors to the mixture profile obtained from sample 2S07-101-07D. The
+p002| individual associated with Burke Ramsey cannot be included or excluded as a possible
+p002| contributor to the mixture DNA profile obtained from sample 2S07-101-07D. .
+p002| See Table Two for summary of alleles reported for these samples.
+p002| NOTES:
+p002| 4. Asupplemental report was issued due to an additional submission of evidence. Please see
+p002| original report dated March 24, 2008.
+p002| 2. The DNA extracts and submitted evidence will be returned to Andy Horita at the Boulder District.
+p002| Attorney's Office.
+p002| Report submitted by:
+p002| Amy Jeanguenat, MFS
+p002| DNA Anaiyst Il
+p002| Page 2 of 4
+=== p003 [ocr, confidence 83] ===
+p003| BODE Case #: 2S07-101
+p003| Agency Case #: 96DA21871
+p003| Table One: Analysis of Short Tandem Repeat Loci
+p003| Date: May 12, 2008:
+p003| JonBenet Burke Patricia John B Melinda John Andrew
+p003| Locus Ramsey Ramsey Ramsey Ramsey Ramsey :Ramsey
+p003| AMEL RX . XY XX XY XX 7 KY
+p003| D3S1358 16,17 17,18 14,17 16,18 46,18 : 15,18
+p003| vVWA 16,16 16,16 18,16 16,17 16,16 16,17
+p003| FGA 20,23 21,24 20,21 23,24 21,23 * 19,24
+p003| D8S1179 12,13 12,13 12,14 13,73 13,13 : 13,14
+p003| D21811 29,32,2 29,32.2 29,32.2 29,32.2 32.2,32.2 29,34.2
+p003| D18S51 14,14 13,16 13,14 14,16 16,16 12,14
+p003| D5S818 11,12 12,12 11,72 12,13 13,13 - 11,12
+p003| D13$317 11,12 11,12 11,14 42,12 9,12
+p003| D7S820 8,10 8,710 8,8 10,12 9,9 9,10
+p003| D16S539 9,12 12,12 11,12 9,12 12,13 9,12
+p003| THO1 9.3,9.3 6,7 7,9.3 . 19.3
+p003| TPOX 8,9 8,9 8,8 9,11 8,9
+p003| CSF1IPO 10,13 10,13 12,13 10,11 10,12
+p003| inc- inconclusive, no results
+p003| np- not performed
+p003| *. faini results
+p003| Page 3 of 4
+=== p004 [ocr, confidence 77, rotated 90] ===
+p004| peso Livd
+p004| BODE Case #: 2807-101
+p004| Agency Case #: 96DA21871
+p004| Table Two: Analysis of Short Tandem Repeat Loci
+p004| Date: May 12, 2008
+p004| 2807-101- 2807-101- | 2S807-101- | 2S07-101-
+p004| Locus 07Ax1 07Bxi 07Cx1 07Dx1
+p004| D8S1179 12,13,(14) 12,13,(14) 12,13,(14) (11),12,13
+p004| D21811 29,32.2 29,32.2 29,32,2 29,32.2
+p004| D7S820 8,10 8,10 8,10 8,10
+p004| CSF1PO 10,13 10,(13) 10,13 10,13
+p004| D3S1358 (14),(16),17,(18), 16,17,(18) |(44),16,17,(18)) 16,17,(18)
+p004| THO1 (6),(7),9.3 (6),(7),9.3 (6),(7),9.3 6,(7),9.3
+p004| D138317 (9),11,12 11,12 11,12 11,12
+p004| D168539 (9),(41),12 (9),12 9,(11),12 (9),12
+p004| D281338 17,20,21,25 21* 21,25 (17),21,25
+p004| D198433 14,15 14,15 14,15 (14),15
+p004| vWA 16,(17) 16,16 16,16 16,16
+p004| TPOX 8,9 8,9 8,9 8,9
+p004| D18S51 (13),14,(18) 14,14 (13), 14 (13),14,(18)
+p004| Amel. X,(Y) XX X,(Y) X,(Y)
+p004| D5S818 41,12 41,12 41,12 (11),12
+p004| FGA |_20,23,(24) 20° 20,(21),23 | — 20,23
+p004| Key: ()} — Minor allele, *— Allele below threshold for homozygosity
+p004| Page 4 of 4

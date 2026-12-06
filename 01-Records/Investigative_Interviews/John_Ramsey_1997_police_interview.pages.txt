@@ -1,0 +1,1058 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: John_Ramsey_1997_police_interview.pdf
+# source sha256: f972353bc09ad21f5c517e095c2387b48ea909d0ec6b8dd7186cdcf1a0e1e39b | builder 2
+# built: 2026-12-04 | pages: 35 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| BOULDER POLICE INTERVIEW
+p001| Interviewer: Boulder Police
+p001| Interviewee: John Ramsey
+p001| Date of Interview: April 30, 1997
+p001| Interviewed At: Boulder District Attorney’s Office
+p001| Case: Hasson/Ramsey
+p001| Case No: 96-423
+p001| ST: Detective Steve Thomas
+p001| TT: Detective Tom Trujillo
+p001| PR: Patsy Ramsey
+p001| PB: Pat Burke
+p001| BM: Bryan Morgan
+p001| PH: Peter Hoffstrom
+p001| JF: Jon Foster
+p001| NOTE: This version has been prepared from a transcript provided to Global Reporting & Video,
+p001| Inc. on October 10, 2002. Numerous inaccuracies in spelling, punctuation and other textual
+p001| errors have not been corrected.
+p001| Introduction:
+p001| ST: We are going to get going here shortly, so just hit the play button and knock it out.
+p001| BM: See what you need to do.
+p001| ST: Did you have anything before we start Bryan?
+p001| BM: I did not.
+p001| ST: Okay.
+=== p002 [layer] ===
+p002| Interview
+p002| ST: Our further purpose for the tape today is Wednesday, April 30, 2997, at the Boulder District
+p002| Attorneys Office; present are myself, Steve Thomas, Detective Thomas Trujillo, Chief Koby,
+p002| Deputy P. Hoffstrom, Mr. John Ramsey, Mr. Bryan Morgan, and Jon Foster.
+p002| John, just some real quick preface remarks, and although this isn’t how we usually conduct
+p002| business in a hurried way, there is a lot we want to get through today and we know that our time
+p002| is short. As we told Patsy, we appreciate this “leap of faith,” maybe on both our parts, finally
+p002| came to the table, and uh with the help of Pete, establishing what we hope can be some on-going
+p002| and continuing dialogue; let me simply speak for Tom and myself, that our commitment to this
+p002| case, despite what you may read and hear and incenuate, or reported from third parties, we will
+p002| find the truth in this case and that is solely what we are seeking from detectives bluecollar guys
+p002| at our level, and we will work that to the ends of the earth. And John, I’ll tell you, we have gone
+p002| to bat for John Andrew and Melinda to get them cleared. I have chased stuff all over this country
+p002| unrelated to John Ramsey, and I’ll continue to do that as it has merit. So, with that said I think
+p002| Tom is going to jump in with some questions, and I’ll probably close it with some. Okay.
+p002| TT: Thank you, John (inaudible). Our time is limited here, so I’m going to go right to December
+p002| 25th; next kind of walk with you in chronological order, uh and kind give you the as far as it’s
+p002| worth, for a minute there. Let’s kind of start, Patsy covered most of this, let’s cover from when
+p002| you guys came home from the White’s house, actually when you guys left the White’s house that
+p002| night. About what time, that kind of thing, just give me brief (inaudible) of what happen.
+p002| JR: Uh, it was probably 8:30 p.m., quarter to nine when we left as I recall. And uh, we had gift
+p002| baskets for the Walkers, for the Stines, for the Franks, and we left the White’s and we took a
+p002| basket to the Walkers; as I recall Patsy went in and I stayed in the car; we drove to the Stines and
+p002| did the same thing, uh, and debated on whether to go to the Franks or not, but it was getting late
+p002| and that was a ways away, so we decided to go home. So we probably got home about nineish,
+p002| nine-fifteen I think, drove in the back through the alley into the garage. Uh JonBenet had fallen
+p002| fast to sleep. Uh, I carried her inside and took her upstairs and put her in bed, put her on her bed.
+p002| Uh Patsy came up behind me, and then I went down to get Burke ready for bed, he was down in
+p002| the living room, working on a toy he got putting it together, and tried to get him to go to bed
+p002| because we had to get up early the next morning, but he wanted to get this toy put together, so I
+p002| worked with him on that for 10 15 minutes probably; and then I took him up to bed and got his
+p002| pajamas on, probably brushed his teeth, and then I went up stairs from there and got ready for
+p002| bed. I read her a little bit. The lights went out around ten-thirtyish or ten-forty.
+=== p003 [layer] ===
+p003| TT: How did you sleep Christmas night?
+p003| JR: I took a Melatonin tablet because I wanted to get to sleep fast because we had to get up
+p003| early, and I slept through the night.
+p003| TT: Now is that Melatonin an over the counter or prescription drug?
+p003| JR: Over the counter.
+p003| TT: That you are (inaudible). . . are you taking any other medications right now?
+p003| JR: I have been on Paxel, and Quanopin, which are both prescription anti-depressants.
+p003| TT: Okay, and the second one is?
+p003| JR: Quanopin.
+p003| TT: OK. I’m not familiar with that one.
+p003| JR: It like, kind of like Adavan, I’m not an expert but . . .
+p003| TT: . . . Okay. How much Paxel where you taking?
+p003| JR: Uh, well one tablet a night, I don’t know how, but I can get the prescription from (inaudible)
+p003| the size of it, whatever it is.
+p003| TT: Is it the same prescription that Patsy is on or. . .
+p003| JR: Basically, yeah, probably exactly the same thing.
+p003| TT: And the second medication, you take that once a night?
+p003| JR: Right.
+p003| TT: Right before bedtime?
+p003| JR: Yep.
+p003| TT: And second medication, how often to you take it?
+p003| JR: Uh, recommended is two to three tablets a day, and I tend to go from zero to just three. It’s
+p003| uh, kind of depends on how you feel, it’s kind of a quick reacting.
+p003| TT: Okay. (inaudible) Let’s go back to the 25th, sorry about that. Get home about nine, nine-
+p003| fifteenish, Burke’s downstairs playing; do you remember what kind of toy that was?
+p003| JR: Oh, it was a little thing that kind of unfolded, and it was like car ramp or something and then
+p003| it folded all back together and it made something else.
+=== p004 [layer] ===
+p004| TT: Was it like (inaudible) . . .Was it like putting stickers on it?
+p004| JR: Well, it was a plastic thing he had to assemble and he had some stickers too, and uh, he was
+p004| intent on getting it done before he went to bed, so . . .
+p004| TT: Did you help Burke get into his pajamas that night?
+p004| JR: Yeah, like I do every night.
+p004| TT: Once he gets into his pajamas, he brushes his teeth, and climbs into bed. Which bed did
+p004| Burke sleep in that night?
+p004| JR: He slept in the one he normally does, which is the one closest to the door.
+p004| TT: Okay. That where he, that’s like his bed and (inaudible) the room.
+p004| JR: Yeah. That’s like his bed were you’ll, that’s like his bed in the TV room.
+p004| TT: All right. Did Burke go right to bed, or did he watch, I know he. . .
+p004| JR: No he went right to bed . . .
+p004| TT: Does he have the habit of watching TV sometimes?
+p004| JR: Uh, Yeah he always like to put a pitch in for a movie or something, but I’m almost certain
+p004| he went right to bed because it was by then, it was beyond when he went to bed anyway because
+p004| he knew we had to get up at 5:30 a.m., so he went right to bed.
+p004| TT: Okay. You went upstairs and got ready for bed; was Patsy already in bed by the time you
+p004| went upstairs?
+p004| JR: She was in bed when I went to go to bed, I remember that. Uh, . . .
+p004| TT: And you guys have kind of separate bathrooms there, you guys are getting ready about the
+p004| same time then?
+p004| JR: Uh, I don’t really remember Patsy getting ready at the same time, but I can remember she
+p004| was in bed when I went to go to bed.
+p004| TT: Okay. But about, actually which staircase did you use to get upstairs?
+p004| JR: The ah. . .
+p004| TT: The front or the back?
+p004| JR: The front.
+=== p005 [layer] ===
+p005| TT: Okay. You came to the top of the stairs after helping Burke get ready for bed, do you recall
+p005| whether Patsy was in bed at that time?
+p005| JR: I don’t remember, one way or the other.
+p005| TT: Okay. You brushed you teeth and you go get in bed, what book were you reading that
+p005| night?
+p005| JR: I don’t remember. Uh, I had been reading Shadow of the Mood, I don’t know if I picked that
+p005| one up or not, but I don’t remember which one it was, I don’t read them for very long.
+p005| TT: Okay. When you guys first got home that night, were there any lights on in the house that
+p005| you can remember?
+p005| JR: Uh, not that I can remember, except it should have been, there would have remember
+p005| specifically (inaudible), we normally would have left lights on.
+p005| TT: When you normally go out and leave lights on, which lights might you leave on?
+p005| JR: Well I usually leave lights in the living room on and the sunroom, if we think about it, we
+p005| leave a hall light on, and the garage.
+p005| TT: In fact one on the spiral staircase, or in the coatroom?
+p005| JR: In the coatroom, usually. But I don’t remember specifically if it was on.
+p005| TT: Did JonBenet ever wake up when you carried her upstairs?
+p005| JR: No, she was sound asleep.
+p005| TT: Okay. Is she had to wake up when she is sound asleep like that?
+p005| JR: No, not usually. She was very sound asleep, and did notice (inaudible).
+p005| TT: Did Burke follow you guys in, or did you have to go back down to the car to get him out of
+p005| the car?
+p005| JR: No I think he came in, I don’t think he was asleep.
+p005| TT: Okay. Were you in JonBenet’s room when Patsy got her bedclothes on?
+p005| JR: No, I don’t think so, not that I can remember.
+p005| TT: What was JonBenet wearing when you carried her upstairs?
+p005| JR: She had on a white sweater with a silver star and black pants and black vest, and that what’s
+p005| she had on that night.
+=== p006 [layer] ===
+p006| TT: Okay. Did Patsy put her in her bedclothes then?
+p006| JR: Uh huh.
+p006| TT: John, do you remember what Burke wore to bed that night?
+p006| JR: Oh, not specifically. He would have worn pajamas, but I don’t remember which ones
+p006| because he usually mis-matches.
+p006| TT: I know we talked earlier about Burke liking watching TV movies. Does his TV come in real
+p006| clearly as far as regular TV stations go, or is it just more for movie?
+p006| JR: It’s more for movies. In fact, I’m not even sure the TV was in his room that night, I don’t
+p006| know, I don’t recall. But it’s not hooked up to cable or anything.
+p006| TT: Okay. Before you fell asleep that night, did you hear Burke making any sounds, noises, or
+p006| anything like that? Any odd noises or sounds coming from the house at all?
+p006| JR: No.
+p006| TT: Okay. And Burke went to bed in the bed he normally sleeps in?
+p006| JR: Yeah.
+p006| TT: Does Burke usually sleep with his door open or closed?
+p006| JR: We usually close it partway. It’s usually (inaudible) for sound or light.
+p006| TT: Does he usually sleep with a night-light on or anything like that?
+p006| JR: Uh, not normally.
+p006| TT: Okay. What about JonBenet’s door, is it normally open or closed at night?
+p006| JR: It’s usually partly open.
+p006| TT: OK, and again, about how far is partially opened?
+p006| JR: Just enough to let some light in.
+p006| TT: Okay. (inaudible) about the same as Burkes?
+p006| JR: Uh huh.
+p006| TT: OK. Does JonBenet normally sleep with a night-light or any type of lighting in her room?
+p006| JR: Well sometimes we’ll leave the night light on, the bathroom there’s a little night light.
+p006| TT: Okay, is this like a plug into the wall type night-light?
+=== p007 [layer] ===
+p007| JR: Uh huh.
+p007| TT: Okay. Does she have one of those plug into the wall type night-lights in her bedroom any
+p007| way (inaudible). . .
+p007| JR: Uh not that I recall . . .
+p007| TT: Okay, she normally has the bathroom night light on. Before Burke went to bed that night,
+p007| after he got his little toy together, did Burke have anything to eat at all?
+p007| JR: No, I don’t think so.
+p007| TT: Okay. Did you guys get out anything to eat that night?
+p007| JR: No, I didn’t, and I don’t think Patsy did.
+p007| TT: You don’t think Patsy did?
+p007| JR: My wife I don’t think she did, no. I didn’t.
+p007| TT: Okay. Do you know if JonBenet Normally sleeps with the jewelry on, that she has on?
+p007| JR: She (pause), she had a little ring that she usually wore. If I would put her to bed, I would
+p007| normally take off her necklace. Uh, that ring was fairly permanent, she wore it at all times.
+p007| TT: When did you get that ring?
+p007| JR: Uh, gosh I don’t know, I’m not sure.
+p007| TT: Okay. Have any idea of who she got her jewelry from?
+p007| JR: Uh, (pause) . . . No, not specifically, I mean it did come from Patsy or Patsy’s sisters
+p007| (inaudible)
+p007| TT: Does JonBenet normally sleep with her TV on, does she normally go to bed with the TV
+p007| on?
+p007| JR: It’s, it was always kind of a negotiating point. Uh, she liked to watch movies, and it would
+p007| put her to sleep; so sometimes she would do that, but I don’t think that was the case that night
+p007| because usually we’d have to go down and turn it off before she went to sleep; far as I know she
+p007| stayed asleep, because she was asleep (inaudible) . . .
+p007| TT: Never woke up as far as you know?
+p007| JR: Not that I know of.
+=== p008 [layer] ===
+p008| TT: Okay. Did Patsy pull back the bed covers or anything, or just lay her right on top of the
+p008| bedspread of hers?
+p008| JR: Uh, I don’t remember exactly, but I would suspect the bed was not made Christmas
+p008| morning, I don’t remember exactly.
+p008| TT: Okay. Is that, that part of the house is fairly warm, is that right?
+p008| JR: It can be.
+p008| TT: OK. Is that kind of since it’s remodeled (inaudible) problem or not, but it’s warmer than the
+p008| old part of the house?
+p008| JR: Well, it’s hot water heat, it seems like just hot water pipes tend to heat that part of the room
+p008| without having to have the thermostats turned up.
+p008| TT: Okay. Is that a problem with having to sleep in that part of the house at all?
+p008| JR: In terms of heat?
+p008| TT: Yeah. Too hot to sleep there?
+p008| JR: No, it was comfortably warm, it wasn’t too hot. It can get warm when you actually turn the
+p008| thermostat up.
+p008| TT: Okay. Do you know about JonBenet’s normal bedtime routines, say other than the
+p008| 25th when she’s sound asleep and you had to carry her up; what’s the normal routines for
+p008| JonBenet to go to sleep?
+p008| JR: Uh, well we’d usually try to get the kids in the bed by 8:30 p.m. or 9:00 p.m., and uh,
+p008| sometimes we’d read to them, and sometimes they’d want to watch a movie and fall asleep then;
+p008| they usually go up, get their pajamas on, brush their teeth, then get in bed.
+p008| TT: And you guys were heading out pretty early the next morning?
+p008| JR: Uh huh.
+p008| TT: About what time did you guys plan on leaving the house?
+p008| JR: We needed to leave by 6:30 a.m., because we were going to take off about 7:00 a.m.,
+p008| because we were meeting John and Melinda in Minneapolis.
+p008| TT: You guys were going to taxi to fly out by 7:00 a.m.
+p008| JR: Uh-huh.
+p008| TT: What time were you planning on getting up; what time did guys get up?
+=== p009 [layer] ===
+p009| JR: Well the alarm was set for 5:30 a.m., I woke up a little before that, before the alarm went
+p009| off.
+p009| TT: Do you have an alarm? Does Patsy have an alarm? Do you guys both have alarms?
+p009| JR: The alarm is a clock radio which is on my side of the bed, which is the north side, left as you
+p009| face the bed.
+p009| TT: Does Patsy use an alarm clock to wake-up at all?
+p009| JR: Well, she’ll use that one if I wasn’t there.
+p009| TT: Okay.
+p009| JR: That’s the only one we’ve got I think.
+p009| TT: So you woke up a little bit before 5:30 a.m. in the morning?
+p009| JR: Uh huh.
+p009| TT: John, about what time do you think you fell asleep on Christmas night?
+p009| JR: Well I think it was 10:30 p.m. or 10:40 p.m. probably somewhere in that range.
+p009| TT: Okay. Again before you fell asleep, do you recall hearing any noises or sounds in the
+p009| house?
+p009| JR: No.
+p009| TT: Normally, do you do a walk through to kind of make sure the doors are locked?
+p009| JR: No, I don’t normally. The normal doors that we used to go in and out of the house were the
+p009| garage door, the door to the garage and the door out in the hallway, the back hallway, and I
+p009| would usually look to see if that door is locked, because that was the typical one the kids went in
+p009| and out of.
+p009| TT: The back one out by the study area?
+p009| JR: Right, TV room.
+p009| TT: (Inaudible)
+p009| JR: The TV room, out by the study area . . .
+p009| TT: Okay.
+p009| JR: . . .the back hallway. But uh, I might have looked at the door that night, checked it normally
+p009| I don’t specifically recall it . . .
+=== p010 [layer] ===
+p010| TT: You don’t recall whether it was open or closed or anything?
+p010| JR: No, not specifically.
+p010| TT: Normally, any other doors left unlocked?
+p010| JR: Uh, the only door that is normally left unlocked intentionally is the door in the garage.
+p010| TT: Okay, between the house and the garage, the (inaudible) and the garage.
+p010| JR: Right.
+p010| TT: OK. John I want to back-up; who fell asleep first do you think, you or Patsy?
+p010| JR: Uh, I don’t know for sure, I suspect Patsy did because she usually does, but I don’t now. I
+p010| didn’t notice.
+p010| TT: Did she stay up reading that night at all?
+p010| JR: No, not that I recall.
+p010| TT: Okay. Do you know if you had any problems, you talked about having, you wanted to get
+p010| right to sleep because of the trip in the morning, did Patsy talk about having any problems falling
+p010| asleep, or taking anything to fall asleep, anything like that?
+p010| JR: No.
+p010| TT: Okay. Is that something that, how often would you take this . . .
+p010| JR: Oh, (pause) I don’t know, it’s sporadically, it is suppose to also make you live longer and
+p010| stay younger longer and all that stuff, so depending on how disciplined I was, but uh, it does help
+p010| you sleep, but it wasn’t a regular thing at will.
+p010| TT: Normally, without taking that Melatonin, are you normally a pretty sound sleeper?
+p010| JR: Yeah usually (pause)
+p010| TT: I want to understand from Patsy, you guys didn’t have the alarm system on at all that day. Is
+p010| that something, again, she talked about you guys having used the alarm for . . .
+p010| JR: No, we didn’t. We haven’t used it in a long time. Uh, it got set off accidentally, and all the
+p010| sirens are inside the house, and it’s, and I, “A” I guess we would have a false sense of security,
+p010| but “B” if that thing ever went off accidentally or you know without fault, it would give me a
+p010| heart-attack, I mean this was a horrible sound. I never liked that system particularly, we left it
+p010| hooked up in mind primarily because of a fire detection and monitoring.
+p010| TT: OK. It was just a fire alarm system?
+=== p011 [layer] ===
+p011| JR: That was a fire alarm and intrusion, and far as I know the fire alarm part always worked.
+p011| TT: Okay. Who packed your bags to go out to Charleviox?
+p011| JR: Uh, well Patsy packed, I think, the kids bags, and was just going to take a dock kit.
+p011| TT: Okay . . .
+p011| JR: Because I had another full set of clothes up there.
+p011| TT: Okay. So you guys don’t have to take a lot of luggage or anything like that, uh?
+p011| JR: We packed some presents that we were going to take up the day before . . .
+p011| TT: Where were those presents at?
+p011| JR: Well I taken up, I grabbed them Christmas morning I think, or late Christmas morning and I
+p011| took them up to the airport Christmas day . . .
+p011| TT: So they were already out of the house . . .
+p011| JR: They were out of the house and in the airplane, preloaded.
+p011| TT: Okay. What kind of, what type of, you just carried a little small bath kid, shaving kit I
+p011| guess; uh, how big of a suitcase does Patsy carry for the kids and herself?
+p011| JR: Oh, I don’t remember, I remember there were some suitcases sitting out by the back stairs,
+p011| uh usually it’s three of them, bags.
+p011| TT: Normally does take any suitcases, full size big suitcases, or anything like that?
+p011| JR: Well not for that short of trip.
+p011| TT: Okay. How much space do you have in the plane, as far as, storing luggage or anything like
+p011| that?
+p011| JR: Uh, a lot.
+p011| TT: Oh is it?
+p011| JR: Yeah, well never seems to be enough, but it’s got to be a fair amount of baggage space.
+p011| TT: A couple of small suitcases, throw them and you’re don’t?
+p011| JR: Uh huh.
+p011| TT: Okay. How do you think Burke, how did Burke feel about going up to Charlevoix? Did he
+p011| talk to you about that at all?
+=== p012 [layer] ===
+p012| JR: Uh, no actually I think, well I don’t remember I guess it was really my idea, I wanted to
+p012| spend Christmas up there, and I didn’t want to have to haul all the present for the kids up, so we
+p012| just had Christmas in Boulder and was going up the next day, and uh, Patsy wasn’t real excited
+p012| about the idea, because the winter can be kind of nasty up there; we’ve never spent Christmas up
+p012| there, and that was kind of my plan.
+p012| TT: Okay . . .
+p012| JR: And Burke likes to go up there, but I don’t remember him specifically saying one way or the
+p012| another; I think when he worries is when there’s, mean the presents were fine, but . . .
+p012| TT: Any comments made about it, about why do we have to go to Charlevoix, we got all our
+p012| toys here?
+p012| JR: I don’t think we anticipated those comments, I don’t remember he making any . . .
+p012| TT: Okay. Is it kind of, it sounded like Patsy didn’t really want to go up, and had a hassle about
+p012| going up to Charlevoix. . .
+p012| JR: No, no, not really, she was not to crazy about the idea, but . . .
+p012| TT: She kind of came around towards the end?
+p012| JR: Yeah, yeah she uh, in the end was kind of looking forward to it (inaudible) because we were
+p012| going to have the kids up there, and it was going to be fun.
+p012| TT: John, what did you wear over to the White’s house that night, do you recall?
+p012| JR: Uh, I think I had like a black knit sweater shirt kind of thing, uh, and probably wore some
+p012| khaki colored pants, but I don’t remember specifically, I guess I wore some kind of pants.
+p012| TT: And this is one thing we talked to Patsy about; Patsy gave scarves to everybody, was that at
+p012| the White’s house? Or was that back on the 23rd . . .
+p012| R: Uh, I think that was on the 23rd . . .
+p012| TT: Fleet and the Fernies and all that?
+p012| JR: Yeah, that was the 23rd. Yeah, when he had the Christmas party, I think it was the 23rd,
+p012| yeah.
+p012| TT: Let me show you some pictures here and make sure, see if this is one of the scarves that
+p012| Patsy is given out or this is the scarves that you have here? This is a picture . . .
+p012| JR: No the scarf was given to me by, uh my daughter Beth.
+p012| TT: Okay. That’s not one of the scarves then, that Patsy given out
+=== p013 [layer] ===
+p013| JR: I don’t think so, it, I mean it looks (pause) not to my knowledge, I mean this looks like the
+p013| scarf that Beth gave me. She got this scarf in Scotland.
+p013| TT: Okay. What’s on the tag there?
+p013| JR: I mean that’s what it says, but it says Targart Shops, I, it looks like the scarf that Beth gave
+p013| me . . .
+p013| TT: Okay. I’ll describe for the tape here, because of the tape doesn’t see the picture; uh, this is a
+p013| picture of your sink area, right at the bottom of the spiral staircase, sinks and drawers, there is a
+p013| looks like a black colored scarf, plaid colored scarf, sitting on the top of that counter there.
+p013| Thanks John. But, that wasn’t one of the scarves that was give out to your knowledge.
+p013| JR: Well I say it looks like the one that Beth gave me, I would have to see it in hand; but I think
+p013| most of the stuff she gave out were uh, what she gave me, I think a plain red one, I don’t know, I
+p013| don’t remember. She can tell you because she bought them.
+p013| PB: Okay. Steve you have anything further on December 26th?
+p013| ST: John let me just make sure I have this right. You arrived home from the White’s
+p013| approximately what time on the night of the 25th?
+p013| JR: Uh, 8:30 p.m., quarter to nine.
+p013| ST: Okay . . .
+p013| JR: No not, arrived home from the White’s at uh, probably 9:00 p.m. or 9:15 p.m. somewhere in
+p013| that range . . .
+p013| ST: And you carried JonBenet up from the car that was in the garage, and she had not awaken at
+p013| anytime? Then you placed her upon her bed is that right?
+p013| JR: Uh huh.
+p013| ST: Was Patsy with you, was that sort of commiserate with, when Patsy changed her into her
+p013| nightclothes?
+p013| JR: I think Patsy came up behind me, and the normal routine is that JonBenet sat behind me in
+p013| the car, so I got her out of that side, and Patsy kind of got Burke out and going into the house.
+p013| Uh, then she came up.
+p013| ST: Were you in the room, I’m sorry I interrupted you – were you going to finish that thought . .
+p013| .
+p013| JR: . . . No, I think she came up either right behind me or shortly right behind me.
+=== p014 [layer] ===
+p014| ST: Were you in the room when Patsy changed JonBenet into the clothes she wore that night to
+p014| bed, her pajamas?
+p014| JR: Uh, I don’t think I was, no, I don’t . . .
+p014| ST: So, you can’t recall with any certainty what JonBenet went to sleep in that night?
+p014| JR: No.
+p014| ST: OK. And then you stayed up what length of time after coming out of JonBenet’s room?
+p014| JR: Well I probably got Burke to bed somewhere between 9:30 p.m. and 10 to 10, probably a
+p014| quarter to ten, and the uh, I went right upstairs to bed.
+p014| ST: Okay, did you go through you normal toothbrushing and facing washing routine and then go
+p014| to bed; and I didn’t jot it down, but I think you said that . . .
+p014| TT: (inaudible) but you have to answer because if you don’t . . .
+p014| PB: . . . You have to answer verbally John because (inaudible)
+p014| ST: Yes, let’s make it clear . . .
+p014| PB: Because nodding the head doesn’t mean anything . . .
+p014| TT: . . . Yeah, I’m sorry Steve go ahead.
+p014| ST: You bet. John, and that question, was it then I think you said about 10:30 p.m. or 10:40 p.m.
+p014| that you retired to bed and fell asleep for the evening?
+p014| JR: I think lights were out about 10:30 p.m., 10:40 p.m., yeah,
+p014| ST: And after you put JonBenet to bed, until the time you went to bed and put the lights out, did
+p014| you ever return to that room again that evening?
+p014| JR: No.
+p014| ST: And did you sleep the entire night from 10:30 p.m. or 10:40 p.m. until the next morning?
+p014| JR: Uh huh.
+p014| ST: And did you ever arise, or awaken and leave the bed at any time during that night?
+p014| JR: No, not that I recall.
+p014| ST: Okay. And it was then the following morning that you and Patsy got up and first discovered
+p014| that JonBenet was missing, is that correct?
+=== p015 [layer] ===
+p015| JR: Well, I’d gotten up at a little before the alarm went off, 5:30 a.m., 5:25 a.m. and went and
+p015| took a shower; was getting dressed and uh, heard Patsy screaming, and I ran downstairs and I
+p015| think probably intercepted her maybe in the landing there, the second floor landing I don’t
+p015| remember exactly; but, ah she showed me the note and uh, . . .
+p015| ST: Did she show the note on the second floor landing?
+p015| JR: I don’t remember, uh it seems like I came downstairs, but I think she was running up and I
+p015| was running down, I think, as best as I can remember, the note was still down on the first floor.
+p015| ST: Go ahead Tom.
+p015| TT: Telling me you shaved, showered, cleaned up, you’re out of the shower by the time I hear
+p015| Patsy scream. Which set of stairs is the note, front of back did you run down?
+p015| JR: Back,
+p015| TT: OK. Is that kind of normal, the set of stairs you guys use to go up and down?
+p015| JR: Yeah.
+p015| TT: OK. You run down stairs and about where was Patsy at when she was running up the stairs?
+p015| JR: Well, I don’t remember exactly, but I think she was kind of either coming up the spiral
+p015| staircase or was up fully. I just kind of remember, kind of meeting her.
+p015| TT: Actually why don’t I just talk to you and I’ll go back and try to get some of the things we
+p015| missed. Kind of talk to you just like you did on the 25th. You guys meet on the landing, what
+p015| happened after that?
+p015| JR: Well I’m, it’s a lot of screaming going on around that, but we saw the note and read the first
+p015| part. Ah, I think I might have run upstairs to look in JonBenet’s room. At one point I laid it on
+p015| the floor and spread it out so I could read it real fast without having to sit and read it. At some
+p015| point we checked Burke, I think I checked Burke. Patsy asked what should we do, and I said call
+p015| the police, and she called 911.
+p015| TT: Patsy called 911 (inaudible).
+p015| JR: Yeah. It was, I remember she was on the phone, I was, I think that was when I was looking
+p015| at the note again, which was on the floor and I was in the back hallway.
+p015| TT: OK. Can we back up for just a little bit. Was JonBenet’s, when you guys were coming back,
+p015| do you recall whether JonBenet’s door was opened or closed?
+p015| JR: I didn’t notice.
+=== p016 [layer] ===
+p016| TT: OK. When you went to check on Burke, was his door opened or closed?
+p016| JR: I can’t say, I don’t know.
+p016| TT: Can you recall pushing open anything?
+p016| JR: Well, and I can’t, normally is partially closed, but I can’t specifically remember that it was
+p016| opened, but I don’t remember it being abnormal.
+p016| TT: OK. Let’s go back further, was Patsy screaming in a high-pitched scream, shrill scream,
+p016| control scream, how loud did she scream?
+p016| JR: It was a scream of panic, (inaudible) was my name, like something was badly wrong.
+p016| TT: OK. When you checked on Burke, did he, was he disturbed at all by that, did he wake up at
+p016| all by that scream?
+p016| JR: No, he was asleep still.
+p016| TT: OK. Hadn’t moved at all from where he was at. OK. And you checked on Burke before the
+p016| 911 call? Is that how you did, you went to JonBenet’s bedroom and then to Burke’s? How’d that
+p016| all play out?
+p016| JR: I don’t remember, I mean it was so dramatic. Ah, I don’t, I think I checked on him, you
+p016| know, fairly quickly, but I don’t remember exactly the sequence.
+p016| TT: Let’s move back downstairs, Patsy makes the 911 call, she talk through that on the kitchen
+p016| phone?
+p016| JR: Uh-hum.
+p016| TT: Which is right around the corner from the floor that you talk about where you were reading
+p016| the note?
+p016| JR: Right Uh-huh.
+p016| TT: What happened after Patsy called the police?
+p016| JR: Well, I think she called the Fernies and the Whites and just screamed at them to come over.
+p016| TT: OK. What happened after that?
+=== p017 [layer] ===
+p017| JR: Ah, well, it wasn’t very long before the uniformed officer showed up. And I met him, I
+p017| remember talking to him in the hallway, the front hallway. And I said our daughter’s missing and
+p017| I remember him saying did she run away, and I said she was only six years old. And at one point,
+p017| I don’t remember if I had the note in my hand or Patsy brought it, but I showed him the note.
+p017| And then some other people started to arrive.
+p017| TT: OK. You talking about the front hallway, kind of there right there at the living room
+p017| entrance?
+p017| JR: Uh-huh.
+p017| TT: Is that where you showed him the note also?
+p017| JR: That’s my recollection, yeah.
+p017| TT: OK. After the first uniformed officer got there, kind of fill me in. First, he was addressed,
+p017| what happened after the (inaudible) with the . . .
+p017| JR: Well, I think a couple of more showed up and . . .
+p017| TT: More uniform?
+p017| JR: Right, and ah, and they asked (inaudible) I don’t remember the exact sequence, but the
+p017| Whites and the Fernies came fairly quickly. The first officer that was there which I think was
+p017| Rick French, asked us to stay in the sun room which is that front corner room. So he kept us
+p017| fairly well (inaudible) in there. And then my (inaudible) came relatively quickly and they set up
+p017| a, and there were some other plain clothes people there I think. They set up a recorder on the
+p017| phone and started to talk with us, you know, about what, who could have done this. We spent
+p017| some time talking about what I should do when I answered the phone and there was some
+p017| confusion; the note said I’m going to call between 10 and or between, it was 8 and 10 tomorrow.
+p017| Not sure if tomorrow was today or actually tomorrow. But I was prepped to answer the phone
+p017| from 10 til (inaudible) to answer it. Then someone calls.
+p017| TT: (Inaudible) That Detective (inaudible). You woke up Burke and got him out of the house,
+p017| how did that all come about?
+p017| JR: Well when the Whites came, Burke was still asleep. And we decided it was best for him to
+p017| go away to Whites house. And I don’t know what time that was, but I got him up I think, as I
+p017| recall, and Fleet took him over, I think to their house. And they had guest company there, so
+p017| there was somebody there to watch the kids.
+p017| TT: (Inaudible)
+p017| JR: Right.
+=== p018 [layer] ===
+p018| TT: Did you help burke get dressed that morning or . . .
+p018| JR: I don’t remember how Burke got dressed.
+p018| TT: And did you take him over to the Whites, or did somebody else do that?
+p018| JR: I think Fleet took him over, as I recall. I didn’t.
+p018| TT: OK. (inaudible) the phones there, and then while that’s going on, things are, and I’m
+p018| jumping around a little bit. Why don’t you keep going on to talking through, telling you how to
+p018| answer the phone and that sort of thing, what happens throughout the day after that? (Inaudible)
+p018| and went.
+p018| JR: Ah, well, I remember they took me aside, and we sat in John Andrew’s room which is the
+p018| one next to JonBenet’s and she went through what I should do when we talked to the caller and I
+p018| must insist that I talk to JonBenet and that we need until 5 o’clock to raise the money. I’d
+p018| actually called my (inaudible) and arranged for the money. Ah, and I think we had by that time
+p018| started to wonder if one of the housekeepers might be involved. And there was some activity
+p018| around that direction. We waited until past 11 and then we, and then I think we were in the living
+p018| room and Linda said why don’t you take someone and look through the house and see if there’s
+p018| anything you notice that’s unusual. And Fleet and I, Fleet was standing there and said he’d go
+p018| with me. And we went down to the basement, went into the train room, which is, you know, the
+p018| train set is, and that’s really the only window that’s, would let in entrance into he basement. And
+p018| actually I’d gone down there earlier that morning, into that room, and the window was broken,
+p018| but I didn’t see any glass around, so I assumed it was broken last summer. I used that window to
+p018| get into the house when (inaudible) I didn’t have a key. But the window was open, about an
+p018| eighth of an inch, and just kind latched it. So I went back down with Fleet, we looked around for
+p018| some glass again, still didn’t see any glass. And I told him that I thought that the break came
+p018| from when I did that last summer and then, then I went from there into the cellar. Pull on the
+p018| door, it was latched. I reach up and unlatched it, and then I saw the white blanket, (inaudible).
+p018| TT: When you saw the white blanket, was JonBenet completely covered up? How was she
+p018| laying there, cause I wasn’t there that day.
+p018| JR: She was laying on the blanket, and the blanket was kind of folded around her legs. And her
+p018| arms were tied behind her head, and there was some pieces of black tape (inaudible) on her legs,
+p018| and her head was cocked to the side.
+p018| TT: (Inaudible)
+p018| JR: I’m all right.
+p018| TT: I know this is (inaudible) after you found JonBenet, and (inaudible) if you would, where
+p018| was Fleet at when that happened?
+=== p019 [layer] ===
+p019| JR: I don’t remember. We never, I was, I was, Fleet was behind me, but I don’t remember him
+p019| going from that point to when I brought her upstairs. He might have been right behind me, I just
+p019| was so . . .
+p019| TT: Can, could you tell me step-by-step when you found her, tell me how you picked her up and
+p019| tell me (inaudible).
+p019| JR: Right. I found her and I, the first hope of course is that she’s OK. I took the tape off her lips,
+p019| and her lips were blue. And I tried to untie her hands and her arms. She was stiff, and so I was
+p019| afraid that she was gone, and so I just picked her up, and screams, and the I went upstairs and
+p019| laid her down on the floor and I heard Suzanne, she said she’s dead.
+p019| TT: OK. Tell me, you talked about you picked her up. Again, I have to use for the tape more
+p019| than anything.
+p019| JR: I picked her up, you know, under her arms.
+p019| TT: So, she’s up and down.
+p019| JR: Uh-huh.
+p019| TT: OK. You carry her upstairs that way?
+p019| JR: Right.
+p019| TT: OK. Steve you have some questions?
+p019| ST: Well, let me follow up on this John. John I’m very sensitive to how tough this is, and you’ll
+p019| appreciate that we need to get through this. On that trip to the basement, shortly after 1 p.m. on
+p019| the 26th, Fleet showed you the window, the broken basement window.
+p019| JR: No, I, I think was the first one to enter the room.
+p019| ST: OK, but . . .
+p019| JR: I said, you know, this window’s broken, but I think I broke it last summer. It just hasn’t been
+p019| fixed. And it was opened, but I closed it earlier and we got down on the floor and looked around
+p019| for some glass just to be sure that it hadn’t been broken again.
+p019| ST: And Fleet had talked about earlier being down there, I think alone at one point, and
+p019| discovering that window. When you say that you found it earlier that day and latched it, at what
+p019| time of day was that?
+p019| JR: I don’t know. I mean it would have been probably, probably before 10 o’clock.
+p019| ST: Was that prior to Fleet’s first trip down?
+=== p020 [layer] ===
+p020| JR: I didn’t know he was in the basement. I didn’t know that. I mean other than that trip with
+p020| me.
+p020| ST: And on the trip that you latched the window, were you alone when you went down and
+p020| latched the window?
+p020| JR: Yep.
+p020| ST: And on this, what I’m assuming is only your second trip to the basement on the 26th with
+p020| Fleet, how much time did you spend in the basement before moving to the cellar room door?
+p020| JR: Not very much time. A minute maybe, or less, probably less than that.
+p020| ST: And when you moved to that cellar room door to open the door, did you move the tag on the
+p020| top of the door?
+p020| JR: Yeah.
+p020| ST: And did you open the door?
+p020| JR: Yeah.
+p020| ST: And did you open the door?
+p020| JR: Uh-huh.
+p020| ST: And was the light on or off?
+p020| ST: I think it was off.
+p020| ST: And did you turn the light on?
+p020| JR: Probably, I don’t remember specifically turning it on, but probably would have, it’s a dark
+p020| room.
+p020| ST: From the time you opened the door of the cellar room, when did you discovered your
+p020| daughter, was this a fraction of a second or a matter of seconds, give me an idea.
+p020| JR: Instant. I mean, as soon as I opened the door I saw the white blanket. And I knew, I just saw
+p020| a blanket, and I knew that was our, you know.
+p020| ST: and was it then you instantaneously opened the door, saw the blanket, you may or may not
+p020| have turned the light on?
+p020| JR: Uh-huh.
+p020| ST: You don’t know? In all fairness.
+=== p021 [layer] ===
+p021| JR: In fact, I don’t remember.
+p021| ST: OK. And then moved to your daughter. Did Fleet accompany you into that room?
+p021| JR: I don’t remember him being there. But I just, I mean I don’t, I remember later thinking I
+p021| didn’t hear Fleet scream out or call for help or say anything at all, and that frankly seemed odd,
+p021| but I might have just been out of my mind, I don’t know. I don’t remember, I don’t remember
+p021| him, I mean once I went to that door from, and when I took those stairs, I don’t remember where
+p021| Fleet was.
+p021| ST: Was it fairly immediate in which you removed the tape and the binding?
+p021| JR: I immediately moved the tape.
+p021| ST: The tape first?
+p021| JR: Yeah.
+p021| ST: And do you recall if you just simply discarded the tape on to the ground?
+p021| JR: I just, yeah, I just, I don’t know what I did with it, but I just discarded it.
+p021| ST: And when you say you undid the binding, was that a knotted fashion around both wrists?
+p021| JR: Yeah. I tried to get her, I tried to get it completely undone. So when I took her upstairs, it
+p021| was still partially around her wrist.
+p021| ST: John, again, how was she positioned on the blanket, was her head to the south end of the
+p021| cellar room?
+p021| JR: Ah, her head was, well the door is on the east side, and her head was going towards the
+p021| inside of the cellar. So, her feet were closest to the door. I guess, and, I could draw it for you, I
+p021| mean it was, trying to think of my directions.
+p021| TT: Is it OK if I have Ann sketch out how . . .
+p021| PB: If you want her to.
+p021| TT: That would be helpful for us.
+p021| END OF SIDE 1
+p021| JR: The door opens this way, (inaudible), her hand was here.
+p021| ST: And was the line of sight immediate from where you opened the door?
+p021| JR: Virtually, I mean.
+=== p022 [layer] ===
+p022| ST: OK.
+p022| JR: Like it, I mean just as soon as I opened the door I saw a white blanket.
+p022| ST: And was it almost simultaneous to removing the tape and bindings that you picked up your
+p022| daughter and moved out of that room with her?
+p022| JR: Not simultaneous. I mean I, bent over and I felt her checks and just talked to her and, I
+p022| picked her up quickly and took her upstairs.
+p022| TT: John, again I’m not sure if I got the sequence right. You talked about you screamed out also,
+p022| and Patsy talked about that too. Does that mean when you first went in through the door.
+p022| JR: No, this was when I was carrying her upstairs, as I came out of the door, I just remember
+p022| him screaming.
+p022| TT: Did he say anything or was he just . . .
+p022| JR: No, he was just screaming for attention, I guess. As I was . . .
+p022| ST: And at that point, and certainly I can understand this, you don’t know necessarily where
+p022| Fleet was positioned. Do you recall coming out of the room and seeing Fleet at all?
+p022| JR: Coming, I don’t remember that.
+p022| ST: OK. Do you recall when you went up the stairs, Fleet being upstairs at that point?
+p022| JR: No, I don’t remember. At the point I saw the blanket until I laid her on the floor, I don’t
+p022| remember where Fleet was.
+p022| ST: And did you ever make a second trip, you never went back down to the basement, is that
+p022| correct?
+p022| JR: That’s correct.
+p022| ST: And on the morning of the 26th, you made one trip alone to the basement, and it was only on
+p022| the second trip with Fleet that you, then shortly thereafter that you went to this basement room?
+p022| JR: Right.
+p022| ST: OK. When you had previously broken that basement window to gain entry to the home
+p022| when you had been locked out, can you approximate what month that was?
+p022| JR: Well, I think it was last summer. Because Patsy was up at Lake (inaudible) all summer, and
+p022| it would have been July or August probably, somewhere in that time frame.
+p022| ST: Did you remove that grate and get down into the window well?
+=== p023 [layer] ===
+p023| JR: Uh-huh.
+p023| ST: And what did you use to break the pane?
+p023| JR: Ah, I don’t remember. Might have been my foot, I don’t know.
+p023| ST: OK. You reach in, I’m assuming, unlatched it and gain entry through that small window.
+p023| JR: Yeah.
+p023| ST: Did you then replace the grate onto that window well?
+p023| JR: Oh I probably would have done it that night. I’m sure I didn’t the next morning or, you
+p023| know, or thereafter.
+p023| ST: Did you remove that whole grate off onto the, off the well, to jump down there and get in?
+p023| JR: Ah, probably. I don’t remember.
+p023| ST: Is there any reason that window went unrepaired?
+p023| JR: No. I mean it’s, Patsy usually took care of those things, and I just rarely went to the
+p023| basement, so it just, I guess, got overlooked. Although she did think that she asked the cleaning
+p023| lady’s husband to fix it over Thanksgiving when they were doing some repair work there, but I
+p023| don’t know if that’s ever been confirmed whether he fixed it or not.
+p023| ST: And you mentioned when you went down in the morning, the 26th, and it was unlatched, did
+p023| that strike you as odd or did you bring that to anybody’s attention?
+p023| JR: I, I don’t know. I mean when I was, I think, yeah, I think it probably struck me as a little
+p023| odd, but it wasn’t, I mean sometimes that window would be open because the basement got hot,
+p023| or one of those windows would be opened. So it wasn’t . . .
+p023| ST: Particularly unusual?
+p023| JR: It was dramatically out of the ordinary, but, that is, I thought about it.
+p023| ST: Tom, am I interrupting you?
+p023| TT: No, go ahead.
+p023| ST: OK. Sir, I have a question regarding the security of the home on the night of the 25th, which
+p023| led to the morning of the 26th, and I don’t know if you’ve had an opportunity to review the police
+p023| reports that were provided to you.
+p023| JR: I scanned them.
+=== p024 [layer] ===
+p024| ST: Did those, what you read in those, are those factual?
+p024| JR: Well, they was a couple of areas where I think there was some misunderstanding or wasn’t
+p024| correct. I did not check every door in the house the night before. I don’t think I checked any
+p024| door. I think I was tired, wanted to go to bed, get up early. Ah, and I think the other part I noted
+p024| in there was they said I read to both kids before I went to bed, and that did not happened. What
+p024| happened was the kids went to bed and then I read to myself in bed.
+p024| ST: John, let me ask you this. Do you attribute that to simply an officer’s error in recollection or
+p024| might you have said that and . . .
+p024| JR: I wouldn’t have said that. I think it might have been, maybe the way I said it, that was
+p024| misinterpreted, but we clearly did not read to the kids that night. JonBenet was asleep, we
+p024| wanted Burke to get to sleep, so we could get them up early the next morning, so . . .
+p024| ST: You mentioned on the morning on the 26th after the note was discovered, certainly you
+p024| wanted to check on your son, and you went and he was in his room unharmed, I’m assuming.
+p024| And it was a conscious decision or did you simply want to get back to Patsy, to let him sleep
+p024| through this episode?
+p024| JR: Well, I think he was asleep and that was the best place for him to be for awhile.
+p024| ST: And then later in the morning, and I’m guessing and correct me if I’m wrong, but it’s 7 or 8
+p024| o’clock at some point, you went up and awaked him, and he ultimately went to the White’s
+p024| home. Did he stay in his room, was he undisturbed this whole time?
+p024| JR; Uh-huh.
+p024| ST: OK.
+p024| JR: I think so.
+p024| ST: What phone did Patsy use to call for help that morning?
+p024| JR: The kitchen phone.
+p024| ST: And do you recall, and you only speak for yourself, can you tell me the movement of the
+p024| note, was it lying on the floor, and did you leave it undisturbed, or did you grab it in your hand
+p024| and . . .
+p024| JR: Ah, inaudible) in the hallway, I grabbed it my hand and then remember specifically laying it
+p024| out on the floor, so I could read the whole thing really fast and then at one point we gave it to the
+p024| first fellow who came in. And then I think, (inaudible) I lost track after that.
+=== p025 [layer] ===
+p025| ST: You said you had a minute or a moment you were able to briefly read the police reports that
+p025| you were provided. At one point, I think that Detective Arndt notes that you were unaccounted
+p025| for that morning. Is that any time the morning of the 26th, John, that you left the house?
+p025| JR: No.
+p025| ST: OK. It would be no reason, a neighbor or anybody else, would account for you outside the
+p025| home that morning?
+p025| JR: No. I didn’t leave the house until we left it for good at almost 1:30.
+p025| ST: John, do you know who this person is from Shreveport who has communicated with us and
+p025| is indicating that they’re a friend of yours?
+p025| JR; Huh uh.
+p025| ST: And again, just for the tape, that was a . . .
+p025| JR: No, no I do not.
+p025| ST: OK.
+p025| JR: I have lots of new friends I didn’t know about.
+p025| ST: Certainly, and am I correct in assuming then that this women from Tucson is in that same
+p025| category?
+p025| JR: Bullshit. I have no clue who she is.
+p025| ST: John, as you know that I have been over at Access, and done a number of, by checking on a
+p025| number of people over there, is there anybody that you feel that we’ve missed that there is
+p025| further inquiry?
+p025| JR: Well, I think, I mean hopefully we give you everybody that we’ve identified just, and
+p025| certainly one of the first persons that we mentioned I think was this Jeff Merrick, who was
+p025| discharged and left in a very disgruntled manner. There was a person that came up, which I think
+p025| they’ve given you the name, I can’t remember the names. Somebody out of our tech support
+p025| group, who was really a real strange case, and a, I think (inaudible) mentioned his name. I didn’t
+p025| even know him, but.
+p025| ST: I know who you’re talking about.
+p025| JR: Well, three or four really strange people that we’ve fired, terminated.
+=== p026 [layer] ===
+p026| ST: John, can you think back and, I’ll tell you I feel in some aspects I know you’re life better
+p026| than my own family’s, but as far back as Microsouth and APG, the mergers to Access, is there
+p026| anybody, been anybody that’s been stepped on, squeezed out . . .
+p026| JR: Well, the ah, and if I go way back, that is go back to early 80’s I guess, we have formed a
+p026| company with a group out of Syracuse, and ran for a couple of years in Atlanta initially. Closed
+p026| down and a business loss, a hundred and fifty thousand maybe something like that. And that was
+p026| not a pleasant party because it was some hurt feelings. That could be on that goes back for 25
+p026| years.
+p026| ST: Well, we’re willing to do whatever it takes. Is there a specific individual?
+p026| JR: Well, the individuals were a guy named Hurb Webb, W-E-B-B and his partner Charles
+p026| Grosser.
+p026| ST: And they are still findable today?
+p026| JR: Ah, probably in Syracuse. That’s really been the only business deal we’ve ever had where
+p026| there has never been any acrimony, and it was not, there were no lawsuits. I think everybody as
+p026| disappointed because that, the relationship didn’t work out. We never communicated again, so.
+p026| ST: John, this $118,000, is that a, do you believe that to be tied to your 95 bonus paid in 96?
+p026| JR: Well, that’s, I mean that occurred to me later as I started to think about what that number
+p026| meant, and I thought, gee that might have been the net amount of my bonus. I didn’t even know
+p026| that until we had, we went back and looked. And that was paid in February of 96, and was
+p026| $118,223 or something like that. And I think that’s a plausible place where that number could
+p026| have come from, and it certainly showed up in every pay stub of mine from then on, through the
+p026| rest of the year. It was deferred compensation, so separate out of your gross pay. The only other
+p026| logical theory that I’ve heard is this one that apparently you found a small book or a bible with
+p026| some verses circled. And Father Rol also said I heard that 18th Palms was a very vengeful
+p026| Psalms. And those are the two logical theories I’ve heard for that number.
+p026| ST: Tom, I want to keep going here for a minute, if you’re OK with that. John, as our times is
+p026| short, you are certainly aware that we’re going to put some hard questions to you today. There is
+p026| no doubt about that, and we got through it with Patsy and her attorney, and we’ll do the same
+p026| here. But one of the things we ask ourselves is if this was an outside intruder who came into the
+p026| home and did this, who would bare such a hatred or a grudge. Certainly along those lines, as you
+p026| know, and my preference would have been to ask you and have done it discretely. But we were
+p026| made aware of an infidelity of your marriage to Lucinda, and Lucinda shared that. And that has
+p026| been a person that we have not been able to find, and I can assure you, we asked this as
+p026| discretely as we could, as you can ask a question like that to certain person’s Is that somebody
+p026| that you would share with us?
+=== p027 [layer] ===
+p027| JR: Yeah. Her name was Gloria Williams. This was in the late 70’s. She worked for us, for me,
+p027| for three or four years I guess.
+p027| ST: APG?
+p027| JR: No, this was before all that. This was, she worked for, well the company that was formed
+p027| with this New York group was called Southern Peripherals Instruments. And she worked for that
+p027| company. We had her as a secretary. And that company, I don’t remember exactly when we
+p027| closed it down, but it would have been, well let’s see, kind of would been 79 or 80, cause I think
+p027| it was before Patsy and I got married.
+p027| ST: Do you have any idea if she is still in the Atlanta area?
+p027| JR: I don’t know. I have seen her in, since then. But she was, it’s really one of those things your
+p027| regret in life, but she was also a very, you heard of the movie Fatal Attraction, I didn’t go see it
+p027| because I think I could have written it.
+p027| ST: Well, with that said John, is she somebody that bares further inquiry in this case?
+p027| JR: It seems like a stretch since it’s been so long. But if I think back in my past and there was
+p027| people that I’ve angered, certainly I angered her.
+p027| ST: If we continue to have some sort of working relationship, is that something that certainly
+p027| through our attorney, you might assist us with?
+p027| JR: I’d be happy to.
+p027| ST: John, let me ask you, quite frankly I have several questions for you that are tough questions,
+p027| but have there been any infidelities on Patsy’s part in your marriage that would have let to bitter
+p027| feelings or . . .
+p027| JR: No.
+p027| ST: How about on your part?
+p027| JR: No.
+p027| ST: Is that a definitive no?
+p027| JR: Absolutely.
+p027| ST: John, I’ve noticed you made a comment on the 26thregarding, and it was a (inaudible)
+p027| comment, about this being an inside job. But if this was someone that you know who did this,
+p027| who would have had to best opportunity to have come into your home and move throughout your
+p027| home and wrote a note on a pad in your home to have done this?
+=== p028 [layer] ===
+p028| JR: Well, and that morning we had certainly focused on the cleaning lady. I mean she had free
+p028| reign of our house, she had a key, she had spent the weekend, well, had worked there on
+p028| Thanksgiving weekend, we were out of town. There had been some very bizarre behavior.
+p028| Shortly before we left town, she called and asked Patsy if she could borrow some money, and
+p028| Patsy said yes, and then she called, I think it was, I don’t know, Saturday, or something like that,
+p028| and was crying and had had a fight with her sister, and Patsy said her sister was really mean and
+p028| she hadn’t paid her rent and she threw her out of the house and then, (inaudible) happens. And
+p028| ah, that was my first suspicion, and it was, I think that comment was kind of formed on just
+p028| thinking that. And based on the room was just such an out of the way place that, I just don’t
+p028| anybody could have walked in off the street and . . . Normally it’s full of Christmas stuff. I mean
+p028| it’s just packed, you couldn’t get in, because we store all our Christmas stuff so, you know, it’s
+p028| ah. I mean, based on what I understand, there was a practice not and all of that. Somebody
+p028| obviously spent some time there, and I guess found their way around the house the same time,
+p028| but my, I mean my theory is that someone came in through the basement window. Because it
+p028| was a new Samsonite suitcase also sitting right under the window, and you would have had to,
+p028| you could have gotten into the house without that, but you couldn’t have gotten out that window
+p028| without something to step on. And to even have known those windows were there, wouldn’t
+p028| have been obvious to somebody who just was walking by. But . . .
+p028| ST: You talking about the window in the back, was not obvious?
+p028| JR: Yeah. No, I mean, yeah, it’s not obvious, but that is to me because that is the way to get into
+p028| the house, and we know that the grate could be pulled off and the windows were not painted shut
+p028| and, you know, it’s just I guess that’s why we never gave it much thought about . . .
+p028| ?: And we asked a couple of times that that grates kind of out of the way, and you have to, I
+p028| wouldn’t have known it was there. I mean, you can’t see from the back alleyway, you can’t see
+p028| from the front. It’s out of the ordinary, out of the way picture, excuse me, out of the way
+p028| window.
+p028| JR: Yeah. And when I went down and looked around the house that morning, and I think I’d
+p028| made a statement or at least I read, I know I said this, that all the doors were locked and I had
+p028| checked, I believe, every door on the first floor. And they were, appeared to be locked.
+p028| ST: So the morning of the 26th do you recall checking all the doors, and they were locked?
+p028| JR: I believed I checked all the first-floor doors, yeah. I did go out once. I went out to the door
+p028| that leads into the garage to see if it was locked because there’s a bunch of boxes piled in front of
+p028| it and you couldn’t get to it from the inside of the garage. So I did in fact go out of the house
+p028| once, which would have been for, you know, half a minute.
+p028| ST: And that was from where to where?
+=== p029 [layer] ===
+p029| ST: I went out the side door around to the back of the garage to see if that garage door into the
+p029| garage was locked.
+p029| ST: And then immediately back into the house?
+p029| JR: Yeah.
+p029| ST: And that wasn’t an excursion that exceeded 30 seconds?
+p029| JR: No, at max.
+p029| ST: John, one of the things, as you know better than anybody, at some point, if you’re not
+p029| involved in this, we’ve got to take you out of the bucket. And you’ve been in it for four months
+p029| and you certainly know why you’re in that bucket is you’re in the house, and I don’t need to say
+p029| anything more than that. But, and I ask this question of Patsy, and where it might come out if
+p029| (inaudible), but I’ll ask it. And I’m not asking you to take one, but if you were to take a
+p029| polygraph, how would you do?
+p029| JR: Well, what I’ve been told is that, and I felt tremendous guilt after we lost JonBenet, because
+p029| hadn’t protected her, like I failed as a parent. And was told that that’s, with that kind of emotion
+p029| you shouldn’t take a lie detector test because you did have that guilt feeling, and, but, so I don’t
+p029| know about the test, but I did not kill my daughter if that’s what you want to ask me. She was the
+p029| most precious thing to me in the world. So if the lie detector test is correct and it was done
+p029| correct, I’d pass it 100%.
+p029| ST: John, let me tell you this, I feel like an encyclopedia salesman sometimes, because I‘ve gone
+p029| to a number of people in this thing, and it’s hard to convince somebody to take a polygraph test.
+p029| But I’ve been successful on occasion with some people that I’ve been concerned about, and used
+p029| what I’ve been told, is one of the ten best FBI calligraphers to do that. And I’ll ask you point
+p029| blank, at some point in this, would you take a polygraph?
+p029| JF: I would be insulted if you ask me to take a polygraph test, frankly. I mean if you haven’t
+p029| talked to enough people whose telling you what kind of people we are. You guys, I mean, I will
+p029| do whatever these guys recommend me to do. We are not the kind of people you’re trying to
+p029| make us out to be.
+p029| ST: And John, let me respond to that, but go ahead.
+p029| JR: And, it’s a tragic misdirection I think that you’re on. And the sooner we get off of that, the
+p029| sooner we’ll find who killed JonBenet.
+p029| ST: And John, let me tell you my simple heartfelt response to that, and Pete’s heard this before.
+p029| Decisions are made at pay grades above ours.
+p029| JR: I understand.
+=== p030 [layer] ===
+p030| ST: What is sometimes done and not done. But we’re dedicated to pursuing the right path and
+p030| the truth in this thing. And you’re absolutely right, John, in that I have talked, and you know I’ve
+p030| talked to friends and neighbors and family and associates.
+p030| JR: You’re extremely thorough.
+p030| ST: Well, take that as a compliment, but if you didn’t do this, I’ll go to bad as I did with John
+p030| Andrew, I exhausted John Andrew and made sure that there was no way that have could have got
+p030| a flight between Atlanta in the middle of the night and to the point I checked flight schedules and
+p030| passenger list. I’ll do the same for you, so I’m not taking it personally, because I don’t think it’s
+p030| directed at me as to . . .
+p030| JR: It’s directed into the direction that the effort has been made, in my, from my visibility, and
+p030| all I see is a lot of effort and time and money being spent to try and categorize Patsy and I as
+p030| child abusers and that can’t be further from the truth.
+p030| ST: Well, John, I’ll tell you this. I’ve sat in a North Carolina jail cell with a suspected child
+p030| serial killer, hoping that I could put him in Boulder on December 26. So there’s two sides to that,
+p030| and it doesn’t sell papers when I’m chasing when it’s not John Ramsey.
+p030| JR: I know that.
+p030| ST: But with that said John, let me say this. You said on CNN, we’re not a big department, these
+p030| things don’t happen every day anywhere. So we defer to experience as well, and we go to the
+p030| guys at the FBI and say help us, you know. You’re the experts in this thing. And just let me
+p030| through my concern out and you don’t have to respond, and John, certainly I’m not pointing a
+p030| finger at you. But the FBI, these guys who do it everyday, say Steve, there were clearly steps
+p030| taken in this case to make this look like something it wasn’t. This is how it happens in the
+p030| movies, it is not how it happens in real life. And they said all that was done, was done, and all
+p030| that was made, was made to make this look like something that wasn’t there. And one theory, at
+p030| least, is that something happened in the house that may have been accidental that turned to panic
+p030| that turned to cover-up. And . . .
+p030| JR: That’s a false theory.
+p030| ST: OK.
+p030| JR: That’s baloney.
+p030| ST: But.
+p030| JR: and that, anyone that knows Patsy and I can tell you that that is total bullshit. Pardon my
+p030| French.
+p030| ST: John, are you involved in any way in the death of your daughter?
+=== p031 [layer] ===
+p031| JR: No.
+p031| ST: Are you involved in any way with the preparation of that note?
+p031| JR: No.
+p031| ST: There is now ay then, I’m assuming John, and I’m not making this adversarial because I
+p031| have a great deal of affinity for you personally. Whether you hate me or like me or indifferent to
+p031| me, I will make the commitment to you as I have from the start, that I will go to the ends of the
+p031| earth to find the truth about your daughter. And I don’t care if it was you or whoever it was, that
+p031| is what I’m committed to do.
+p031| JR: And I’m delighted to hear that. I mean, want the killer of my daughter found. And I will do
+p031| the same thing. I will spend every dime I have, I will spend every minute of time I have if that’s
+p031| what it takes, to find who killed her.
+p031| ST: Well, let’s work on getting you out of the bucket, if that’s the right thing to do, and go the
+p031| right direction.
+p031| JR: Well . . .
+p031| ST: And I’m not saying there’s a sole direction in this, John, because I can tell you, more often
+p031| than working the John Ramsey lead, I’m working the stranger, intruder leads.
+p031| JR: And I know, I know you guys have worked on some other things and that unfortunately
+p031| been, we’ve become kind of story for the press to play with and we can live with that, but what I
+p031| want to be sure of is that we’re spending our time finding who did this.
+p031| TT: And John, I can address that. I can assure you that we have so many people to look at.
+p031| Unfortunately, the other people we look at don’t sell papers, and to be frank with you, and these
+p031| papers don’t know what we’re doing. There’s a lot of speculation why we’re doing this, we’re
+p031| doing that, this and that, and that’s pure speculation. I don’t sit down with newspapers and talk to
+p031| them, I don’t have a reason to, and I can assure that the people that work on this investigative
+p031| team don’t do that. So they don’t have any inside stories to, who we’re looking at, what we’re
+p031| doing. In fact to be honest with you, nobody knew these guys were out in North Carolina, when
+p031| we were out in North Carolina, they found out afterwards. Because that doesn’t sell the
+p031| newspapers. Unfortunately, you guys do. So there’s two sides of the story here. We’re not just
+p031| focused on you and Patsy, there’s a whole list of people; we’ve got to get people off the list, is
+p031| solely what we’re doing.
+p031| JR: OK.
+p031| ST: Everything as far as we’re concerned today John, has it been freely voluntarily offered and
+p031| truthful?
+=== p032 [layer] ===
+p032| JR: Yeah.
+p032| ST: And do you anticipate, as I do, after when we can exclude you, to participate with us from
+p032| our side of the table, to get the right thing done?
+p032| JKR: I want the right thing done, absolutely. I want the killer of my daughter found.
+p032| ST: Well you know my commitment. And John, I can tell you this, seven days a week, with
+p032| probably days off since this thing started, and that’s a hundred-hour work week, we’re putting in.
+p032| JR: I know, I know that.
+p032| ST: OK. That’s all I have for now. Let’s get off this topic.
+p032| TT: Actually let’s back up for just a second on a couple of things. I know Bryan, it’s 10 to 5, we
+p032| don’t need to keep going on. I’ve got just a couple of things. Let me, John, you mind putting
+p032| your name on this, that this is your note, or this is your drawing that you wrote marking in some
+p032| way that you put the date down, being the 30th of April 97.
+p032| BM: We would like a copy of that before we leave today.
+p032| TT: We can do that. Also put the case number up at the top and the (inaudible) stage one, if
+p032| that’s what it was, with my signature.
+p032| JR: OK.
+p032| TT: Second, John, let me have, we going to have back here for just a second, you got up,
+p032| showered and got dressed, did Patsy get up and shower and dress that morning?
+p032| JR: Well, she got up, I mean she was downstairs. I don’t remember if she took a shower or not.
+p032| She was, I think she was dressed when I saw her first.
+p032| TT: And I know you guys are, the dressing room is kind of split there.
+p032| JR: Right.
+p032| TT: Normally, can you hear Patsy move around on her side of the room?
+p032| JR: No, not usually.
+p032| TT: Do you recall whether she had make-up on, hair brushed out and everything, when she
+p032| came up and was yelling at you?
+p032| JR: I don’t remember.
+p032| TT: And, I might have missed this, I didn’t catch it on my notes, you got out of bed first that
+p032| morning, did you get out or did she get out?
+=== p033 [layer] ===
+p033| JR: I got up first.
+p033| TT: OK. And let’s also hop back to the grate for just a second, cause I picked the grate up, it’s
+p033| really heavy, I mean fairly heavy. Picked it up, moved it out of the way, kind of hopped down, I
+p033| mean first peaked into that window, hopped down into that window well, you ended up, have to
+p033| kick the window, break the window somehow, reach in and unlatch it. How far of a drop is it, or
+p033| is it difficult I should say, to drop from the window well.
+p033| JR: No.
+p033| TT: It seem like it’s, for me I think it’s probably . . .
+p033| JR: That high.
+p033| BM: Do you want an estimate of that?
+p033| TT: Certainly.
+p033| JR: it’s probably, I don’t know, four feel maybe, five feet.
+p033| TT: OK. But on the outside you’ve got that kind of skinny narrow window well. Did you have
+p033| an difficulty sliding into that or sliding down the wall?
+p033| JR: Yeah, well, as I recall, I did it at night and I had a suit on, and I took my suit off and did it in
+p033| my underwear. But, it’s not easy, I mean you can get in that way, you get dirty, but.
+p033| TT: It’s not a graceful way to get in.
+p033| JR: No, no.
+p033| TT: It’s difficult because of the angles.
+p033| JR: Right.
+p033| TT: All right.
+p033| ST: Tom, let me just ask John this. Do you sit down and slide through, buttocks first if you will,
+p033| through a window like that or, do you recall how you went through the actual window, John?
+p033| JR: I don’t I mean, I don’t remember. Seems like, I mean, I don’t remember, but I think I would
+p033| probably gone in feet first.
+p033| ST: Feet first, backwards?
+p033| JR: Yeah.
+p033| ST: And when you went through in your underwear, were you wearing shoes or?
+=== p034 [layer] ===
+p034| JR: I still had my shoes on, yeah.
+p034| ST: And were those with a suit, were they business shoes.
+p034| JR: They were probably, probably those shoes.
+p034| St: OK. And what are those shoes?
+p034| JR: Business shoes.
+p034| ST: And for the record, are those, brown lace-up, men’s business
+p034| JR: Oxford, not these shoes, but they are shoes that I wear with a suit, just a pair of business
+p034| shoes, dress shoes.
+p034| TT: John, when you went down in the basement the first time and found the broken window, it
+p034| was unlock, you latched it, did you notice that the window, excuse me, if you notice if the room
+p034| was overly cold or anything like that?
+p034| JR: No, it wasn’t. I didn’t notice that it was.
+p034| TT: OK. And you were fully dressed when you went through the house/
+p034| JR: Ah,
+p034| TT: Considering what time of morning it was.
+p034| JR: Yeah, I’m sure I was, yeah.
+p034| TT: OK. You remember any lights on in the basement when you went down the first time?
+p034| JR: Ah, no, not specifically, I don’t I mean, I don’t remember if any were on the first time.
+p034| TT: Do you remember turning on lights?
+p034| JR: Well, I would have had to to see my way around, I’m sure I did.
+p034| TT: John, would you be willing to come back at a later date, time to help us with this, go over
+p034| anything else that we need to go over. Obviously, through Bryan, but any other questions that
+p034| come up, any names that you have that we haven’t looked at yet, any problems to giving those to
+p034| Bryan and then to us?
+p034| JR: I think, hopefully, we’ve given you every piece of information that we have, and will
+p034| certainly continue to do so.
+p034| BM: We do not have a problem with that. What we are trying to do is to now drown you with
+p034| the same kind of nonsense you’re drowning in from the outside, cause we get it too. We’ve tried
+=== p035 [layer] ===
+p035| to give you the things that we think may have something to them. We are absolutely willing to
+p035| continue to do that.
+p035| TT: OK. Again, Patsy came up with a couple of people, specifically like a list of the
+p035| construction people that have been in your home since . . .
+p035| JR: there’s been catering people in there, I mean that, unfortunately, there’s been a lot of people
+p035| in our home. We had a home tour a few years ago.
+p035| TT: OK. One of the things we asked Patsy for was a list of the contractors that’s been back in
+p035| the house since the end of December, to replace the carpet, clean up the mess we made. We want
+p035| those kind of things.
+p035| JR: I see (Inaudible)
+p035| TT: OK. You guys could call me, but I’m available 24 hours a day, Bryan’s got my card in case
+p035| you need to reach me. You can reach me personally or through Pete any time of day in case you
+p035| guys hear something.
+p035| ST: Just for the tape, the warrant of obligations it’s 5 p.m. and we’ll conclude the day, and John
+p035| we sincerely appreciate your coming down here.
+p035| JR: You’re welcome. And I know you guys work hard and put in a lot hours. What’s important
+p035| to me is being put them in the right direction. No, ah, I know you’re . . .
+p035| ST: The intentions are right on the meat and potatoes of this thing that are working it every day,
+p035| so . . .
+p035| BM: We’ll accept that.

@@ -1,0 +1,39 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: Ramsey_ransom_note_FortLewis_forensic_reference.pdf
+# source sha256: 5c45ba94acd199660b48920eabf6c6f632ad1991122bc5f4bad494760811af30 | builder 2
+# built: 2026-12-04 | pages: 1 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| JonBenet Ramsey ransom note (1996)
+p001| Mr. Ramsey,
+p001| Listen Carefully! We are a group of individuals that represent a small foreign faction. We
+p001| respect your bussines, but not the country that it serves. At this time, we have your
+p001| daughter in our possession. She is safe and unharmed and if you want her to see 1997,
+p001| you must follow our instructions to the letter.
+p001| You will withdraw $118,000.00 from your account. $100,000 will be in $100 bills and
+p001| the remaining $18,000 in $20 bills. Make sure that you bring an adequate size attaché to
+p001| the bank. When you get home you will put the money in a brown paper bag. I will call
+p001| you between 8 and 10 am tomorrow to instruct you on delivery. The delivery will be
+p001| exhausting so I advise you to be rested. If we monitor you getting the money early we
+p001| might call you early to arrange an earlier delivery of the money and hence a earlier
+p001| pickup of your daughter.
+p001| Any deviation of my instructions will result in the
+p001| immediate execution of your daughter. You will also be
+p001| denied her remains for a proper burial. The two gentlemen
+p001| watching over your daughter do not particularly like you so
+p001| I advise you not to provoke them.
+p001| Speaking to anyone about your situation, such as Police,
+p001| F.B.I., etc., will result in your daughter being beheaded. If
+p001| we catch you talking to a stray dog, she dies. If you alert
+p001| bank authorities, she dies. If the money is in way marked or
+p001| tampered with, she dies. You will be scanned for electronic
+p001| devices and if any are found, she dies. You can try to
+p001| deceive us, but be warned we are familiar with law JonBenét Ramsey
+p001| enforcement countermeasures and tactics. You stand a 99%
+p001| chance of killing your daughter if you try to outsmart us. Follow our instructions and you
+p001| stand a 100% chance of getting her back. You and your family are under constant
+p001| scrutiny, as well as the authorities. Don't try to grow a brain John. You are not the only
+p001| fat cat around so don't think that killing will be difficult. Don't underestimate us, John.
+p001| Use that good, Southern common sense of yours. It's up to you now John!
+p001| Victory!
+p001| S.B.T.C.

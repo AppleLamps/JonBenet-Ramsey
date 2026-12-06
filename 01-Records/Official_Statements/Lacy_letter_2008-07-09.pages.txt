@@ -1,0 +1,72 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: Lacy_letter_2008-07-09.pdf
+# source sha256: 3508c755b3187ed3506d880320039fe92ac0f6150941c388ba6fe095ff8ccdd3 | builder 2
+# built: 2026-12-04 | pages: 2 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| LACY LETTER TO JOHN RAMSEY
+p001| July 9, 2008
+p001| Mr. John Ramsey,
+p001| As you are aware, since December 2002, the Boulder District Attorney's Office has been
+p001| the agency responsible for the investigation of the homicide of your daughter, JonBenet.
+p001| I understand that the fact that we have not been able to identify the person who killed
+p001| her is a great disappointment that is a continuing hardship for you and your family.
+p001| However, significant new evidence has recently been discovered through the application
+p001| of relatively new methods of DNA analysis. This new scientific evidence convinces us
+p001| that it is appropriate, given the circumstances of this case, to state that we do not
+p001| consider your immediate family including you, your wife, Patsy, and your son, Burke, to
+p001| be under any suspicion in the commission of this crime. I wish we could have done so
+p001| before Mrs. Ramsey died.
+p001| We became aware last summer that some private laboratories were conducting a new
+p001| methodology described as "touch DNA." One method of sampling for touch DNA is the
+p001| "scraping method." This is a process in which forensic scientists scrape places where
+p001| there are no stains or other signs of the possible presence of DNA to recover for analysis
+p001| any genetic material that might nonetheless be present. We contracted with the Bode
+p001| Technology Group, a highly reputable laboratory recommended to us by several law
+p001| enforcement agencies to use the scraping method for touch DNA on the long johns that
+p001| JonBenet wore and that were probably handled by the perpetrator during the course of
+p001| this crime.
+p001| The Bode Technology laboratory was able to develop a profile from DNA recovered from
+p001| the two sides of the long johns. The previously identified profile from the crotch of the
+p001| underwear worn by JonBenet at the time of the murder matched the DNA recovered
+p001| from the long johns at Bode.
+p001| Unexplained DNA on the victim of a crime is powerful evidence. The match of male
+p001| DNA on two separate items of clothing worn by the victim at the time of the murder
+p001| makes it clear to us that an unknown male handled these items. Despite substantial
+p001| efforts over the years to identify the source of this DNA, there is no innocent explanation
+p001| for its incriminating presence at three sites on these two different items of clothing that
+p001| JonBenet was wearing at the time of her murder.
+p001| Solving this crime remains our goal, and its ultimate resolution will depend on more
+p001| than just matching DNA. However, given the history of the publicity surrounding this
+p001| case, I believe it is important and appropriate to provide you with our opinion that your
+p001| family was not responsible for this crime. Based on the DNA results and our serious
+p001| consideration of all the other evidence, we are comfortable that the profile now in
+p001| CODIS is the profile of the perpetrator of this murder.
+=== p002 [layer] ===
+p002| To the extent that we may have contributed in any way to the public perception that you
+p002| might have been involved in this crime, I am deeply sorry: No innocent person should
+p002| have to endure such an extensive trial in the court of public opinion, especially when
+p002| public officials have not had sufficient evidence to initiate a trial in a court of law. I have
+p002| the greatest respect for the way you and your family have handled this adversity.
+p002| I am aware that there will be those who will choose to continue to differ with our
+p002| conclusion. But DNA is very often the most reliable forensic evidence we can hope to
+p002| find and we rely on it often to bring to justice those who have committed crimes. I am
+p002| very comfortable that our conclusion that this evidence has vindicated your family is
+p002| based firmly on all of the evidence, including the reliable forensic DNA evidence that has
+p002| been developed as a result of advances in that scientific field during this investigation.
+p002| We intend in the future to treat you as the victims of this crime, with the sympathy due
+p002| you because of the horrific loss you suffered. Otherwise, we will continue to refrain from
+p002| publicly discussing the evidence in this case.
+p002| We hope that we will one day obtain a DNA match from the CODIS data bank that will
+p002| lead to further evidence and to the solution of this crime. With recent legislative changes
+p002| throughout the country, the number of profiles available for comparison in the CODIS
+p002| data bank is growing steadily. Law enforcement agencies are receiving increasing
+p002| numbers of cold hits on DNA profiles that have been in the system for many years. We
+p002| hope that one day soon we will get a match to this perpetrator. We will, of course,
+p002| contact you immediately. Perhaps only then will we begin to understand the
+p002| psychopathy or motivation for this brutal and senseless crime.
+p002| Respectfully,
+p002| Mary T. Lacy
+p002| District Attorney
+p002| Twentieth Judicial District
+p002| Boulder, Colorado

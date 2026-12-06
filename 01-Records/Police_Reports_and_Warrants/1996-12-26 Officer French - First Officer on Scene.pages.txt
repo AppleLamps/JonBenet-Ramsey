@@ -1,0 +1,309 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1996-12-26 Officer French - First Officer on Scene.pdf
+# source sha256: 016f909bbaec01c0ab8b21b596d72874fca5ffb12fb54b068ff0f252030a0022 | builder 2
+# built: 2026-12-04 | pages: 4 | OCRed pages: 4
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| FIELD REPORT CASE NO.
+p001| NARRATIVE AND SUPPLEMENT
+p001| P4b- 2/97!
+p001| DATE OF REPORT (mo.Gayiyear) Te COMPLAINANT VICTIM.
+p001| 1300 Rae Sty
+p001| X-STOLEN ©-DAMAGED R-RECOVERED
+p001| |SERIL GER] VALUE ROSS) RECOVERED ; [DESCAPTION
+p001| ARRATIVE: I respond. 7, Sth st. in the city and county of |Boulder, Coloxiado
+p001| i |at_ approximately 0 ho on the 26th of Decemb 996 on a rep lof 3 possip *7
+p001| kidnapping, Upon arriva met with a distraught P 2 Ramsey landlher husband, John. L secescsx taeaaione| =
+p001| cd a ljohn advised me that their s nn generarAe i
+p001| 5
+p001| nine year old son, Burke, was asleep upstairs. John directed me cls h_the house and
+p001| 6
+p001| of the kitchen ares. He told me that his wife had found the note Le @ bottom Btep of
+p001| 2_spiral sta which led to the upper leveib of the house. (i'm uncerta: bout who
+p001| h ssion
+p001| \ I spoke with Mr. and Ms. Ramsey while Burké continued to si is. Ramsey] told me setae adele
+p001| : hats ad_gone into JonBenet's room at about! 0545 hours to wake al in preparation
+p001| 14
+p001| =p nd then discovered the note as she walked down the stairs: Shaq immediate Laon: tacaatoe| a i
+p001| inane |__|
+p001| 7
+p001| Ramsey A quick inspection of the interior of the
+p001| 18
+p001| | ndicated that there was no obvious signs of a (canara al Mr. Ramsey toid
+p001| 19
+p001| ‘s have an
+p001| alars yet nsid fe) he hous h Hi Qrma hev_ have E cal epeei Peed
+p001| a a eeei eer
+p001| g al_durting she
+p001| advised SGT Rdichenbsch that] it was
+p001| sue} veh vikh sot
+p001| and sali
+p001| TER? POF
+p001| —-53-Reporting Otficer: PR. Fhene No, 2YY Supervisor Approval:
+=== p001 [ocr, confidence 65] ===
+p001| FIELD REPORT [CASENO.i*” i
+p001| NARRATIVE AND SUPPLEMENT
+p001| fest. 2 «l Pqb- 21S!
+p001| “DATE OF REPORT (mo scayryear) a] ~~ (COMPLAINANT-VICTIM = ahi : SS :
+p001| fe ae ee eee
+p001| pate
+p001| a, X-STOLEN ©-DAMAGED PVRECOVERED
+p001| | ESCAIETION a oar ear = (Sen ~] || SR VALUE (LOSS) [RECOVERED
+p001| | INARRATIVE: I responded to 755 15th st. in the chty and county of| ‘Boulder, Colorado
+p001| i | 1 |
+p001| “! : vac approximately 0555 hours on the 26th of December 1996 on a retort of a possible
+p001| " idnavoson Upon arrival I met with a distraueht Patricia Ramsey and her husband. John._
+p001| B| ‘John advised me that their six vear old daughter. Jonbenet. was Wiad a _and chat their
+p001| s een gon, Burke, was asleep upstairs. John directed me 2 tihrough the ous and
+p001| _*\ pointed out a three page handwritten note seal ia laid oa the ‘Weeds floor 7 suse west
+p001| i! of the kicchen ares. He cold me that his wife nha found the note lon the bottom ‘step of
+p001| _* _l@ sviral staircase which led to the upper level of the house. Pe ea who.
+p001| ‘| moved the note.) The note advised the Ramsey's — laa their daughter wais in the possession
+p001| = of a eroun of susvects and demanded a ransom of $118.000.00. to_ le delivered by a means
+p001| : | eae to them later in a_subseauent telephon: call. — —- it -
+p001| } ie _I spoke with Mr. and Ms. Ramsey while Burk: continued to sleep. Ms. Ramsey told me_
+p001| = that she had gone into JonBenet's room at about! 0545 hours to wale her in preparation
+p001| coal ifor_a shore trip the familv was to take later that dav. She fount Jonbenet' 5 room
+p001| | __lemptv and chen discovered the note as she walkel down the stairs. She i=-ediately ms
+p001| 16 |
+p001| —ealled 1 the police. : = en i a =F
+p001| aBAR- 7 | A auick inspection of the interior of the house, as well as talking to Mr.) Ramsey,
+p001| | “indicated that there was no obvious signs of a forced entry or wlicunsiun, Mie Rascey toid
+p001| eau me that the house appeared to be locked up as tr had been left. The menser'e have an
+p001| ee __alaza systen inside of the house vhich was not. neacad.. as. his ndrenl for chem. They hav:
+p001| cia ‘a mall dog. hut he had _anene the nicht with a ieighbor across al Sireet. which is also
+p001| = = ape Mr. and Mre. Rameev erated they hai not heard anvthiing | jlescai during the —
+p001| Fi aw As there was no initial refuting evidenci: I advised SoF Recheck that it was
+p001| Ris : Mii an actual kidnapping and we proceeded 120 control the scéne eas. such, with SGT
+p001| fi. _‘Reichenbach ¢ paging advocates. detectives. and _evine scene _ investigators. —_=
+p001| "Bl — a AS) ae = | — eke
+p001| _ | Ul Wirhin fifteen minutes = -and amd ig
+p001| * = 1267 BPO8
+p001| Reporting Otficer: oe A _F£ cmt h ass No. 444 Supervisor Approval; va
+p001| ————— — —
+=== p002 [layer] ===
+p002| BOULDER POLICE DEPARTMENT
+p002| FIELD REPORT
+p002| NARRATIVE AND SUPPLEMENT
+p002| Yy
+p002| REPORT (moseayiven)
+p002| 26-496 Rasy
+p002| Cy
+p002| X-STOLEN O-DAMAGEO RECOVERED
+p002| 3 DESCRIPTION SERAL UGA | VALUE (LOSS) [RECOVERED
+p002| friends o e_ Ramsey's arrived at the house. By 0650 OFC Weiss gnd GFC Barklow were
+p002| eee i coliecked the
+p002| ect wisn i al A Bould. kame
+p002| 6 0810 hours. i aaaM
+p002| 7
+p002| 3
+p002| ‘ i a eeon the
+p002| z
+p002| a
+p002| 16
+p002| 17
+p002| 18
+p002| 19)
+p002| an _arguem i $ 6 with Ms. Ramse’ come by the] Ramsey's : lo 4
+p002| R dy's would jleave for zi me
+p002| elewhone of the
+p002| 26
+p002| see often
+p002| g P et was a =about her
+p002| pel weReporting Officer: i? Fein ra No.2 44 supervisor Approval:
+=== p002 [ocr, confidence 67] ===
+p002| BOULDER POLICE DEPARTMENT
+p002| FIELD REPORT a
+p002| NARRATIVE AND SUPPLEMENT |
+p002| Page No. Y | PIe-21e7/
+p002| DAT= OF REPORT (moscayiye=") ~ COMPLAINANT. VICTIM ; >
+p002| _ 2-26-49 eee, Ramer
+p002| we JaTIvE = ; ——— So oe
+p002| : - X-STOLEN 0-OAMAGEO A-RECOVERED
+p002| al [DESCRIPTION = oe ee = | SERIAL [fT er. | ere VALUE (LOSS) |RECOVEREO
+p002| il} _ friends of the Ramsey's arrived at the house. Bi 0650 OFC Weiss «ind CFC Barklow were
+p002| 2|
+p002| ___photograghing and fingerprinting areas of the 1ouse, and OFC Veitch had collected the —
+p002| | |
+p002| 2 | srs bate Ms caiman |
+p002| _____ ransom note. Reverend =s—s—<s———(—SstsCsé «SSR. John's <a eee
+p002| |
+p002| ‘ ,
+p002| 7 | __|to the house at 0713. foining Victim Advocates) and | _din the house with
+p002| 5 <i |
+p002| eelites the others. Detectives Linda Arndt and Fred Patterson arrived at. ‘the /house | at about
+p002| 7 i |
+p002| 6
+p002| “| __ 0810 hours. : Pe = — rea!
+p002| | | | |
+p002| 7
+p002| 5 = I was concerned with gathering information from Mr. and Ms. Ramey. . ‘They told o ge
+p002| eset | = thev had svent Christmas nieht with the a_and that thiev aicrived home at
+p002| |
+p002| 9 |
+p002| = 2200 hours. Mr. Ramsev said he read to both kid: for a short tim anc then they were
+p002| 10 |
+p002| ath in_bed bv 2230 hours. Ms. Rameev said that Jonbner had been dresised in white lone
+p002| 11)
+p002| _|lunderwear and a red turtleneck. Jonbenet's and jurke's bedrooms ire separate and are
+p002| il MGs. |
+p002| ar located on the second floor of the three story ‘house, with the mister bedroom on the _
+p002| ea | |
+p002| a top_floor. Jonbenet's bedroom has an access doot to a second Flocir perch which was
+p002| 14 |
+p002| alli haan and undamaged. - | = ee —————
+p002| || |
+p002| 16
+p002| = _ As Mr, Ramsey made preliminary telephone clls to gather the dex anded amount of
+p002| |
+p002| 16 |
+p002| ae | _ money h he told me that the only other people witlh keys to the house are their house~_
+p002| 17 | —— | =
+p002| _ ‘keeper. _+ and two relatives in Atlinta. Ga. Ms. Ramsey told me_ that — ise
+p002| 18 |
+p002| =| had spoken to her by telephone on the morning of the. 24th, and asked for a loan _
+p002| |
+p002| 19
+p002| a} _lof two thousand dollars. _had called aeail: later that dav _ind seemed upset about —
+p002| 20 | foveal
+p002| _.—s_jan arguement with her sister. and she made planis with Ms. Ramsey to come by the Ramsey's
+p002| 21 |
+p002| acl -house while they were out of town and pick up_a' check which the Kamsev's would leave for
+p002| fe
+p002| et then, ~ — outs | nd oe || Sees
+p002| 23! |
+p002| _ i... —_Whent~ =~=—“‘“‘iCST?»n Patricia’ Ramsey's mother, was advised by tielerhone of the _
+p002| Bo ==
+p002| often
+p002| ___ incident. she asked that the officers on scene be told of | |
+p002| | | |
+p002| _ co==entine on how beautiful Jonbenet was and if Ms. Ramsey was ciincerned about her.
+p002| -_ being kidnapped. Mrs. Paughs coments were relayed to me by ae:
+p002| an ©
+p002| %eporting Officer: _ _ ae Fs Ria 3 2 No. GY Supervisor Approval: .
+=== p003 [layer] ===
+p003| FIELD REPORT CASE NO.
+p003| NARRATIVE AND SUPPLEMENT
+p003| Page No. 5. P9% 187?
+p003| ‘DATE OF REPORT (moscayryea COMPLAINANT-Vic Tia
+p003| 12- 26- FL I $
+p003| TIVE
+p003| X-STOLEN O-0AMAGED R-RECOVERED
+p003| 7 DESCRIPTION ‘SERIAL 7 UCR ‘VALUE LOSS) | RECOVERED
+p003| 1 These factors relating to FST were given to DE’
+p003| i develop background information on oly
+p003| 3
+p003| live D . ptonwith her husband
+p003| 4
+p003| 5
+p003| 6
+p003| 7
+p003| 8
+p003| Graphics,"Mr. Ramsev's business, His nam
+p003| 9
+p003| personnnel dep ment O £805 Diora on
+p003| 10
+p003| The person mentioned wa
+p003| Ww ‘<
+p003| 9 h onben nanny up un
+p003| 4 p with h Th onshin hb on an
+p003| the Ramsev'swere trving to allow for all possib
+p003| 14
+p003| Between times o onsu. g with the dete es_ and rhe
+p003| Be BPO
+p003| Reporting Officer; No. oy) Supervisor Approval:
+=== p003 [ocr, confidence 56] ===
+p003| FIELD REPORT ose NO. |
+p003| NARRATIVE AND SUPPLEMENT |
+p003| regi || PO BIST) 4
+p003| DATE OF REPORT (mocayrvea) TIME : COMPLAINANT. ViCTiM SS —S 7
+p003| WA-RO- F960 BT | ae Pan 864 = mes
+p003| wae : LS ee ea
+p003| - oS = — = ey I VALUE (LOSS) |RECOVEREO
+p003| 1 ____ These factors relating to” _ — were given to DET Arndt ‘and she bevan to
+p003| : *| _ develop background information on” ——s __-‘Ms. Ramsev told me a - a
+p003| 4 4 _ ___, lived in Ft. Lupton with her husband. ~ ee and a Li wll old daughter.
+p003| | - _ Hoffman also has two adulr dauchters in, their twenties. ° - , ana 7 Lane
+p003| = — she. rents the house she lives in from her stata, (finknown name. { Ss |
+p003| | = Two other vossible suspects were efven hy |the Rameev's. One bis an pane es
+p003| ‘ _ who had heen fired during the naeft enoaner. and [apreemeeer rr hens dawn —Arrace
+p003| | Graphics." Mr. Ramsev's business, His name is - CY es Fane contacted his
+p003| Es epee cso to gather information on for the ee =
+p003| |
+p003| ex | ___The second person mentioned was” jf “fl. Sail Neen tn
+p003| bal |Louievilie. She was Jonbenet's nanny un until — Weare aco and tad 4 ve: sont. —
+p003| bs J & ‘relationship with her. This relationshin wae rhib anly reagan L dae mentianed ac
+p003| al 5 ee s were trving to allow for all possiblities. —— ; _| asi —
+p003| ' “ is Between times of consulting with the detectives and the raha dae waiked a
+p003| * = the lower level of the house and the earace. lobkine for obvious etdence. A1eeush 5
+p003| i ‘somewhat mesey due to the season the residence ilfid not leok our «af order. Tn a ee
+p003| ” —— basement I attempted to open the door leading alk the area where oS ee
+p003| ial| + buc it was secured by a wooden latch svi the door. The dcior dened invaled and
+p003| 2 = I was looking for access out of the house. Since the door could she have / been ay
+p003| ea fer that nurnose. and if wae larrhed closed. YT slid ner onen ir. |. _ | _
+p003| 2 28 __ Shortly after DET SGT Whitson arrived Pe aera > I was ash heed
+p003| —l from the scene and went to the PD to begin the dyicinal report. | i= I | _
+p003| _ - . Just after 1300 hours TI heard radio traffi¢ coneernine eal, eal} and rhe Aiscovery
+p003| i a lof s & code black bodv at the residence. and ee with OFC Morghn. Er
+p003| - - = Lissa with - and he rald me thar intdlanaé a Pl the a
+p003| ae Mr. Ramsey while =.) s. and Mr. Reameev were lnokine throvch sole: houes. Mr.
+p003| — a a Dee? BED e
+p003| Reporting Officer: A PREw h = No. OY49 Supenisor Approval: __ i ts —_
+=== p004 [layer] ===
+p004| HELD REPORT GASE NO. i
+p004| NARRATIVE AND SUPPLEMENT |
+p004| roger,@ | P96- 2157!
+p004| OATE OF REPORT (movcaysyeary Mie OMP iT VICTIM:
+p004| IR-RL-_ 96 2344 ZO SEL
+p004| ))
+p004| J X-STOLEN DOAMAGED A-RECOVERED
+p004| T DESCRIPTION ‘SERIAL UCR | VALUE (LOSS) | RECOVERED
+p004| i id me that he had opened the door to that area earlier in th
+p004| i no en__Jondenet's body inside. ecured the} ares around wher¢ Mr/ Ramsey had Jai
+p004| Ww
+p004| EVIDENCE: See PCR's concerning collection by OFCs Veitch, Weiss and Barklow.
+p004| 26)
+p004| Reporting Otficer: ee et No, oyy Supervisor Approval:
+=== p004 [ocr, confidence 57] ===
+p004| FELD HEPORT [CASENO. ~~ -
+p004| NARRATIVE AND SUPPLEMENT |
+p004| rm 6 P26-2180
+p004| “9R- 3b- I R344 a KI SE =
+p004| Daal — = ae =
+p004| a 7 0E 2 TION i Sera | UCR | VALUE (LOSS) |RECOVERED
+p004| , told me that he had opened the door to that area earlier in aan morning and had
+p004| ; | | |
+p004| 2
+p004| = Lnot seen Jonbenet's body inside. I secured ash _@rea around ap Ramsev “ lsid
+p004| |
+p004| 3 |
+p004| a —— and assisted in gettine the family and friends out of the he: mse ta clase _ F
+p004| | = |
+p004| id |
+p004| means ‘the crime scene. I left the house for the second time at anproxinate’ iv 0345 hour. and _
+p004| ed _ OFM Weies and Schunk vere securine the front and back. resnecti' 23) Ss
+p004| F 4 |
+p004| = / Deeke Pamesy use aveabened by his father shore lv after) ‘arrived and
+p004| ib he wee raken ro the _reetdenre ag aoc ae he wae dreseed. \T ald not aneak to
+p004| i} | him arher than ra walk him ta Me Sapa lo He seemed ran Pused and was ervine.
+p004| 9 , | ,
+p004| —t __jand Mr Rameev) aonin roid ma rher he had elonr theongh the nigh niohr. a ae) =
+p004| | |
+p004| Ha ts io en Mette ae
+p004| 11, |
+p004| a _| EVIDENCE: See PCR's concerning collection by OFCs Veitch, Weiss ind = kliow, |
+p004| , I (CONCLUSION: Preliminary indications of the abduction of Jonbenet Ramsey from the —_
+p004| |
+p004| 14 |
+p004| __| vesidence ceive way upon the discovery of a in the residence. 4. homicide = __
+p004| | |
+p004| 1§ | |
+p004| _ _4nveetigarion is heown and conrinued hy detectives. with the rec’.assi fication of this
+p004| 16| |
+p004| “ineddene tn he farrthessinoe _ ae 2 - = =a —-F = + i =
+p004| = i : shen . =
+p004| = a , re
+p004| a ee eee ee —_
+p004| ee, | Se es See eee
+p004| 126 bP
+p004| ______ Ne, é 74 Supervisor Approval: =

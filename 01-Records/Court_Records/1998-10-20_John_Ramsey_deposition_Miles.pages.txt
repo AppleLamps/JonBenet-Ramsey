@@ -1,0 +1,3135 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1998-10-20_John_Ramsey_deposition_Miles.pdf
+# source sha256: e5c2fef3b2bd930cba4a9f9eb72b3c516698f205130c675f5607ddab463ac996 | builder 2
+# built: 2026-12-05 | pages: 202 | OCRed pages: 1
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| John Ramsey's deposition from Oct. 20, 1998
+p001| The following is the transcript of John Ramsey's Oct. 20, 1998, video-taped deposition as part of Boulder
+p001| photographer Stephen Miles' defamation lawsuit against Ramsey and the National Enquirer.
+p001| Present were attorneys for John Ramsey, the National Enquirer and Miles' attorney, Lee Hill, who
+p001| conducted the interview.
+p001| The interview was conducted while a Boulder County grand jury investigated the murder of JonBenet
+p001| Ramsey. Out of respect for the grand jury process, and because Ramsey could be called to testify,
+p001| questions directly related to the murder had to wait until after Ramsey's testimony before the grand
+p001| jury.
+p001| Hill said his intentions at the time of the deposition were to build a rapport with Ramsey and subtly
+p001| develop leads that could be used during a second interview. The second interview never came; a federal
+p001| judge dismissed Miles' lawsuit after not finding sufficent proof against the Enquirer.
+p001| As Ramsey answered questions, more than a half dozen reporters and camera crews, including a Globe
+p001| reporter, waited outside his Denver attorney's office hoping to catch a comment or a photo.
+p001| Although Ramsey testified for nearly a full day, he successfully avoided the media.
+p001| Page 1
+p001| 1 IN THE UNITED STATES DISTRICT COURT
+p001| FOR THE DISTRICT OF COLORADO
+p001| 2
+p001| Civil Action No. 98-WY-528-CB
+p001| 3
+=== p002 [layer] ===
+p002| 4 STEPHEN MILES, )
+p002| ) VIDEO
+p002| 5 Plaintiff, )
+p002| vs. ) DEPOSITION OF
+p002| 6 )
+p002| JOHN RAMSEY, NATIONAL ENQUIRER, ) JOHN RAMSEY
+p002| 7 INC., JOHN SOUTH, DAVID WRIGHT, )
+p002| and JOHN DOES NOS. 1 - 20, )
+p002| 8 )
+p002| Defendants. )
+p002| 9
+p002| 10
+p002| PURSUANT TO NOTICE, the video deposition of
+p002| 11 JOHN RAMSEY was taken by the Plaintiff at the offices of
+=== p003 [layer] ===
+p003| White & Steele, P.C., 1225 - 17th Street, Denver,
+p003| 12 Colorado, beginning at 9:36 a.m. on Tuesday, October 20,
+p003| 1998, pursuant to the Federal Rules of Civil Procedure,
+p003| 13 before JOHN J. SPERA, Certified Shorthand Reporter and
+p003| Notary Public for the State of Colorado.
+p003| 14
+p003| 15 APPEARANCES:
+p003| 16 W. LEE HILL, Attorney at Law, P. O. Box 21181, Boulder,
+p003| Colorado 80308, appearing for the Plaintiff
+p003| 17
+p003| JOHN P. CRAVER, Attorney at Law, WHITE & STEELE, P.C.,
+p003| 18 1225 - 17th Street, Ste. 2800, Denver, Colorado 80202,
+p003| appearing for John Ramsey
+p003| 19
+p003| WILLIAM R. GRAY, Attorney at Law, PURVIS, GRAY, SCHUETZE &
+=== p004 [layer] ===
+p004| 20 GORDON, Exeter Building, 1050 Walnut Street, Ste. 501,
+p004| Boulder, Colorado 80302, appearing for John Ramsey
+p004| 21
+p004| BRYAN MORGAN, Attorney at Law, HADDON, MORGAN & FOREMAN,
+p004| 22 P.C., 150 East Tenth Avenue, Denver, Colorado 80203,
+p004| appearing for John Ramsey
+p004| 23
+p004| 24
+p004| 25
+p004| Page 2
+p004| 1 APPEARANCES CONTINUED:
+p004| 2 MATTHEW J. HERRINGTON, Attorney at Law, WILLIAMS &
+p004| CONNOLLY, 725 Twelfth Street, N.W., Washington, D.C.
+p004| 3 20005, appearing for the National Enquirer
+=== p005 [layer] ===
+p005| 4
+p005| 5
+p005| ALSO PRESENT:
+p005| 6
+p005| Mr. Stephen Miles
+p005| 7 Ms. Julia Yoo
+p005| Peter Morgan, Esq.
+p005| 8 Mr. Bill Myers, videographer
+p005| 9
+p005| 10
+p005| 11
+p005| 12 I N D E X
+p005| 13 MARKED
+p005| 14 Exhibit 1: Computer printout photograph
+p005| 10-20-98 76
+=== p006 [layer] ===
+p006| 15 Exhibit 2: Computer printout photograph
+p006| 10-20-98 76
+p006| 16 Exhibit 3: National Enquirer article,
+p006| 10-21-98, two pages 76
+p006| 17 Exhibit 4: National Enquirer article,
+p006| one page 76
+p006| 18
+p006| 19
+p006| 20
+p006| 21 Marked questions: 32, 57
+p006| 22
+p006| 23
+p006| 24
+p006| 25
+=== p007 [layer] ===
+p007| Page 3
+p007| 1 P R O C E E D I N G S
+p007| 2 MR. MYERS: We're going on the record
+p007| 3 approximately 9:36. Today is October 20, 1998. We're
+p007| 4 here for the video testimony of John Ramsey in the matter
+p007| 5 of Stephen Miles, plaintiff, versus John Ramsey, National
+p007| 6 Enquirer, et al., defendants. Case number 98 Wyoming --
+p007| 7 I'm sorry, WY-528-CB, in the United States District Court
+p007| 8 for the District of Colorado.
+p007| 9 Will counsel please introduce themselves?
+p007| 10 MR. HILL: Good morning. I'm Lee Hill
+p007| 11 representing plaintiff, Stephen Miles. I'm here with
+p007| 12 associates Julia Yoo, Peter Morgan and my client, Stephen
+p007| 13 Miles.
+p007| 14 MR. CRAVER: Good morning. John P. Craver
+=== p008 [layer] ===
+p008| 15 representing John Ramsey.
+p008| 16 MR. GRAY: William Gray here on behalf of Mr.
+p008| 17 Ramsey as well.
+p008| 18 MR. HERRINGTON: Matt Herrington on behalf of
+p008| 19 the National Enquirer, John South and David Wright.
+p008| 20 MR. CRAVER: Also present is Bryan Morgan also
+p008| 21 counsel for John Ramsey.
+p008| 22 This morning we're taking -- the plaintiff is
+p008| 23 taking the videotape deposition of John Ramsey. We are
+p008| 24 taking this deposition pursuant to a stipulated protective
+p008| 25 order entered into between the plaintiff and Mr. Ramsey.
+p008| Page 4
+p008| 1 I want to make sure that everybody in the room
+p008| 2 acknowledges that the court has ordered this deposition
+=== p009 [layer] ===
+p009| 3 sealed and therefore the content of any testimony or
+p009| 4 activities within this room are to be maintained
+p009| 5 confidential.
+p009| 6 Is everybody in this room agreeable to abide by
+p009| 7 that order?
+p009| 8 MR. MORGAN: Yup.
+p009| 9 MR. CRAVER: I see nothing but affirmative nods.
+p009| 10 Nobody has indicated otherwise; is that correct?
+p009| 11 MR. HILL: That's correct.
+p009| 12 MR. CRAVER: Further, the parties have agreed
+p009| 13 that the information conveyed in this deposition as well
+p009| 14 as the content will remain confidential until ordered
+p009| 15 released by the court or released by agreement of John
+p009| 16 Ramsey through his counsel.
+p009| 17 MR. HILL: Correct.
+=== p010 [layer] ===
+p010| 18 MR. CRAVER: And it is also agreed that these
+p010| 19 proceedings will not be commercially marketed without the
+p010| 20 agreement of John Ramsey.
+p010| 21 MR. HILL: Correct.
+p010| 22 MR. CRAVER: Everybody in the room understands
+p010| 23 that agreement?
+p010| 24 MR. MILES: Yes.
+p010| 25 MR. CRAVER: Within the parameters of those
+p010| Page 5
+p010| 1 agreements, I'll allow you to proceed, Mr. Hill.
+p010| 2 MR. HILL: Thank you.
+p010| 3 JOHN RAMSEY
+p010| 4 was called for video deposition and after having been
+p010| 5 first duly sworn, testified as follows:
+=== p011 [layer] ===
+p011| 6 EXAMINATION
+p011| 7 BY MR. HILL:
+p011| 8 Q. Good morning, Mr. Ramsey.
+p011| 9 A. Good morning.
+p011| 10 Q. As I introduced myself earlier, my name is Lee
+p011| 11 Hill. I wanted to started initially and with all respect
+p011| 12 by expressing my personal sympathy and my client's
+p011| 13 sympathy and everyone who works on my team for your tragic
+p011| 14 loss.
+p011| 15 A. Thank you very much.
+p011| 16 Q. I'll do my best not to touch upon sensitive -- I
+p011| 17 mean, I realize all of this is sensitive, but I'll do my
+p011| 18 best to make it as easy and painless as possible.
+p011| 19 A. Thank you.
+p011| 20 Q. I'm going to begin with a couple of explanations
+=== p012 [layer] ===
+p012| 21 about this procedure. I don't know if you've ever had
+p012| 22 your deposition taken before?
+p012| 23 A. (Shakes head.)
+p012| 24 Q. This is, of course, a stenographer, a court --
+p012| 25 certified court reporter. He's administered an oath to
+p012| Page 6
+p012| 1 you and even though this setting is relatively casual,
+p012| 2 more casual than a courtroom appearance, everything you
+p012| 3 say under oath will have the same full force and effect as
+p012| 4 if you were testifying in court. Do you understand that?
+p012| 5 A. Uh-huh.
+p012| 6 MR. GRAY: Try to say yes or no, John.
+p012| 7 THE WITNESS: Yes, I understand that.
+p012| 8 Q. Because we have a court reporter typing down
+=== p013 [layer] ===
+p013| 9 essentially every phonetic sound that we make, it's real
+p013| 10 important for us to deviate a little bit from standard
+p013| 11 conversational practice. If I say uh-huh, unt-un, it
+p013| 12 results in a garbled record. The same for you.
+p013| 13 A. Okay.
+p013| 14 Q. A couple of things are real critical, but real
+p013| 15 easy to adjust to. Basically, we must let everyone
+p013| 16 complete their sentences before someone else begins to
+p013| 17 speak. That's because we don't have stereo court
+p013| 18 reporting going on here.
+p013| 19 A. Okay.
+p013| 20 Q. Also, we need to respond with audible words.
+p013| 21 A. Uh-huh.
+p013| 22 Q. Do you understand?
+p013| 23 A. I understand.
+=== p014 [layer] ===
+p014| 24 Q. Fantastic. We've got that down. I will be
+p014| 25 trying to ask questions that are understandable and
+p014| Page 7
+p014| 1 coherent. Sometimes I don't always succeed. So I ask for
+p014| 2 your help in making sure that you understand my questions
+p014| 3 before you respond.
+p014| 4 If you don't know the answer to a question, "I
+p014| 5 don't know" is a perfectly understandable answer. If you
+p014| 6 don't remember, "I don't remember" is perfectly fine. I'm
+p014| 7 not asking you to guess about anything. I am asking you
+p014| 8 to do your best to be as complete and as candid and as
+p014| 9 truthful as possible, and I trust that you'll abide by
+p014| 10 that.
+p014| 11 A. Certainly will.
+=== p015 [layer] ===
+p015| 12 Q. As I mentioned earlier, if at any point during
+p015| 13 the deposition you need to take a break, please just let
+p015| 14 us know and we'll accommodate you, no problem.
+p015| 15 A. Okay.
+p015| 16 Q. I need to ask you a couple of other questions
+p015| 17 that might sound awkward, but it's my attempt to insure
+p015| 18 that we're getting your best testimony today.
+p015| 19 I don't know, for example, whether you might be
+p015| 20 under the influence of any medication or alcohol or
+p015| 21 anything else?
+p015| 22 A. No alcohol certainly, but I've been under
+p015| 23 doctor's care for almost two years now and take Prozac.
+p015| 24 Q. Yes, sir. That doesn't affect your ability to
+p015| 25 recall though, does it? Maybe slightly?
+p015| Page 8
+=== p016 [layer] ===
+p016| 1 A. It seems like.
+p016| 2 Q. Can't remember whether it affects it or not?
+p016| 3 I'm not going to be --
+p016| 4 A. I don't know whether it's that or just the
+p016| 5 trauma we've been through, but --
+p016| 6 Q. Yes, sir. I understand. We'll just deal with
+p016| 7 that the best we can.
+p016| 8 Are you comfortable right now?
+p016| 9 A. Uh-huh, yes.
+p016| 10 Q. As we go through the questions, eventually
+p016| 11 you'll have an opportunity to review the written
+p016| 12 transcript of what we've said here today and at that time
+p016| 13 you'll have the opportunity to make corrections.
+p016| 14 Sometimes, as infallible as they generally are,
+=== p017 [layer] ===
+p017| 15 court reporters may make a mistake. You can catch those
+p017| 16 mistakes. You'll have an opportunity to correct the final
+p017| 17 record.
+p017| 18 Ordinarily, that has little to no significance.
+p017| 19 However, if you were to make a sweeping change, a
+p017| 20 substantive change -- for example, changing a yes to a no,
+p017| 21 we might have an opportunity to comment upon that later if
+p017| 22 this matter were to go to trial. Do you understand that?
+p017| 23 A. Yes.
+p017| 24 Q. So with that in mind, if corrections occur to
+p017| 25 you as the deposition proceeds, please feel free to
+p017| Page 9
+p017| 1 interject and help us tidy up the record before we
+p017| 2 conclude today.
+p017| 3 A. All right.
+=== p018 [layer] ===
+p018| 4 MR. HILL: Does anyone need to take a break at
+p018| 5 this point?
+p018| 6 MR. CRAVER: You're the only one talking.
+p018| 7 Q. Do you have any questions about this process so
+p018| 8 far?
+p018| 9 A. No.
+p018| 10 Q. Very briefly, I was going to ask you some
+p018| 11 biographical questions. I understand that you're from
+p018| 12 Michigan originally?
+p018| 13 A. Originally from Nebraska. I was born in
+p018| 14 Nebraska, left there at the end of the 6th grade, moved to
+p018| 15 Michigan.
+p018| 16 Q. And you attended Michigan State University?
+p018| 17 A. Yes.
+=== p019 [layer] ===
+p019| 18 Q. As did I.
+p019| 19 A. Okay.
+p019| 20 Q. I was going to ask you, did you ever live on
+p019| 21 campus?
+p019| 22 A. I lived in -- I did.
+p019| 23 Q. Do you remember the dorms or what they looked
+p019| 24 like?
+p019| 25 A. I remember the dorm well. Emmons Hall, perhaps.
+p019| Page 10
+p019| 1 Q. I lived in Snyder Phillips which was one of the
+p019| 2 old Gothic -- one of the original dormitory buildings.
+p019| 3 What did you major in?
+p019| 4 A. Electrical engineering.
+p019| 5 Q. When did you attend?
+p019| 6 A. I think I graduated from high school in 1961.
+=== p020 [layer] ===
+p020| 7 So I started that fall and then went through 1966 and then
+p020| 8 went on for graduate studies which were interrupted by
+p020| 9 Navy service.
+p020| 10 Q. It saddens me to confess that I also share naval
+p020| 11 service experience with you. What type of work did you do
+p020| 12 with the Navy?
+p020| 13 A. I was in the civil engineer corps and went
+p020| 14 through OCS, officer candidate school.
+p020| 15 Q. At Newport?
+p020| 16 A. At Newport.
+p020| 17 Q. Were you in NROTC?
+p020| 18 A. No.
+p020| 19 Q. So you graduated Michigan State with a
+p020| 20 undergraduate degree in what year?
+=== p021 [layer] ===
+p021| 21 A. 1966.
+p021| 22 Q. Was that a BS degree?
+p021| 23 A. Uh-huh.
+p021| 24 Q. Is that when you enrolled at OCS?
+p021| 25 A. Yeah.
+p021| Page 11
+p021| 1 Q. Were you drafted?
+p021| 2 A. No.
+p021| 3 Q. Just volunteered?
+p021| 4 A. Uh-huh, yes.
+p021| 5 Q. After you completed OCS, where did you go next
+p021| 6 for training in the Navy?
+p021| 7 A. I went to Port Waneenee, California, which is
+p021| 8 the civil engineer corps school.
+p021| 9 Q. How long were you there?
+=== p022 [layer] ===
+p022| 10 A. A couple months. I don't remember the duration,
+p022| 11 but it was 10 weeks maybe.
+p022| 12 Q. What was your next stop in the Navy?
+p022| 13 A. Then I was assigned to the Philippines, Subic
+p022| 14 Bay.
+p022| 15 Q. What unit were you in?
+p022| 16 A. I was with the public works center.
+p022| 17 Q. Were you an ensign at that time?
+p022| 18 A. Yes.
+p022| 19 Q. What type of work did you do with the public
+p022| 20 works center?
+p022| 21 A. I was a facilities engineer and I had
+p022| 22 responsibility for the naval supply depot facilities, as I
+p022| 23 recall, most of the time I was there.
+=== p023 [layer] ===
+p023| 24 Q. Do you remember your commanding officer at that
+p023| 25 time?
+p023| Page 12
+p023| 1 A. When I got there, I believe it was Captain
+p023| 2 Laland.
+p023| 3 Q. Can we spell that for the court reporter's
+p023| 4 convenience?
+p023| 5 A. I'd be taking a guess. I think it was
+p023| 6 L-a-l-a-n-d. I think.
+p023| 7 Q. Thanks. How was he as a CO?
+p023| 8 A. A gentleman.
+p023| 9 Q. You're lucky. I was an aviation intelligence
+p023| 10 officer, so I went through ASCS in Pensacola and ended up
+p023| 11 in the 14th Squadron out of Miramar and deployed on
+p023| 12 America, did an Indian Ocean cruise via the Med.
+=== p024 [layer] ===
+p024| 13 Did you ever deploy? Were you ever at sea?
+p024| 14 A. No, I wasn't.
+p024| 15 Q. That's the only way to be in the Navy. How long
+p024| 16 were you at Subic?
+p024| 17 A. It was approximately two years. I don't
+p024| 18 remember exactly.
+p024| 19 Q. During that time, did you ever get to come back
+p024| 20 home or was it an uninterrupted stay?
+p024| 21 A. It was uninterrupted.
+p024| 22 Q. During that time, were you able to travel at all
+p024| 23 through the rest of the --
+p024| 24 A. We traveled a bit, yeah, on R&R.
+p024| 25 Q. Do you remember what countries you visited
+p024| Page 13
+=== p025 [layer] ===
+p025| 1 during that time?
+p025| 2 A. We visited Japan, Hong Kong, Taiwan, Thailand.
+p025| 3 I think that was it.
+p025| 4 Q. Were you required to maintain a security
+p025| 5 clearance?
+p025| 6 A. Yes.
+p025| 7 Q. What level of security clearance did you have?
+p025| 8 A. Top secret.
+p025| 9 Q. Was it compartmented also or a standard gen-cert
+p025| 10 top secret clearance, if you remember?
+p025| 11 A. I don't remember.
+p025| 12 Q. If you don't remember, it was probably gen-cert?
+p025| 13 A. Yeah.
+p025| 14 Q. And that was a result of -- was it a special
+p025| 15 background investigation, do you know?
+=== p026 [layer] ===
+p026| 16 A. As I recall, it was, yeah.
+p026| 17 Q. SBI by the defense investigative service?
+p026| 18 A. The FBI or somebody. I don't remember who did
+p026| 19 it.
+p026| 20 Q. How long did you remain in the Navy?
+p026| 21 A. I was on active duty a little over three years I
+p026| 22 think and then I stayed in the reserves for another --
+p026| 23 gosh, I don't know, eight years maybe.
+p026| 24 Q. Did you drill at all?
+p026| 25 A. I did.
+p026| Page 14
+p026| 1 Q. What units did you drill with?
+p026| 2 A. I was with the -- this was in Atlanta. I was
+p026| 3 with the naval air station, Cecil Field group for a while.
+=== p027 [layer] ===
+p027| 4 And then I was with the officer in charge of construction
+p027| 5 for -- gosh, I don't remember -- the southeast or -- I
+p027| 6 forget the unit name. It was a civil engineer corps unit.
+p027| 7 Q. This is the one-weekend-a-month situation?
+p027| 8 A. Right.
+p027| 9 Q. Did you ever do the two weeks active duty
+p027| 10 stints?
+p027| 11 A. Uh-huh.
+p027| 12 Q. Do you remember places?
+p027| 13 A. Cecil Field in Florida several times. That's
+p027| 14 the only one I remember.
+p027| 15 Q. Throughout your reserve duty, did you maintain
+p027| 16 your same security clearance?
+p027| 17 A. I believe so.
+p027| 18 Q. Have you ever had a current clearance revoked?
+=== p028 [layer] ===
+p028| 19 A. Not that I know of.
+p028| 20 Q. Leaping ahead, from the termination of your
+p028| 21 naval career to date, at any time during that period have
+p028| 22 you received and maintained a government security
+p028| 23 clearance?
+p028| 24 A. No.
+p028| 25 Q. In connection with your work with Access
+p028| Page 15
+p028| 1 Graphics, did you receive any clearance?
+p028| 2 A. No.
+p028| 3 Q. Were you ever briefed or debriefed by any
+p028| 4 federal agency with respect to security issues?
+p028| 5 A. I don't recall.
+p028| 6 Q. Needless to say, if you weren't maintaining a
+=== p029 [layer] ===
+p029| 7 clearance, no clearance was ever taken away from you
+p029| 8 during that period, correct?
+p029| 9 A. Not that I know of,
+p029| 10 Q. Your departure from the Navy, do you recall what
+p029| 11 rank you were at the time?
+p029| 12 A. I left active duty I think as lieutenant.
+p029| 13 Q. Your discharge was honorable?
+p029| 14 A. Yes.
+p029| 15 Q. Anything else eventful occur during your naval
+p029| 16 service?
+p029| 17 A. My first child was born.
+p029| 18 Q. Congratulations. When were you first married?
+p029| 19 A. 1966.
+p029| 20 Q. When was your first child born?
+p029| 21 A. 1969.
+=== p030 [layer] ===
+p030| 22 Q. Who was --
+p030| 23 A. It was Elizabeth.
+p030| 24 Q. I understand you lost another daughter?
+p030| 25 A. Elizabeth.
+p030| Page 16
+p030| 1 Q. I'm sorry --
+p030| 2 A. Thank you.
+p030| 3 Q. -- about that too: I'm going to go through a
+p030| 4 couple of just necessary tidy-up questions. I expect I
+p030| 5 know the answers to these, but in order to be complete --
+p030| 6 let me explain something to you also.
+p030| 7 There are a lot of hurtles that my client has to
+p030| 8 clear in order to get at the source of these horrible
+p030| 9 articles that were published about him. Have you read
+=== p031 [layer] ===
+p031| 10 those articles at all?
+p031| 11 A. (Shakes head.)
+p031| 12 Q. I brought copies with me to show you. I should
+p031| 13 clarify too that you shook your head negatively?
+p031| 14 A. No, I have not read the articles.
+p031| 15 Q. While we have a visual record, we also have to
+p031| 16 take care of our typed record here. I brought you a
+p031| 17 couple of those articles to show you and, with your
+p031| 18 attorneys permission, I'll let you look over those during
+p031| 19 our first break.
+p031| 20 You may be informed though that my client has
+p031| 21 been the unwitting recipient of attention from the
+p031| 22 national tabloid press. I'm informed that you have been
+p031| 23 too?
+p031| 24 A. I understand how that feels.
+=== p032 [layer] ===
+p032| 25 Q. I expected that you would, and also I'd like to
+p032| Page 17
+p032| 1 express our empathy for you in that record.
+p032| 2 A. Thanks.
+p032| 3 Q. So we anticipate quite a bit of issues and
+p032| 4 haggling regarding journalism shield laws, for example.
+p032| 5 And it is our task to cover every bit of ground we can in
+p032| 6 order to make it plain to the court ultimately -- I'm kind
+p032| 7 of revealing my strategies.
+p032| 8 MR. HERRINGTON: I'm getting this all down.
+p032| 9 Q. So that we can take shots at that and try and
+p032| 10 find out where these stories came from. So I'm going to
+p032| 11 ask you questions that seem obvious or stupid. Please
+p032| 12 don't take offense.
+=== p033 [layer] ===
+p033| 13 For example, if I ask you, have you ever been
+p033| 14 convicted of a crime -- I don't think that you have.
+p033| 15 Correct me if I'm wrong.
+p033| 16 A. I have not.
+p033| 17 Q. Have you ever been subject to a courts martial?
+p033| 18 A. No.
+p033| 19 Q. That prelude really overwhelmed the question
+p033| 20 itself, didn't it? I'm from the South originally and I
+p033| 21 suffer from long-windedness, so I'll try and cut it down.
+p033| 22 You live in Atlanta. You can probably relate to that too.
+p033| 23 Did you ever read any of the tabloid press
+p033| 24 before two years ago?
+p033| 25 A. No. It was not in my diet of information.
+p033| Page 18
+p033| 1 Q. Me either, but I've learned a little bit about
+=== p034 [layer] ===
+p034| 2 them since then. I trust you've probably learned a little
+p034| 3 about them since then too?
+p034| 4 A. Regretfully I have, yes.
+p034| 5 Q. We'll talk more about that in a little while,
+p034| 6 but I'll like to invite you to start thinking about it
+p034| 7 because I want to learn from you, if I can, what you've
+p034| 8 learned about their tactics and the approaches that they
+p034| 9 take.
+p034| 10 Going through this preliminary material, I trust
+p034| 11 that you've been impacted by the articles that have been
+p034| 12 published?
+p034| 13 A. Well, they've been very hurtful certainly, the
+p034| 14 ones we're aware of.
+p034| 15 Q. Exacerbating a tragic situation, correct?
+=== p035 [layer] ===
+p035| 16 A. Yes.
+p035| 17 Q. Have you ever had occasion to speak with any of
+p035| 18 the people who are directly involved with the tabloid
+p035| 19 press?
+p035| 20 A. The only time I've knowingly talked to someone
+p035| 21 that I know of was this fellow Jeffrey Shapiro.
+p035| 22 Q. When did you speak with him?
+p035| 23 A. He called our house this past summer.
+p035| 24 Q. What tabloid does he work for?
+p035| 25 A. He said he worked for the Globe.
+p035| Page 19
+p035| 1 Q. Had you ever met him before?
+p035| 2 A. No.
+p035| 3 Q. How many times did he call you?
+p035| 4 A. I only remember that one time. That's the only
+=== p036 [layer] ===
+p036| 5 time I remember.
+p036| 6 Q. He actually called you at home?
+p036| 7 A. Yeah.
+p036| 8 Q. Did you enter into a conversation with him?
+p036| 9 A. Uh-huh.
+p036| 10 Q. That would be yes?
+p036| 11 A. Yes.
+p036| 12 Q. Do you remember the substance of that
+p036| 13 conversation?
+p036| 14 A. He called and said he was moved to call, that he
+p036| 15 felt badly for what he had done and that he felt I was
+p036| 16 innocent and he wanted me to know that. And I said thank
+p036| 17 you.
+p036| 18 Q. Do you recall how long the conversation lasted?
+=== p037 [layer] ===
+p037| 19 A. Oh, I don't know. 20 or 30 minutes maybe.
+p037| 20 Q. Have you ever corresponded with any member of
+p037| 21 the tabloid press?
+p037| 22 A. Not that I'm aware of. Let me put it that way.
+p037| 23 Q. By "corresponded", I mean you writing them, not
+p037| 24 them writing you.
+p037| 25 A. Correct. I guess just to be perfectly clear --
+p037| Page 20
+p037| 1 Q. Yes, sir.
+p037| 2 A. How do we define "tabloid press," which is one
+p037| 3 of the bigger challenges.
+p037| 4 Q. I think that's a fantastic question. How would
+p037| 5 you want to define it?
+p037| 6 A. I would define it as the National Enquirer, the
+p037| 7 Globe, the Star, the Examiner.
+=== p038 [layer] ===
+p038| 8 Q. Shall we throw any television programs into that
+p038| 9 mix?
+p038| 10 A. I think it would be very easy to do, but --
+p038| 11 Q. Let's include everybody, why don't we, and then
+p038| 12 we can separate what we agree to describe as the
+p038| 13 main-stream press. Is that fair?
+p038| 14 A. Sure.
+p038| 15 Q. What is there, Hard Copy, American Journal,
+p038| 16 Inside Edition?
+p038| 17 A. I would never -- we've been chased by them and
+p038| 18 pursued, but never knowingly made ourselves available to
+p038| 19 them.
+p038| 20 Q. Have you been the victim of any intrusive
+p038| 21 investigative tactics, to your knowledge?
+=== p039 [layer] ===
+p039| 22 A. We've certainly felt they've been intrusive,
+p039| 23 yes.
+p039| 24 Q. I'd like you to help me develop that
+p039| 25 anecdotally, if you don't mind.
+p039| Page 21
+p039| 1 MR. GRAY: You're speaking of tabloid
+p039| 2 investigative tactics?
+p039| 3 Q. Or any other investigative tactics that you
+p039| 4 don't know where they came from, for example.
+p039| 5 MR. GRAY: This is not confined to the Enquirer?
+p039| 6 MR. HILL: Correct.
+p039| 7 MR. GRAY: Could you help me understand, what's
+p039| 8 the relevance of that?
+p039| 9 MR. HILL: The tabloid journalists I know talk
+p039| 10 to each other. So as we try to find out where this
+=== p040 [layer] ===
+p040| 11 material derived from, I'd like to find out everyone who
+p040| 12 had access to information regarding Mr. Ramsey's matter.
+p040| 13 MR. GRAY: This is going to be a very long
+p040| 14 deposition if you want to ask about every contact he's
+p040| 15 ever had with harassing investigative techniques that
+p040| 16 don't even involve parties to this litigation, Mr. Hill.
+p040| 17 I'm just trying to understand what we can
+p040| 18 anticipate for future questioning along this route or if
+p040| 19 this is a relatively narrow area of your inquiry?
+p040| 20 MR. HILL: It's just a developing area of my
+p040| 21 inquiry and I'm sure it will go faster if we don't quarrel
+p040| 22 too much.
+p040| 23 MR. GRAY: I'm not trying to quarrel. I'm
+p040| 24 wondering what the relevance is of questions about parties
+=== p041 [layer] ===
+p041| 25 that aren't involved in this litigation?
+p041| Page 22
+p041| 1 MR. HILL: If I'm not mistaken, irrelevance is
+p041| 2 an appropriate trial objection, but in this context, I
+p041| 3 need to restrict my questions to what's reasonably
+p041| 4 calculated to lead to the discovery of admissible
+p041| 5 evidence.
+p041| 6 MR. GRAY: And that's really what I'm asking.
+p041| 7 What is it that we're looking at? Go ahead, John.
+p041| 8 MR. CRAVER: Is there a question?
+p041| 9 Q. I'm just looking for intrusive investigative
+p041| 10 or --
+p041| 11 A. We've had people parked outside of our home for
+p041| 12 hours with binoculars and cameras. We've had people come
+p041| 13 to our door with cameras.
+=== p042 [layer] ===
+p042| 14 Q. Was that here in Boulder?
+p042| 15 A. No, it was Atlanta.
+p042| 16 Q. How about here in Boulder?
+p042| 17 A. Yeah, it was massive at the beginning.
+p042| 18 Q. I may change places from time to time, and
+p042| 19 reassuring your counsel and also reassuring you, I'm
+p042| 20 paying for every word that's being written here, so I
+p042| 21 don't want to protract this or make this any longer than
+p042| 22 necessary.
+p042| 23 You may have learned also already that out of
+p042| 24 respect for the delicate nature of an on-going grand jury
+p042| 25 investigation I think we all have respect for, we've
+p042| Page 23
+p042| 1 agreed not to make inquiry of any issues directly
+=== p043 [layer] ===
+p043| 2 associated with the homicide investigation.
+p043| 3 A. Yes.
+p043| 4 Q. Although reserving an opportunity to come back
+p043| 5 to ask questions about that if it seems necessary at a
+p043| 6 later time after you may be called to testify before the
+p043| 7 grand jury.
+p043| 8 So I say all of that by way of explaining that,
+p043| 9 you know, I expect this can go fairly quickly and
+p043| 10 seamlessly, although we may not conclude today. We may
+p043| 11 have the opportunity to declare a conclusion or resume
+p043| 12 later at a time and place that's convenient for you.
+p043| 13 I wanted to continue developing my understanding
+p043| 14 of your career progression following your departure from
+p043| 15 active duty. What did you do after you got out of the
+p043| 16 Navy?
+=== p044 [layer] ===
+p044| 17 A. I went back and finished graduate school at
+p044| 18 Michigan State, a master's degree in business. That took
+p044| 19 about a year, I think, 15 months. Went to work for AT&T.
+p044| 20 Q. Where?
+p044| 21 A. In -- I was hired in Chicago, but I went to work
+p044| 22 in Columbus, Ohio.
+p044| 23 Q. What type of work were you doing for them?
+p044| 24 A. I was in an initial management development
+p044| 25 program that they had for new college hires.
+p044| Page 24
+p044| 1 Q. You were on the career path?
+p044| 2 A. I was -- they start you out in a supervisory
+p044| 3 role. I supervised a -- what was it called -- a test
+p044| 4 board. I forget the name of the test board.
+=== p045 [layer] ===
+p045| 5 Q. When you were in the Navy, I take it you also
+p045| 6 supervised personnel; is that correct?
+p045| 7 A. Yes.
+p045| 8 Q. How many people at any given time were you in
+p045| 9 charge of?
+p045| 10 A. Gosh, I don't remember. In the order of a 100,
+p045| 11 maybe.
+p045| 12 Q. Did you live on base?
+p045| 13 A. In the Philippines, I lived off base until we
+p045| 14 were able to get on-base housing. I lived on base.
+p045| 15 Q. Was your wife there with you in the Philippines?
+p045| 16 A. Yes.
+p045| 17 Q. How long did you stay with AT&T?
+p045| 18 A. One year.
+p045| 19 Q. So that brings us up to what year, '67, '68?
+=== p046 [layer] ===
+p046| 20 A. No, it would have been early '70s. I don't
+p046| 21 remember the exact year.
+p046| 22 Q. And from AT&T, where did you go?
+p046| 23 A. I went to work for a company called BCS
+p046| 24 Associates.
+p046| 25 Q. What does BCS stand for?
+p046| Page 25
+p046| 1 A. They were a manufacturer's representative for
+p046| 2 electronic equipment in the Southeast. I was a salesman
+p046| 3 for them.
+p046| 4 Q. How long did you work for them?
+p046| 5 A. Two years maybe, three years.
+p046| 6 Q. Did you leave AT&T on favorable terms?
+p046| 7 A. As far as I know.
+=== p047 [layer] ===
+p047| 8 Q. You weren't fired from AT&T?
+p047| 9 A. Well, the program was a -- let's try it for a
+p047| 10 year, then make a decision whether or not this is going to
+p047| 11 work or not. And we both concluded it wasn't.
+p047| 12 Q. So it was a mutual decision or was it --
+p047| 13 A. Well, it was -- AT&T had the right to decide,
+p047| 14 and they did decide that I wasn't a good fit for their
+p047| 15 management, top management rank.
+p047| 16 Q. Do you know what they based that decision on or
+p047| 17 what --
+p047| 18 A. I think I wasn't as aggressive or as strong a
+p047| 19 personality as they felt they needed to see in a big
+p047| 20 organization.
+p047| 21 Q. You weren't enough of a jerk?
+p047| 22 A. Didn't have enough of an impact.
+=== p048 [layer] ===
+p048| 23 Q. Did you hear my question?
+p048| 24 A. Yeah.
+p048| 25 Q. Is that what it boils down to?
+p048| Page 26
+p048| 1 A. I think it -- yeah, they were looking for people
+p048| 2 that would come in and challenge the system and make
+p048| 3 waves.
+p048| 4 Q. Was BCS better for you then?
+p048| 5 A. Yeah, yes.
+p048| 6 Q. Where did you go after BCS?
+p048| 7 A. I went to work for a company called Vidar,
+p048| 8 V-i-d-a-r.
+p048| 9 Q. What did they do?
+p048| 10 A. They made process monitoring systems.
+=== p049 [layer] ===
+p049| 11 Q. Your transition of out BCS, can you tell me
+p049| 12 about that?
+p049| 13 A. I had represented Vidar in my sales position,
+p049| 14 had accepted a job, a new job with a company and then
+p049| 15 Vidar approached me and said, gee, if you're going to
+p049| 16 leave, we'd like you to come work for us.
+p049| 17 So at the last minute, I decided to turn down
+p049| 18 the original position I left for and took a job with
+p049| 19 Vidar.
+p049| 20 Q. Where were they located?
+p049| 21 A. Vidar?
+p049| 22 Q. Yes, sir.
+p049| 23 A. Mountain View, California.
+p049| 24 Q. Did you relocate?
+p049| 25 A. I was based in Atlanta.
+=== p050 [layer] ===
+p050| Page 27
+p050| 1 Q. How long did you work for Vidar?
+p050| 2 A. Probably about five years I think.
+p050| 3 Q. This brings us up to about what time?
+p050| 4 A. It should be maybe 1977, approximately.
+p050| 5 Q. When you began or when you ended?
+p050| 6 A. When I ended.
+p050| 7 Q. Vidar?
+p050| 8 A. Vidar.
+p050| 9 Q. Please tell me a little about the terms of your
+p050| 10 departure from Vidar and where you went next.
+p050| 11 A. They wanted me to move to Mountain View to take
+p050| 12 a product management role, and I just couldn't figure out
+p050| 13 who how I could afford to do that because of the cost of
+=== p051 [layer] ===
+p051| 14 housing and so forth.
+p051| 15 So I proposed to them that I represent them as a
+p051| 16 manufacturer's representative in the Southeast as an
+p051| 17 independent and --
+p051| 18 Q. That was the nature of your next transition, you
+p051| 19 became an independent contractor still working with Vidar?
+p051| 20 A. Correct.
+p051| 21 Q. And you were based out of Atlanta?
+p051| 22 A. Right.
+p051| 23 Q. How long did you maintain that position?
+p051| 24 A. Well, that basically allowed me to start my own
+p051| 25 little business, which was a manufacturer's rep company,
+p051| Page 28
+p051| 1 Vidar being the heart of it, and that continued for --
+p051| 2 well, really until we started Access Graphics.
+=== p052 [layer] ===
+p052| 3 Q. When did you start Access Graphics?
+p052| 4 A. Well, Access was started by merging three
+p052| 5 companies together in 1989, I think.
+p052| 6 Q. The company that you established and two others?
+p052| 7 A. It was -- basically, yeah.
+p052| 8 Q. What was the corporate title of your company?
+p052| 9 A. Of my company in Atlanta?
+p052| 10 Q. Yes, sir.
+p052| 11 A. The company that we merged was called Advanced
+p052| 12 Products Group, and by that time we had become a
+p052| 13 distributor of product, not just a manufacturer's rep.
+p052| 14 Q. What kind of product were you working with?
+p052| 15 A. We were working with computer aided design, PC
+p052| 16 based computer aided design products.
+=== p053 [layer] ===
+p053| 17 Q. Software products or finished products?
+p053| 18 A. Primarily hardware.
+p053| 19 Q. So like mainframes that did CAD work or --
+p053| 20 A. No, this is when CAD migrated to the PC market.
+p053| 21 Q. CAD, C-A-D?
+p053| 22 A. Right.
+p053| 23 Q. For the reporter's -- I'm not trying patronize
+p053| 24 you, but just to clarify this. Like --
+p053| 25 A. Plotters, digitizers.
+p053| Page 29
+p053| 1 Q. Pins, that sort of thing?
+p053| 2 A. Uh-huh.
+p053| 3 Q. I'm going to leap out of sequence here briefly
+p053| 4 and ask you -- Access Graphics, once that was formed, what
+p053| 5 type of product or service did Access Graphics provide?
+=== p054 [layer] ===
+p054| 6 A. It was initially largely based on computer aided
+p054| 7 design products.
+p054| 8 Q. And then what did it become involved with?
+p054| 9 A. Well, it's real success story was Sun
+p054| 10 Microsystems.
+p054| 11 Q. Can you elucidate that? Because I know nothing
+p054| 12 about Access Graphics.
+p054| 13 A. Access Graphics, basically, was a distributor
+p054| 14 that sold to re-sellers of product. Re-sellers took the
+p054| 15 product to users, typically industrial/commercial users.
+p054| 16 And Sun Microsystems was anxious to develop an
+p054| 17 independent re-seller channel, which we were part of in
+p054| 18 the early '80s -- well mid '80s I guess, and that was a
+p054| 19 very good opportunity for us. That really helped the
+=== p055 [layer] ===
+p055| 20 company grow.
+p055| 21 Q. At that point, were you selling mainframes or --
+p055| 22 A. We were selling Unix workstations.
+p055| 23 Q. Were you still selling drafting hardware?
+p055| 24 A. Uh-huh.
+p055| 25 Q. Were you involved in software development?
+p055| Page 30
+p055| 1 A. No. Not development, no.
+p055| 2 Q. Is that the way business continued at Access
+p055| 3 Graphics through 1996?
+p055| 4 A. Basically, by adding product lines, but Sun was
+p055| 5 the bulk of our business.
+p055| 6 Q. You qualified it as "basically". What were
+p055| 7 other ancillary product lines or service lines offered?
+p055| 8 A. Oracle database software.
+=== p056 [layer] ===
+p056| 9 Q. What is Oracle.
+p056| 10 A. Oracle is a Unix-based database software system.
+p056| 11 Q. What does it do?
+p056| 12 A. It is -- it's basically the ability to
+p056| 13 manipulate data from a number of databases for accounting
+p056| 14 or order processing or manufacturing uses. So it can be
+p056| 15 tailored to different applications, but all based on the
+p056| 16 fundamental requirement of underlying database
+p056| 17 requirement.
+p056| 18 Q. What other products or services did you feature?
+p056| 19 A. Silicon Graphics, which was another Unix
+p056| 20 workstation product, Hewlett Packard. A lot of little
+p056| 21 things, pieces and parts.
+p056| 22 Q. Access Graffics' office spaces are on the mall,
+=== p057 [layer] ===
+p057| 23 right, in Boulder?
+p057| 24 A. Uh-huh.
+p057| 25 Q. Did you have satellite offices anywhere?
+p057| Page 31
+p057| 1 A. We had warehouses in -- in 1986, we had
+p057| 2 warehouses in California and Pennsylvania. We had sales
+p057| 3 people in probably 25 cities, but typically they'd either
+p057| 4 work out of an executive suite or out of their home.
+p057| 5 Q. A virtual office?
+p057| 6 A. Yeah. We had an office in Amsterdam, Holland.
+p057| 7 Q. And servicing your employees and their virtual
+p057| 8 office stations, I trust you had a telecommunications
+p057| 9 network established; is that correct?
+p057| 10 A. We had E-mail, basically was the main way we
+p057| 11 communicated.
+=== p058 [layer] ===
+p058| 12 Q. Did you maintain an E-mail station at your home?
+p058| 13 A. No.
+p058| 14 Q. Well, that's a luxury I prefer to claim as well.
+p058| 15 I was going to offer or propose to take a brief recess at
+p058| 16 this point to refill coffee cups, if that's agreeable to
+p058| 17 you.
+p058| 18 A. Sure, fine.
+p058| 19 MR. MYERS: Off the record approximately 10:17.
+p058| 20 (A recess was taken.)
+p058| 21 MR. MYERS: We're back on the record
+p058| 22 approximately 10:28.
+p058| 23 Q. Thank you, Mr. Ramsey. Just to remind you, the
+p058| 24 oath that you took earlier continues as we continue the
+p058| 25 interview.
+=== p059 [layer] ===
+p059| Page 32
+p059| 1 A. I understand.
+p059| 2 Q. I've wondered about Access Graphics, learning
+p059| 3 about it. I've heard reports that it was the most
+p059| 4 profitable subdivision of Lockheed Martin?
+p059| 5 MR. CRAVER: I'm not going to let him answer any
+p059| 6 questions regarding profitability of this company. So if
+p059| 7 that's the area you're going to --
+p059| 8 MR. HILL: You'll mark the record where the
+p059| 9 witness is instructed not to answer.
+p059| 10 MR. CRAVER: Correct.
+p059| 11 MR. HILL: So you're instructing him not to
+p059| 12 answer any, for example, net worth questions?
+p059| 13 MR. CRAVER: Correct. You won't be allowed to
+p059| 14 ask into his assets or his family's assets and you might
+=== p060 [layer] ===
+p060| 15 as well know that now.
+p060| 16 MR. HILL: Okay, that saves us some time.
+p060| 17 Q. I may ask you a couple of more questions along
+p060| 18 those lines to perfect the record, and I encourage you not
+p060| 19 to be too alarmed when the lawyers disagree and start
+p060| 20 talking lawyer language. That's what we're paid sometimes
+p060| 21 to do.
+p060| 22 Nevertheless, with respect to the question I was
+p060| 23 starting to ask, what I'm leading up to is an inquiry
+p060| 24 regarding the type of services and equipment you provided
+p060| 25 to Lockheed Martin or under U.S. Government contract. If
+p060| Page 33
+p060| 1 you could inform me a little bit about that.
+p060| 2 MR. CRAVER: To the extent that you don't
+=== p061 [layer] ===
+p061| 3 violate any secrecy or contractual agreements which your
+p061| 4 company may have with Lockheed Martin, I'll permit you to
+p061| 5 answer. You're the only one that would know about those
+p061| 6 agreements, John.
+p061| 7 A. We provided Sun workstations to Lockheed under a
+p061| 8 contract that was negotiated between Sun, Lockheed and
+p061| 9 ourselves. We provided Unix help-desk services to
+p061| 10 Lockheed. That's really all I remember that we ever did
+p061| 11 with Lockheed.
+p061| 12 Q. Did you have any type of non-disclosure
+p061| 13 agreements or secrecy agreements with Lockheed Martin or
+p061| 14 any other recipient or client of your services?
+p061| 15 A. Quite often we would have non-disclosure
+p061| 16 agreements relating to new products that were disclosed to
+p061| 17 us before they were released. Those kind of things.
+=== p062 [layer] ===
+p062| 18 Q. But no standard, blanket sort of secret
+p062| 19 briefings?
+p062| 20 A. (Shakes head.)
+p062| 21 Q. You're shaking your head negatively?
+p062| 22 A. No, not that I remember ever --
+p062| 23 Q. As I asked earlier, no briefings by the U.S.
+p062| 24 Government at any time?
+p062| 25 A. No.
+p062| Page 34
+p062| 1 Q. Regarding government classification or secrecy
+p062| 2 issues?
+p062| 3 A. No.
+p062| 4 Q. So your spaces on the mall, for example, were
+p062| 5 not hardened against electronic surveillance or otherwise
+=== p063 [layer] ===
+p063| 6 secured with respect to classification concerns?
+p063| 7 A. No.
+p063| 8 Q. Nor was your home?
+p063| 9 A. That's correct.
+p063| 10 Q. You were CEO of Access Graphics?
+p063| 11 A. Yes.
+p063| 12 Q. Did you enjoy any protective services from
+p063| 13 Lockheed Martin's security?
+p063| 14 A. No.
+p063| 15 Q. Did you have a security network in place at
+p063| 16 Access Graphics?
+p063| 17 A. No.
+p063| 18 Q. Did you ever receive any type of -- or were you
+p063| 19 ever invited to participate in any type of corporate
+p063| 20 security briefings by Lockheed Martin's security?
+=== p064 [layer] ===
+p064| 21 A. No, I don't believe so.
+p064| 22 Q. Did you know anyone at Lockheed Martin's
+p064| 23 security?
+p064| 24 A. I don't think so. No.
+p064| 25 Q. When you say you don't think so, is there
+p064| Page 35
+p064| 1 someone --
+p064| 2 A. I knew a lot of people at Lockheed, but I don't
+p064| 3 know that anyone was associated directly with their
+p064| 4 security group, if they have -- I don't even know if they
+p064| 5 have a security group. I assume they do, but --
+p064| 6 Q. You don't know whether they do or not?
+p064| 7 A. (Shakes head.)
+p064| 8 Q. The answer is no?
+=== p065 [layer] ===
+p065| 9 A. The answer is no, yeah.
+p065| 10 Q. Did you ever travel to any foreign countries
+p065| 11 during the time that you were CEO --
+p065| 12 A. Uh-huh.
+p065| 13 Q. -- of Access Graphics?
+p065| 14 A. Yes.
+p065| 15 Q. Which countries did you travel to?
+p065| 16 A. Holland, France, England. I think that was it.
+p065| 17 That's all I can remember going to anyway.
+p065| 18 Q. Do I understand correctly that you divorced your
+p065| 19 first wife?
+p065| 20 A. Uh-huh.
+p065| 21 Q. What year was that?
+p065| 22 A. 1978, I believe.
+p065| 23 Q. What was her name? What is her name?
+=== p066 [layer] ===
+p066| 24 A. Lucinda.
+p066| 25 Q. When did you remarry?
+p066| Page 36
+p066| 1 A. In November, 1980.
+p066| 2 Q. And that was?
+p066| 3 A. Patricia.
+p066| 4 Q. Where did the ceremony occur?
+p066| 5 A. The marriage was in Atlanta.
+p066| 6 Q. I'll refer to her as Mrs. Ramsey, if that's all
+p066| 7 right?
+p066| 8 A. Uh-huh.
+p066| 9 Q. Mrs. Ramsey was with you in each of your
+p066| 10 stations during your professional development?
+p066| 11 A. Yeah, starting in 1980.
+=== p067 [layer] ===
+p067| 12 Q. In 1980?
+p067| 13 A. Yes, with the exception of a period of time that
+p067| 14 I commuted from Atlanta to Boulder before we moved.
+p067| 15 Q. When was that?
+p067| 16 A. Gosh, it would have been 1989/1990 kind of time
+p067| 17 frame.
+p067| 18 Q. How did you decide to come to Boulder?
+p067| 19 A. When my son told his teacher that his mother
+p067| 20 lived in Atlanta and his dad lives in Colorado, we decided
+p067| 21 that wasn't a good idea. So we decided to go ahead and
+p067| 22 move the family.
+p067| 23 Q. How did you decide to bring your business to
+p067| 24 Boulder?
+p067| 25 A. Access Graphics was formed by putting three
+p067| Page 37
+=== p068 [layer] ===
+p068| 1 small companies together, one of which was based in
+p068| 2 Boulder.
+p068| 3 Q. Which company was that?
+p068| 4 A. CAD Distributors was the name of that company,
+p068| 5 and it was larger than the other two, so it became kind of
+p068| 6 the de facto headquarters.
+p068| 7 Q. So when did you completely relocate your entire
+p068| 8 family here in Boulder?
+p068| 9 A. I think it was 1991, middle of 1991.
+p068| 10 Q. Did you know anyone else who lived here in
+p068| 11 Boulder before you moved here, apart from your immediate
+p068| 12 business associates?
+p068| 13 A. I knew Mel Phillips, who --
+p068| 14 Q. Is that Mel?
+=== p069 [layer] ===
+p069| 15 A. Mel Phillips, who lived in Atlanta and moved to
+p069| 16 Boulder.
+p069| 17 Q. What does Mel do?
+p069| 18 A. He's an attorney. I think that was the only
+p069| 19 person that I learned that lived in Boulder that I had
+p069| 20 known before.
+p069| 21 Q. Mr. Phillips was married to Judith Phillips at
+p069| 22 the time; is that correct?
+p069| 23 A. Yeah.
+p069| 24 Q. Did you also know Judith Phillips?
+p069| 25 A. Uh-huh.
+p069| Page 38
+p069| 1 Q. Before you moved here?
+p069| 2 A. Yes.
+p069| 3 Q. You were acquainted with her too?
+=== p070 [layer] ===
+p070| 4 A. Right.
+p070| 5 Q. As you lived in Boulder and your family sent or
+p070| 6 picked up the kids to and from school, did you develop a
+p070| 7 social network in Boulder?
+p070| 8 A. Yes.
+p070| 9 Q. Who became your friends?
+p070| 10 MR. CRAVER: At what time? 1991?
+p070| 11 MR. HILL: 1991 through today.
+p070| 12 A. Well --
+p070| 13 MR. CRAVER: I've got to object. It's
+p070| 14 over-broad. But you can answer it, John, to the extent
+p070| 15 you're able.
+p070| 16 Q. I'm looking for, you know, as best you can, a
+p070| 17 comprehensive list of your friend and associates.
+=== p071 [layer] ===
+p071| 18 A. Friends -- they typically revolved around
+p071| 19 children. John and Barbara Fernie, Fleet and Priscilla
+p071| 20 White, Larry and Pinky Barber. I think those are probably
+p071| 21 our three --
+p071| 22 Q. The top of the list?
+p071| 23 A. Yeah.
+p071| 24 Q. How about any others that you would consider to
+p071| 25 have been social acquaintances on a friendly basis?
+p071| Page 39
+p071| 1 A. There were lots of people that would fall in
+p071| 2 that category by the end of five years.
+p071| 3 Q. I know it's daunting, but as best you can, if we
+p071| 4 can get a list of as many of those as you recall today, it
+p071| 5 would be very helpful, please.
+p071| 6 MR. CRAVER: Social acquaintances on a friendly
+=== p072 [layer] ===
+p072| 7 basis?
+p072| 8 MR. HILL: Right.
+p072| 9 MR. CRAVER: People that you knew through the
+p072| 10 church, activities through the church, things of that
+p072| 11 nature, through work?
+p072| 12 Q. Who would be invited to your house for dinner,
+p072| 13 for example?
+p072| 14 A. Well, our neighbors across the street, Betty and
+p072| 15 Joe Barnhill. We had Betsy -- I can't think of their last
+p072| 16 names. Roxy and Stewart Walker. We knew lots of people,
+p072| 17 but then that's kind of the people we socialized with.
+p072| 18 Q. Is that pretty much the complete list of people
+p072| 19 that you would want to spend time with?
+p072| 20 A. I don't know if it's a complete list. It's all
+=== p073 [layer] ===
+p073| 21 that comes to mind. Penny and Dr. Buff.
+p073| 22 Q. If more names do come to mind between now and
+p073| 23 when you review the transcript, if you don't mind just
+p073| 24 inking that in so we have the best, most complete list we
+p073| 25 can get, I would appreciate that.
+p073| Page 40
+p073| 1 And the court reporter might leave a couple
+p073| 2 blank lines to accommodate or remind you that we'd like to
+p073| 3 do that, if you don't --
+p073| 4 A. Yeah.
+p073| 5 ( )
+p073| 6 MR. GRAY: Is this the list of people that have
+p073| 7 been to dinner at his house, a list of close friends, or a
+p073| 8 list of -- I just want to make sure we understand what
+p073| 9 you're asking him to make a list of, please?
+=== p074 [layer] ===
+p074| 10 MR. HILL: People Mr. Ramsey considers to be
+p074| 11 social friends, including especially close friends and
+p074| 12 people that the Ramseys invited to dine in their home.
+p074| 13 THE WITNESS: We had, for example, a church
+p074| 14 dinner at our house. There were 80 people there and I
+p074| 15 didn't know --
+p074| 16 Q. I'm not too worried about that. If there were
+p074| 17 members of that group that came again, for example,
+p074| 18 individually, I would be interested in having those
+p074| 19 indicated. Does that help?
+p074| 20 A. Yes.
+p074| 21 Q. I understand a lot of people came to your house.
+p074| 22 For example, from what I've read, you maintained open
+p074| 23 houses from time to time?
+=== p075 [layer] ===
+p075| 24 A. We did an open house to benefit the historical
+p075| 25 society one year.
+p075| Page 41
+p075| 1 Q. Did you maintain a guest book at the house?
+p075| 2 A. We didn't. I don't know --
+p075| 3 Q. If the historical society did?
+p075| 4 A. Yeah, if they did. And they sold tickets to go
+p075| 5 through several houses at Christmas time.
+p075| 6 Q. Actually, you occasionally also entertained at
+p075| 7 your home, if I remember correctly?
+p075| 8 A. Yes.
+p075| 9 Q. Prior to the unfortunate tragedy, you
+p075| 10 entertained at your home; is that correct?
+p075| 11 A. Uh-huh.
+p075| 12 MR. CRAVER: What do you mean by "prior"? You
+=== p076 [layer] ===
+p076| 13 mean during the years prior?
+p076| 14 MR. HILL: During the month prior.
+p076| 15 MR. CRAVER: Okay.
+p076| 16 A. Yes.
+p076| 17 Q. I have information that you hosed a party on
+p076| 18 December 23; is that correct?
+p076| 19 A. That's correct.
+p076| 20 Q. Who did you invite to that party?
+p076| 21 A. They were a group of friends and their children.
+p076| 22 Certainly some of the people I've mentioned were there.
+p076| 23 Priscilla White's parents were there. Some guests they
+p076| 24 had, who we didn't know, were there. There might have
+p076| 25 been others. That's all I can remember.
+p076| Page 42
+=== p077 [layer] ===
+p077| 1 Q. Did you send out invitations?
+p077| 2 A. No.
+p077| 3 Q. Or --
+p077| 4 A. I don't think so. They were probably -- I don't
+p077| 5 know for a fact, but I believe Patsy called and invited
+p077| 6 people.
+p077| 7 Q. So she would know who was invited?
+p077| 8 A. Perhaps.
+p077| 9 Q. I don't know, for example, if there was
+p077| 10 designated seating?
+p077| 11 A. It wasn't a dinner. It was just a
+p077| 12 family/children's get-together.
+p077| 13 Q. Were gifts exchanged?
+p077| 14 A. Patsy had little gifts for each of the children
+p077| 15 and at least some of the adults, just token gifts.
+=== p078 [layer] ===
+p078| 16 Q. So somewhere we could expect that there is a
+p078| 17 record of, for example, how many people attended the party
+p078| 18 and who was there?
+p078| 19 A. There wouldn't be a record.
+p078| 20 Q. Someone would remember? Who is the best person
+p078| 21 that would remember?
+p078| 22 A. I think we've gone through that, hadn't we -- I
+p078| 23 don't know -- for the police, but --
+p078| 24 Q. I don't know anything -- I haven't been a part
+p078| 25 of that or privy to it, so that's why I'm asking you.
+p078| Page 43
+p078| 1 A. I mean, the best way we would have to remember
+p078| 2 is to just sit down and try to remember. I think we've
+p078| 3 done that, but I don't remember what we came up with.
+=== p079 [layer] ===
+p079| 4 Q. There may be --
+p079| 5 A. The Barnhills were there, I remember that.
+p079| 6 Q. As best you can insert then a complete list of
+p079| 7 people who were at the party in the deposition transcript
+p079| 8 as you review it, I would ask you to do that.
+p079| 9 A. All right.
+p079| 10 Q. Did your circle of friends include any public
+p079| 11 officials in Boulder, County or Boulder City government?
+p079| 12 A. No.
+p079| 13 Q. Did your circle of friends include any
+p079| 14 journalists?
+p079| 15 A. I don't believe so, no.
+p079| 16 Q. The time period that I'm inquiring about are,
+p079| 17 let's say, from '94 to 1996, just to narrow it down a
+p079| 18 little bit. Did your circle of friends include any law
+=== p080 [layer] ===
+p080| 19 enforcement officers?
+p080| 20 A. No.
+p080| 21 Q. Any lawyers?
+p080| 22 A. Not our close circle of friends, no, that I can
+p080| 23 recall. I don't think any lawyers.
+p080| 24 Q. What's the first tier where a lawyer turns up?
+p080| 25 A. Well, we knew people -- Noel Phillips was a
+p080| Page 44
+p080| 1 lawyer, became a lawyer. That's the only one I can think
+p080| 2 of that I knew.
+p080| 3 Q. Were your friends the same as your wife's
+p080| 4 friends?
+p080| 5 A. Yeah, basically.
+p080| 6 Q. Completely?
+=== p081 [layer] ===
+p081| 7 A. Well, within the people that we socialized with,
+p081| 8 yeah. Pretty much, it was couples and family activity.
+p081| 9 Q. Did either of you enjoy any degree of separate
+p081| 10 social environment or milieu?
+p081| 11 A. I mean, I had business entertaining that we
+p081| 12 would do from time to time, which Patsy -- I never drug
+p081| 13 her along, not particularly, that I can remember.
+p081| 14 Q. Some couples, you know, share every friend in
+p081| 15 common and others will have, you know, separate friends
+p081| 16 interested in different things. I wouldn't expect you to
+p081| 17 be a member of a sewing circle, for example. I don't know
+p081| 18 if your wife was either.
+p081| 19 What I'm asking is if -- I realize you don't
+p081| 20 know who she would consider -- well, I'm asking you, do
+p081| 21 you know whom she would consider to be in her close circle
+=== p082 [layer] ===
+p082| 22 of friends?
+p082| 23 A. I think it would be the people we socialized
+p082| 24 with as couples, Pinky Barber, Barbara Fernie, Priscilla
+p082| 25 White, Roxy Walker.
+p082| Page 45
+p082| 1 Q. Judith Phillips, would you consider her to be a
+p082| 2 close friend?
+p082| 3 A. No.
+p082| 4 Q. I'm not asking currently, but previously.
+p082| 5 A. No.
+p082| 6 Q. If I'm not mistaken, she's made representations
+p082| 7 in interviews that she was a close friend of the family's,
+p082| 8 is that incorrect, or do you disagree with that?
+p082| 9 A. Well, I think that's --
+=== p083 [layer] ===
+p083| 10 MR. CRAVER: Let me ask -- I object to the form
+p083| 11 of the question. I think you're asking two questions in a
+p083| 12 row. Can you just state one or the other?
+p083| 13 MR. HILL: Sure.
+p083| 14 Q. If she's made statements to the press that she
+p083| 15 was a close friend of the family's, do you differ with
+p083| 16 that?
+p083| 17 A. I never considered her a close personal friend.
+p083| 18 Q. Do you know if your wife considered her to be a
+p083| 19 close personal friend?
+p083| 20 A. I don't know for sure, but I would suspect not.
+p083| 21 Q. What type of friend was she? How would you
+p083| 22 characterize her friendship?
+p083| 23 MR. CRAVER: At what time?
+p083| 24 Q. During the two years preceding the tragedy.
+=== p084 [layer] ===
+p084| 25 A. She was Mel's wife. I had -- Mel and Patsy
+p084| Page 46
+p084| 1 worked together in Atlanta. That's how we got to know
+p084| 2 them. Mel was the friend. He was the reason for the
+p084| 3 contact.
+p084| 4 Q. At some point, Ms. Phillips became involved with
+p084| 5 your late daughter's photographic portfolio development;
+p084| 6 is that correct? Did she take photographs?
+p084| 7 A. She took pictures of Patsy and the kids. I
+p084| 8 don't know if there is others or not. That's the only
+p084| 9 ones I'm aware of.
+p084| 10 Q. Let me ask you very broadly. Did you maintain
+p084| 11 the friendships that you had prior to the tragedy after
+p084| 12 the tragedy occurred to date or have you lost any friends
+=== p085 [layer] ===
+p085| 13 along the way?
+p085| 14 A. Not from our perspective.
+p085| 15 Q. You haven't lost any friends along the way?
+p085| 16 A. Not as I look at them.
+p085| 17 Q. Can you tell me how you look at them? Some
+p085| 18 relationships must occur to you as you qualify your
+p085| 19 response in that way.
+p085| 20 A. Well, friends are people that you've let in your
+p085| 21 life and are sympathetic to their needs as people and
+p085| 22 their well-being. There is no one that we don't think of
+p085| 23 in that light.
+p085| 24 Q. When you say "we", to whom are you referring?
+p085| 25 A. Patsy and I.
+p085| Page 47
+p085| 1 Q. Focusing for the moment upon your relationship
+=== p086 [layer] ===
+p086| 2 with Mr. and Mrs. White, is it your testimony that your
+p086| 3 relationship continues on the same level of friendship as
+p086| 4 it did prior?
+p086| 5 A. No, we haven't talked to them probably for a
+p086| 6 year and a half.
+p086| 7 Q. Why not?
+p086| 8 A. You'd have to ask them. I don't know.
+p086| 9 Q. Why haven't you called them, for example?
+p086| 10 A. I have.
+p086| 11 Q. And what was the nature of the exchange?
+p086| 12 A. I didn't get a response.
+p086| 13 Q. They refused to talk to you since 18 months ago.
+p086| 14 What was the precipitating moment you recognize that they
+p086| 15 no longer were going to talk to you?
+=== p087 [layer] ===
+p087| 16 A. Well, we were pretty much in isolation for a
+p087| 17 long time just because we were devastated. Some people, I
+p087| 18 think around any tragedy, have difficulty being there. So
+p087| 19 we never really -- and we weren't particularly open to
+p087| 20 wanting to socialize for a long time. So I can't say
+p087| 21 there is any, you know, time.
+p087| 22 Q. What was the last time you had direct contact,
+p087| 23 person-to-person, with the White family?
+p087| 24 A. I think it was when I was in our priest office,
+p087| 25 Fleet White came in and spent a few minutes. That was --
+p087| Page 48
+p087| 1 I don't know, I don't even remember when it was. It was
+p087| 2 quite a while ago.
+p087| 3 Q. Was that here in Boulder?
+p087| 4 A. Yes.
+=== p088 [layer] ===
+p088| 5 Q. When was the last time you had any contact with
+p088| 6 Mrs. White?
+p088| 7 A. Probably at -- might have been at the memorial
+p088| 8 service for JonBenet here in Boulder, which I think was
+p088| 9 when we came back, but I don't remember the time sequence.
+p088| 10 Q. Was that before or after the Atlanta, Georgia
+p088| 11 service?
+p088| 12 A. I don't remember. I don't remember. It was in
+p088| 13 the same time period.
+p088| 14 Q. Did they attend the Atlanta memorial service?
+p088| 15 A. Yes. Well, they were in Atlanta. I don't
+p088| 16 remember much about the Atlanta memorial service, who was
+p088| 17 there. As far as I know, they were there.
+p088| 18 Q. Is it true that there was an altercation between
+=== p089 [layer] ===
+p089| 19 you and Mr. White in Atlanta around the time of the
+p089| 20 memorial service?
+p089| 21 MR. CRAVER: I don't understand the potential
+p089| 22 relevance of that at all. At this stage, I have to judge
+p089| 23 whether that's a question intended to embarrass or harass
+p089| 24 him. Where are you going with this, Lee?
+p089| 25 MR. HILL: I'm looking for sources. I'm looking
+p089| Page 49
+p089| 1 for people who have an ax to grind with Mr. Ramsey.
+p089| 2 MR. CRAVER: All right. I'll allow him to
+p089| 3 answer the question.
+p089| 4 A. There was no altercation.
+p089| 5 Q. This is with all respect, sir, as I said to you
+p089| 6 earlier. And I appreciate you hearing my clarification.
+p089| 7 MR. CRAVER: Okay.
+=== p090 [layer] ===
+p090| 8 Q. We had been informed that there was some sort of
+p090| 9 dispute or disagreement, that police were called. Is that
+p090| 10 all hog-wash?
+p090| 11 A. To my knowledge, yeah. I am not aware of any of
+p090| 12 that.
+p090| 13 Q. Also, I think much has been made about the
+p090| 14 Whites traveling to Atlanta on the company plane that was
+p090| 15 made available, but not traveling back on the company
+p090| 16 plane. And I'm wondering if you could better inform me
+p090| 17 about that?
+p090| 18 A. I don't think Fleet was on the plane going out
+p090| 19 to Atlanta. I don't remember if Priscilla was or not. I
+p090| 20 remember that Fleet was not. That, I know for sure.
+p090| 21 Q. He came down some other way to Atlanta?
+=== p091 [layer] ===
+p091| 22 A. Right.
+p091| 23 Q. So it's your testimony that there was no heated
+p091| 24 disagreement between you and the White family during that
+p091| 25 time span?
+p091| Page 50
+p091| 1 A. That's correct.
+p091| 2 Q. Concerning Ms. Phillips, it's my perception that
+p091| 3 there has been, in her view, a degradation of the warmth
+p091| 4 and social relationship that she claims to have enjoyed
+p091| 5 with your family post-tragedy. Can you tell me about
+p091| 6 that?
+p091| 7 A. Well, I think we've really limited ourselves to
+p091| 8 the amount of social contact we have with anybody. It's
+p091| 9 very difficult.
+p091| 10 Q. Sure.
+=== p092 [layer] ===
+p092| 11 A. And we certainly haven't talked to or heard
+p092| 12 from, to my knowledge, Judith, Judy.
+p092| 13 Q. Do you have anyone running interference for you
+p092| 14 with respect to social contacts or attempts? Anyone
+p092| 15 taking calls or screening calls?
+p092| 16 A. Not -- we did for a while, only because we lived
+p092| 17 with some people.
+p092| 18 Q. Who were those people?
+p092| 19 A. Susan and Glenn Stine.
+p092| 20 Q. Should I add them to your list of close friends?
+p092| 21 A. They were not close friends, believe it or not.
+p092| 22 They were friends, but we didn't socialize a lot with
+p092| 23 them.
+p092| 24 Q. Can you help me complete a list of people who
+=== p093 [layer] ===
+p093| 25 would be on the same level of relationship as the Stines
+p093| Page 51
+p093| 1 were to your family?
+p093| 2 MR. CRAVER: At what time, Lee?
+p093| 3 MR. LEE: Beginning in 1994 to date.
+p093| 4 A. I can't think of the names.
+p093| 5 Q. Mr. Ramsey -- to try and put you at ease -- it's
+p093| 6 not intended to be a memory test at this moment, but as
+p093| 7 those names occur to you, I would ask that you supplement
+p093| 8 the deposition transcript.
+p093| 9 A. Be glad to.
+p093| 10 Q. Thank you. When did you live with the Stines?
+p093| 11 A. Early 1997, probably until June, July I think.
+p093| 12 Q. Where do they live?
+p093| 13 A. They lived at the time on 10th I think, 10th
+=== p094 [layer] ===
+p094| 14 Street.
+p094| 15 Q. Where do they live now?
+p094| 16 A. They live in Atlanta.
+p094| 17 Q. Do you continue a relationship with them?
+p094| 18 A. Yes.
+p094| 19 Q. What do they do?
+p094| 20 A. What do they do?
+p094| 21 Q. Yes, sir.
+p094| 22 MR. CRAVER: Mr. or Mrs.?
+p094| 23 MR. HILL: Both.
+p094| 24 A. Glenn Stine now works with me. He joined our
+p094| 25 company in August of this year, and Susan takes care of
+p094| Page 52
+p094| 1 her son.
+=== p095 [layer] ===
+p095| 2 Q. How old is their son?
+p095| 3 A. He's Burke's age. He's 11.
+p095| 4 Q. When did you first meet the Stines?
+p095| 5 A. Gosh, I don't know. It would have been when we
+p095| 6 lived in Boulder. I don't remember when we first met
+p095| 7 them.
+p095| 8 Q. Were they also at your Christmas party in 1996?
+p095| 9 A. Gosh, I don't remember. Possibly, but I don't
+p095| 10 remember.
+p095| 11 MR. HILL: I hate to take another break, but --
+p095| 12 MR. CRAVER: Let's just go off the record for a
+p095| 13 minute and chat.
+p095| 14 MR. MYERS: Off the record approximately 11:02.
+p095| 15 (A recess was taken.)
+p095| 16 MR. MYERS: We're back on the record
+=== p096 [layer] ===
+p096| 17 approximately 11:14.
+p096| 18 Q. Mr. Ramsey, I'm going to hand these to your
+p096| 19 lawyers. These are photocopies of the Enquirer articles.
+p096| 20 I won't ask you any questions about them now, but over the
+p096| 21 lunch break, if you have a chance to read them over and
+p096| 22 get a sense of where we're coming from, it will be
+p096| 23 informative.
+p096| 24 I also caution you that, of course, as is their
+p096| 25 consistent theme, it contains information sensitive to
+p096| Page 53
+p096| 1 your family's interests and adverse to your family's
+p096| 2 interests in my view, and I apologize for confronting you
+p096| 3 with that and providing it for your reference with respect
+p096| 4 to our claims.
+=== p097 [layer] ===
+p097| 5 A. Okay.
+p097| 6 Q. Following the tragedy, I'm informed from
+p097| 7 material I've read in the main-stream press that you
+p097| 8 assembled a group of people to assist you and your family
+p097| 9 dealing with the challenges that arose related to the
+p097| 10 tragedy; is that correct?
+p097| 11 A. Are you referring to attorneys or --
+p097| 12 Q. They're included, but I was going to ask you for
+p097| 13 information regarding everyone that you assembled,
+p097| 14 everyone who came together to assist you and your family.
+p097| 15 MR. CRAVER: I need to object to the form of the
+p097| 16 question. I think that -- my form is that that was a
+p097| 17 compound question, but I'm not sure what you mean by
+p097| 18 "assembled". People he hired? People he -- you know, can
+p097| 19 you find another term because that has different
+=== p098 [layer] ===
+p098| 20 connotations.
+p098| 21 Q. I'm interested very much in finding out everyone
+p098| 22 who was hired to assist you in meeting these challenges,
+p098| 23 these various challenges. I'm referring to all the
+p098| 24 challenges. I mean, even something as mundane as making
+p098| 25 airline reservations following the tragedy. Everyone
+p098| Page 54
+p098| 1 hired to assist you.
+p098| 2 A. Well, my friend, Mike Bynum, basically asked me,
+p098| 3 would you trust me to do some things that I feel need to
+p098| 4 be done for your family? And I said yes.
+p098| 5 Q. When did he ask that?
+p098| 6 A. That was probably on the 26th or 27th.
+p098| 7 Q. How long had you known Mr. Bynum?
+=== p099 [layer] ===
+p099| 8 A. I had known him for two or three years, I guess.
+p099| 9 Q. Was he a professional associate or a social
+p099| 10 friend?
+p099| 11 A. He was I guess more of a professional associate.
+p099| 12 Q. Also something of a friend as well?
+p099| 13 A. Sure.
+p099| 14 Q. What strata would he belong in? Would he be
+p099| 15 roughly in the same category as the Stines?
+p099| 16 A. Uh-huh.
+p099| 17 Q. Yes?
+p099| 18 A. Yes.
+p099| 19 Q. Specifically, he offered to arrange for
+p099| 20 everything that was necessary, in his words, or words to
+p099| 21 that effect; is that correct?
+p099| 22 A. He, as I recall, said, I think there is some
+=== p100 [layer] ===
+p100| 23 things that need to be done. Will you trust me to do
+p100| 24 them? I said yes.
+p100| 25 MR. CRAVER: Before you go any further, I think
+p100| Page 55
+p100| 1 Mike Bynum had an attorney/client relationship with Mr.
+p100| 2 Ramsey, and --
+p100| 3 MR. HILL: Let's find out.
+p100| 4 MR. CRAVER: I'm going to instruct him, if he
+p100| 5 did hire him as an attorney, that he should not answer
+p100| 6 questions regarding his communications with Mr. Bynum.
+p100| 7 You can lay the foundation if you need.
+p100| 8 Q. Sometimes the lawyers wear different hats,
+p100| 9 particularly, for example, in the entertainment industry.
+p100| 10 They'll work as a producer one moment, as a lawyer the
+=== p101 [layer] ===
+p101| 11 next.
+p101| 12 When we refer to the attorney/client privilege,
+p101| 13 it's a very strong privilege, but actually fairly narrow
+p101| 14 in terms of its applicability. And so we should explore
+p101| 15 that because I don't want to ask you anything that you
+p101| 16 shouldn't be talking to me about.
+p101| 17 On the other hand, if it doesn't fall into that
+p101| 18 category, we should talk about it to facilitate the
+p101| 19 resolution of, you know, open questions that we have.
+p101| 20 Did you hire Mr. Bynum to represent you as a
+p101| 21 lawyer?
+p101| 22 A. He might have -- his firm might have been doing
+p101| 23 work for Access Graphics.
+p101| 24 Q. But that would have been commercial work?
+p101| 25 A. Correct.
+=== p102 [layer] ===
+p102| Page 56
+p102| 1 Q. Transactional work, primarily?
+p102| 2 A. Right.
+p102| 3 Q. So Mr. Bynum was not employed by you as your
+p102| 4 personal lawyer with respect to any of these issues, was
+p102| 5 he?
+p102| 6 A. Prior to December '96, I don't believe so.
+p102| 7 Q. After December '96?
+p102| 8 A. Mike's firm set up the children's foundation,
+p102| 9 for example, for us.
+p102| 10 Q. Any other types of legal services that he
+p102| 11 provided?
+p102| 12 MR. CRAVER: That's enough, Lee. That's an
+p102| 13 attorney/client relationship. They were performing legal
+=== p103 [layer] ===
+p103| 14 work, setting up a foundation. So I think we'll assert
+p103| 15 the privilege as to any communication between he and Mr.
+p103| 16 Bynum as of that date.
+p103| 17 Q. Was Mr. Bynum involved in establishing the
+p103| 18 foundation?
+p103| 19 A. He was involved, yes, as I recall.
+p103| 20 Q. When did -- you actually cut a check to his firm
+p103| 21 to establish the foundation?
+p103| 22 A. We have paid some monies to them, yeah.
+p103| 23 Q. When did those payments take place?
+p103| 24 A. I don't know. I'd have to look.
+p103| 25 Q. Will you do that?
+p103| Page 57
+p103| 1 A. Uh-huh.
+p103| 2 Q. And let us know. It wasn't within the first two
+=== p104 [layer] ===
+p104| 3 months after the tragedy, was it?
+p104| 4 A. I don't know. I'd have to look. I really don't
+p104| 5 remember.
+p104| 6 Q. To the degree his firm has provided you with
+p104| 7 legal assistance, it's strictly related to the
+p104| 8 establishment of this charitable fund; is that correct?
+p104| 9 MR. CRAVER: I'm going to object and I'm not
+p104| 10 going to allow him to answer that question. I think the
+p104| 11 extent to which an attorney has represented a person in
+p104| 12 the context of an attorney/client privilege is in fact
+p104| 13 privileged information itself.
+p104| 14 MR. HILL: You'll mark that question, please.
+p104| 15 You're instructing him not to answer?
+p104| 16 MR. CRAVER: Yes, I'm going to instruct him not
+=== p105 [layer] ===
+p105| 17 to answer any questions regarding the extent or activities
+p105| 18 Mr. Bynum undertook for he or his family.
+p105| 19 Where do you think you're going on that?
+p105| 20 MR. HILL: Where I'm going with it is my
+p105| 21 business completely. It's within the parameters of our
+p105| 22 federal discovery, in response to your question.
+p105| 23 MR. CRAVER: I understand. I'm trying to --
+p105| 24 pursuant to Rule 30, I'm trying to confer with you to see
+p105| 25 if we can reach a middle ground. But I've got to protect
+p105| Page 58
+p105| 1 the attorney/client privilege because that's the first
+p105| 2 attorney he contacted and that's the first attorney who
+p105| 3 had acted as an attorney in a relationship with Mr.
+p105| 4 Ramsey.
+p105| 5 MR. HILL: Actually -- again working with you
+=== p106 [layer] ===
+p106| 6 here for a moment -- it's not clear to me whether he was
+p106| 7 working as an attorney or a friend, and that's really what
+p106| 8 I'm trying to determine.
+p106| 9 What I'm looking for, so you know -- I'm not
+p106| 10 trying to blind-side you or your lawyers. I'm looking for
+p106| 11 public relations personnel, spokespersons designated, that
+p106| 12 sort of thing. People who would have contact on your
+p106| 13 behalf with members of the media, for example.
+p106| 14 MR. CRAVER: He can answer those questions. I'm
+p106| 15 not going to let him answer questions as to the extent of
+p106| 16 what Mr. Bynum was doing for him.
+p106| 17 MR. HILL: Right.
+p106| 18 MR. CRAVER: You're so instructed.
+p106| 19 Q. Do you have a sense of what I'm looking for?
+=== p107 [layer] ===
+p107| 20 A. Yeah. Our attorneys hired -- I can't remember
+p107| 21 his name -- Corson or something like that, who was
+p107| 22 retained by them to be a focal point and a barrier to all
+p107| 23 the questions and phone calls they were getting.
+p107| 24 And the way it was put to me was that they
+p107| 25 needed to do their jobs as attorneys and somebody needed
+p107| Page 59
+p107| 1 to be responsible for answering the phone, I guess.
+p107| 2 Q. Whoever your attorneys hired to work on your
+p107| 3 behalf, they did so with your sanction, with your
+p107| 4 authority, correct?
+p107| 5 MR. GRAY: Object to form. It's confusing when
+p107| 6 you say, work on his behalf, because it's not been
+p107| 7 established it was --
+p107| 8 Q. Work on your family's behalf.
+=== p108 [layer] ===
+p108| 9 A. I don't understand the question, I guess, at
+p108| 10 this point.
+p108| 11 Q. Let me put it this way. Did you examine and
+p108| 12 review every person retained by your lawyers to work on
+p108| 13 your behalf?
+p108| 14 MR. CRAVER: It's compound, Lee. "Examined and
+p108| 15 review", why don't you break it down?
+p108| 16 Q. Were you aware of every person your lawyers
+p108| 17 hired to help you out, your family out?
+p108| 18 A. I can't say that I was aware of every person,
+p108| 19 no.
+p108| 20 Q. They had the authority, your authority to hire
+p108| 21 whoever they needed to to do the work that needed to be
+p108| 22 done; is that a fair statement?
+=== p109 [layer] ===
+p109| 23 A. We were on --
+p109| 24 MR. CRAVER: You know, Lee, I've got to ask you
+p109| 25 to re-state these questions. When you ask whether they
+p109| Page 60
+p109| 1 had the authority, you're invading the attorney/client
+p109| 2 relationship. You're actually asking him what the nature
+p109| 3 of the agreements were between he and his counsel.
+p109| 4 Can you perhaps ask the question, do you know of
+p109| 5 an independent source, you know, who they hired, because I
+p109| 6 can't let you ask him about his communication with his
+p109| 7 lawyers.
+p109| 8 Q. Do you know --
+p109| 9 A. I'm not sure I understand.
+p109| 10 Q. Do you know who they hired? Do you know
+p109| 11 everyone they hired?
+=== p110 [layer] ===
+p110| 12 A. I suspect not.
+p110| 13 Q. Do you know some of the people that were hired?
+p110| 14 A. I'm aware of some of the people, yeah. I know
+p110| 15 some of the people.
+p110| 16 Q. Can you tell who the ones are that you know
+p110| 17 about?
+p110| 18 MR. MORGAN: This is Bryan Morgan speaking. The
+p110| 19 question was, tell us what you know or the persons you
+p110| 20 know that we hired. If that information came through us,
+p110| 21 then I'm going to instruct my client not to answer that
+p110| 22 question. That is in the privilege.
+p110| 23 MR. HILL: Not from your firm, Mr. Morgan, but
+p110| 24 from any other firm's or professional relationships he may
+p110| 25 have --
+=== p111 [layer] ===
+p111| Page 61
+p111| 1 A. I don't think we employed anybody that wasn't --
+p111| 2 Q. Did someone, working on your behalf --
+p111| 3 MR. CRAVER: He didn't finish his answer.
+p111| 4 MR. HILL: I'm sorry.
+p111| 5 A. -- that was not through the work that Bryan
+p111| 6 Morgan was doing.
+p111| 7 Q. When did you hire Mr. Morgan's firm?
+p111| 8 A. I was introduced to Bryan by Mike Bynum shortly
+p111| 9 after the murder. I don't remember. The 27th, the 28th,
+p111| 10 something like that.
+p111| 11 Q. And you hired him?
+p111| 12 A. I didn't do anything at that time other than --
+p111| 13 I mean, I was crushed. Mike introduced me to him.
+p111| 14 Q. Do you know where the Enquirer -- actually, this
+=== p112 [layer] ===
+p112| 15 kind of lacks foundation because you haven't read the
+p112| 16 articles, according to your testimony. Let me put it this
+p112| 17 way.
+p112| 18 Have you learned who the source is that's
+p112| 19 referenced in the Enquirer articles?
+p112| 20 MR. CRAVER: I'll instruct the witness only to
+p112| 21 testify to the knowledge he may have other than what he
+p112| 22 gained from his attorneys.
+p112| 23 A. I did not know of the article. I did not know
+p112| 24 of Mr. Miles and the controversy until I learned that I
+p112| 25 was being sued.
+p112| Page 62
+p112| 1 Q. Since that time, have you learned who the source
+p112| 2 is?
+=== p113 [layer] ===
+p113| 3 A. I have -- no, I have not.
+p113| 4 Q. Do you know anyone who does know who the source
+p113| 5 is?
+p113| 6 A. Not that I'm aware of.
+p113| 7 Q. Have you had friends or associates who have
+p113| 8 rallied to support you since the tragedy occurred who were
+p113| 9 not directly hired by the lawyers employed to represent
+p113| 10 you?
+p113| 11 A. We've had lots of supporters, people we knew and
+p113| 12 didn't know.
+p113| 13 Q. Will you please list all of them that you're
+p113| 14 aware of as you sit here today?
+p113| 15 A. I mean, we've gotten -- I've gotten boxes of
+p113| 16 letters from all over the world.
+p113| 17 Q. I understand that and I'm not asking you to list
+=== p114 [layer] ===
+p114| 18 every letter you've got, but I am interested in learning
+p114| 19 the people who have counseled with you, who have met with
+p114| 20 you, have spoken about this matter with you, your friends,
+p114| 21 associates, well-wishers, volunteers so-to-speak, who have
+p114| 22 offered you direct support following the tragedy who were
+p114| 23 not employed by lawyers.
+p114| 24 A. Well, Rol Hoverstock, our priest; my brother.
+p114| 25 Q. What is his name?
+p114| Page 63
+p114| 1 A. Jeff. My stepmother.
+p114| 2 Q. Her name, please?
+p114| 3 A. Irene.
+p114| 4 Q. Ramsey?
+p114| 5 A. She was re-married and her --
+=== p115 [layer] ===
+p115| 6 Q. It's not a memory test. At least she's not your
+p115| 7 mother-in-law?
+p115| 8 A. That's terrible. I'm blanked. I don't know.
+p115| 9 The Stines; Doug and Mary Justice in Atlanta.
+p115| 10 Those are the kinds of people that have supported us.
+p115| 11 Q. We'll leave space in the transcript for you to
+p115| 12 insert other names if that's all right.
+p115| 13 A. Okay.
+p115| 14 ( )
+p115| 15 Q. We won't show this to your stepmother. The
+p115| 16 court order is going to protect us all.
+p115| 17 You never met Mr. Miles before today, did you?
+p115| 18 A. No, I don't believe so.
+p115| 19 Q. You never suspected Mr. Miles was the
+p115| 20 perpetrator?
+=== p116 [layer] ===
+p116| 21 A. I didn't know his name or anything about him,
+p116| 22 no.
+p116| 23 Q. You did have certain people that you suspected
+p116| 24 may have been involved in the incident; is that correct?
+p116| 25 A. I had no -- we didn't feel that we knew anybody
+p116| Page 64
+p116| 1 that was this evil. So no, I didn't have any suspects.
+p116| 2 Q. Did you ever present a list of persons you felt
+p116| 3 the police should look into, to the police?
+p116| 4 A. The police asked me, in the very beginning,
+p116| 5 certain categories; who had keys to the house, who might
+p116| 6 be angry with you. Those kinds of categories. We tried
+p116| 7 to come up with, as best we could, the answers to those
+p116| 8 questions, but they were in response to those kinds of
+=== p117 [layer] ===
+p117| 9 category questions.
+p117| 10 Q. Did any of your friends, supporters, volunteers,
+p117| 11 people other than your lawyers or people employed by your
+p117| 12 lawyers, ever offer to you suggestions of people they
+p117| 13 thought may be suspicious with respect to the murder?
+p117| 14 A. We have had people both we knew and didn't know,
+p117| 15 yeah.
+p117| 16 Q. Among the people you knew, who has offered you
+p117| 17 names or descriptions of people they thought were worth
+p117| 18 looking into?
+p117| 19 MR. CRAVER: People he knew outside the
+p117| 20 attorneys?
+p117| 21 MR. HILL: Roger.
+p117| 22 MR. CRAVER: And the people he's retained,
+p117| 23 correct?
+=== p118 [layer] ===
+p118| 24 MR. HILL: Roger.
+p118| 25 MR. CRAVER: Just want to make sure that's
+p118| Page 65
+p118| 1 correct.
+p118| 2 MR. HILL: You bet.
+p118| 3 A. There were a number of people that questioned
+p118| 4 the Whites' behavior to us. Why are they acting so
+p118| 5 strange?
+p118| 6 Q. Do you remember who those people were? This
+p118| 7 item is really important. This is kind of the heart of
+p118| 8 this whole interview, so work with me as much as you can,
+p118| 9 please.
+p118| 10 A. Well, my brother had commented on that. The
+p118| 11 Westmorelands in Atlanta; the Davises; Patsy's sister, Pam
+=== p119 [layer] ===
+p119| 12 Paugh; the Stines.
+p119| 13 Q. So far the Stines are the only ones who live in
+p119| 14 Boulder; is that right?
+p119| 15 A. Yeah, so far on that list.
+p119| 16 Q. Who lived in Boulder?
+p119| 17 A. Right.
+p119| 18 Q. Anyone else in Boulder?
+p119| 19 A. Not that I recall.
+p119| 20 Q. Did the Walkers ever make any suggestions to
+p119| 21 you?
+p119| 22 A. Not now -- I mean, not that I remember.
+p119| 23 Q. Is it possible that they may have made
+p119| 24 suggestions to your wife that you're unaware of?
+p119| 25 MR. CRAVER: Don't speculate.
+p119| Page 66
+=== p120 [layer] ===
+p120| 1 A. Yeah, I don't know. I mean, I don't know.
+p120| 2 Q. You don't know whether they did or didn't?
+p120| 3 That's what I'm asking.
+p120| 4 A. Correct.
+p120| 5 Q. Do you currently suspect anyone in particular of
+p120| 6 having committed the crime?
+p120| 7 MR. GRAY: Of having committed the crime?
+p120| 8 MR. CRAVER: I've got to object on several
+p120| 9 bases. If you're asking him if he personally does, I have
+p120| 10 no objection to him answering the question.
+p120| 11 If you're asking him to impart to you any
+p120| 12 information he's received from his attorneys or others,
+p120| 13 I'm instructing him not to impart that information.
+p120| 14 MR. HILL: I understand.
+=== p121 [layer] ===
+p121| 15 Q. I'm just inquiring into your personal,
+p121| 16 current -- your contemporary personal suspicions. Do you
+p121| 17 suspect anyone of having committed the murder of your
+p121| 18 daughter?
+p121| 19 A. Let me say two things. One, when you have
+p121| 20 something like this happen in your life, you lose trust.
+p121| 21 Virtually anyone. So do you suspect everyone? Yes.
+p121| 22 Secondly, I try to remind myself to not rush to
+p121| 23 judgment, as obviously happened in this case, and I don't
+p121| 24 want to be guilty of that myself.
+p121| 25 Unfortunately, you suspect everyone.
+p121| Page 67
+p121| 1 Q. Can you help me narrow that down to the leading
+p121| 2 suspects because, as you probably recognize, someone who
+p121| 3 anticipates being targeted may have caused this story to
+=== p122 [layer] ===
+p122| 4 be produced in order to deflect attention from them.
+p122| 5 So it's very informative and helpful to us if
+p122| 6 you can let us know. And remember, please, this is
+p122| 7 completely privileged. All this information stays in
+p122| 8 here. It's protected by court order.
+p122| 9 MR. CRAVER: Same instruction, John. Don't
+p122| 10 testify to anything you've learned through your attorneys.
+p122| 11 Q. I'm not asking for communications. I'm asking
+p122| 12 for his current memory based upon whatever it's based
+p122| 13 upon.
+p122| 14 A. Ask me again.
+p122| 15 Q. Who do you suspect? You've got -- when you say
+p122| 16 you suspect everybody, some people rise to the top of that
+p122| 17 broad category?
+=== p123 [layer] ===
+p123| 18 A. We were told by -- I don't know if that gets
+p123| 19 into --
+p123| 20 MR. MORGAN: Excuse me. I think you are getting
+p123| 21 involved in the privilege. You should tell Mr. Hill, do
+p123| 22 you have any opinions that you can separate from what
+p123| 23 you've learned from us and from the people you hire --
+p123| 24 THE WITNESS: I can't, no.
+p123| 25 MR. MORGAN: -- as opposed to your own.
+p123| Page 68
+p123| 1 THE WITNESS: No, I cannot.
+p123| 2 MR. HILL: Take a break for a minute while I
+p123| 3 talk with Mr. Morgan. I'm trying to figure out a way for
+p123| 4 us to -- I'm not trying to co-opt your work product or any
+p123| 5 attorney/client privileged information, but it would be
+p123| 6 very helpful if we could get a sense of who Mr. Ramsey
+=== p124 [layer] ===
+p124| 7 believes, based upon anything he may have learned -- and I
+p124| 8 will not get into -- I will not attempt to interrogate
+p124| 9 regarding the basis of those opinions.
+p124| 10 MR. MORGAN: Let me make a statement with the
+p124| 11 understanding that this is not a waiver of that privilege.
+p124| 12 MR. HILL: Sure.
+p124| 13 MR. MORGAN: We have spent a lot of time and
+p124| 14 effort and energy trying to develop leads that we thought
+p124| 15 were useful. A lot of junk comes in over the transom, and
+p124| 16 it's junk.
+p124| 17 There is stuff that, in our view, was not junk.
+p124| 18 When it was appropriate, when we thought that Mr. Ramsey
+p124| 19 would have information bearing on that, we have discussed
+p124| 20 that with him. That has been literally at the top of his
+=== p125 [layer] ===
+p125| 21 list.
+p125| 22 I find it impossible for him to answer your
+p125| 23 question, in my view, given the number of conversations we
+p125| 24 have had and the work that we have done to try to develop
+p125| 25 some useful lead for the police.
+p125| Page 69
+p125| 1 I don't think he can possibly answer that
+p125| 2 because of the number of discussions that we have had on
+p125| 3 that, and the information that we have given him coming
+p125| 4 through our sources is vast.
+p125| 5 If there were a way to -- I'm willing to think
+p125| 6 about whether or not there is a way that we can provide
+p125| 7 you information that, first of all, is not a waiver, and I
+p125| 8 take the representations on the record as protecting that.
+p125| 9 MR. HILL: Yes, sir.
+=== p126 [layer] ===
+p126| 10 MR. MORGAN: But our experience has been that
+p126| 11 anytime anything like that is said, then it is immediately
+p126| 12 leaked and it appears in the tabloids with the worst
+p126| 13 possible spin on it. And we are extremely leery of that.
+p126| 14 And I will say on the record that that has been
+p126| 15 our experience with the Boulder Police Department as well.
+p126| 16 Therefore, we have been burned more than once on this
+p126| 17 subject and it's not so much a question of the trust of
+p126| 18 people in this room as it is to me others.
+p126| 19 So I need to think about that. If there is a
+p126| 20 way that we can deal with it, I willing to think about it,
+p126| 21 but I sure can't commit to it. And I rest on John's
+p126| 22 statement that, with my background, that the number of
+p126| 23 discussions we have had on this subject are just virtually
+=== p127 [layer] ===
+p127| 24 countless and I find it impossible to believe that he can
+p127| 25 answer that question without getting into things that we
+p127| Page 70
+p127| 1 have told him. And I leave it at that.
+p127| 2 MR. HILL: I appreciate your help.
+p127| 3 MR. MORGAN: I'll do what I can, but I commit to
+p127| 4 nothing.
+p127| 5 THE WITNESS: Thank you, senator.
+p127| 6 MR. MORGAN: I want to be real clear about that.
+p127| 7 MR. HILL: With that said, while we're still on
+p127| 8 the record, acknowledging, you know, our information that
+p127| 9 there is a tabloid reporter lurking downstairs -- I don't
+p127| 10 want to sound paranoid or spooky about this, but can you
+p127| 11 all check to make sure we're not being -- that we're not
+p127| 12 broadcasting right now?
+=== p128 [layer] ===
+p128| 13 Do you know who cleans your office spaces or who
+p128| 14 has access to this space? I mean, because I don't want to
+p128| 15 be nailed for this. I'm not going to let any of this out.
+p128| 16 I give you my personal word as well as assurance that I
+p128| 17 respect and abide by the court's orders, and the people
+p128| 18 who work for me and my client do too. He's burned in the
+p128| 19 sale way. He's burned in the sale way.
+p128| 20 MR. CRAVER: I did not search the room for
+p128| 21 mikes.
+p128| 22 MR. HILL: I don't want you all to think that
+p128| 23 I'm --
+p128| 24 MR. CRAVER: I trust that we can proceed with
+p128| 25 our confidentiality agreement. I'll let you ask this
+p128| Page 71
+=== p129 [layer] ===
+p129| 1 question. I'll let you ask him if he has any knowledge of
+p129| 2 suspects from sources other than his attorneys. And if he
+p129| 3 answers that question no, then the questioning stops
+p129| 4 there.
+p129| 5 MR. HILL: But, Mr. Morgan, I trust you'll
+p129| 6 continue to work with us to try and develop as much
+p129| 7 information as may be useful to us as we search for our --
+p129| 8 MR. MORGAN: Our job is, with the -- without the
+p129| 9 power of the state, without police search warrants,
+p129| 10 without the right to pick up people and interrogate,
+p129| 11 without all of those things, to try to find the person who
+p129| 12 did this.
+p129| 13 If that results in information that might be
+p129| 14 useful in terms of pointing towards the source, then we
+p129| 15 will consider it.
+=== p130 [layer] ===
+p130| 16 MR. HILL: I appreciate that.
+p130| 17 MR. MORGAN: If we are that fortunate.
+p130| 18 Q. Now, do you understand what's left of the
+p130| 19 question?
+p130| 20 A. Well, I think so. I really go back to what I
+p130| 21 said earlier. We honestly don't think we know anybody
+p130| 22 that could be this evil. So -- I mean, that was the blank
+p130| 23 that we were presented with.
+p130| 24 I can't recall any -- for months, for the better
+p130| 25 part of a year, we just didn't answer the phone. We
+p130| Page 72
+p130| 1 didn't communicate. You know, we just -- and so from time
+p130| 2 to time, there were names that I believe all came through
+p130| 3 the tip line which came through you guys.
+=== p131 [layer] ===
+p131| 4 MR. CRAVER: Indicating his attorneys.
+p131| 5 THE WITNESS: Yeah.
+p131| 6 MR. CRAVER: You should not say anything more.
+p131| 7 A. But -- well --
+p131| 8 Q. Again, kind of bringing this -- attempting to
+p131| 9 bring this into focus in an acceptable line of inquiry, no
+p131| 10 friends or neighbors or volunteers who directly came to
+p131| 11 you and said, hey, you ought to look into Steve Miles, for
+p131| 12 example?
+p131| 13 A. No. No one said that to me, certainly.
+p131| 14 Q. Or anyone else other than Steve Miles? You
+p131| 15 mentioned the Whites.
+p131| 16 A. Well, that friends had commented on their
+p131| 17 strange behavior.
+p131| 18 Q. Anyone else that came to your attention through
+=== p132 [layer] ===
+p132| 19 avenues other than your lawyers?
+p132| 20 A. I don't believe so, if I remember.
+p132| 21 Q. I'm not trying to trap you or anything.
+p132| 22 I have a very poor photograph -- two very poor
+p132| 23 photographs that I'll show you all.
+p132| 24 MR. CRAVER: Whose are those?
+p132| 25 Q. I think one purports to be a photograph of you
+p132| Page 73
+p132| 1 with a reporter and the other purports to be a photo of
+p132| 2 your wife with a reporter. They're really crappy
+p132| 3 photographs.
+p132| 4 MR. CRAVER: Don't speculate.
+p132| 5 MR. HILL: Definitely, don't speculate.
+p132| 6 MR. CRAVER: There is not a question on the
+=== p133 [layer] ===
+p133| 7 table. Wait for a question.
+p133| 8 Q. I'm just going to ask you if you have seen
+p133| 9 either of these photographs before?
+p133| 10 A. No, I haven't.
+p133| 11 Q. If you recognized any of the people depicted in
+p133| 12 the photographs?
+p133| 13 A. No, other than, that appears to be me.
+p133| 14 Q. You don't remember -- you can barely see this
+p133| 15 man's face. I believe he's a Globe employee. I'm
+p133| 16 informed that he's a Globe employee. I'm not trying to
+p133| 17 impeach you or anything else technical. I'm just offering
+p133| 18 this to ask if you recall having any communications with
+p133| 19 any other tabloid reporters besides Jeff Shapiro?
+p133| 20 A. I was accosted by the Globe when I got off the
+p133| 21 airplane once in Denver, and they took pictures of me as I
+=== p134 [layer] ===
+p134| 22 tried to escape.
+p134| 23 Q. That may be where that comes from.
+p134| 24 A. The only thing I said to them was, gentlemen,
+p134| 25 please respect my privacy. Because I was told that's what
+p134| Page 74
+p134| 1 I should say.
+p134| 2 Q. Were you ever accosted overseas by any tabloid
+p134| 3 reporter?
+p134| 4 A. I was a couple of weeks ago.
+p134| 5 Q. Can you tell me more about that?
+p134| 6 A. I was at a meeting in Amsterdam and was walking
+p134| 7 with my business associates from dinner and this fellow
+p134| 8 came up and said he was Craig Lewis, I think it was, from
+p134| 9 the Globe and would I talk to him. And I said, absolutely
+=== p135 [layer] ===
+p135| 10 not, and walked on.
+p135| 11 Q. Any other contacts?
+p135| 12 A. I mean, not that I remember. We had people
+p135| 13 that -- there was a lady once from the Enquirer -- I
+p135| 14 shouldn't say that. I don't know where she was from. We
+p135| 15 were told later she was a tabloid reporter who was
+p135| 16 painting a picture in front of our house. They said she
+p135| 17 was just an artist, and Patsy liked art and liked to
+p135| 18 paint, and they talked. But she represented herself as a
+p135| 19 tourist. We were told later she was a tabloid reporter.
+p135| 20 Q. Was this in Boulder?
+p135| 21 A. No, this was in Charlevoix, Michigan. Another
+p135| 22 time, one came to my mother-in-law's home, said she was a
+p135| 23 representative of Princess Diana and wanted to bring
+p135| 24 flowers on behalf of the British people. And we learned
+=== p136 [layer] ===
+p136| 25 later she was a reporter from supposedly the Star.
+p136| Page 75
+p136| 1 So, you know, I say -- when I say, I don't think
+p136| 2 I have -- in terms of people that came to me and said "I
+p136| 3 am a reporter from," I can pretty well say no.
+p136| 4 Q. I take it that you have no interest in
+p136| 5 cooperating or promoting tabloid journalism with respect
+p136| 6 to this case?
+p136| 7 A. No, absolutely not.
+p136| 8 MR. GRAY: I didn't hear the last part of your
+p136| 9 question.
+p136| 10 MR. HILL: With respect to this case.
+p136| 11 MR. GRAY: John, wait until he finishes the
+p136| 12 question.
+=== p137 [layer] ===
+p137| 13 THE WITNESS: Okay, sorry.
+p137| 14 MR. HILL: There are only five minutes remaining
+p137| 15 before the videotape would have to be changed anyway. I
+p137| 16 was going to suggest that we go off the record and take
+p137| 17 our lunch break now and come back earlier, if that's
+p137| 18 agreeable to everyone here.
+p137| 19 MR. CRAVER: Sure, that's fine.
+p137| 20 MR. HILL: And also -- let's go ahead and go off
+p137| 21 the record, but I wanted to discuss a couple of --
+p137| 22 MR. MYERS: Off the record approximately 11:53.
+p137| 23 This is the end of tape 1.
+p137| 24 (The lunch recess was taken.)
+p137| 25 MR. MYERS: We're back on the record
+p137| Page 76
+p137| 1 approximately 1:10. This is tape 2.
+=== p138 [layer] ===
+p138| 2 Q. Good afternoon, Mr. Ramsey. Thank you for the
+p138| 3 break and I remind you that you're still under oath from
+p138| 4 this morning as we continue with the interview.
+p138| 5 A. Yes.
+p138| 6 Q. Did you have a chance to look at these?
+p138| 7 A. I did.
+p138| 8 Q. I'm referring to -- let me take care of some
+p138| 9 administrative work.
+p138| 10 MR. HILL: Earlier I referred to two computer
+p138| 11 printouts of poor photographs downloaded from the Internet
+p138| 12 which I'd like to attach as Exhibits 1 and 2. It doesn't
+p138| 13 matter what order.
+p138| 14 (Exhibits 1 through 4 were marked for
+p138| 15 identification.)
+=== p139 [layer] ===
+p139| 16 MR. HILL: It looks like we have labeled the
+p139| 17 xeroxed Enquirer article as Exhibit 3, which is the
+p139| 18 October 21 cover story of the National Enquirer, and
+p139| 19 Exhibit 4, which is the November 11 story, although that
+p139| 20 date, if I'm not mistaken, does not appear on this page.
+p139| 21 Q. Did you read the articles?
+p139| 22 A. Yes, I did.
+p139| 23 Q. What were your reactions?
+p139| 24 A. Well, in this article --
+p139| 25 Q. Referring to Exhibit No. 3.
+p139| Page 77
+p139| 1 A. -- my reactions are, the photos appear to be not
+p139| 2 real photos, not without some modification, but the things
+p139| 3 that are attributed to us in terms of statements we made
+p139| 4 or mentioning Mr. Miles are totally false, period.
+=== p140 [layer] ===
+p140| 5 Q. It's your testimony that you never planned to
+p140| 6 claim that the real killer was Stephen Miles; is that
+p140| 7 correct?
+p140| 8 A. That's absolutely correct. I didn't know Mr.
+p140| 9 Miles' name. I don't believe we ever met. And the first
+p140| 10 time I knew his name was when I was advised that I was
+p140| 11 being sued.
+p140| 12 Q. Is it your testimony that you never discussed a
+p140| 13 plan to name a neighbor as the real killer?
+p140| 14 MR. CRAVER: Wait a second. I'm going to object
+p140| 15 to the form of your question. When you say "discussed",
+p140| 16 you can't ask him about discussions he's had with his
+p140| 17 counsel. Who are you suggesting he discussed it with?
+p140| 18 MR. HILL: I bet I probably can ask him about
+=== p141 [layer] ===
+p141| 19 any discussions in which he identified plans to name a
+p141| 20 neighbor as a real killer.
+p141| 21 A. Well, I can tell you that's -- I did not.
+p141| 22 MR. HILL: Thanks. I'm not trying to undercut
+p141| 23 your objection, but --
+p141| 24 MR. CRAVER: My objection stands. Just so that
+p141| 25 you note that objection before his answer over my
+p141| Page 78
+p141| 1 objection.
+p141| 2 MR. HILL: I appreciate it.
+p141| 3 A. Our objective always has been to find the
+p141| 4 killer.
+p141| 5 Q. Yes, sir.
+p141| 6 A. And that's --
+p141| 7 Q. A quote is attributed to you and I'll read from
+=== p142 [layer] ===
+p142| 8 the article -- actually, the quotation marks are placed in
+p142| 9 kind of an unusual spot. It says, "John Ramsey has
+p142| 10 confided, 'I expect that both Patsy and I will be charged
+p142| 11 with the murder of our daughter, but we expect to be
+p142| 12 exonerated. We think we will be able to prove that the
+p142| 13 real murderer was an intruder and most likely a pedophile.
+p142| 14 We plan to suggest it was a neighbor, Stephen Miles'".
+p142| 15 A. Totally false.
+p142| 16 Q. Never said anything like that, did you?
+p142| 17 A. Never. I didn't know Mr. Miles' name at that
+p142| 18 time.
+p142| 19 Q. You can see why Mr. Miles might be concerned
+p142| 20 about these articles, can't you?
+p142| 21 A. Certainly.
+=== p143 [layer] ===
+p143| 22 Q. Did you have any comments or reactions to the
+p143| 23 second article?
+p143| 24 A. Well, we certainly never gave the investigators
+p143| 25 a list of people we thought could be responsible, for one
+p143| Page 79
+p143| 1 thing.
+p143| 2 Q. Never gave them -- I didn't hear you, I'm sorry?
+p143| 3 A. We never gave a list to the police of people we
+p143| 4 thought could be responsible, which negates a lot of stuff
+p143| 5 that follows, certainly.
+p143| 6 Again, I did not know Mr. Miles' name until I
+p143| 7 was notified that I was being sued.
+p143| 8 Q. Did you have any other remarks about the
+p143| 9 article?
+p143| 10 A. This thing about Lou Smit getting a name of a
+=== p144 [layer] ===
+p144| 11 54-year-old neighbor from us, I don't know who that would
+p144| 12 be. That doesn't appear to be accurate.
+p144| 13 Q. How long did you know the Phillips -- have you
+p144| 14 known the Phillips?
+p144| 15 MR. CRAVER: When you say "Phillips", are you
+p144| 16 referring to them as a couple?
+p144| 17 MR. HILL: Yes.
+p144| 18 A. Well, Patsy worked with Mel when she was
+p144| 19 working, which was in the early '80s, and so I guess we've
+p144| 20 known them since then. '82 maybe or something like that.
+p144| 21 Q. How many of your friends or close acquaintances
+p144| 22 on the level of Judith Phillips and above do you know to
+p144| 23 have cooperated with tabloid journalists including
+p144| 24 television and print?
+=== p145 [layer] ===
+p145| 25 MR. GRAY: Cooperated?
+p145| Page 80
+p145| 1 MR. HILL: Yes.
+p145| 2 MR. GRAY: Meaning providing information, giving
+p145| 3 directions?
+p145| 4 MR. HILL: All those things or any of those
+p145| 5 things.
+p145| 6 A. Well, again, defining tabloids as, you know,
+p145| 7 your Enquirer or the Star or the Globe, Examiner -- I
+p145| 8 don't know anyone that cooperated with them from the
+p145| 9 standpoint of providing information. They were certainly
+p145| 10 called and accosted and, you know, approached and --
+p145| 11 Q. Providing photographs, for example.
+p145| 12 A. Well, certainly there have been photographs
+p145| 13 provided, none that I am aware of that -- 'cause I haven't
+=== p146 [layer] ===
+p146| 14 seen them all, obviously.
+p146| 15 No. I mean, I don't know of anybody that's
+p146| 16 willingly given them photographs.
+p146| 17 Q. Are you aware that Judith Phillips has sold
+p146| 18 photographs to the National Enquirer of your family?
+p146| 19 A. I have heard that, but I don't know if -- that
+p146| 20 that's true or not.
+p146| 21 Q. Are you also aware of Mr. White's cooperation
+p146| 22 with members of the tabloid media?
+p146| 23 A. No, I'm not aware of that.
+p146| 24 Q. Would it surprise you to find out that that was
+p146| 25 true?
+p146| Page 81
+p146| 1 A. Yeah. Yeah, it would.
+=== p147 [layer] ===
+p147| 2 Q. What were the circumstances under which you met
+p147| 3 the Stine family?
+p147| 4 A. I think it was probably through school. Doug
+p147| 5 and Burke were the same age, same class, same grade, and
+p147| 6 that's probably where we met.
+p147| 7 Q. Since the tragedy, you've stayed in other
+p147| 8 families' homes other than your former home on 15th
+p147| 9 Street; is that correct?
+p147| 10 A. Uh-huh.
+p147| 11 Q. Whose homes have you stayed in?
+p147| 12 A. We stayed in Jay Elowsky's home for a period of
+p147| 13 time. We've stayed in the Stines'. Both of those were
+p147| 14 for extended periods. We've stayed at people's houses,
+p147| 15 you know, a day or the two at a time.
+p147| 16 Q. Who would that include?
+=== p148 [layer] ===
+p148| 17 A. Well, the Westmorelands in Atlanta for a few
+p148| 18 days; my brother's house; my parents-in-law's home.
+p148| 19 Q. Where is that?
+p148| 20 A. It's in Atlanta.
+p148| 21 Q. Anyone else?
+p148| 22 A. We stayed at Byron Chrisman's condominium at
+p148| 23 Snowmass -- not Snowmass, Streamboat for a few days. We
+p148| 24 were trying to escape the media. That's all I can
+p148| 25 remember.
+p148| Page 82
+p148| 1 Q. You mentioned Jay Elowsky and I think it's the
+p148| 2 first time you've mentioned his name today. Where does he
+p148| 3 fall in your spectrum of social contacts?
+p148| 4 A. Jay certainly was a friend. He was a friend
+=== p149 [layer] ===
+p149| 5 that we didn't necessarily socialize with, but I certainly
+p149| 6 considered him a friend. I helped him with his business a
+p149| 7 bit. I tried to.
+p149| 8 Q. When you say you helped him, was that in the
+p149| 9 status of an investor or partner?
+p149| 10 A. Investor, yeah. Needless to say, he was a good
+p149| 11 friend, but we didn't socialize with him.
+p149| 12 Q. Was that at Pasta Jay's or some other business?
+p149| 13 A. Uh-huh, Pasta Jay's, yeah.
+p149| 14 Q. Do you still have an interest in it?
+p149| 15 MR. CRAVER: There again, you're going into his
+p149| 16 financial interests. Can you tell me any reason you need
+p149| 17 to know that?
+p149| 18 MR. HILL: Yeah, lots of reasons actually.
+p149| 19 MR. CRAVER: I'll let him answer that limited
+=== p150 [layer] ===
+p150| 20 question, but I'm not going to let him go into how much --
+p150| 21 MR. HILL: I'm not trying to go into --
+p150| 22 A. Yes, at the moment, I do.
+p150| 23 Q. Just in that enterprise or other enterprises?
+p150| 24 A. No, just that one.
+p150| 25 Q. Did you happen to watch Larry King Live last
+p150| Page 83
+p150| 1 night?
+p150| 2 A. (Shakes head.)
+p150| 3 Q. Are you aware that Ms. Paugh appeared?
+p150| 4 A. I was aware that -- somebody told me she was
+p150| 5 going to, but I haven't watched television. We took
+p150| 6 television out of our house in March.
+p150| 7 Q. Probably a good idea.
+=== p151 [layer] ===
+p151| 8 I'm told that Pam Paugh, your sister-in-law,
+p151| 9 expressed that she believed someone close to you was
+p151| 10 responsible for providing material to the Enquirer that
+p151| 11 resulted in the stories about Stephen Miles. I was
+p151| 12 wondering if you knew anything about that?
+p151| 13 A. No, I don't.
+p151| 14 Q. Have you had any discussions with Ms. Paugh
+p151| 15 about this case, referring to the Miles case?
+p151| 16 A. No.
+p151| 17 Q. Have you discussed the Miles case with anyone
+p151| 18 other than your lawyers?
+p151| 19 A. I probably mentioned them to my brother and the
+p151| 20 Stines that I was being sued, but that's probably the
+p151| 21 extent of it.
+p151| 22 Q. Do you recall the occasion when you discussed
+=== p152 [layer] ===
+p152| 23 this case with the Stines, when and where that occurred?
+p152| 24 A. No. It wouldn't have been a discussion of the
+p152| 25 case. It would just have been a comment.
+p152| Page 84
+p152| 1 Q. Since you did become aware of my client, Stephen
+p152| 2 Miles, have you -- has anyone, other than your lawyers,
+p152| 3 approached you to discuss Stephen Miles or his background?
+p152| 4 A. No.
+p152| 5 Q. You're acquainted with Ms. Walker, Roxanne
+p152| 6 Walker?
+p152| 7 A. Uh-huh.
+p152| 8 Q. Have you ever stayed at her house?
+p152| 9 A. No.
+p152| 10 Q. Has your wife ever stayed with Ms. Walker?
+=== p153 [layer] ===
+p153| 11 A. Not that I'm aware of.
+p153| 12 Q. Have you ever stored belongs or an automobile at
+p153| 13 Ms. Walker's house?
+p153| 14 A. She borrowed a car of ours for a while, yeah.
+p153| 15 Q. Are you aware of where Ms. Walker lives with
+p153| 16 respect to my client?
+p153| 17 A. Well, she lives -- I've only learned this in the
+p153| 18 last few months. She I believe lives across from Judith
+p153| 19 Phillips, and I believe you live next door, is what I've
+p153| 20 been told. But that's recent knowledge.
+p153| 21 Q. Do you know where the Stines lived when they
+p153| 22 were still in Boulder relative to my client's house?
+p153| 23 A. Well, more or less. I mean, I know where the
+p153| 24 Stines lived and I know where the Walkers live, so yeah.
+p153| 25 Q. It's your testimony that you've entered into no
+=== p154 [layer] ===
+p154| Page 85
+p154| 1 discussions with the Stines regarding Stephen Miles?
+p154| 2 A. I've commented that I'm being sued to them, just
+p154| 3 one more thing that's a burden.
+p154| 4 Q. Did they ever mention anything about the
+p154| 5 articles that were published?
+p154| 6 A. Not that I recall.
+p154| 7 Q. Did they ever tell you, we spoke with the
+p154| 8 Enquirer trying to help you out?
+p154| 9 A. Did the Stines?
+p154| 10 Q. Yes, sir.
+p154| 11 A. No.
+p154| 12 Q. Did the Walkers ever say, we spoke to the
+p154| 13 Enquirer trying to help you out?
+=== p155 [layer] ===
+p155| 14 A. I see what you're saying. No.
+p155| 15 Q. No in both cases?
+p155| 16 A. No in both cases.
+p155| 17 Q. Have either the Stines or the Walkers ever
+p155| 18 acknowledged making an effort to help you out, help your
+p155| 19 image out?
+p155| 20 A. I wouldn't -- certainly Susan and Glenn Stine
+p155| 21 have been very helpful to us as a family, but it hasn't
+p155| 22 been focused or concerned with our image. So no.
+p155| 23 Q. Have you ever asked either the Stines or the
+p155| 24 Walkers to make statements on your behalf in connection
+p155| 25 with this case?
+p155| Page 86
+p155| 1 A. No.
+p155| 2 Q. Have you ever asked anyone else who is not an
+=== p156 [layer] ===
+p156| 3 attorney working for you or an employee of an attorney
+p156| 4 working for you to make statements on your behalf?
+p156| 5 A. No.
+p156| 6 Q. How did you decide to participate in the
+p156| 7 documentary film produced by Mr. Glick and Mr. Tracey?
+p156| 8 A. Well, our interest in this was to somehow make
+p156| 9 something good come out of it that was significant. One
+p156| 10 of the real sicknesses I think we have in this country is
+p156| 11 our media system and its unaccountability and inaccuracy.
+p156| 12 So this appeared to be a venue that would
+p156| 13 highlight that based on what's going on in our case. We
+p156| 14 were going to participate, try to make a difference. That
+p156| 15 was the only reason.
+p156| 16 Q. Did you make the initial approach to the
+=== p157 [layer] ===
+p157| 17 producers or did they approach you initially?
+p157| 18 A. They approached us, I'm sure. It wouldn't have
+p157| 19 crossed our mind.
+p157| 20 Q. Did you participate in any of the editorial
+p157| 21 decisions related to the documentary?
+p157| 22 A. No. That was right up-front.
+p157| 23 Q. They maintained creative control?
+p157| 24 A. Precisely, yeah.
+p157| 25 Q. Did the Stines participate to any degree in the
+p157| Page 87
+p157| 1 production of the documentary?
+p157| 2 A. Susan was interviewed.
+p157| 3 Q. Any other degree of participation?
+p157| 4 A. Not, other than being with us when we were
+p157| 5 interviewed, to my knowledge.
+=== p158 [layer] ===
+p158| 6 Q. Were you happy with the documentary?
+p158| 7 A. Was I happy with it?
+p158| 8 Q. Yes.
+p158| 9 A. I thought they conveyed the message pretty well
+p158| 10 that they were trying to convey; that at least the vocal
+p158| 11 part of the media had taken great license with accuracy
+p158| 12 and verification of facts.
+p158| 13 Q. Why haven't you sued the National Enquirer?
+p158| 14 MR. CRAVER: I'm going to object. That would
+p158| 15 obviously be between he and his lawyers and that would be
+p158| 16 privileged information.
+p158| 17 Q. Have you wanted to sue the National Enquirer?
+p158| 18 A. I will say, the thought has certainly crossed my
+p158| 19 mind, although they haven't been -- I've had lots of other
+=== p159 [layer] ===
+p159| 20 people I'd much rather go after.
+p159| 21 Q. Present company accepted?
+p159| 22 A. Oh, yeah. The Globe has been my --
+p159| 23 MR. GRAY: But you're on the list.
+p159| 24 A. You get angry, you know. People don't like
+p159| 25 untruths said about them.
+p159| Page 88
+p159| 1 Q. Let me ask you about the Globe. You described a
+p159| 2 conversation with Jeff Shapiro that lasted as much as 20
+p159| 3 or 30 minutes, and you gave me a real broad overview of
+p159| 4 it. What did he have the gall to say to you?
+p159| 5 A. His fundamental reason for calling was to say
+p159| 6 that he felt badly as a person. He wanted to apologize
+p159| 7 and hoped I wouldn't hang up on him. That's fundamentally
+p159| 8 all I remember about it. He just sounded like a person
+=== p160 [layer] ===
+p160| 9 that was genuinely hurting.
+p160| 10 Q. Let me ask you -- did he make any statements
+p160| 11 that would -- could be fairly construed to be admissions
+p160| 12 of dirty dealings by the tabloid press? Did he apologize
+p160| 13 on behalf of the industry that he's employed by?
+p160| 14 A. I don't know that he went that far.
+p160| 15 Q. Did he say, for example, I'm sorry for what's
+p160| 16 being done to you, or words to that effect?
+p160| 17 A. Perhaps words to that effect, yeah.
+p160| 18 Q. What did you understand him to be referring to?
+p160| 19 A. Just that we were being attacked for profit.
+p160| 20 Q. Did he say as much?
+p160| 21 A. No.
+p160| 22 Q. That's the inference you drew?
+=== p161 [layer] ===
+p161| 23 A. Basically, yeah.
+p161| 24 Q. Too bad we can't leak this to the tabloid press.
+p161| 25 Are there any members of the tabloid media that
+p161| Page 89
+p161| 1 you have a warm spot for, that you're not totally angry
+p161| 2 at?
+p161| 3 A. That would be quite a stretch. No.
+p161| 4 MR. HILL: Will you give me just a minute to
+p161| 5 collect some of my thoughts?
+p161| 6 THE WITNESS: Sure.
+p161| 7 Q. You referred earlier to inquiries that police
+p161| 8 made to you regarding categories of people. If I remember
+p161| 9 correctly, you clarified that Stephen Miles was never in
+p161| 10 any of those lists?
+p161| 11 A. That's correct.
+=== p162 [layer] ===
+p162| 12 Q. Has anyone -- did the police, for example, ever
+p162| 13 bring up or introduce Stephen Miles in discussions with
+p162| 14 you?
+p162| 15 A. No.
+p162| 16 Q. Who was on -- who did you indicate to the police
+p162| 17 as belonging to the several categories that they outlined
+p162| 18 for you?
+p162| 19 A. I can't accurately remember. I mean, the
+p162| 20 categories were, who had keys to the house, who might be
+p162| 21 angry with you? Those kinds of questions. And there were
+p162| 22 unfortunately a lot of people who had keys to our house,
+p162| 23 contractors, plumbers, cleaning ladies, neighbors. But I
+p162| 24 couldn't give you a complete list from memory.
+p162| 25 Q. As you sit here today, are you aware of any
+=== p163 [layer] ===
+p163| Page 90
+p163| 1 circumstances that may have given rise to the information
+p163| 2 apparently delivered to the National Enquirer that may
+p163| 3 have been misconstrued by the person delivering that
+p163| 4 information to the National Enquirer, any discussions that
+p163| 5 may have been overheard by someone potentially that could
+p163| 6 have developed into this, say the third person to hear it
+p163| 7 down the line?
+p163| 8 A. Discussions from me?
+p163| 9 Q. That occurred around you.
+p163| 10 A. No. I've said it before, but I did not know
+p163| 11 Mr. Miles' name.
+p163| 12 Q. Any discussions about anyone near Mr. Miles or
+p163| 13 in that neighborhood?
+p163| 14 A. No.
+=== p164 [layer] ===
+p164| 15 Q. Any discussion where someone who knew
+p164| 16 Mr. Miles -- even recognizing that you don't know --
+p164| 17 didn't know Mr. Miles, could someone have overheard you
+p164| 18 talking about someone else and mistaken your remarks to
+p164| 19 apply to Mr. Miles?
+p164| 20 MR. CRAVER: I've got to object to the form of
+p164| 21 that question?
+p164| 22 A. I don't believe so.
+p164| 23 MR. HILL: Inartfully posed, my question.
+p164| 24 MR. CRAVER: I think he's answered it anyway.
+p164| 25 MR. HILL: I'm going to ask you if I can take a
+p164| Page 91
+p164| 1 five-minute break.
+p164| 2 THE WITNESS: Sure.
+=== p165 [layer] ===
+p165| 3 MR. MYERS: Off the record approximately 1:40.
+p165| 4 (A recess was taken.)
+p165| 5 MR. MYERS: We're back on the record
+p165| 6 approximately 1:55.
+p165| 7 Q. Thank you for the break, Mr. Ramsey.
+p165| 8 Did either of the Walkers ever mention anyone
+p165| 9 that they suspected may have been involved in the tragic
+p165| 10 event?
+p165| 11 A. No.
+p165| 12 Q. Did either of the Stines ever mention anyone at
+p165| 13 all that they suspected may have been involved in the
+p165| 14 tragic event?
+p165| 15 A. Not other than they thought the Whites were
+p165| 16 acting very strange.
+p165| 17 Q. I'd like to learn more about concerns that have
+=== p166 [layer] ===
+p166| 18 been expressed to you about the Whites because, if I
+p166| 19 remember correctly, you indicated that your brother, the
+p166| 20 Westmorelands, the Stines, Ms. Paugh -- is that the
+p166| 21 correct way to pronounce her name?
+p166| 22 A. Yeah.
+p166| 23 Q. -- expressed concerns about the Whites. What
+p166| 24 were the nature of their concerns? What exactly are they
+p166| 25 concerned about?
+p166| Page 92
+p166| 1 A. Just that their behavior was very odd.
+p166| 2 Q. What behavior were they referring to?
+p166| 3 A. Oh, Fleet White barged into Glenn Stine's office
+p166| 4 unannounced and through a receptionist and --
+p166| 5 Q. Through a receptionist?
+=== p167 [layer] ===
+p167| 6 A. Uh-huh.
+p167| 7 Q. Physically assaulted a receptionist?
+p167| 8 A. I don't think he assaulted her. You know, he
+p167| 9 was vice president of the university and probably not
+p167| 10 accustomed to have people just walking off the street into
+p167| 11 his office.
+p167| 12 Q. You mean t-h-r-o-u-g-h, through the
+p167| 13 receptionist?
+p167| 14 A. Right.
+p167| 15 Q. Not t-h-r-e-w the receptionist?
+p167| 16 A. Correct, yeah.
+p167| 17 Q. Of course, I read letters, correspondence that
+p167| 18 have been published by the Whites that appear to be very
+p167| 19 critical of the district attorney's office investigation
+p167| 20 of the circumstances surrounding the death of the your
+=== p168 [layer] ===
+p168| 21 daughter. Is that also included in the odd behavior?
+p168| 22 A. Probably, yeah.
+p168| 23 Q. Anything else that the Whites have done to your
+p168| 24 family that have impressed you or the people that you
+p168| 25 listed as being suspicious of the Whites as being odd or
+p168| Page 93
+p168| 1 suspicious?
+p168| 2 A. No. I think just a lot of very, very strong
+p168| 3 emotions that could have just as well been from the
+p168| 4 trauma.
+p168| 5 Q. Whose emotions are you referring to now?
+p168| 6 A. Primarily Fleet's, Fleet White.
+p168| 7 Q. What emotions has he expressed that fall into
+p168| 8 this category that you're describing now?
+=== p169 [layer] ===
+p169| 9 A. Well, the only ones I've observed would have
+p169| 10 been just a very strong, fearful reaction to the media.
+p169| 11 Q. Do you perceive Mr. White to be angry at you at
+p169| 12 all?
+p169| 13 A. No, not since I've talked to him last. No, not
+p169| 14 at all.
+p169| 15 Q. At any point post-tragedy, has he expressed
+p169| 16 anger towards you or vented anger at you or your family?
+p169| 17 A. No, not to me.
+p169| 18 Q. Did Mr. White ever discuss with you anyone that
+p169| 19 he suspected may have been involved?
+p169| 20 A. No.
+p169| 21 Q. Have you ever indicated to anyone your suspicion
+p169| 22 that a photographer may be involved in the death of your
+p169| 23 daughter?
+=== p170 [layer] ===
+p170| 24 A. I'm sorry, say that again.
+p170| 25 Q. Have you ever expressed --
+p170| Page 94
+p170| 1 A. Have I ever expressed that?
+p170| 2 Q. To anyone, suspicion that a photographer may
+p170| 3 have been involved.
+p170| 4 MR. GRAY: Excluding communications with your
+p170| 5 lawyers, of course.
+p170| 6 A. No.
+p170| 7 Q. And you already know -- it encompasses the
+p170| 8 caveat that Mr. Gray interjected?
+p170| 9 A. Right.
+p170| 10 Q. Have you ever suspected that a photographer was
+p170| 11 involved in the death of your daughter?
+=== p171 [layer] ===
+p171| 12 A. No, I have not.
+p171| 13 Q. At no point?
+p171| 14 A. No.
+p171| 15 Q. At no point -- yes, at no point you've never --
+p171| 16 MR. CRAVER: How many negatives would you like
+p171| 17 in the sentence?
+p171| 18 A. No. As I say, our fundamental frustration is,
+p171| 19 we don't think we've ever been around anybody that could
+p171| 20 be this evil, period.
+p171| 21 Q. Do you suspect that Mr. White may have been
+p171| 22 involved?
+p171| 23 A. No, no reason to.
+p171| 24 Q. No reason to expect that?
+p171| 25 A. (Shakes head.)
+p171| Page 95
+=== p172 [layer] ===
+p172| 1 Q. Again, I'm not trying to encroach upon valid
+p172| 2 assertion of the attorney/client privilege. What I am
+p172| 3 seeking to do is determine how many people -- you know,
+p172| 4 the identities of the persons who have been involved in
+p172| 5 public relations activities, public relations research on
+p172| 6 your behalf, anyone who may have been in a position to be
+p172| 7 aware of strategy discussions concerning your family's
+p172| 8 interests.
+p172| 9 I'm not looking for communications between you
+p172| 10 and any of these employees, just the identities. I
+p172| 11 believe you mentioned Mr. Corson?
+p172| 12 A. Well, the only people -- the only person almost
+p172| 13 that I -- or people, I guess, that I have ever authorized
+p172| 14 or relied upon to speak for me have been Bryan Morgan and
+=== p173 [layer] ===
+p173| 15 I guess in some cases Bill Gray on some of these other
+p173| 16 issues.
+p173| 17 There have been a lot of people, I'm sure, that
+p173| 18 have spoken for me, but without my awareness or
+p173| 19 authorization in terms of -- you know, we were very
+p173| 20 careful and I think have a reputation for being recluse in
+p173| 21 terms of willingness to talk to the press or anyone else.
+p173| 22 Our focus was that we wanted this case to be out
+p173| 23 of the media limelight so it could be investigated
+p173| 24 properly, because this was a drain on the police as well.
+p173| 25 It was not productive.
+p173| Page 96
+p173| 1 So our interests were not to fan that fire at
+p173| 2 all, and consequently did very little. But in terms of
+p173| 3 any statements that were made with my knowledge, would
+=== p174 [layer] ===
+p174| 4 have come only through Bryan.
+p174| 5 Q. When Mr. Bynum gave statements to television
+p174| 6 reporters, was that with or without your approval?
+p174| 7 A. It was with my awareness. He told me he was
+p174| 8 going to do it. And I said, well, that's -- I never saw
+p174| 9 that program, so I don't even know what he said.
+p174| 10 Q. And that was in his capacity as a friend of
+p174| 11 yours, not as your lawyer?
+p174| 12 A. Correct. I guess -- I mean, I didn't see the
+p174| 13 program, so I don't know.
+p174| 14 Q. Okay.
+p174| 15 A. It's tough for us to watch that stuff, frankly.
+p174| 16 Q. Sure, absolutely. Does Mr. Corson still work
+p174| 17 for you?
+=== p175 [layer] ===
+p175| 18 A. No. Well, I assume not, not that I'm aware of.
+p175| 19 He was hired by you guys. To my knowledge, no.
+p175| 20 Q. Did you ever have any direct dealings with
+p175| 21 Mr. Corson or any member of his firm?
+p175| 22 A. I talked to him briefly once that I can recall.
+p175| 23 Q. Do you recall the substance of that
+p175| 24 communication?
+p175| 25 A. It was, hi, how are you -- you know,
+p175| Page 97
+p175| 1 nice-to-meet-you kind of conversation. That was about it.
+p175| 2 Q. Do any other public relations personnel --
+p175| 3 MR. MORGAN: I'm going to instruct you not to
+p175| 4 answer that question. Your testimony on the record is
+p175| 5 that anybody that was authorized to speak for you was
+p175| 6 hired through me. To my knowledge that is correct. And
+=== p176 [layer] ===
+p176| 7 the identify of those people as well as others, in my
+p176| 8 view, is privileged, unless they have made public
+p176| 9 statements.
+p176| 10 Q. What about the private statements to members of
+p176| 11 the press? That's really what I'm looking for.
+p176| 12 A. I have not authorized anyone to make statements
+p176| 13 on my behalf to the press, with the exception of any
+p176| 14 comments that might go through Bryan Morgan's firm. And
+p176| 15 those have been fairly few and far between.
+p176| 16 MR. HILL: You're in partnership with
+p176| 17 Mr. Haddon?
+p176| 18 MR. MORGAN: That's correct.
+p176| 19 MR. HILL: You're aware of the affidavit that
+p176| 20 Mr. Haddon --
+=== p177 [layer] ===
+p177| 21 MR. MORGAN: Yes, I am.
+p177| 22 Q. We've left certain spaces in the deposition
+p177| 23 transcript for you to supplement if you remember other
+p177| 24 people or other names. Did you have an opportunity to
+p177| 25 review any documents to refresh your memory in connection
+p177| Page 98
+p177| 1 with this deposition today?
+p177| 2 A. No.
+p177| 3 Q. Do you have any notes or documents that relate
+p177| 4 to this case or issues associated with this case?
+p177| 5 A. Yes.
+p177| 6 Q. What type of notes and documents do you have?
+p177| 7 A. I think they're virtually all correspondence
+p177| 8 with Bryan or someone in his firm.
+p177| 9 Q. Any other documents, any journals, any notes to
+=== p178 [layer] ===
+p178| 10 yourself, any memos regarding Mr. Miles?
+p178| 11 A. No, absolutely no memos regarding Mr. Miles.
+p178| 12 Q. In the category of people who may have been
+p178| 13 angry with you, were there any photographers listed in
+p178| 14 that category?
+p178| 15 A. No.
+p178| 16 Q. In the category of people with keys to your
+p178| 17 house, were there any photographers listed?
+p178| 18 A. I don't believe so. No, I'm sure not.
+p178| 19 Q. Was Leslie Durgan a guest at your home on
+p178| 20 December 23, 1996?
+p178| 21 A. No, not that I recall.
+p178| 22 Q. You indicated that your brother, the
+p178| 23 Westmorelands, the Stines, Ms. Paugh had expressed that
+=== p179 [layer] ===
+p179| 24 they were suspicious of the Whites. Who else did they
+p179| 25 indicate that they may be suspicious of?
+p179| Page 99
+p179| 1 A. No one that I recall, and they were suspicious
+p179| 2 only because of very strange behavior.
+p179| 3 Q. Have you ever made a complete list of the
+p179| 4 strange behavior?
+p179| 5 A Have I?
+p179| 6 Q. Yes.
+p179| 7 A. No.
+p179| 8 Q. Can you supplement it so I have --
+p179| 9 MR. CRAVER: He means, have you told him all the
+p179| 10 strange behavior that you can recall at this time?
+p179| 11 A. Yeah. In general, it was just very strong
+p179| 12 anguish and anger and apprehensiveness and very strong
+=== p180 [layer] ===
+p180| 13 emotions about certain things that should and shouldn't
+p180| 14 be.
+p180| 15 Q. Like what?
+p180| 16 A. Such as, we should do the CNN interview that we
+p180| 17 did. That was done entirely because of Fleet White's
+p180| 18 angry and -- or emotional insistence that we do so.
+p180| 19 Q. He pressured you to do the CNN interview?
+p180| 20 A. He was very strongly promoting it, yes.
+p180| 21 Q. Did that seem perplexing to you?
+p180| 22 A. Well, the stated reason was that we were getting
+p180| 23 crucified in the press. We ought to let people see who we
+p180| 24 were. Certainly, probably the last thing we wanted to do
+p180| 25 was -- parents of a child be destroyed. Very much against
+p180| Page 100
+=== p181 [layer] ===
+p181| 1 having lawyers.
+p181| 2 Q. At all?
+p181| 3 A. At all.
+p181| 4 Q. Yeah, I'd --
+p181| 5 A. I'm sure he wasn't right.
+p181| 6 MR. GRAY: Let's be clear. Mr. Ramsey isn't
+p181| 7 saying that he listed them as a suspect.
+p181| 8 MR. HILL: I know.
+p181| 9 THE WITNESS: No. It's that they were good
+p181| 10 close friends.
+p181| 11 MR. HILL: Right. There is a lot of pressure
+p181| 12 this is about lawyers and lawyering, and I can understand
+p181| 13 why.
+p181| 14 THE WITNESS: Certainly learned that, when
+p181| 15 you're dealing with the law, it's best to deal with people
+=== p182 [layer] ===
+p182| 16 in the law that practice it. You won't hear any lawyer
+p182| 17 jokes coming from me.
+p182| 18 MR. HILL: People complain about lawyers except
+p182| 19 their own. I've tried to change the hot water heater pump
+p182| 20 on my plumbing and know what that's like.
+p182| 21 THE WITNESS: Yeah, same reason.
+p182| 22 Q. Where do you think we should look as we search
+p182| 23 for the source of these damning remarks that were
+p182| 24 published in the National Enquirer?
+p182| 25 A. Well, I don't know. I mean, that's one of the
+p182| Page 101
+p182| 1 problems I think in our media system, is that we have
+p182| 2 accepted information provided by anonymous sources and
+p182| 3 that's probably just a step above gossip.
+=== p183 [layer] ===
+p183| 4 I think it's a fundamental problem with the
+p183| 5 entire media system. I mean, that's one of the problems I
+p183| 6 think we have in our system. So I don't know. That's --
+p183| 7 because so much of that is how all media reports these
+p183| 8 days, it seems to me.
+p183| 9 Q. Speaking of the media, you made reference to
+p183| 10 Fleet White's strong fearful reaction to the media. Did
+p183| 11 he make those expressions after he encouraged you to
+p183| 12 appear on CNN or before?
+p183| 13 A. Well, after, I guess is the -- in terms of the
+p183| 14 instance I can think of.
+p183| 15 Q. How did those reactions -- how did those strong
+p183| 16 beliefs manifest? Was he yelling about it? What was he
+p183| 17 trying to get you to do?
+p183| 18 A. Well, at the time that I was with Rol
+=== p184 [layer] ===
+p184| 19 Hoverstock, out minister, he came into the office and had
+p184| 20 a note from a reporter that said, I think, did you or John
+p184| 21 go down the basement first? I need to know which is true.
+p184| 22 Fleet was just beside himself. My reaction was,
+p184| 23 you can't let that get under your skin. It certainly
+p184| 24 appeared to be very troublesome to him. He was very
+p184| 25 anxious about it, didn't know what to do. He seemed very
+p184| Page 102
+p184| 1 genuinely afraid of what might be said about him in the
+p184| 2 media, is my impression.
+p184| 3 Q. You've done a great job of telling me who all is
+p184| 4 authorized to make statements on your behalf. Patsy has
+p184| 5 her own group of lawyers, doesn't she?
+p184| 6 A. (Nods head.)
+=== p185 [layer] ===
+p185| 7 Q. Yes?
+p185| 8 A. Yes.
+p185| 9 Q. Who represents your wife?
+p185| 10 A. Pat Burke.
+p185| 11 Q. Anyone else?
+p185| 12 A. Pat Furman works with Pat Burke, but Pat Burke
+p185| 13 is Patsy's lawyer, is how we look at it.
+p185| 14 Q. Do you know if they have hired any public
+p185| 15 relations personnel to assist with these concerns?
+p185| 16 A. Not that I'm aware of.
+p185| 17 Q. When you say "not that I'm aware of," do you
+p185| 18 know that they haven't, or do not know whether they have
+p185| 19 or haven't?
+p185| 20 A. I don't know -- I'm not aware that they have, is
+p185| 21 the way I would answer it. To my knowledge, no.
+=== p186 [layer] ===
+p186| 22 Q. You don't know that they have not?
+p186| 23 A. I would be surprised because I would probably
+p186| 24 see the bill if they had.
+p186| 25 Q. Do you discuss these concerns, these issues with
+p186| Page 103
+p186| 1 your wife?
+p186| 2 MR. MORGAN: You can answer the question, but
+p186| 3 beyond that, that's a spousal privilege issue.
+p186| 4 A. Yes. I mean, I discuss a lot with Patsy.
+p186| 5 Q. However, I trust that she doesn't discuss with
+p186| 6 you the details of her communications with her lawyers?
+p186| 7 MR. CRAVER: I'm going to instruct him not to
+p186| 8 answer that question. Spousal privilege.
+p186| 9 Q. Was either Alex Hunter or Tom Koby a guest at
+=== p187 [layer] ===
+p187| 10 your December 23rd party?
+p187| 11 A. No. I didn't know either of those fellows
+p187| 12 either.
+p187| 13 Q. I didn't think you did. Rumors fly. I guess
+p187| 14 you're aware of that more than anybody, probably. And
+p187| 15 nothing offers better rumor control than going directly to
+p187| 16 the source. And I really appreciate your availability
+p187| 17 today and also your forthright demeanor with me.
+p187| 18 I'd like to be able to eliminate potential
+p187| 19 sources of this defamation of my client with respect to
+p187| 20 your wife and her defense team. However, my efforts to do
+p187| 21 that have been frustrated. We requested an affidavit
+p187| 22 similar to the one that Mr. Morgan's office provided us.
+p187| 23 It was from Mr. Burke and Mr. Furman. And they decided
+p187| 24 not to do that for us.
+=== p188 [layer] ===
+p188| 25 I spoke with them recently -- with Mr. Furman
+p188| Page 104
+p188| 1 recently about possibly locating a convenient time and
+p188| 2 place to interview your wife, as we have interviewed you
+p188| 3 today, in our search for the source, and regrettably that
+p188| 4 exchange broke down into something of a shouting match.
+p188| 5 So I really am determined not to make this any
+p188| 6 worse than it has to be. But as you can appreciate, it's
+p188| 7 very essential that we do everything we can to find and
+p188| 8 pinpoint the source of this information.
+p188| 9 We may be in a better place to try and stop this
+p188| 10 kind of abuse than you are because of the relative
+p188| 11 circumstances, the contrasts. There are similarities, but
+p188| 12 there are also contrasts. We have other opportunities.
+=== p189 [layer] ===
+p189| 13 So that's why I've been asking you questions
+p189| 14 about who works for your wife. She has a PR machine?
+p189| 15 A. No. She has not. I'm certain of that.
+p189| 16 Q. She might also have awareness of conversations
+p189| 17 or communications that occurred, people who were
+p189| 18 cooperating with the tabloid press that you're unaware of;
+p189| 19 is that a fair --
+p189| 20 MR. CRAVER: Let me just instruct my witness not
+p189| 21 to answer that question. I would be interested in
+p189| 22 suggesting an alternative off the record that maybe we can
+p189| 23 cooperate with without waiving the privilege, but I'm
+p189| 24 hesitant to waive the privilege at this time.
+p189| 25 MR. HILL: Okay. We'll travel further across
+p189| Page 105
+p189| 1 that bridge in a minute. Actually, why don't we do that
+=== p190 [layer] ===
+p190| 2 now. We'll go off the record, take a little break and
+p190| 3 then wrap it up.
+p190| 4 MR. CRAVER: You mean wrap up the depo? Wrap up
+p190| 5 that issue?
+p190| 6 MR. HILL: Wrap up this part of the depo, of
+p190| 7 course reserving opportunities to reschedule it.
+p190| 8 MR. CRAVER: Let me chat with Bryan and Bill
+p190| 9 about that. We're off the record.
+p190| 10 MR. MYERS: Off the record approximately 2:20.
+p190| 11 (A recess was taken.)
+p190| 12 MR. MYERS: We're back on the record
+p190| 13 approximately 2:31.
+p190| 14 Q. I hope it's of some reassurance to you the
+p190| 15 genuineness of our intent. I'm not trying to beat a dead
+=== p191 [layer] ===
+p191| 16 horse with a dead stick here.
+p191| 17 A. You've been very courteous.
+p191| 18 Q. Thank you, and I appreciate your candor and
+p191| 19 courtesy. I'll ask you again if there is anything else I
+p191| 20 should ask of you that will help me to narrow our field of
+p191| 21 investigation so that we can locate the --
+p191| 22 MR. CRAVER: I can't allow him to answer that
+p191| 23 question, whether you should ask him anything else --
+p191| 24 you're the lawyer. You know the elements of your case.
+p191| 25 MR. HILL: It's not a trick question. I'm just
+p191| Page 106
+p191| 1 asking Mr. Ramsey if he has any suggestions of any source.
+p191| 2 MR. CRAVER: Why don't you ask him the question,
+p191| 3 whether he has any information himself as to the identity
+p191| 4 of the source.
+=== p192 [layer] ===
+p192| 5 MR. HILL: Let's take that question.
+p192| 6 THE WITNESS: No, I do not.
+p192| 7 MR. HILL: Under the terms of the stipulated
+p192| 8 protective order, you know, I don't have any further
+p192| 9 questions at this time.
+p192| 10 MR. CRAVER: Obviously, we reserve the rights to
+p192| 11 object to a later deposition on all bases with -- but at
+p192| 12 least we moved the case forward, moved the ball forward a
+p192| 13 little bit.
+p192| 14 MR. HILL: I don't know if you have any
+p192| 15 questions?
+p192| 16 MR. HERRINGTON: I don't have anything today.
+p192| 17 MR. CRAVER: We'll handle signature, please.
+p192| 18 I want to know who gets and who orders copies.
+=== p193 [layer] ===
+p193| 19 THE REPORTER: Mr. Herrington will get a copy.
+p193| 20 I assume Mr. Hill wants a copy and you'll get a copy.
+p193| 21 MR. CRAVER: Gentlemen, with regard to --
+p193| 22 MR. GRAY: You understand that because this is
+p193| 23 sealed, nobody else can order a copy.
+p193| 24 MR. CRAVER: Nobody else can order a copy.
+p193| 25 MR. GRAY: Only the parties.
+p193| Page 107
+p193| 1 MR. CRAVER: And the same with videotape. I'll
+p193| 2 want one copy of the videotape.
+p193| 3 With regard to anybody making copies of their
+p193| 4 copies, I interpret the order to be that we cannot make
+p193| 5 copies of the copies. But if we need additional copies,
+p193| 6 we have to go to the reporter and obtain additional sealed
+p193| 7 copies. Do you understand what I mean?
+=== p194 [layer] ===
+p194| 8 MR. HILL: I just interpret the order as being
+p194| 9 prohibitive of distribution of any images or any
+p194| 10 recordings based upon the deposition.
+p194| 11 MR. CRAVER: Or any content of the deposition.
+p194| 12 MR. HILL: Absolutely.
+p194| 13 MR. CRAVER: I would appreciate it, if anybody
+p194| 14 makes a copy and intends to provide it to a non-lawyer,
+p194| 15 that they bring it to our attention.
+p194| 16 MR. HILL: We're not going to do that.
+p194| 17 MR. GRAY: I think we also want to have an
+p194| 18 agreement that in furtherance of the court order, if there
+p194| 19 is to be a copy provided to someone who is not party to
+p194| 20 this protective order, that the other parties are entitled
+p194| 21 to prior notice of that and opportunity to object.
+=== p195 [layer] ===
+p195| 22 MR. CRAVER: Right.
+p195| 23 MR. HILL: I don't even intend to request a copy
+p195| 24 of the videotape unless we go to trial.
+p195| 25 MR. HERRINGTON: I would think that notice
+p195| Page 108
+p195| 1 should be accompanied by your license to practice because
+p195| 2 that in itself would be a violation.
+p195| 3 MR. GRAY: Exactly. I'm speaking of, for
+p195| 4 example, experts, just as a hypothetical, that they would
+p195| 5 not receive a copy absent prior notice to us and an
+p195| 6 opportunity to set terms.
+p195| 7 MR. HILL: Sure.
+p195| 8 MR. CRAVER: That's all I'm really concerned
+p195| 9 about now.
+p195| 10 MR. HILL: As I mentioned, unless there is a
+=== p196 [layer] ===
+p196| 11 need for it, unless we, you know, are preparing for trial,
+p196| 12 I don't -- I'm not even going to order a copy of it.
+p196| 13 MR. CRAVER: Thank you.
+p196| 14 MR. MYERS: Off the record approximately 2:35,
+p196| 15 tape 2 of 2.
+p196| 16 (The deposition concluded at 2:35 p.m.)
+p196| 17
+p196| 18
+p196| 19
+p196| 20
+p196| 21
+p196| 22
+p196| 23
+p196| 24
+=== p197 [layer] ===
+p197| 25
+p197| Page 109
+p197| 1 CERTIFICATE OF WITNESS
+p197| 2
+p197| STATE OF______________________)
+p197| 3 ) ss.
+p197| COUNTY OF_____________________)
+p197| 4
+p197| 5
+p197| I, JOHN RAMSEY, a witness in the above
+p197| 6 deposition, do hereby acknowledge that I have read the
+p197| foregoing transcript of my testimony, and state under oath
+p197| 7 that it, together with any attached amendment to the
+p197| deposition, constitutes my sworn testimony.
+p197| 8
+=== p198 [layer] ===
+p198| I ( ) have ( ) have not made
+p198| 9 corrections on the attached amendment to the deposition
+p198| form.
+p198| 10
+p198| 11
+p198| 12 ________________________________
+p198| JOHN RAMSEY
+p198| 13
+p198| 14
+p198| 15 SUBSCRIBED AND SWORN to before me this______
+p198| day of___________________________________.
+p198| 16
+p198| My commission expires_____________________.
+p198| 17
+=== p199 [layer] ===
+p199| 18
+p199| _______________________________
+p199| 19 Notary Public, State of________
+p199| Street Address_________________
+p199| 20 City and State_________________
+p199| 21
+p199| 22
+p199| 23
+p199| 24
+p199| 25
+p199| Page 110
+p199| 1 CERTIFICATE OF DEPOSITION OFFICER
+p199| 2 STATE OF COLORADO )
+p199| )
+p199| 3 COUNTY OF DENVER )
+=== p200 [layer] ===
+p200| 4
+p200| I, JOHN J. SPERA, a Certified Court Reporter
+p200| 5 and Notary Public within and for the State of Colorado,
+p200| commissioned to administer oaths, do hereby certify that
+p200| 6 previous to the commencement of the examination, the
+p200| witness was duly sworn by me to testify the truth in
+p200| 7 relation to matters in controversy between the said
+p200| parties; that the said deposition was taken in stenotypy
+p200| 8 by me at the time and place aforesaid and was thereafter
+p200| reduced to typewritten form by me; and that the foregoing
+p200| 9 is a true and correct transcript of my stenotype notes
+p200| thereof.
+p200| 10
+p200| That I am not an attorney nor counsel nor in
+=== p201 [layer] ===
+p201| 11 any way connected with any attorney or counsel for any of
+p201| the parties to said action nor otherwise interested in
+p201| 12 the outcome of this action.
+p201| 13 IN WITNESS WHEREOF I have affixed my signature
+p201| and seal this day of , 1998.
+p201| 14
+p201| My Commission expires March 10, 2002.
+p201| 15
+p201| 16
+p201| _______________________________
+p201| 17 JOHN J. SPERA
+p201| Certified Shorthand Reporter
+p201| 18 Notary Public, State of Colorado
+p201| 1874 South Pontiac Way
+p201| 19 Denver, Colorado 80224
+=== p202 [ocr, confidence 97] ===
+p202| 20
+p202| 21
+p202| 22
+p202| 23
+p202| 24
+p202| 25
+p202| February 6, 2000

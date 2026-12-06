@@ -1,0 +1,163 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1997-06_Foster_letter_to_Patsy_Woodward.pdf
+# source sha256: 8f0c7d2be9b0f2c0eb5f95257a6a3d9a93fcaeb1b05c2cf13e5c6f39c3f6484a | builder 2
+# built: 2026-12-04 | pages: 3 | OCRed pages: 3
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [ocr, confidence 88] ===
+p001| Nov-26-97 04:49P H. ELLIS ARMISTEAD 303-837-0694 __ P.o2
+p001| 18:06 Bh2'9? — RANEEY BLGS471244 PAGE 2
+p001| VASSAR COLLEGE
+p001| POUCHOEEPSE - NEW YORK i2601
+p001| Department of English
+p001| URGENT AND CONFIDENTIAL Vassar College Bux 3898
+p001| 18 June 1997
+p001| Donald W. Foster
+p001| Jean Webster Professor of Dramatic Literature
+p001| Mrs. Patricia Ramsey
+p001| 112 Belvedere Ave
+p001| Charlevoix, MI 49720-1411
+p001| Dear Mra. Ramsey,
+p001| This, first of all: I am terribly sorry for your irremediable
+p001| losa. JonBenét was a remarkably charming and talented little
+p001| girl, and I believe that you were an ideal mother, wise,
+p001| protective, caring, truly devoted. T hava no adequate words of
+p001| consolation for your bereavement, or for ite attendant horrors. T
+p001| am sorry aleo to hear of your illnean. I hope you that will
+p001| overcome your cancer, not onty for your own sake, but for Burke's.
+p001| It must be hard to find the will to carry on, and the road ahead
+p001| will be cereseyy difficult for you buth. Your remark that you
+p001| will goon be with JonBenét worrles me--I urge you to Lind thie
+p001| strength, deep within your soul, to endure, not just for your sake
+p001| and his, but for JonDenét's. If you succumb to your sorrow and
+p001| = illness, Burke may be lost at sea for the rest of his life,
+p001| JonBenét may never receive justicc, and the porson who tortured
+p001| and killed her will cemain free to kill again.
+p001| I know that you are innocent--know it, absolutely and
+p001| unequivocally. I would stake my professional reputation on it--
+p001| indeed, my faith in humanity. Rut first, a word about my
+p001| credentials (this comes from a sense of urgency, not immodesty): I
+p001| have acquired some fame and prominence as an expert text analyst
+p001| (true) and “computer oxpert” (not eo true). I used to undertake
+p001| such work only for myself or for fellow scholars; more recently,
+p001| for attorneys (defenee and prosecution alike) and investigative
+p001| journalists. Most apprecige: 4: I have been assisting the Prosecution
+p001| in pretrial motions for the Ted Kacaynski/Unabom casa (reference:
+p001| Stephen Freceero, head prosecutor). I am the Vassar profesvor who
+p001| identified Joe Klein aw the author of the best-seller, primary
+p001| Colors ("by Anonymous") a few weeka after the book was firat
+p001| published (six months later, he finally confessed). I have also
+p001| boon effective in other, less high-profile, cases, I have
+p001| correctly identified the author of documents as short as two
+p001| payes, and I have been able been abia to detect lies or
+p001| migatatements or concealed information in more instances than I
+p001| can count. In the i4 yeare that I have done acholarly text
+p001| analysia, I have never made a eubstantive error; if I'm not sure,
+p001| I bite my tongue or else offer multiple possibilities. In short,
+p001| no one does what I do as well an Tt do it.
+p001| JUN eS '37 6:59 6165471244 PAGE .a62
+=== p002 [ocr, confidence 85] ===
+p002| Nov-26-97 04:50P H. ELLIS ARMISTEAD 303-837-0694
+p002| 1:07 "06/25/1972" RANEEY ENGLISUNCLASSICS 6165471244 4s? 1913 POCE 93
+p002| oy rd to keep my name out the of the papers with respect
+p002| ¥ vey Sere, Dery te and tavationtiona-a4 do not enjoy the
+p002| limelight, and T have a wife and two children to protact. seLiii,
+p002| because of my notoriety, I have bean asked almost daily---by
+p002| friends, students, journalists, other scholare--to comment on the
+p002| documents pertaining to the murder of your daughter. I have
+p002| steadfastly refused comment. Until a month ago, I had not aid
+p002| attention to the mucder investigation, having been preoccupied
+p002| with my regular obligations plus pretrial motions in the Unabom
+p002| case; and until about two weeks ago, no one but my own wife was
+p002| privy to my developing thoughts sbout this horrific murder.
+p002| Lately, I have spoken more freely, but only to urge people not to
+p002| make premature tusgnenss congerning your presumed guilt. T cannot
+p002| count, Of even aatimate, how many times I've been told or e-mailed
+p002| something like this: “Hey, Don, just raad those interview
+p002| transcripts. See for yourself~-the Ramseyo ara guilty, guilty,
+p002| guilty." Well, I finally did read them, on May 20. I read them
+p002| vacefully, and J knew that. _dnnoceng. It has become obvious
+p002| to me that you loved JonBenét very mich, and that you always will,
+p002| and that you would never harnm her, even when angry. But those two
+p002| interviews, and some of the advice given to you by your attorneys,
+p002| certainly harmed yoy, damaging your reputation in ways you could
+p002| not have anticipated. You can be vindivated, You will be
+p002| vindicated.
+p002| I have also looked closely at police disclosures concerning the
+p002| unpublished ransom note. My study of the incomplete transcript
+p002| leads ma to believe that bea did net write it, and that police are
+p002| wasting their time by try ny to prove that you did. Unless police
+p002| have misreported the note, it ag foaeb to have been weltten by a
+p002| young adult with an adolescent ws fo pra werheatead by true
+p002| crime literature and llollywood thrillera, and by someone having
+p002| prior issuos with you and your husband. The near universal
+p002| belief among ordinary Americans--a view encouraged by police
+p002| behavior-~igs that you wrote the letter to protect the reon who
+p002| murdered your daughter. I find that impossible to believe.
+p002| Ne you may know--it paing m@ to say this--your reputation has boon
+p002| dragged through the mud on the World Wide Web, in thousands of
+p002| poste on a half-dozen chatboards, and in household conversation
+p002| from coast Lo coast. So has Burke's. One vocal minority has
+p002| steadfastly avoused Burke of killing JonDenét. It has been
+p002| BUpposed--thougl) wholly incredible--that Durke is a disturbed boy
+p002| whe killed his sister out of jealousy, and that you and John are
+p002| covering for him; it has even been noted that the verb, to
+p002| “burke,” means "to strangle sumeyne.” Some of the things said
+p002| about you are worse yet, too vile to repeat, And Lt has heen
+p002| suggested in some chatboard discussion that the accusations will
+p002| stick, that you will be blamed for the killing after you are gone.
+p002| If the true killer is not revealed, Burke, too, will live his
+p002| whole iif under a cloud of suspicion. ['m sure you have alread
+p002| thought through these horclfico problems. They will not go away by
+p002| doing nothing.
+p002| P.O3
+p002| JUN 25 "97 6:59 6165471244 PAGE.ga3
+=== p003 [ocr, confidence 88] ===
+p003| Nev-26-97 04:S50P H. ELLIS ARMISTEAD 303-837-0694 P.04
+p003| 10:08 06/2097 RANEY B165471244 PAGE &4
+p003| Last May I wrote to sommone close to the investigation with
+p003| information that ought to have been investigated. If tried again.
+p003| Both offers wore met with absolute indlfforence. I have since
+p003| come to think that there may be something quite rotten within the
+p003| investigative bureaucracy. Perhaps not. But be that as it may, I
+p003| have gathered a lot of information about this case on my own, from
+p003| a variety of gources, without being officially retainod by anyone.
+p003| I do net wish to intrude where my counsel is not wanted, but I am
+p003| ready to assist you, At the very least, I think I can exonerate
+p003| you from a presumption of guilt with respect to the ransom note.
+p003| I may alao able to assist you in seeking justice for JonBendt.
+p003| I do not want money from you, now or ever. I just want to stop
+p003| thia person from killing again, and to exonerate those who are
+p003| innocent.
+p003| I know a lot about what's been going on behind tha scenes, on the
+p003| Internet and elsewhere, some of it doeply disturbing. While
+p003| pursuing these leads, [ wish to protect my own wife and children.
+p003| Tt do not wish ta be harrassed by the PLA (a "phreakers~ yroup
+p003| which I presumes you know abvut, and from whom I have 4lready
+p003| received a mocking bul harmless threat). At thia time I cannot
+p003| talk to police or attorneys, nor do I wish fur it to be reported
+p003| that I have oven taken an interest in the case.
+p003| I think it's quite impoctant for ma to speak with you--preforably
+p003| today, or ASAP. I do have some questions for you wee you may
+p003| choose not to answor), and some dletreasing but highly pertinent
+p003| information. I shall agree in advance to whotever restrictions
+p003| you may wish to place on our conversation, My only request is
+p003| that you keep our exchange absolutely private. I don't know whom I
+p003| can trust-~but I do feel quite sure that you were sincere when you
+p003| sald that you wish to expose the killer. In fact, I already have a
+p003| pretty well-formed opinion about who killed your daughter and
+p003| where ho ls hiding out.
+p003| [f you are willing to talk to ma, please call ma ASAP. You may
+p003| eall collect. I atcongly prefer that you call me from your
+p003| Minister's office; IF urge you not te nall from home on account of
+p003| doubtful telephone security. Don't worry about the hour--any
+p003| timen, night or day, i@ okay. If I don't pick up, please leave a
+p003| message and I*11] call back. If you do not wish to speak with me,
+p003| ve are afraid to do so, or have reservations, please communicate
+p003| those concerns to me through your millister. [ respect your
+p003| privacy. If you think I cannot help you, at least I tried. If
+p003| you cannot make this phone call with a aco conecience, or without
+p003| fear, thon don't. My number is
+p003| Sincerely and with deepest sympathy,
+p003| Pooald Sot “Thauth shallmalesp
+p003| Donald W. Foster / Sau ohn S232
+p003| JUN 25 '9? 7:98 6165471244 PAGE .6@4

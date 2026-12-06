@@ -1,0 +1,1459 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 2003-03-31 Wolf v Ramsey - Judge Carnes Ruling.pdf
+# source sha256: b256d504457abeecccdf280e9b3ace8beffe5ffb0f21ebcdb9126cb82e55d45f | builder 2
+# built: 2026-12-04 | pages: 33 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| Legend:
+p001| SMF-- Statement of Material Fact
+p001| PSME- Plaintiff's Statement of Material Fact
+p001| PSDME - Plaintiff's Statement Disputing Material Fact
+p001| Dep - Deposition
+p001| Def's - Defendants/Defense
+p001| IN THE UNITED STATES DISTRICT COURT
+p001| FOR THE NORTHERN DISTRICT OF GEORGIA.
+p001| ATLANTA DIVISION
+p001| ROBERT CHRISTIAN WOLE, Plaintiff,
+p001| a
+p001| JOHN BENNET RAMSEY and PATRICIA PAUGH RAMSEY, Defendants.
+p001| CIVIL ACTION NO 1:00-CV-1187-JEC
+p001| ORDER
+p001| This case 1s presently before the Court on defendants’ motion for summary judgment [67], defendants’ motion in limine to
+p001| exclude the testimony of Cina Wong and Gideon Epstein (68), and defendants’ motion for oral argument [79] ,1 The Court
+p001| has reviewed the record and the arguments ofthe parties and, for the reasons set out below, concludes that defendants’
+p001| ‘motion for summary judgment (67] should be GRANTED, defendants’ motion to exclude the testimony of Cina Wong and
+p001| Gideon Epstein (68] should be GRANTED as to Ms. Wong and GRANTED inpart and DENIED in part as to Mr. Epstein;
+p001| and defendants’ motion for oral argument {79} should be DENIED
+p001| 1 The Court has addressed, by separate Order, movant Steven Thomas's motion fora protective order [94], movant City of
+p001| Boulder’s motion for oral argument [105]; and movant City of Boulder's motion fora protective order [106].
+p001| page 2
+p001| BACKGROUND
+p001| This diversity case is one of the many ervil suits that arose in the wake of the widely-publicized and unsolved murderof six
+p001| year-old JonBenét Ramsey in Boulder, Colorado, on December 26, 1996. Plaintiff Robert Christian Wolfis a Boulder,
+p001| Colorado, resident who was named by defendants, JonBenét's parents, on national television and m their book about their
+p001| daughter's murder, The Death of Innocence ‘The Untold Story of JonBené's Murder and How Its Exploitation
+p001| ‘Compromised the Pursuut of Truth (hereinafter referred to as the "Book"), as a potential suspect in JonBenét's death,
+p001| Plaintiff claims that, to the extent defendants expressed an opinion that he might have killed their daughter, defendants
+p001| knew such a statement to be untrue because defendant Patsy Ramsey killed her daughter and John Ramsey assisted her in
+p001| covermg up the crime.
+p001| ‘The Court draws the undisputed facts from "Defendants’ Statement of Undisputed Material Facts" ("SMF") (67) and
+p001| "Plaintiff's Response to Defendants’ Statement of Material Facts" (PSMF 67 in which plaintiff does not dispute the
+p001| overwhelming majority of defendants’ factual allegations. When plaintiffhas disputed a specific fact and pointed to
+p001| evidence 1n the record that supports its version of events, the Court has viewed all evidence and factual inferences in the
+p001| light most favorable to plaintiff, as required on a defendant's motion for summary
+p001| page 3
+p001| judgment. Matsushita Elec Indus Co. v. Zenith Radio Corp., 475 U S_574, 587 (1986), McCabe v. Sharrett, 12 F.3d 1558,
+p001| 1560 (1th Cir. 1994); Reynolds v Bridgestone/Firestone, Inc., 989 F.2d 465, 469 (1 lth Cir. 1993) In addition, the Court
+p001| has reviewed plaintiff's separate statements ofdisputed material facts (88 ] ("PSDME"), which consist, for the most part, of
+p001| a restatement of theories espoused by former Boulder Police Detective Steven Thomas 2, (PSDMF 44-75) , and ofa
+p001| lengthy recounting ofstatements previously made by defendants, accompanied by editorial comments suggesting such
+=== p002 [layer] ===
+p002| statements to be untruthful, but without an explanation or evidence for such an assessment. (PSDMF 103 117, 120-249,
+p002| 250-261 ) 3 When the Court could discem a material factual dispute from this pleading, the Court has drawn all
+p002| 2 Steven Thomas 1sa former Boulder Police Detective who was assigned, from January 1997 through June 1998, to
+p002| investigate JonBenét’s murder. He has co-authored a book entitled JonBenét: Inside the Ramsey Murder Investigation,
+p002| published in 2000 He professes to believe that Mrs Ramsey wrote the ransom note found at the crime scene and murdered
+p002| her daughter (PSDMF 6 )
+p002| 3 The actual utle of plaintiff's pleading 1s "Plainnff's Statement of Material Facts To Which There Are no General Issues To
+p002| Be Tried” [88]. On September 30, 2002, defendants filed a "Notice of Objection” to this pleading, correctly noting that
+p002| Local Rule 56.1 (B) (2) directs a respondent to file a statement of material facts about "which the respondent contends there
+p002| exists a genuine issue to be tried " (See Notice of Objection [92] at 2 ) In a response filed on October 9, 2002, plaintiff
+p002| acknowledges that he mislabeled the pleading and that it properly should read "Plaintiff's Statement of Material Facts to
+p002| Which There Are General Issues To Be Tried " (See PI's Resp To Defs.' Not, OF Objection” [95] at 2)
+p002| page 4
+p002| inferences ina light most favorable to plaintiff. Accordingly, the following facts are either not disputed or are viewed inthe
+p002| Tight most favorable to plaintiff.
+p002| I The Timeline of the Crime and the Crime Scene
+p002| Sometime on the night of December 25 or the early morning of December 26, 1996, JonBenét Ramsey was murdered
+p002| (SMF 2.) JonBenéts body was found in the basement ofdefendant's home. (SMF 5, PSMF $ ) Defendants have never been
+p002| charged, arrested, or indicted for any offense in connection with the murder ofJonBenét, and they deny any involvement in
+p002| her death, although they have been under an “umbrella ofsuspicion" from almost the beginning of the murder investigation.
+p002| (SMF 6-7; PSMF 6-7)
+p002| On the night of December 25, 1996 the Ramsey family attended a Christmas party at the home oftheir friends Fleet and
+p002| Priscilla White. (SME 12, PSMF 12 ) Nothing out-of-the-ordinary occurred at the party and the Ramsey family appeared
+p002| happy (SME 13; PSMF 13.) On the drive home from the party, JonBenét and her brother Burke fell asleep in the car.
+p002| Defendants put the children to bed when they returned home and then went to bed soon there after. (SMF 13; PSMF 13 )
+p002| The family planned to rise early the following morning because they were to fly to Charlevoix, Michigan fora family
+p002| vacation, (SMF 13, PSMF 13.)
+p002| page $
+p002| JonBenét and Burke's bedrooms were located on the second floor of the Ramsey home There was also an empty guest
+p002| ‘bedroom on the second floor, located atop the garage. Defendants’ bedroom was located on the third floor ofthe Ramsey
+p002| ‘home in a converted attic space ‘The home also contained a basement. (SMF 14, PSMF 14.) There were two. stairwells
+p002| leading from the second floor to the ground floor level. The back stairwell led into the kitchen, where there was a butler
+p002| door that led into the basement,
+p002| Defendants claim they were not awakened during the night. A neighbor who lived across, the street from defendants’ home,
+p002| however, reported that she heard a scream during the early morming of December 26, 1996, Experiments have demonstrated
+p002| that the vent from the basement may have amplified the seream so that t could have been heard outside of the house, but
+p002| not three stories up, in defendants’ bedroom. ( SMF 148 , PSMF 148.) The following morning, defendants assert they woke
+p002| around $:30 am and proceeded to get ready for their inp. While Mr Ramsey took a shower, Mrs, Ramsey put back on the
+p002| same outfit she had on the might before and reapplied her makeup. (SMF 1S.) Mrs. Ramsey then went down the backstairs
+p002| towards the second floor, then the spiral stairs to the ground floor, where, on a step near the bottom ofthe stairs, she
+p002| discovered a handwritten note on three sheets ofpaper that indicated JonBenét had been kidnapped (the "Ransom Note") (
+p002| SMF 16.)
+p002| page 6
+p002| Plaintiff, however, contends that Mrs, Ramsey did not go to sleep the night of December 25, but instead killed her daughter
+p002| and spent the rest ofthe night covering her crime, as evidenced by the fact she was wearing the same outfit the following
+=== p003 [layer] ===
+p003| morning, ( PSMF 15,) He further posits that Mrs., Ramsey authored the Ransom Note in an attempt to stage a enime scene
+p003| to make it appear as ifan intruder had entered ther home (PSMF 16; PSDMF 38 39. ) Plaintiff theorvzes that, at some
+p003| point in the night, JonBenét awoke after wetting her bed 4 and upon learning of the bed-wettng, Mrs. Ramsey grew so
+p003| angry that an "explosive encounter m the child's bathroom" occurred, during which tirade, Mrs. Ramsey "slammed"
+p003| JonBenét's head agaist "a hard surface, such as the edge of the tub, inflicting a mortal head wound " (PSDMF 45, 47.)
+p003| Plaintiffhas provided no evidence for this particular theory. 5
+p003| 4 Crime scene photos taken the following morningdo not indicate that JonBenét’s bed was wet or suggest that the sheets to
+p003| the bed had been changed. (Def’.' Exs. 56-58 attach. To Defs.’ Summ. J. Mot.) Urine stains, however, were reported to have
+p003| been found on JonBenét's underwear and leggings that she was wearing when her body was discovered. (See Coroners
+p003| Report at 2 ) Thus, at some point after going to bed, but before being murdered, JonBenet urinated 1n her clothing, The
+p003| evidence does not indicate whether this occurred in her bedroom, the basement, or during the route between the two rooms.
+p003| 5 Plainuff offers evidence, primarily hand-writing analyses, that plaintiff alleges to be evidence that Mrs. Ramsey wrote the
+p003| Ransom Note. The above theory is merely speculation by plaintiffas to what might have motivated Mrs. Ramsey fo act so
+p003| ‘violently toward her daughter.
+p003| page7
+p003| Plaintiff further contends, based again solely on Mr ‘Thomas's speculation, that "Mrs Ramsey thought JonBenét was dead,
+p003| but infact she was unconscious with her heatt still beating." ( PSDMF 47.) Mr. Thomas then surmises that" (ijt was that
+p003| critical moment in which she had to either call for help or find an alternative explanation for her daughter's death." (PSDMF
+p003| 48.) Plaintiff then speculates that Mrs. Ramsey chose the latter route and spent the remainder of the mght staging an
+p003| elaborate coverup of the incident, 6
+p003| Specifically, plaintiff theorizes that, with Me. Ramsey and Burke still asleep, Mrs, Ramsey moved the body ofJonBenét to
+p003| the basement, returned upstairs to draft the Ransom Note, then retumed to the basement where she “could have seen
+p003| perhaps by
+p003| 6 Relying solely on the testimony of Mr. Thomas, who has no apparent expertiseas a medical examiner, plaintiff fixes the
+p003| time of death at around one a. m. "suggested by the digestion rate of pineapple found in the child's stomach." (PSDMF 47.)
+p003| ‘The coroner's report does indicate that a vegetable or fruit matter consistent with pineapple was found in JonBené’s
+p003| stomach during the autopsy. (Boulder Coroner Report at 6.) The report, however, does not establish a time ofdeath based
+p003| ‘on the digestion rate ofthe unidentified matter.
+p003| Plaintiff also theorizes, based on the presence ofthe unidentified matter in JonBenét’s stomach that, contrary to Mrs.
+p003| Ramsey's testimony, she was up during the night and fed JonBenét the pineapple (PSDME 45 ) There 1s no evidence tn the
+p003| record that idicates when JonBenét ate the pineapple Defendants state they did not feed JonBenét pineapple upon
+p003| returning home from the White's party that evening. (SMF 13.) Mr. (Will does not recall if pmeapple was served at hts
+p003| dinner party on December 25, 1996, (P. White Dep. at 202.)
+p003| page 8
+p003| detecting a faint heartbeat ora sound or slight movement -- that although completely unconscious, JonBenét was not dead."
+p003| ( PSDMF 49-50.) In Mr. Thomas's scenario then, rather than being grateful that her child was alive, Mrs. Ramsey
+p003| nevertheless decided to finish the job off by fashioning a garrote from one of her paintbrushes, looping the cord around the
+p003| girl's neck, and then choking JonBenét to death (PSDMF 51-52.) Plaintiff notes that the fact JonBenét was "choked from
+p003| behind" 1s consistent with the murder being committed by someone who knew JonBenét and did not want to look at her
+p003| face as he or she killed her.
+p003| ‘After murdering her child and staging the crime, plaintiff opines that, to cover her tracks, Mrs. Ramsey must have taken the
+p003| items she used in the staging out of the house, "perhaps dropping them into a nearby storm sewer or among Christmas
+p003| debris and wrappings in a neighbors trash can." (PSDMF 53-54 ) Indeed, the sources for the duct tape and cord used 1n the
+p003| crime were never located, nor sourced, 7 to defendants’ home. Plainuff claims that Mrs. Ramsey next placed the Ransom
+p003| Note in a place "where she would be sure to ‘find’ i." (PDSMF $3 )
+=== p004 [layer] ===
+p004| 7 The word "sourced! is used by the parties as a verb. When a sentence indicates that a particular item was not "sourced" to
+p004| the Ramsey home, it means that there ts no evidence that those items were ever in the Ramsey home at any tume before the
+p004| murder.
+p004| page 9
+p004| Mrs, Ramsey disputes the above recitation of facts. She claims that, upon waking, she put back on the same clothes she had
+p004| ‘on the night before and applied her makeup. She then states she went downstairs to prepare for their departure on the Family
+p004| trip. (SMF 17. ) As she descended the back statrwell, shediscovered the Ransom Note and read only those few lines
+p004| stating that JonBenét was kidnapped, but "safe and unharmed,” and demanding $118,000 for her return (SMF 17; PSMF
+p004| 17) Mrs. Ramsey immediately screamed and proceeded to check JonBeenét’ s room. which was empty. (SMF 18: PSMF
+p004| 18) After hearing Mrs. Ramsey's seream, Mr. Ramsey ran downstairs and met Mrs Ramsey in the staurwell, Together, they
+p004| checked on their son who appeared to be asleep 1n his room (SMF 18, PSMF 18,) Mr Ramsey then went downstairs to
+p004| read the Ransom Note, while Mrs Ramsey called the police, informing them that her child had been kidnapped (SMF 19;
+p004| PSMF 19.)In addition to calling the police, defendants called several friendsto therr house, including
+p004| WEB who promptly came to the defendants’ home. (SMF 20, PSMF 20.) 8
+p004| 8 Defendants did not heed the warning in the letter that stated:
+p004| The two gentlemen watching over your daughter do not particularly like you so 1 advise you not to provoke them. Speaking
+p004| to anyone about your situation, such as Police, F.B.L., ete, will result in your daughter beng beheaded If we catch you
+p004| talking to a stray dog, she dies. If you alert
+p004| page 10
+p004| Plaintiff contends Mr. Ramsey probably first grew suspicious while reading the Ransom Note that morning, which surmise
+p004| is again based solely on the opinion of Mr Thomas (PSDMF 56. ) Plaintiff speculates that upon examining the Ransom
+p004| Note, Mr Ramsey “must have seen his wife's writing mannerisms allover it, everything but her signature" (PSDMF , 56.)
+p004| Upon determining that his wife was involved in JonBenét's disappearance, plamtiff surmises that Mr Ramsey chose to
+p004| protect his wife, rather than to facilitate the capture of his daughter's murderer (PSDMF $7.) Mr Ramsey asserts, however,
+p004| that he never once suspected his wife to be involved 1n the crime. (PSDMF 254-255.) 9
+p004| authorities, she dies.
+p004| (Ransom Letter, attach. as pl's Ex. 16 toJ Ramsey Dep.)
+p004| 9 Plaintiff seeks to introduce the testimony ofCIEE. who worked for the family as a cleaning woman for
+p004| nearly fourteen months prior to JonBenét’s death, who asserts the Ramseys had a troubled marriage. (PSDMF 4.) Ms.
+p004| states that Mr. Ramsey “berated” Mrs. Ramsey for being "a lousy homemaker and cook" shortly before the
+p004| murder and that the couple "never once demonstrated any affection for each other, physical or otherwise, in front of [her]."
+p004| (PSDMF 95-98 ) Defendants strongly deny any such marital problems. (See, ¢.g.,J Ramsey Dep. at 52; sce also
+p004| Dep at 170 (stating he percetved no marital problems between defendants) ) Defendants have objected to such testimony as
+p004| inadmissible, based on a lack of foundation and general irrelevance (Defs ' Not. Of Objection to Exhibits [91] at 5 )
+p004| Plaintiff responds that Ms. [EINER testimony 1s relevant on a point placed in issue by defendants through their
+p004| assertion that no marital problems existed between them (See PI.’s Resp. To Def’.' Not. Of Objection to Exhibits (96) at 7.)
+p004| ‘The Court will consider Ms, IAIN testimony.
+p004| page 11
+p004| ‘A series ofevents transpired that severely compromised the crime scene. Office Rick French of the Boulder Police arrived
+p004| at the defendants’ home in a marked car a few minutes before six a.m., followed soon after by Detective Linda Arndt. (SMF
+p004| 21, PSMF 21.) Contrary to normal protocol, the police did not seal off the defendants’ home, with the sole exception being
+p004| the mtertor of JonBenét’s bedroom. In other words, any person in the Ramsey house could, and often did, move freely
+p004| throughout the home (SMF 21; PSMF 22)
+=== p005 [layer] ===
+p005| ‘The MMEEBBarrived at defendant's home at approximately 6-00 a.m , and Mr. YM alone, searched the basement within
+p005| fifteen minutes of arrival. (SMF 23, PSMF 23.) Mr. $Wigii@ testified that when he began his search, the lights were already
+p005| ‘on in the basement and the door i the hallway leading to the basement "wine cellar" room was opened. (SMF 25, PSMF
+p005| 25, $I Dep. at 147, 151-52) He further testified that a window in the basement playroom was broken. (SMF 26, PSMF
+p005| 26; White Dep, at 28, 152
+p005| ‘The Coust notes, however, that although plaintiff presents such evidence in support ofhis theory that Mrs. Ramsey was
+p005| depressed and that her depression contributed to her state of mind on the might of December 25, such evidence, if accepted
+p005| as true, cuts against plaintiff's theory that Mr Ramsey assisted hs wife in the "cover-up" of JonBenét's murder. In other
+p005| words, if the marrage was shaky, arguably seems less likely that the innocent spouse would help the guslty spouse cover
+p005| up her murder of their child
+p005| 10 Although referred to as the "wine cellar," the room was actually used for storage and was "a dark, dirty area" with mold
+p005| ‘growing on the floor. (F. White Dep at 228.)
+p005| page 12
+p005| & 154.) Under the broken window, Mr "Ji states there was a suitease, along with a broken shard of glass (SMF 27,
+p005| PSME 27, QM Dep. at 28-29, 156-59, & 265.) He does not, however, remember whether the window was opened or
+p005| closed 11 (SMF 28 , PSMF 28, White Dep at 153.) Mr. “also opened the door to the wine cellar room, but he could
+p005| not see anything inside because it was dark and he could not find the light switch. (SMF 29 , PSMF 29; White Dep at 159-
+p005| 61)
+p005| Later that same moming, at around ten a.m., Mr. Ramsey also searched the basement area alone. He testified he found the
+p005| broken window partially open. (SMF 30; PSMF 30; J. Ramsey Dep. at 30.) Under the broken window, Mr. Ramsey also
+p005| saw the same suitcase seen earlierby Mr "§¥JJM Mr. Ramsey testified that the suitcase belonged to his family, but was
+p005| normally stored in a different place (SMF 31; PSMF 31; J Ramsey Dep at 17 )Mr Ramsey then returned upstatrs
+p005| Plainuff theorizes that Mr Ramsey actually found JonBenét’s body at this time (PSDMF $7. )
+p005| Later that afternoon, Mr, Ramsey and Mr "(i together returned to the basement at the suggestion ofthe Boulder Police.
+p005| (SMF 32; PSMF 32; QB Dep. at 212-217, J. Ramsey Dep at 17 20) During this joint search of the basement, the men
+p005| first
+p005| 11 Mr, Ramsey testified that the window had been broken the previous summer, (SMF 30; PSMF 30, J. Ramsey Aff , 30.)
+p005| page 13
+p005| ‘examined the playroom and observed the broken window. (SMF 33; PSMF 33.) The men next searched a shower stall
+p005| located in the basement {SME 34; PSMF 34.) Mr. Ramsey then noticed a heavy fireplace grate propped in front of a closet
+p005| and Mr. ij moved the grate so the closet could be searched. (SMF 35: PSMF 35.) Upon finding nothing unusual in the
+p005| closet, the men proceeded to the wine cellar room. Mr. Ramisey entered the room first, turned on the light and, upon
+p005| discovery of JonBenét's dead body, he exclaimed "Oh my God, my baby." (SMF 36, 37. PSMF 36, 37; GMM Dep at 162-
+p005| 63, 193-93)
+p005| JonBenét had black duct tape covering her mouth, a cord around her neck that was attached to a wooden gaerote, and her
+p005| hhands were bound over her head in front of her: she was covered by a light-colored blanket. ( SMF 38: PSMF 38.) A
+p005| "Barbie" nightgown belonging to JonBenét was also found in the wine cellar near her body. (SMF 149: PSMF 149 )
+p005| JonBenét's blood was found only on her body and the Barbie nightgown. (SMF 150; PSMF 150.) Mr. Ramsey ripped the
+p005| duct tape off JonBenét’s mouth and attempted to untie her hands {SMF 39; PSMF 39.} He then carried her body upstatrs.
+p005| {SMF 39. PSMF 39.} It was only upon the discovery of JonBenét's body that the Boulder police began to secure properly
+p005| the home as the crime scene, (SMF 53. PSMF 53.)
+p005| page 14
+=== p006 [layer] ===
+p006| JonBenet's body was bound with complicated rope slipknots and a garrote attached to her body (Defs.’ Br In Supp Of
+p006| Summ, J. [67] at 19, SMF163, PSMF 163 ) The sipknots and the garrote are both sophisticated bondage devices designed
+p006| to give control to the user. (SMF 161, 164; PSMF 161, 164.) Evidence from these devices suggests they were made by
+p006| someone with expertise using rope and cords, which cords could not be found or "sourced" within defendants’ home (SMF
+p006| 169; PSME 169.) The garrote consisted of a wooden handle fashioned from the middle of a paintbrush, found in the paint
+p006| tray in the borler room The end of a nylon cord was tied to this wooden handle and, on the other end, was a loop with a
+p006| slipknot, with JonBenét’s neck withmn the loop (SMF 157-158, PSMF 157-15B ) The end portion ofthe paintbrush used to
+p006| ‘construct the garrote was never found (SMF 159, PSMF 159 ) No evidence exists that either defendant knew how to tie
+p006| such knots (SMF 162; PSMF 162.) Further, fibers consistent with those ofthe cord used to make the slip knots and garrote
+p006| ‘were found on JonBenét’s bed. (SMF 16B, PSME 16B.) Although plaintiff agrees the garrote is the instrument used to
+p006| murder JonBenét, he argues that the cord with which the wrists were tied would not have bound a live child and is evidence
+p006| ofa staging. (PSDMF51 )
+p006| ‘The black duct tape used on JonBenét’s mouth has also not been sourced to defendants. (SMF 170; PSMF 170.) Both ends
+p006| page 15
+p006| of the duct tape found on her were torn, indicating that it came from a roll of tape that had been used before (SMF 171,
+p006| PSMEF 171) No similar duct tape was found in the house, nor is there evidence that defendants ever used or owned such
+p006| duct tape (SMF 172; PSMF 172.) Plaintiff also notes that the strip of duct tape found on JonBenét’s mouth had a bloody
+p006| mucous on it and a "perfect set of child's hp prints, which did not indicatea tongue impression or resistance " (PSDMF 53)
+p006| ‘Animal hair, alleged to be from a beaver, was found on the duct tape. (SMF 183; PSMF 183.) Nothing in defendants’ home
+p006| ‘matches the hair. (SMF 183, PSMF 183.) Dark animal hairs were found on JonBenét's hands that also have not been
+p006| matched to anything in defendants’ home, (SMF 184; PSMF 184 )
+p006| Several recently-made unidentified shoeprints were found in the basement, imprinted in mold growing on the basement
+p006| floor. (SMF 151, PSMF 151.) In particular, a shoeprint of a "HI-TEC" brand mark on the sole of a shoe was found. (SMF
+p006| 152; PSMF 152 ) Defendants do not own any "HI-TEC" brand shoes, and none ofthe shoes found in their home match the
+p006| shoeprint marks. (SMF 153, PSMF 153 ) Another partial shoeprint was found near where JonBenét's body was found (
+p006| SMF 155, PSMF 155.) This shoeprint left only a partial logo. The owner of the "HI-TEC" shoe that made the shoeprints at
+p006| the murder scene has never been identified. (SMF 154, 155, PSMF 154, 155.) Inaddition, on
+p006| page 16
+p006| the wine-cellar door, there 1s a palmprint that does not match exther of defendants’ palmprints, (SMF 156, PSMF 156.) The
+p006| individual to whom it belongs iad not yet been identified (SMF 156, PSMF 156.)
+p006| Finally, tems were left behind that defendants assert they did not own. (Defs ' Br. In Supp. Of Summ. J. (67] at 18-19) A
+p006| baseball bat not owned by the Ramseys found on the north side ofthe house has fibers consistent with fibers found in the
+p006| ‘carpet in the basement where JonBenét’s body was found, (SMF 185; PSMF 185.) A rope was found inside a brown paper
+p006| sack in the guest bedroom of defendants’ home, neither of which belonged to defendants, (SMF 181, PSMF 181 ) Small
+p006| pieces of the brown sack material were found in the “vacuuming” of JonBenet’s bed and in the body bag that was used to
+p006| transport her body. (SMF 181; PSMF 181. ) Brown cotton fibers on JonBenét’s body, the paintbrush, the duct tape and on
+p006| the ligature were not sourced and do not match anything 1n the Ramsey home. (SMF 181; PSMF 181. )
+p006| The autopsy of JonBenét’s body was conducted on December 27, 1996 by the Boulder County Coroner's Office. (SMF 40;
+p006| PSME 40_) The cause of JonBenét’s death was asphyxia by strangulation associated with craniocerebral trauma (SMF 41,
+p006| PSME 41.) The autopsy report supports the conclusion that she Was alive before she was asphyxtated by strangulation and
+p006| that she fought her
+p006| page 17
+p006| attacker m some manner (SMF 42-43, 46, 48, PSMF 42-43, 46, 48. ) Evidence gathered during the autopsy is consistent
+p006| ‘with the inference that she struggled to remove the garrote from her neck, (SMF 44, PSMF 44.) Moreover, both parties
+p006| agree the autopsy report reveals injury to JonBenét’s genitalia consistent with a sexual assault shortly before her death.
+p006| (SMF 48, PSMF 48.) 12 Although no head injury was vistble when she was first discovered, the autopsy revealed that she
+p006| received a severe blow to her head shortly before or around the time of the murder (SMF 51; PSMF $1 See also Report of
+p006| Michael Doberson, MD, Ph D at 6(C) attach as Ex 3 to Defs. ‘Ex Vol 1 Part A (stating the "presence of hemorrhage
+=== p007 [layer] ===
+p007| does indicated that the victim was alive when she sustained the head injury, however the relative small amountof subdur ral
+p007| hemorthage indicates thatthe injury occurred in the perimortem (close to death)!3 period "))
+p007| The coroner took nail clippings from JonBenét. Male DNA was found under JonBenét’s right hand fingernail that does not
+p007| ‘match that of any Ramsey. (SMF 174; PSMF 174.) Defendants also
+p007| 12 The bleeding in JonBenét's genital area mdicates she was alive when she was assaulted. (SMF 48; PSMF 48.) Her
+p007| hymen was tom and material consistent with wooden shards from the paintbrush used to make the garrote were found in her
+p007| vagina, (SMF 48-49; PMSF 48-49.) No evidence, however, suggests that she was the victum ofchronic sexual abuse. (SMF
+p007| 50, PSMF 50.)
+p007| 1] The Court has not been able to determine from the record how close to death the perimortem period would have been.
+p007| page 18
+p007| assert that male DNA was found under JonBenét’s left hand fingernail, which also does not match that of any Ramsey
+p007| (SMF 173 ) In addition, male DNA was found in JonBenét's underwear that does not match that of any Ramsey and has not
+p007| yet been sourced. (SMF 175, 178; PSMF 175, 178 ) The Boulder Police Department has yet to identify the male whose
+p007| DNA was found at the crime scene (SMF 177, PSMF 177.) Finally, a Caucasian "pubic or auxthary” hair was found on
+p007| the blanket covering JonBenét's body (SMF 179; PSMF 179.) The hair does not match that of any Ramsey and has not
+p007| been sourced. (SMF 180; PSMF 180.)
+p007| Finally, the coroner's report notes injuries on the right side of JonBenét's face and left lower back While defendants assert
+p007| that these iyurtes are consistent with the use ofa stun gun, plaintiff notes that the coroner's report does not expressly state
+p007| the injuries were the result of such an instrument. (SMF 47; PSMF 47. ) Dr. Michael Doberson, a forensic pathologist
+p007| retained by defendants who examined the Boulder Coroner's autopsy report and autopsy photos, concludes the injuries to
+p007| "the right side of the face as well as on the lower left back are patterned injuries most consistent with the application ofa
+p007| stun gun" (Report of Michael Doberson, M.D., Ph D at (A), attach. as Ex. 3 to Defs.' Ex Vol I, Part A.)
+p007| page 19)
+p007| Il, The Ransom Note
+p007| ‘The Ransom Note 1s believed by all parties to have been written by the killer or an accomplice of the killer and remains an
+p007| extremely smportant clue in the murder investigation (PSDMF 14.) Plaintiff claims that the single best piece of evidence
+p007| that ties Mrs. Ramsey to the crime 1s the Ransom Note. (Id_) Mrs. Ramsey, however, flatly dentes that she had anything to
+p007| do with the note's creation. (SMF 189, PSMF 189.) Due to the pivotal role the Ransom Note plays in planuffs' allegation
+p007| that Mrs. Ramsey was the murderer of her chitd, the facts surrounding the Ransom Note will be discussed in detail
+p007| ‘The Ransom Note was quite long, and in fact 1s one of the longest ransom notes in the history of kidnapping cases
+p007| (PSDMF 17.) This fact is important because the longer a document 1s, the harder st becomes to disguise one's handweiting.
+p007| (PSDME . 19. ) The Ransom Note is addressed to Mr. Ramsey alone and purports to be written by a group of individuals
+p007| who “representa small foreign faction" that have kidnapped defendants’ daughter and seek $118,000 for her safe return.
+p007| ‘The Ransom Note was signed "S.B.T.C.", after the salutation "Victory!" (Ransom Note at 3.) The author of the Ransom
+p007| Note instructs Mr Ramsey to "[use that good southern [sic] common sense," an obviously accurate reference as Mr.
+p007| Ramsey was originally from Michigan, whereas Mrs, Ramsey was originally from West Virginia, (Id)
+p007| page 20
+p007| In addition, the Ransom Note was drafted on paper taken from the middle of a pad ofpaper located at defendants’ home and
+p007| with a pen found at defendants’ home. Additional sheets were missing from the pad and were never located at defendants’
+p007| home The pen used to write the Ransom Note was sourced to defendants’ home and found placed back 1n its normal place
+p007| by the phone Finally, there was another page in the pad that had written on it "Mr and Mrs 1," which many believe to have
+p007| been an early “false start" of the Ransom Note. (PSDMF St.)
+p007| Both parties agree that the Ransom Note is not an ideal specimen for handwriting analysis, primarily due to the type of
+p007| ‘writing mstrument, a broad fiber-tip pen, used to draft the note. This type of pen distorts and masks fine detarls to an extent
+=== p008 [layer] ===
+p008| not achievable by other types of pen, as for example a ball pout pen. . (SMF 243; PSMF 243.) In addition, the stroke
+p008| direction used to construct certain letters and subtle handprinting features, such as hesitations and pen lifts, are difficult to
+p008| ascertain because ofthe pen used in the Ransom Note. (SMF 244; PSMF 244. ) Finally, the handweting in the original
+p008| Ransom Note showed consistency throughout the entire writing. (SMF 246; PSMF 246.) One of the most common means
+p008| to disguise one's handwriting is to attempt to make the script erratic throughout the text. In sum, for the above reasons, the
+p008| Ransom Note 1s not an ideal
+p008| page 21
+p008| specimen for handwriting analysis Nevertheless, the writer does not appear to have been trying to disguise his or her
+p008| handwriting.
+p008| Dunng the investigation, the Boulder Police Department and Boulder County District Attorney's Office consulted at least
+p008| six handwriting experts. (SMF | 191, PSMF 1 191.) All ofthese experts consulted the original Ransom Note and orginal
+p008| handwriting exemplars from Mrs Ramsey (SMF 205, PSMF , 205.) Fourof these experts were hured by the police and two
+p008| ‘were hired by defendants (SMF , 191; PSMF , 191.) All six experts agreed that Mr. Ramsey could be eliminated as the
+p008| authorof the Ransom Note (SMF 194; PSMF 194) None ofthe six consulted experts identified Mrs. Ramsey as the author
+p008| of the Ransom Note. (SME 195, PSMF 195.) Rather, the experts’ consensus was that she "probably did not" write the
+p008| Ransom Note. (SMF , 196; PSMF 196.)14 Ona scale ofone to five, with five being elimination as
+p008| 14 Chet Ubowski of the Colorado Bureau of Investigation concluded that the evidence fell short ofthat needed to support a
+p008| conclusion that Mrs. Ramsey wrote the note (SMF 197; PSMF , 197) Leonard Speckin, a private forensie document
+p008| ‘examiner, concluded that differences between the writing of Mrs Ramsey's handwntng and the author ofthe Ransom Note
+p008| prevented him from identifying Mrs. Ramsey as the author of the Ransom Note, but he was unable to eliminate her (SMF
+p008| 198; PSMF 198.) Edwin Aiford, a private forensic document examiner, states the evidence fell short of that needed to
+p008| support a conclusion that Mrs. Ramsey wrote the note. (SMF 197, PSMF 197.) Richard Dusick of the US Secret Service
+p008| concluded that there was "no evidence to indicate that Patsy Ramsey executed any ofthe questioned material appearing on
+p008| the [RJansom [Njote " (SMF 200; PSMF 200 ) Lloyd Cunnmgham, a private forensic document examiner hired by
+p008| defendants, concluded that there were no
+p008| page 22
+p008| the author of the Ransom Note, the experts placed Mrs. Ramsey at a 4.5 o a 4 0 (SMF 203; PSMF 203.) The experts
+p008| described the chance of Mrs. Ramsey being the author of the Ransom Note as "very low." (SMF . 204, PSMF | 204.) The
+p008| two experts hired by defendants both assert that this evidence strongly suggests that Mrs, Ramsey did not write the Note
+p008| (SMF 254.)
+p008| Plaintiff, however, asserts that his retained experts believe Mrs Ramsey to be the author of the Ransom Note. Indeed,
+p008| Gideon Epstein and Ca Wong, the handwnting experts proffered by plaintiff, opine that they are "100 percent certain”
+p008| Mrs Ramsey wrote the Ransom Note. (SMF 256: PSME 256; PSDMF 1-2.) In contrast to the experts relied upon by
+p008| defendants and by the Boulder Police Department, however, neither ofthese experts have ever seen or examined the
+p008| original Ransom Note (SMF 256; PSMF 256) In fact, Mr. Epstein and Ms Wong do not know what "generation" copy of
+p008| the Ransom Note they examined, (SMF , 257; PSMF , 257 ) Ms. Wong received her copy of the Ransom Note and certain
+p008| ‘writings alleged to be historical writings of Mrs. Ramsey from the tabloxd, The National Enquirer. (SMF 258, PSMF 258.)
+p008| Although itis widely constdered "very important" to consult the
+p008| significant similar individual characteristies shared by the handwriting of Mrs Ramsey and the author ofthe Ransom Note,
+p008| but there were many significant differences between the handwritings. (SMF 201; PSMF , 201.) Finally, Howard Rile
+p008| concluded that Mrs Ramsey was between "probably not” and "elimination," on a scale of whether she wrote the Ransom
+p008| Note. (SMF 202, PSMF 202.)
+p008| page 23
+p008| original versions of writings when engaging m handwriting analysts, plaintiff asserts st was impossible for hus experts to
+p008| ‘consult such materrals because defendants fatled to provide him with original exemplars. 15 (PSMF 259-260.) Mr. Epstein,
+p008| however, consulted with some of his peers, who concur with his analysis. 16 Defendants’ experts base their conclusion that
+=== p009 [layer] ===
+p009| Mrs. Ramsey 1s not the author of the Ransom Note on the "numerous significant dissimilarities" between the individual
+p009| characteristics of Mrs Ramsey's handprinting and of that used in the Ransom Note (SMF 247 ) For example, defendants
+p009| asserts Mrs. Ramsey's written letter "u" consistently differs from the way the same letter is written throughout the Ransom
+p009| Note.(SMF
+p009| 15 The Court is unaware that plainuff ever sought to compel Mrs Ramsey to produce original exemplars Presumably, the
+p009| original Ransom Note is in the custody of the police
+p009| 16 Specifically, Mr. Epstein asserts that he consulted two former FBI forensic document examiners, Larry F Zeigler and
+p009| Richard Williams, as well as Donald L. Lacy, David Lieberman, and Thomas Miller. (PSDMF 3-4, 33-34, 35-36)
+p009| Defendants have objected to plamtff’s use ofaffidavits from Mr. Liebman, Mr Lacy, Mr. Zeigler, and Mr. Williams, as
+p009| ‘well as an anonymous handwriting report, to support plaintiff's opposition to defendants’ motion to exclude the testimony of
+p009| Ms. Wong and Mr. Epstein (See Notice ofObjections to PI's Exhibits [91] at 2.) Defendants assert that these expert
+p009| reports were not disclosed pursuant to Federal Rule ofCivil Procedure 26(a) (2) (See id.) Plauntiffhas responded with
+p009| excerpts from a letter drafted by defendants’ attomey which reveal that he was aware of the fact that plaintiff had secured
+p009| ‘opinions for Mr. Liebman, Mr. Lacy and Mr Zeigler with regard to the handwriting at issue in the instant litigation. (See
+p009| PI's Reap To Defi" Not. Of Objections to Pl’ a Exhibits [96] at 3-4 )
+p009| page 24
+p009| 248.) PlauntifPs experts responds that this variation may be due to a conscious effort by Mrs. Ramsey to change her
+p009| handwriting or to her heightened stress level. (PSMF 248 ) In support of their conclusion that Mrs. Ramsey authored the
+p009| Ransom Note, plaintiff's experts assert that there are similarities between letters found in the Ransom Note and exemplars
+p009| and that the note contains proof reader marks 17 of the kind often used by newspaper reporters and journalists (PSDMF
+p009| 41. ) Plaintiff also notes that Mrs. Ramsey was a joumalism major in college, (PSDMF 42.)
+p009| Other experts believe the Ransom Note may have been authored by other people In addition to Mrs. Ramsey, there were
+p009| other individuals “under suspicion” who had therr handwriting analyzed and who were not eliminated as the possible author
+p009| ‘of the Ransom Note. (SME 205, PSMF 20S ) For example, forensic document, examiner Lloyd Cunningham cannot
+p009| climinate plaintiff as the authorof the Ransom Note. (SMF 279, PSME 279 ) Plamntif's ex-girlfriend has also testified that
+p009| she was "struck by how the handwerting in the note resembled plaintiff's] own handwriting” and beeves that he 1s the
+p009| note’s author (J. Brungardt Aff. , 43. ) Further, to the extent that the use ofa single editing mark might suggest to plaintiff's
+p009| cexperts that Mrs Ramsey was the
+p009| 17 The "proof reader marks” to which plaintff refers 1s actually @ lone “carrot symbol” used in one sentence where the
+p009| word "not" had been left out and was later "added. (Ransom Note at 2)
+p009| page25
+p009| author, given her bachelor's degree 1n journalism, one should also note that plaintiff, himself, has a Masters’ degree in
+p009| journalism. (Id. 13)
+p009| Ill. The Investigation of the Murder
+p009| At the time of JonBenét's murder, the Boulder Police Department had limited experience in conductinga murder
+p009| snvestigation. (SMF 70; PSME 70 ) Commander Jon Eller was primarily responsible for the investigation, which was his
+p009| first murder investigation. (SMF 67; PSMF 67.) One lead detective assigned to the case, Steven Thomas, had no prior
+p009| ‘experience with a murder investigation and had previously served as an undercover narcotics officer (SMF 68, PSMF 68.)
+p009| Finally, the officer who took charge of the investigation in October 1997, Mark Beckner, also had limited homicide
+p009| experience. (SMF 69; PSMF , 69 )
+p009| Many mistakes were made during the course ofthe investigation For example, a sertes ofevents compromised the crime
+p009| scene, as discussed supra. Moreover, the police did not request to mterview defendants separately on the day that
+p009| JonBenét's body was found. (SMF 57; PSME 57.) They did, however, question defendants jointly at various times on
+p009| December 26, 27 and 28, and, soon thereafter . began to focus the vestigation on defendants as the main subjects (SMF
+p009| 54, 71-72; PSMF $4, 71-72.) Pursuant to the FBI's suggestion that the
+=== p010 [layer] ===
+p010| page 26
+p010| Boulder Police publicly name defendants as subjects and apply intense media pressure to them so that they would confess
+p010| to the crime, the police released many statements that implied defendants were guilty and were riot cooperating with police.
+p010| (SMF 74 75; PSMF 74 -75) In addition to official police releases, many individual officers also released information about
+p010| the investigation without official authonization, some of which disclosures were highly confidential and potentially
+p010| ‘undermined the investigation
+p010| During the course ofthe investigation, defendants signed over one hundred releases for information requested by the police,
+p010| and provided all evidence and information requested by the police (SMF 61, PSMF 61.) Upon request, within days after
+p010| the murder and in the months that followed, defendants provided the police’ with historical handwriting samples and
+p010| supervised written exemplars. (SMF 55; PSMF $5.) Defendants also gave hair, including pubic hair, and DNA samples to
+p010| the police. (SMF 56, 60, PSME 56, 60.) Despite widespread criticism that defendants failed to cooperate in the murder
+p010| investigation, defendants note that they agreed, on at least three occasions, to be interviewed separately by representatives
+p010| of the police or the Boulder County District Attorney's Office (SMF 62; PSMF 62.)
+p010| In Mareh 1997, Andrew Lous Smut was hired by the Boulder District Attorney's Office due to his extensive experience as a
+p010| page 27
+p010| homicide investigator for thirty years. (SMF 94; PSMF , 94.) Detective Smut 1s widely considered to be an expert
+p010| investigator who has successfully cracked other child murder mvestigations. (See, ¢.g., SMF , 94, PSMF , 94; Hunter Dep.
+p010| at 46-47, Steven Thomas, JonBenét: Inside the Ramsey Murder Investigation 167-169 (2001) ) During the course of his
+p010| tenure with the police department, Detective Smit became famuliar with all aspects ofthe murder investigation, (SMF 95-
+p010| ‘96; PSMF 95-96.) He resigned from the investigation at some point in September 1998, however, because he felt that the
+p010| Boulder Police Department refused to investigate leads that pointed to an intruder as the murderer of JonBenét, and instead
+p010| insisted on focusing only on defendants as the culpnts. (SMF 97, 101; PSMF , 97, 101.) Two other men, Detective Steve
+p010| Ainsworth and Assistant District Attorney ‘Trp DeMuth, who also believed the evidence pointed toward an intruder as the
+p010| killer, were soon thereafter removed from the mvestigation (SMF 98 -100, 102, PSMF , 99-100; 102 )
+p010| In June 1998, the Boulder police presented their evidence to the Boulder County District Attorney. (SMF 84; PSMF , 84.)
+p010| ‘Atsome pomt im the summer of 1998, then-District Attorney Alex Hunter decided to convene a grand jury to investigate
+p010| the murder of JonBenét and possibly bring charges. (SMF 86; PSMF 86.) On October 13, 1999, the grand jury was
+p010| discharged by District Attorney Hunter with no indictment issued. (SMF 91; PSMF 91.)
+p010| page 28
+p010| “The District Attomey, and all other prosecutors involved in the proceedings, believed at that time that there was insufficient
+p010| evidence to bring charges against any person, including defendants, in connection with the murder. (SMF 91-92; PSMF 91-
+p010| 92.)
+p010| IV, Publicity Surrounding the Crime
+p010| Beginning on the morning of December 26, 1996, there has been and continues to be considerable public interest and media
+p010| attention devoted to JonBenét's murder and the subsequent investigation into the crime. As discussed supra, the Boulder
+p010| Police Department utilized the press, in an attempt to "smoke out" JonBenét's killer. In addition to this intentional use of the
+p010| press, a number of leaks of confidential information, at various stages of the murder investigation, served to hamper the
+p010| abihty of the Boulder Police Department to conduct an effective ivestigatton mnto crime Finally, many people have
+p010| attempted to capitalize on and profit from the widespread interest in JonBenét’s murder Indeed, plaintiff has attempted to
+p010| gain a book deal and the chief theorist behind plaintiff claims, former Detective Steve Thomas, also wrote a book
+p010| Likewise, the defendants have written a book about the murder, entitled The Death of Innocence. The Untold Story or
+p010| JonBenét' s Murder and How Its Exploitation Compromised the Pursuit of Truth ( SMF 8.) Defendants assert that they
+p010| ‘wrote their book in response to
+p010| page 29
+=== p011 [layer] ===
+p011| media speculation that they were involved in their child's murder and to correct maccurate media reports Plaintiff, an
+p011| ‘contrast, asserts that defendants’ Book was authored in an attempt to "escape prosecution for the murder of JonBenét." (
+p011| PSME 8 ) The Book sets forth defendants’ account ofthe investigation of their daughter's murder and theur view that the
+p011| police did not adequately investigate several leads. (SMF 9; PSMF 9.) In the Book, defendants promote the theory that an
+p011| ‘unknown intruder entered their home and murdered their daughter (SMF 2, 11.) Defendants state they believed when
+p011| writing the Book, and believe now, that the statements contained in the Book represent either truthful fact or sincere
+p011| opinion (SMF 9)
+p011| Defendants’ Book names five people, including plaintiff, whom defendants contend should be further investigated. (SMF
+p011| 328, PSMF 328.) For example, one lead mentioned is Michael Helgoth, a man who commutted suicide two months after the
+p011| murder and one day after District Attomey Hunter issued a statement that the authorities were narrowing their search for the
+p011| murderer of JonBenét Ramsey (SMF 281; PSMF 281 )
+p011| Indeed, a stun gun was found near Mr. Helgoth's body, as well as boots with a "HI-TEC logo like that lefton the basement
+p011| floor of defendants’ home. (SMF 281. PSMF 281.) See discussion supra at 15, 18.
+p011| Another lead mentioned is ‘QAINEIMA, a transient with a history ofchild molestation, who was seen in the Boulder area in
+p011| page30
+p011| December 1996, picked up his mail one block from the Ramsey home, and was present at a memorial service for JonBenét.
+p011| (SMF 282: PSMF 282.)
+p011| Another purported lead was—_ who portrayed Santa Claus at a Christmas Party at defendants’ home in
+p011| December 1996, whose wife had wntten a play about a young girl held captive in a basement, whose daughter had been
+p011| kidnapped and sexually assaulted twenty-two years to the day before JonBenét's death, and who had written a card to
+p011| JonBenét that was found in her trash can after the murder (SMF 283: PSMF 283.)
+p011| Finally, another lead identified by Detective Smut was plaintiff, who in his estimation presented too many “unanswered
+p011| questions.” (SMF 284: PSMF 284.) Defendants sdentified all of these men, and others, in their book as possible suspects.
+p011| (SMF 328; PSMF 328 The Book at 165-168, 199-201, 215-216, & 310 312.) In addition, the Book discusses, but does not
+p011| name, eight other leads (SMF 328: PSMF 328.) In Chapter 33 ofthe Book, defendants present a detailed profile of the
+p011| ‘murderer. The profile offered 1s that ofa male ex-convict, aged 25-35, who 1s familiar with and ownsa stun gun. (SMF
+p011| 329: PSME 329 ) The passage at issue from the Ramsey book, that 1s the heart of the present libel claim, cnticizes the
+p011| Boulder Police Department for failing to investigate these possible leads in the murder investigation. (SMF 180, PSMF ,
+p011| 180.)
+p011| page 31
+p011| In addition to authoring the Book, defendants have appeared on various news programs (PSDMF 105-118.) On March 24,
+p011| 2000, defendants appeared on NBC's "Today Show," a television broadcast in a segment taped in February 2000 with Kae
+p011| Couric ( SMF 330 , PSMF 330.) It1s from this broadcast that plaints slander claim artses., Defendants did not have any
+p011| influence or control over the visuals displayed when they spoke, were not told that a photograph ofplaintiff would be
+p011| displayed during their appearance on the show, and were not told before taping what specific questions would be posed to
+p011| them during the taping. (SMF 331; PSMF 331 ) In other words, defendants had no editorial control over how the interview
+p011| wwas edited or presented ( SMF 332; PSMF 332 ) During the interview, Mr, Ramsey stated that
+p011| [can tell you when- when we first started looking at at one particular lead early on - my reaction was This is it, This 1s the
+p011| killer And our mvestigator said Whoa, whoa, whoa.’ He'd say, 'Don't do a Boulder Police on me. Don't rush to conclusions’
+p011| (Transcript ofInterview attach, as Tab 38 to Defs.’ Ex , Vol 1,J Ramsey Aff 19)
+p011| He claims that these statements were not in relation to plaintiff, but rather to Michael Helgoth, 18 although plainuffs
+p011| photograph was being superimposed on the telecast by NBC. ( SMF 335 ; 338 ) Plaintiff contends that the above
+p011| 18 Mr Helgoth was the suicide victim whose body was found near a stun gun and HI-TEC boots See, supra at 29
+=== p012 [layer] ===
+p012| page 32
+p012| statement, however, was intended by defendants to relate to him. (PSME 335, 338.)
+p012| For his part, plainuff too has appeared before the media and profited from discussing and critiquing the murder
+p012| investigation, (SMF 292; PSMF 292.) In 1997, plaintiff voluntarily gave an interview to Hard Copy, a syndicated television
+p012| program, in which he claimed to be a suspect mn the murder of JonBenét and for which he recerved $5,000 compensation
+p012| (SMF 293, PSMF 293.) In addition, plaintiff discussed his status as a suspect with the news tabloid, The National Enquirer,
+p012| and received $250 for that interview. (SMF 294, PSMF 294 ) In addition, plaintiff provided information to Lawrence
+p012| Schiller for use m his 1998 book about the murder, entitled Perfect Murder, Perfect Town, In several passages, atributed to
+p012| plaintiff, the latter discusses his arrest and interrogation by the Boulder Police Department, (SMF 295-296; PSMF 295-
+p012| 296) 19
+p012| Plaintiffalso attempted to capitalize on his association with the murder investigation through a book deal. On plaintiff's
+p012| ‘computer was a letter dated March 2, 1999, addressed to David
+p012| 19 In addition, sometime durmg or before 1998, plaintiff wrote a letter to FOX television reportert
+p012| recounting his “interrogation as a suspect m the Jon Benet [sic] Ramsey murder investigation." (SMF 292; PSMF 292.) In
+p012| the letter, he claimed that John Ramsey sexually abused JonBenét Ramsey, that the Ramseys' then-eleven year old son may
+p012| have killed JonBenét, and that Mr. Ramsey wasa "Merchant of Death," responsible for the murder of innocent women and
+p012| cchildren in third world countries (SMF 292, PSMF 292.)
+p012| page 33
+p012| Granger of Esquire magazine, discussing his status as a suspect in the murder and his related media and print appearances.
+p012| (SMF 298; PSMF 298.) The letter requests a "generous fee” mn return for plaintiff authoring a book about JonBenét's
+p012| murder (SMF 298; PSMF 298 )
+p012| Plaintiff's counsel Damay Hoffman also became interested in the case early in the murder investigation and has contnibuted
+p012| to the continued media interest through the filing ofvarious lawsuits. In March 1997, Mr. Hoffiman sent a letter to the
+p012| Boulder County District Atomey Alex Hunter suggesting that Charles Lindbergh had killed his child 1n a hoax kidnapping
+p012| and that one ofthe defendants had killed JonBenét in a simular type hoax. (SMF 339; PSMF 339.) In May 1997, Mr.
+p012| Hoffman sent Mr Hunter a second letter in which Mr Hoffman theorized that Mrs. Ramsey killed her daughter, through @
+p012| blow to the head, ina fit of rage caused by unhappiness, depression and marital problems (SMF 340; PSMF , 340 ) The
+p012| Boulder authorities did not take Mr. Hoffinan’s unsubstantiated theories seriously and considered much of hus submissions
+p012| to be “off the wall." (SMF 341; PSMF 341.)
+p012| In the fall of 1997 Mr, Hoffman began to solicit the involvement of various handwriting experts, claiming that, although
+p012| prior expert reports given to the Colorado Bureau of Investigation showed Mrs Ramsey to be at the "very lowest end ofthe
+p012| spectrum, ie there 1s hitle or no basis fora match," it
+p012| page 34
+p012| would be a "career move" for an expert to submit an affidavit for use by Mr Hoffman, (SMF, 343; PSMF 343.) Indeed,
+p012| forensic document examiners were eager to jump into the high-profile investigation. In July 1997, Ms. Wong, now
+p012| plaints expert, had originally contacted defendants attorneys and offered to analyze the Ransom Note and pomt out
+p012| ‘weaknesses in analysis by "Government handwriting experts " (SMF 342, PSMF 342, ) Defendants declined such an offer.
+p012| In September 1998, Ms. Wong wrote District Attorney Hunter, Assistant District Attorney Michael Kane, and Judge
+p012| Roxanne Bailin, asking to testify before the Grand Jury. (SMF 347, PSMF 347 ) By letter dated January 20, 1999, Mr
+p012| Hunter rejected the request, unforming Ms Wong that it was his opinion that she did not use setentifically reliable methods,
+p012| her testimony would be inadmissible, and that she lacked’ credibility (SMF 348, PSMF 348,) In addition, Mr Epstein
+p012| defendants’ other handwriting expert, also wrote to Mr. Hunter, at sometime before the end of 2000, to offer his assistance
+p012| in examining the Ransom Note. (SMF 349; PSMF 349 ) Mr. Hunter did not take Mr. Epstein up on his offer, either. (SMF
+p012| 349; PSMF 349.)
+=== p013 [layer] ===
+p013| ‘On November 14, 1997, Mr Hoffman filed a Complaint n the District Court for Boulder County, Colorado, on hs own
+p013| behalfas a plaintiff, asking that Mr Hunter be forced to explain why he had not filed murder charges against Mrs Ramsey.
+p013| (SMF 344;
+p013| page 35
+p013| PSME 344 ) Attached to the Complaint was the affidavit of Ms. Wong who, notwithstanding her earlier overture to the
+p013| Ramseys, now claimed that Mrs. Ramsey had written the Ransom Note. (SMF 345; PSMF 345 ) Mr. Hoffman's complaint
+p013| ‘was dismissed on January 20, 1998, (SMF 346, PSMF 346 )
+p013| In March 2000, Mr. Hoffiman again filed suit, again on his own behalfas plaintiff, against defendants 1n the Supreme Court
+p013| of New York, County of New York, for $25,000,000 n damages based on the allegation that he was defamed by certain
+p013| passages in the defendants’ Book. (SMF 353, PSMF 353 ) On Apri! 2!, 2000, Mr Hoffman dismissed this complannt. (SMF
+p013| 354; PSME 354.)
+p013| In addition, Mr. Hoffman has served as a long time source to news tabloids for formation about the investigation ( See,
+p013| eg, Jol Latta, "JonBenét’s Dad Was Framed by Mom, say, insiders," NATIONAL EXAMINER, June 24, 1997 (insider
+p013| referred to 1s Mr Hoffman), Art Dworkm, "“JonBenét’s Dad Lied Under Oath to Hide Death Fight," NATIONAL
+p013| EXAMINER dated March 7, 2000 (quoting Mr. Hoffman's comments about Mr. Ramsey's deposition testimony); Art
+p013| Dworkin, "Five Years Later JonBenét Parents Are Doing Little To Find Killer," NATIONAL EXAMINER, December 11,
+p013| 2001 (quoting Mr Hoffman as stating, among other things, that defendants "JUST DON'T CARE" about their daughter's
+p013| ‘murder investigation.) 20
+p013| 20 In the course ofrepresenting hts chents, Lin Wood, the attorney for defendants, has also served as a source for articles
+p013| Con the investigation and has appeared on NBC's
+p013| page 36
+p013| v History of This Case
+p013| Plainuff filed suit on May 11, 2000, alleging intentional infliction ofemotional distress. He amended his Complaint on June
+p013| 15, 2000 to add claims for ibel and slander stemming from the Book and from comments by Mr Ramsey on NBC's
+p013| “Today” show, respectively Mr. Wolf has stipulated that he 18a limited public figure (See Suputation [8).) On February 9,
+p013| 2001, the Court denied defendants’ motion to dismiss. (See Order dated February 12, 2002 [15).)
+p013| ‘After discovery ended, plaintiff withdrew hs claim for intentional infliction ofemotional distress (See Supulation of
+p013| Dismissal (64].) The libel and slander claims still remain. On August 30, 2002, defendants filed the present motion for
+p013| summary judgment (67].
+p013| ‘There are also other motions currently pending before the Court. On August 28, 2002, defendants filed a motion in limine
+p013| to exclude the testimony of Cina Wong and Gideon Epstein as plantifP's experts (68] On the same day, defendants also
+p013| moved for oral argument on defendants’ motion for summary judgment as to the remaining claums [79]
+p013| "Today" Show on multiple occasions Both attorneys have litigated their position in the court of public opinion at most
+p013| every opportunity presented
+p013| page 37
+p013| DISCUSSION
+p013| 1. Motion in Limine to Exclude Testimony
+p013| Defendants have filed a motion in limine to exclude the expert testimony of Cina Wong and Gideon Epstein (68) , two
+p013| witnesses proffered by plamtiffas "forensic document examiners.” For the reasons discussed below, the Court concludes
+p013| that defendants’ motion should be GRANTED as to Ms. Wong and GRANTED in part and DENIED in part as to Mr.
+p013| Epstein.
+=== p014 [layer] ===
+p014| A Daubert Principle
+p014| Federal Rule of Evidence 702 1s quite liberal in the scope of evidence it deems properly admussible. The Rule states in
+p014| relevant part that:
+p014| If-scientifie, technical, or other specialized knowledge will assist the trier of fact to understand the evidence or to determine
+p014| fa fact in issue, a witness qualified as an expert by knowledge, skill, experience, traming, or education, may testify thereto sn
+p014| the form of an opinion or otherwise, if (1) the testimony is based upon sufficient facts or data, (2) the testimony 1s the
+p014| product ofreltable principles and methods, and (3) the witness has applied the principles and methods reliably to the facts
+p014| of the case.
+p014| Fed R, Evid 702, The trial court must, however, act as a gatekeeper and determine, at the outset, whether the purported
+p014| ‘expert 1s qualified to express a reliable opinion based on sufficient facts or data and the application ofaccepted
+p014| methodologies. Kumho Tire Co., Ltd. v. Carmichael, $26 U.S. 137,
+p014| page 38
+p014| 152 (1999), See also Daubert v Merrell Dow Pharm. 509 U S. 579, 592-93 (1993) 21
+p014| In performing this gate-keeping responsibility, the Supreme Court has articulated four factors the court may consider:
+p014| (1) Whether a theory or technique can be or has been tested;
+p014| (2) Whether it has been subjected to peer review and publication
+p014| (3) Whether, n respect to a particular technique, there 1s a high known or potential rate oferror and whether there are
+p014| standards controlling the techmique's operation, and
+p014| (4) Whether the theory or technique enjoys general acceptance within a relevant scientific community
+p014| Kumho Tire, $26 U.S. at 149-50 (citing Daubert, $09 U.S. at 592 94) (intemal quotations marks and alterations omitted)
+p014| ‘These various factors are not an exhaustive list ofall possible ways to assess reliability, nor must all of the factors be
+p014| applied in every case Id. at 150. Depending on the facts of the case and the type of testimony being challenged, it may very
+p014| well be
+p014| 21 As the Supreme Court explained in Daubert and Kumho, Rule 702 requires the district judge to ensure that the expert's
+p014| testimony is both relevant and reliable before it may be adnutted, regardless of whether the testimony is scientific or based
+p014| ‘on technical or other specialized knowledge. See Kumho, 526 U.S. at 147, Daubert, 509 U.S. at 589 When the expert's
+p014| testimony’s "factual basis, data, principles, methods, or their application are called sufficiently into question, the tral judge
+p014| must determine whether the testimony has 'a reliable basis in the knowledge and experience ofthe relevant discipline.”
+p014| Kumho, 526 U S at 149 (emphasts added(quoting Daubert, 509 U.S. at 592).
+p014| page 39
+p014| unreasonable to apply all ofthese factors. Id at 151 Accordingly, the trial udge is given discretion in determining how and
+p014| 1m what manner to make relrability determinations pursuant to Daubert.
+p014| The burden of laying the proper foundation for the admission of expert testimony is on the party offering the expert, and
+p014| admissibility must be shown by a preponderance ofthe evidence.” Allison v. MoGhan Med Corp., 184 F.3d 1300, 1306
+p014| (itth Cir 1999) Accord US v Gilliard, 133 F 3d $09,815 (11th Cir 1998) (stating that expert testimony1s admissible
+p014| only if ts proponent demonstrates the underlying methodology 1s reliable and relevant) .
+p014| B. Background on Handwriting Analysis
+p014| Defendants argue that the opimons of plaintiffs" expert should not be admitted because the field of forensic document
+p014| examination 1s not sufficiently rehable In their Brief m Support of the Motion m Limine, defendants argue that the
+=== p015 [layer] ===
+p015| science” of handwriting analysis does not meet the relability standards of Rule 702. as the theoretical bases underlying.
+p015| this science have never been tested; error rates are neither known nor measured, and the field lacks both controlling
+p015| standards and meaningful peer review (Br. In Supp. Of Mot. In Limine (68] at 2. )
+p015| In examining defendants’ contention, the Court notes that both parties agree that the field of forensic document examination
+p015| page 40
+p015| 1s premised on the assumption that no two persons’ handwnting is exactly alike; instead, each person has a unique
+p015| handwriting pattern that allows the person to be identified through a comparison of proper handwriting specimens 22 (SMF
+p015| 209, PSME 209 ) Forensic document examination involves the subjective analysis and assessment of writing
+p015| c’characteristics found in a person's handwriting or handprinting style, by examination of subtle and minute qualities of
+p015| movement such as pen lifts, shading, pressure and letter forms. (SME 210, PSMF 210 ) Handwriting entification is an
+p015| inexact endeavor that "cannot boast absolute certainty mn all cases." (SMF 212, PSMF 212.) Two or more handwriting
+p015| experts can reach different conclusions of authorship, even when examining the same questioned document and
+p015| handwriting exemplars. (SMF 213; PSMF 213.)
+p015| Forensic document examiners are generally trained through a "guild-type" apprenticeship process, in which supervised
+p015| ‘rainees study methods of document examination described by the field's leading texts. (Defs.’ Mot In Limine (68] at 3,
+p015| Epstein Dep. at 40-41.) The only recognized organization for accrediting forensic document examiners is the American
+p015| Board of Forensic Document Examiners ("ABFDE"). (Defs.' Mot. In Limine [68], Epstem Dep. At
+p015| 22 Defendants agree that this is the bedrock assumption of practitioners in this area, they disagree that this assumption has
+p015| any validity, inasmuch as it has never "been seriously tested, much less proven." (Def’.’ Mot, In Lim. [68] at 16 and n 9).
+p015| page41
+p015| 36 ) There are common terms used within the field. For example, the unidentified writing 1s generally referred to as the
+p015| "questioned document." (SMF 214; PSMF 214 ) Writings prepared by a person in the past n the normal course of business
+p015| are referred to in the field as "historical writings” or “course of- business" writings. (SMF 215; PSMF 215.) In contrast,
+p015| ‘writings prepared on request for the purpose of comparison are referred to as "request exemplars.” (SMF 216; PSMF 216 )
+p015| Ideally, a handwriting expert should consult the original unidentified writing, not a copy, to increase the reliability ofhis or
+p015| her assessment. (SMF 218-219, PSMF 218-219.) The most reliable method offorensic document examination occurs when
+p015| ‘an examiner compares both historical writings and request exemplars to the questioned document. (SMF 217, PSMF 1
+p015| 217.)
+p015| ‘The recognized method for forenste document analysis occurs in several important steps. First the expert determines
+p015| ‘whethera questioned document containsa sufficient amount of writing and enough individual characteristics to permit
+p015| sdentification. After determining that the questioned document 1s identifiable, the expert examines the submitted
+p015| handwriting specimens in the same manner If both the questioned document and the specimens contain suffi
+p015| identifiable characteristics, then the expert compares those characteristics often through the use ofa chart (SMF 230-2325
+p015| PSME 230-232.) For example, the slant of the writing,
+p015| page 42
+p015| the shapes ofthe letters, the leter connections, the height ofthe letters, the spacing between letters, the spacing between
+p015| words, the "I" dots and "t" crosses are aspects ofhandwriting that ean be used for comparison Next, the expert weighs the
+p015| evidence, considering both the simularities and the differences ofhandweiting, and determines whether or not there 8 a
+p015| match. (SME 232; PSMF 232 ) Ignoring differences between characteristics 18a frequent cause oferror in handwriting
+p015| identification. (SMF 233, PSMF 233 ) Similarly, dismussing differences as merely the product of intentional disguise 1s
+p015| another common mistake made in the analysis. (SMF 235; PSMF 235.) In addition, an examiner should not know the
+p015| identity of the comparators and should consult more than one comparator to increase the reliability of his or her analysis.
+p015| (SMF 256-57 & 268-72; PSMF 256-57 & 268-72.)
+p015| In addition to a recognized methodology, there are some accepted standards that should be employed when engaging in
+p015| handwriting analysis One standard 1s that the genuineness of the historical writing or request exemplar must be verified;
+p015| that is, the forensic document examiner should ensure the purported author is the true and historical writing is deed the
+=== p016 [layer] ===
+p016| author (SMF 223; PSMF 223.) In addition, any differences between the questioned document and the comparison writings
+p016| are generally considered to be more significant than are similarities, when
+p016| page 43
+p016| attempting to determine whether someone is the author ofa questioned document. (SMF 224; PSMF 224.) The reason that
+p016| similarity, by itself, 1s not dispositive 1s because most people are taught handwriting as children from the same or simular
+p016| “notebook styles” and, therefore, many people will share common handwriting characteristics called "class characteristics."
+p016| (Defs." Mot. In Limine (68] at 4, Albert S. Osborn, QUESTIONED DOCUMENTS 226 (2nd Ed Patterson Smith, 1973),
+p016| attach to Defs.’ Evid. In Supp., Vol 1, at Tab 16 ) The existence ofeven one consistent fundamental difference between
+p016| writings, however, has historically been viewed as a legitimate basis for concluding that two writings were not produced by
+p016| the same person 23 (SMF 225; PSMF 225.) Finally, its generally accepted that consistent characteristics present over the
+p016| course of a long writing should be viewed as genuine characteristics ofthe author's handwriting, and not the product of an
+p016| attempt to disguise. (SMF 237, PSMF 237. )
+p016| Based on the above undisputed information, the Court concludes, asa general proposition, that forenste document
+p016| ‘examiners, who are equipped with the proper background qualification and who employ the accepted methodology in their
+p016| 23 Plamtiff contends, however, that modem handwriting analysis hterature also views significant sumularities as strong,
+p016| evidence that, in some instances, can outweigh an unexplainable difference between the writings. (PSMF 225.)
+p016| page 44
+p016| analysis, can serve to assist the trier of fact, in some regards, through providing reliable testimony about stmilanities oF
+p016| differences, or both, between a questioned writing and comparative exemplars. 24 Such a holding ts consistent with the
+p016| precedent established by the Eleventh Circuit in U.S. v. Paul, 175 F.3d 906 (11th Cir. 1999) In Paul, the Bleventh Cireust
+p016| held that a forensic handwriting expert can, in some instances, assist the "jury or trier offact to understand the evidence or
+p016| to determine a fact in issue" Id at 911 In Paul, the expert was deemed qualified to provide reliable testimony based on his
+p016| thirty years of experience in the field and application of widely accepted methods of analysts Likewise, this Court
+p016| concludes that when a forensic handwriting expert possesses the proper qualifications and when he or she employs reliable
+p016| methodology, the testimony can qualify as "specialized knowledge” that can be admitted pursuant to Federal Rule of
+p016| Evidence 702. See also United States v. Jolivet, 224 F.3d 902, 906 (8th Cir. 2000) (affirming the district court's admission
+p016| of forensic document expert testimony and
+p016| 24 Rule 702’ s requirement that evidence "assist the trierof fact in reaching its conclusion” goes primarily to relevance; an
+p016| assessment of reliability i an additional component ofthe judge's gatekeeper function Daubert, 509 U.S. at 591-92.
+p016| "Simply put, expert testimony that does not relate to any issue m the case is not relevant, and thus, not helpful Reliabty,
+p016| ‘on the other hand, is an assessment of whether the expert's reasoning or methodology 1s valid and warrants the relaxation of |
+p016| the common law first-hand knowledge requirement for witnesses.” United States v Lewis, 220 F.Supp.2d $48, 552 (S.D.
+p016| W Va 2002).
+p016| page 45
+p016| finding such opinion reliable because the expert was well qualified in handwnting analysis and his testimony "may be
+p016| properly characterized as offering the jury knowledge beyond their own and enhancing their understandingof the evidence
+p016| before them ") Accord United States v Jones, 107 F 3d 1147, 1160-61 ( 6th Cir) cert dented, 521 U.S, 1127 (1997).
+p016| ¢ Background and Qualificationsof Plaintiff's Experts
+p016| Although the Court has concluded that a proper expert may assist a jury in a comparison of handwriting between a known
+p016| ‘and an unknown piece of writing, that conclusion does not mean that a person can be deemed as an expert in forensic
+p016| ‘document examination merely by announcing himselfas such. Indeed, defendants assert that plaintiff's experts, in particular
+p016| Ms. Wong, lack the necessary credentials to qualify as experts. (Defs.' Br. In Supp. Of Mot. In Limine (68] at 5-7, Reply
+p016| Br. In Supp. Of Mot In Limine [90] at 2.) For the reasons discussed below, the Court agrees with defendants that Wong is.
+p016| not qualified to provide expert testimony ‘The Court, however, finds that Epstein is qualified to present certain expert
+p016| testimony in this case,
+=== p017 [layer] ===
+p017| Mr. Epstein 18a forensic document examiner who served as the past prestdent of the American Society of Questioned
+p017| Document Examiners, is a registered member of the ABFDE, and has authored several authoritative texts mn the field
+p017| (PSDME [88], I, Epstein Aff 12-15.) He has a Bachelor of Science n Criminal
+p017| page 46
+p017| Justice from the University of Nebraska, a Masters of Forensic Science from Antioch School of Law, successfully
+p017| ‘completed a two year resident traming program in the forensic scrence of Questioned Document Examination at the U S.
+p017| Army Crime Laboratory in Fort Gordon, Georgia, and has trained with the Post Office Identification Laboratory (Id. 2)
+p017| Plaintiff notes that Mr Epstein has "appeared in 200 cases over a thirty year pertod, having examined thousands of
+p017| documents... (, has} established questioned document laboratones for not only the US_ government, but for those of Easter
+p017| Europe and the Philippines as well, while teaching hundreds of government document examiners their professions.” (PI's
+p017| Br In Opp To Defs* Mot. In Limne (87] at 8 ) In addition, Epstein has taught Forensic Document Bxamination at the
+p017| George Washington Graduate School of Forensie Sciences, the Federal Law Enforcement Training Center, and in programs
+p017| offered to the United States Army Criminal Investigators. (Epstein Aff. ,. 6-7.) The Court concludes that Mr. Epstein's
+p017| ‘background constitutes sufficient qualifications to allow him to testify in the field of forensic documents’ examination. See,
+p017| eg., United States v Paul, 175 F 3d at 911 (finding handwruting expert with fourteen years ofexperience should be
+p017| adissible), United States v. Velasquez, 64 F.3d 844, 846 (3rd Cir 1999) (finding same), Unites States v. Grieeo, 2002 WL.
+p017| 746037, *2.(E.D Pa. April 26,
+p017| page 47
+p017| 2002) (finding forenste document analyst with simular extensive qualifications to be qualified as an expert)
+p017| In stark contrast to Epstem, Wong has never taken a certification exam, completed an accreditation course in document
+p017| ‘examination, been an apprentice to an ABFDE certified document examiner, or worked na crime lab. (Wong Dep. at 87-
+p017| 112) She does, however, claim nearly ten years of experience in the field. (PL-'s Br In Opp. To Defs.’ Mot. In Limine (87]
+p017| at9 ) She, however, is not a member of the ABFDE, the sole recognized organization for accreditation ofqualified forensic
+p017| document examiners. Although she 1s the former vice president ofthe National Association of Document Examiners
+p017| (’NADE"), (PSDMF' 2), defendants note that thts organization does not meet ABFDE certification requirements, has no
+p017| permanent office and has no membership requirements other than the payment ofa fee. (DefS. " Mot. In Limine (68] at 6.)
+p017| Wong, herself, admits that NADE does not require specialized training or experience for its certification. (Wong Dep. at
+p017| 87-89.) Finally, even Epstein, plamtif?’s other expert, testified that Wong 1s not qualified to render ‘opinions in this case
+p017| (Epstein Dep. at 32-33 ) Accordingly, the Court concludes Ms. Wong is not qualified to provide reliable handwriting
+p017| analysts in this case ‘Therefore, the Court GRANTS defendants’ motion in limune to exclude the
+p017| page 48
+p017| testimony of Ms Wong and the Court does not consider Ms Wong's testimony mn ts analysis ofdefendants’ summary
+p017| judgment motion,
+p017| D The Reliability of Epstein’s Proffered Testimony.
+p017| Although the Court has concluded, as a general matter, that Epstein 1s qualified to testify as a forensic documents examiner,
+p017| it must still determine the parameters ofhis expertise with regard to the opinions he seeks to offer. Specifically, Epstein
+p017| claims that he can state, with absolute certainty, that Mrs. Ramsey is the author of the Ransom Note. The Court, as
+p017| gatekeeper, must therefore examine the methodology that he puts forward in support ofsuch a categorical conclusion. First,
+p017| Epstein states that he used the standard methodology of forensic document examiners when assessing the Ransom Note and
+p017| Mrs Ramsey's writing samples (Epstein Aff. 25 ) He initally determined that he had a sufficient amount ofhandwriting by
+p017| ‘Mis Ramsey to allow an exammation (Id. , 26 ) He then proceeded to examine the submitted materials for similarities and
+p017| dissimilarities. . (Id) After conducting the examination, he then determined that the original writing and the exemplars
+p017| matched to a “one hundred percent" degree ofcertainty (Id. 26, 31.) Finally, he consulted other forensic document analysts
+p017| ‘who approved of his methodology and result. (Id. 32.)
+p017| Defendants move to exclude the testimony of Epstein because they assert that the methodology he employed does not meet
+p017| the
+=== p018 [layer] ===
+p018| page 49
+p018| accepted standards of handwriting analysts. In particular, defendants argue that Epstein’s opinions are not reliable because
+p018| he did not consult the original Ransom Note, original handwriting exemplars of Mrs, Ramsey, nor original course-of-
+p018| business writings of Mrs. Ramsey. (Defs.’ Mot. In Limine (68 at 8 ) Epstein acknowledges the importance of consulting
+p018| original documents in an article he coauthored, appearing in the 1971 edition of Identification News, a publication of the
+p018| International Association for Identification (SMF 220; PSMF 220.) In this text, Bpstem weites that
+p018| All investigative agencies should be aware of the limutations that are imposed upon the Questioned Document Examiner by
+p018| the submission of copies (Xerox, Photo, or Thermofax) in place of the original. By having to use the copies, the examiner is
+p018| being deprived of one of the most important elements of scientific examination, the study of hne quality ofthe wring.
+p018| ‘Those breaks, pressure areas, and even spacing, can often be attributed to the mechanical method of reproduction and not to
+p018| the actual writing itself. A qualified concluston based on examination ofonly coptes is not rare ATTEMPT TO OBTAIN
+p018| ‘THE ORIGINALS WHENEVER POSSIBLE
+p018| (SMF 129; Hans M Gideon & Gideon Epstem, "The Obtaining of Proper Handwriting Exemplars and Standards,"
+p018| ‘emphasis m original, Ex. A to Jordan Aff, Tab. 23. ) The parties also agree that mechanical copying may distort the
+p018| writings or eliminate subtleties, such as pen lifts, hesitations, pressure or feathering. " (SMF 222, PSM 222.)
+p018| Notwithstanding his previous warnings about the use of coptes Epstein testified in
+p018| page 50
+p018| this case that copies produced today are ‘ofa higher quality than those generated atthe time the article was produced and,
+p018| therefore, some ofthe concems expressed in the article have been mitigated. He stil agreed, however, that it 1s optimum to
+p018| review the original (PSMF 219)
+p018| It is undisputed that a number of subtle and entical handprinting features observable on examination of the original Ransom
+p018| Note cannot be observed from an examination ofa machine copy ofthe Ransom Note. (SMF 245; PSMF 245.) Plauntiff's
+p018| experts, however, were not afforded the opportunity to consult the original Ransom Note, original exemplars, or the course-
+p018| of business writings of Mrs Ramsey. Defendants refused to provide original exemplars, despite plaintiff's discovery
+p018| requests 25 (PI's Br. In Opp To Def’' Mot. In Limine [87] at 20 ) The Court concludes that any reliability concerns
+p018| stemming from Epstein's failure to consult the originals should go to the weight of his testimony, but should not bar 1ts
+p018| admission, completely. To hold otherwise could create a perverse incentive for mdividuals not to allow an opponent access
+p018| {0 original documents, in order to render those expert's opinion inadmissible.
+p018| In short, the Court is satisfied as to Epstein's ability to testify concerning perceived similarities and differences in Mrs.
+p018| 25 Atthe same time, pl iff never sought a motion to compel such production (See Def Br. in Supp. Of Mot. In Limine
+p018| [90] at 11107.)
+p018| page 51
+p018| Ramsey's known handwriting and the Ransom Note. Any entticism of Epstein’s analysis by defendants goes to the weight of
+p018| his testimony Of more concern to the Court, however, 1s the reliability of Epstein’s ultimate concluston concerning the
+p018| identity ofthe writer of the Note. As noted, Epstein claims that he 1s "100 percent certain that Patsy Ramsey wrote the
+p018| (RJansom [NJote," and in his professional opinion "there is absolutely no doubt she is the author." (PI's Stmt, Of Disp
+p018| Mat. Facts (88) 1 ) (emphasis added)
+p018| ‘Nowhere in the submissions provided by plaintiffs is there any attempt to show by what methodology Mr Epstein reaches @
+p018| conclusion of absolute certainty that a given person 1s, n fact, the writer of a questioned document. 26 Defendants
+p018| persuasively argue that Epstem was unable to identify any unique.
+p018| 26 In his response to defendants’ Motion In Limine, plaintiff has provided conclusory affidavits from other experts
+p018| indicating that they agree with Epstein’s methodology and conclusion. Yet, those opinions beg the question. One docs not
+p018| know by what methodology these other individuals reach their concluston that Epstein can make a determination with
+p018| “absolute certainty " When the predictive ability of a professed skill is questioned, the beliefof multiple practitioners of that
+=== p019 [layer] ===
+p019| skill that its exercise produces a reliable result still provides no basis for determining the ultimate soundness of the
+p019| determination Further, these individuals were not disclosed as experts in the case and they did not provide expert reports,
+p019| as required by Rule 26 Fed R. Civ P 26(2) (B) (requiring that, unless otherwise agreed, the proponent of an expert must
+p019| disclose the expert's name and a written report "prepared and signed by the witness” that, mter alia, includes a "complete
+p019| statement ofall opinions to be expressed and the basts and reasons thereof")
+p019| page 52
+p019| characteristics of Mrs Ramsey's handwriting that were mimicked 1m the Ransom Note. (Def.'s Mtn. in Lim [68 ] at 9).
+p019| Instead. Epstein bases his conclusion on perceived simlanties between the two. Id. Yet, as noted by defendants, Epstei
+p019| never indicates how many similarities or what kind ofsimilarities are required before he can reach absolute certainty, $0%
+p019| certainty, or no certamty, at all Further, as defendants also note, whenever encountering any differences between the
+p019| known writing of Mrs Ramsey and the Ransom Note, Epstein finds refuge in the explanation that Mrs. Ramsey must have
+p019| been trying to disguise her handwriting, (See id.) Whale it 1s, of course, possible that differences between known writing
+p019| nd questioned documents are the result ofa known wniter’s efforts fo disguise her handwriting, it 1s just as plausible that
+p019| the differences can occur because the’ known writer 1s not the author ofthe questioned matter On that issue, Epstein offers:
+p019| no hint of the methodology that he employs to distinguish between disguised whiting and writing that 1s simply being,
+p019| provided by two different people.
+p019| ‘The underlying notion behind Daubert, and all good science, is that a given premise or principle should be capable of being
+p019| tested to determine whether the principle 1s, n fact, sound. Thus, if Epstein indicated, for example, that whenevera writer
+p019| ‘of known material has x number ofsimilarities, there sa given probability that the writer wrote the note -- and ifthis
+p019| page 53
+p019| ‘methodology had been tested by reliable means in the past -- then Epstein would have shown reliabihtyin the methodology
+p019| that he used to reach a determination of the likelihood of his conclusion, As its, however, Epstem’s explanation for his,
+p019| conclusion seems to be little more than "Trust me; I'm an expert " Daubert case law has indicated that such an assertion,
+p019| ‘which seems to be based more on intuition than on scientific reasoning, is insufficrent. Accordingly, the Court concludes
+p019| that while Epstem can properly assist the trier of fact by ponting out marked differences and unusual similarities between
+p019| Mrs Ramsey's writing and the Ransom Note, he has not demonstrated a methodology whereby he can draw a concluston, to
+p019| an absolute certainty, that a given writer wrote the Note 27
+p019| Such a holding 1s consistent with numerous other districts that have allowed a qualified handwriting’ expert to testify as to
+p019| the "simularites” between a challenged document and a known exemplar, but have not allowed the expert to express his
+p019| ultimate “opinion” on the matter. See, e.g., United States v. Van Wyk, 83 F Supp.2d 515, 324 (D.N.J. 2000) (allowing an
+p019| ‘expert to testify about “the specific similarities and idiosyncrasies between the known writings and the questioned
+p019| 27 Ino holding, the Court does not rule out the possibility that, upon a proper showing, a handwriting expert might be able
+p019| {to demonstrate reliability sufficient to allow testimony concerning his conclusions regarding the identity of a questioned
+p019| writer. The Court simply holds that Mr Epstein has not made that showing tn this case.
+p019| page 54
+p019| ‘writings, as well as testimony regarding, for example, how frequently or infrequently an his experience, he has seen a
+p019| particular idiosyncrasy "), United States v Rutherford, 104 F Supp.2d 1190, 1194 (D. Neb. 2000) (Iimiting a forenste
+p019| document examiner's testimony to "identifying and explaining the sumalarities and dissimilarities between the known
+p019| exemplars and the questioned documents."); United States v. Hines, 55 F Supp.2d 62, 68 (D. Mass. 1999) (permitting
+p019| forensic examinerto testify about unique features common or absent in the writings) But see United Statesv Lewis, 220
+p019| F.Supp 2d $48, 552 (S D.W Va. 2002) (finding that proponent of forensic document expert had failed to establish
+p019| testimony's reliability), United States v. Saclee, 162 F.Supp.2d 1097, 1106 (D. Alaska 2001) (excluding handwriting expert
+p019| testimony sn sts entirety as inherently unreliable). Therefore, Defendants’ Motion in Limine to Exclude the Testimony of
+p019| Mr. Epstein is GRANTED, IN PART, AND DENIED, IN PART.
+p019| 11 Summary Judgment Motion
+=== p020 [layer] ===
+p020| ‘As noted, plaintiff's complaint asserts both a libel and slander claim, two subeategories ofdefamation See Nida v Nichols,
+p020| 31 F.Supp.2d 1358, 1375 n.33 (N D Ga 1998), Plauntiff asserts that defendants’ mention ofhim as a suspect in the Book is
+p020| ‘a knowing falsehood because defendants knew that Mrs. Ramsey actually committed the murder and that Mr. Ramsey
+p020| helped her cover it up. In short, plaintiff's success in this litigation requires
+p020| page 55
+p020| hum to prove, by clear and convineing evidence, that defendants killed their child.
+p020| Defendants have moved for summary judgment (67) . In addition, defendants have moved for oral argument on defendants!
+p020| ‘motion for summary judgment [79] Because the parties have provided thorough briefs, the Court finds 1t unnecessary to
+p020| hold an oral argument. Accordingly, defendants’ Motion for Orat Argument (79] 1s DENIED. Based on the record presently
+p020| before it, and for the reasons stated below, the Court concludes that defendants! motion for summary judgment should be
+p020| GRANTED
+p020| A Summary Judgment Standard
+p020| ‘Summary judgment 1s not properly viewed as a device that the trial court may, in its discretion, implement in lieu ofa tral
+p020| fon the merits Instead, Rule $6 ofthe Federal Rules of Civil Procedure mandates the entry of summary judgment against a
+p020| party who fails to make a showing sufficrent to establish the existence of every element essential to that party's case on
+p020| which that party will bear the burden ofproofat trial. Celotex Corp v Catrett, 477 US 317, 322 (1986) In such a
+p020| situation, there can be no genuine issue as to any material fact, as a complete failure ofproof concerning an essential
+p020| element of the nonmoving party's case necessarily renders all other facts immaterial. [d_ at 322 23
+p020| page 56
+p020| ‘The movant bears the intial responsibilty ofasserting the basis for his motion. Id. at 323, Apcoa~ Inc v Fidelity Nat
+p020| Bank, 906 F.2d 610, 611 {11th Cir 1990) . The movant is not required to negate his opponent's claim, however The
+p020| movant may discharge his burden by merely "showing’ ~- that 1s, pointing out to the district court ~ that there is an absence
+p020| of evidence to support the nonmoving party's case." Celotex, 477 US at325. After the movant has carried his burden, the
+p020| ‘nonmoving party 1s then required to "go beyond the pleadings" and present competent evidence 28 designating "specific
+p020| facts showing that there is a genuine issue for tral." Id. at 324 (quoting FED. R. CIV. P_56(e)). While the court is to view
+p020| all evidence and factual inferences in a light most favorable to the nonmoving party, Samples v. City of Atlanta, 846 F. 2d
+p020| 1328, 1330 ( 1ith Cir, 1988), . "the mere existence ofsome alleged factual dispute between the parties will not defeat an
+p020| ‘otherwise properly supported motion for summary judgment; the requirement is that there be no genuine issue of material
+p020| fact." Anderson v. Liberty Lobby, Ine. , 477 U S242, 247-48 (1986),
+p020| A fact 1s material when it 1s identified as such by the controlling substantive law. Id. at 248. An issue is genuine when the
+p020| evidence 1s such that a reasonable jury could return a
+p020| 28 The nonmoving party may meet its burden through affidavit and deposition testimony, answers to interrogatories, and
+p020| the like, Celotex, 477 U.S. at 324.
+p020| page 57
+p020| verdict for the nonmovant. 1d, at 249-50 ‘The nonmovant “must do more than simply show that there 1s some metaphysteal
+p020| doubt as to the material facts. . .Where the record taken as a whole could not lead a rational trier of fact to find for the
+p020| onmoving party, there 1s no ‘genuine issue for trial " Matsushita Blectric Indus, Co. v. Zenith Radio Corp., 475 U.S. 574,
+p020| 586-87 (1986) (citations onutted) . An issue 1s not genuine if tt 15 unsupported by evidence, or if itis created by evidence
+p020| that 1s "merely colorable” or is “not significantly probative " Anderson, 477 U.S. at 249-50. Thus, to survive a motion for
+p020| ‘summary judgment, the nonmoving party must come forward with specific evidence ofevery element material to that
+p020| party's case so as to create a genuine issue for tral,
+p020| B Libel Claim. é
+p020| Georgia law defines libel as "a false and malicious defamation of another, expressed in print, writing, pictures, or signs,
+p020| tending to inure the reputation of the person and expose him to public hatred, contempt, or ridicule" O.CG.A § SI-5-I (a)
+=== p021 [layer] ===
+p021| ‘Truth 1s an absolute defense under Georgia law: if plaintiff cannot prove falsity, the libel and slander claim must fal
+p021| O.CGA § 51-5-6; Cox Enterprise, Inc. v Thrasher, 264 Ga. 235, 237, 442 S.E.2d 740, 742(1994) In addition, "{tJo be
+p021| actionable, the libel must be "published" -- i¢., communicated to a third party " Mullinax v Maller, 242 Ga. App 811, 814,
+p021| 331
+p021| page 58
+p021| '$.E.2d 390, 392 (2000). There 1s no dispute over the fact that the allegedly defamatory comments mn this case, contained in
+p021| defendants’ book, were indeed published The parties do disagree as to whether the statements were libelous and, 1f so,
+p021| whether defendants acted with malice
+p021| |. Were the statements libelous?
+p021| Asa general rule, the question of whether a published statement is defamatory is @ question for the jury. Mead v. True
+p021| Citizen, Inc., 203 Ga App. 361, 362, 417 S.E.2d 16, 17 (1992) (citations omitted). Nevertheless, when faced witha
+p021| summary judgment motion in a defamation action, the "(tral judge shoutd read and construe the publication as a whole,
+p021| and thereafter may find that it is not defamatory, that 1 is defamatory, or that itis ambiguous and the question is [truly] one
+p021| for a jury. In’ considering whether a writing 1s defamatory as a matter of law, (the court should] look. . . at what
+p021| ‘construction would be placed on it by the average reader H Mead, 203 Ga. App at 362, 417 $ E.2d at 17 (citations
+p021| omtted)
+p021| between from emanated book the in at issue passage The
+p021| she that thentoldgirlfriend,her and Paughplaintiffs 1997,contacted August4g Specificallyin a Ramsey.conversation, Mrs. of sister Paugh, Pam ‘and—_—. initial on that Based 317.) PSMF 317; (SMF Ramsey. of JonBenét murder i the involved be to Wolf plaintiff believed
+p021| page 59
+p021| conversation, and subsequent information acquired by defendants, the following was said about plaintiff in the Book
+p021| Later that evening, as we were trying to relax, we received a call from Pam, who said that she had just gotten off the phone
+p021| with a lady in Boulder. en |: reported to the Boulder police that she believed her live-in lover, Chris Wolf,
+p021| mught be the person they were seeking. When she couldn't get them to respond, she finally called Patsy's mother, 0M
+p021| and she in turn called Pam, who immediately called Jackte back.
+p021| QB, «0:56 21 the Dakota ranch, a small retreat and conference center near Lyons. Colorado, which pushed
+p021| New Age experiences. She had allowed Wolf to move into her trailer in 1995. Chris Wolf tumed out to be a reporter for the
+p021| Colorado Daily and the Boulder County Business Report with a master’s degree in journal 1sm. His strange behavior before
+p021| Christmas and early in the morning after Christmas raised! soncern about what Wolf had been domg all mght.
+p021| Apparently, §§RIM@ had spent Christmas Day with Wolf, but he would.pot stay to have supper with her and her family.
+p021| ‘Somewhere around 10: 00 P_M_Jacqueline went to bed, thinking Wiilihad goneoff on a spree ofsome kind or another. At
+p021| around 530 A.M., sounds from the bathroom woke Jackie up, and she realized that Wolf was getting out of the shower He
+p021| had left dirty clothes allover the floor. Without explanation of where he'd been, Wolf crawled into bed and went to sleep
+p021| Later the next day,$§UMIMPand Wolf watched the television news reports of JonBenét’s death To her surprise, she observed
+p021| him becoming quite agitated Wolf cursed and said that he believed JonBenét had been sexually abused by her father. For
+p021| the rest ofthe evening, Wolf brooded over the case.
+p021| According to WB, Wolf hated big business and had a fascination with world politcal disputes and political violence.
+p021| ‘Most importantly, she said that at one time Chris Wolf had been given a sweatshurt with the inttials SBTC (the signature on
+p021| the ransom note), which stood for Santa Barbara Tennis Club We considered this
+p021| page 60
+p021| a very significant lead and gave all the information we had to the police
+p021| We also learned that on January 30 police officers had stopped Wolfat 11 00 A.M as he drove into Boulder; they
+p021| discovered he was driving with a suspended license. The woman officer took him to the police station for further
+=== p022 [layer] ===
+p022| {questioning when Wolf abruptly told her that the police would make better use oftheir time by chasing the killer of
+p022| JonBenét Ramsey. He definitely caught everyone's attention with that remark, Detectives Ron Gosage and Steve Thomas
+p022| started interrogating Chris Wolf with hard questions about our child.
+p022| When they asked Wolfto write some words from the ransom note, he refused. The police put him in handcuffs, but he still
+p022| refused Finally, the two detectives put him in jail, pending the resolution ofhis suspended license. Later that day Wolf was
+p022| released
+p022| Wolf later reported that Steve Thomas and John Eller called hima few weeks afterward to come down to the police
+p022| department. Once there, they told him, "We have no interest n you." But they did confirm that someone had given his name
+p022| to police as a possible suspect.
+p022| ‘Whatever the police's intentions, Wolf went on our suspect ist. He represented too many unanswered questions,
+p022| (SMF 318 , PSMF 318 , John and Patsy Ramsey, The Death of Innocence: The Untold Story of JonBenét's Murder and
+p022| How Its Exploitation Compromised the Pursuit of Truth at 204-05 (2000) {hereinafter “The Death of Innocence" )
+p022| The book further stated:
+p022| By March 1, 1999, we had reported more information on Chris Wolf to the authorities One person had seen Wolf go into
+p022| an angry trade aimed at me after he read an article about our company printed in the Boulder Daily Camera in early 1996
+p022| Apparently Wolf
+p022| page61
+p022| accused the companyI worked for, Lockheed Martin, of selling arms to South American countries.
+p022| (SMF 223 PSMF 223° ‘The Death of Innocence at 329.)
+p022| ‘The Court will assume that the statements made in the Book do defame plaintiff Wolf. The statements indicate that
+p022| defendants and others considered plaintiffto be a potential suspect in the brutal murder ofa child and also suggest that there
+p022| |was some basis for the suspicion. "Libel per se consists ofa charge that one 1s guilty ofa crime, dishonesty or immorality
+p022| Il Barber v. Perdue, 194 Ga. App. 287, 288, 390 S.E.2d 234, 235 (1989). If false, such statements could reasonably be held
+p022| by a juror to constitute libel per se because the statements are "injurious on their face -- without the ad ofextrinsic proof”
+p022| See also Zarach v. Atlanta Claims Ass'n, 231 Ga. App 685, 688, 500 S.E.2d 1, $'(1998) ("Defamatory words which are
+p022| actionable per se are those which are recognized as injurious on their face -- without the aid of extrinsic proof.")
+p022| A conclusion that the statements were belous 1s not inconsistent with the recent holding by the Eleventh Circuit in another
+p022| defamation action concerning the Ramsey case, also filed by plaintiffs counsel, Damay Hoffman In that action, Hoffman
+p022| Pughv Ramsey, 312 F 3d 1222 (11th Cir 2002), plaintiff Linda Hoffiman-Pugh,also claimed that the defendants had
+p022| libeled her in their book by creating a false impression that she was or had been
+p022| page 62
+p022| ‘a suspect in the murder of JonBenét. The Eleventh Circuit, however, affirmed the district court's decision that the
+p022| defendants’ book, when considered as a whole, does not defame Ms Hoffman-Pugh as a matterof law. Id. The court
+p022| concluded that the book, when fairly read, did not convey that Ms Hoffiman-Pugh was a suspect in the murder
+p022| Key to the Eleventh Circuit's analysis 1s the defendants’ farlure to ever state that Ms Hoffinan-Pugh, defendants’
+p022| housekeeper, was considered to be a murder suspect by them or by the police, Instead, the Book states that, before they
+p022| knew thetr daughter's fate, ata time when they believed her to have been kidnapped and were running through their minds
+p022| people who knew JonBenét, the defendants never believed that Ms Hoffman-Pugh would hurt their daughter even if she
+p022| had kidnapped her because! she was a "good, sweet person." Id. at 1226 In addition, the Eleventh Circuit notes that Ms.
+p022| Hoffiman-Pugh does not fit defendants’ profile of the culprit detatled later in the Book, which describes a male, age 25 to 35,
+p022| who is either a former convict or has been around hardened criminals, and who had access to a stun gun Id. Finally, the
+p022| court concluded that when, read in its entirety, the Book indicates that Ms. Hoffman-Pugh 1s not a suspect. Id. at 1227.
+p022| Altematively, the panel concluded that even if defamatory, the statements were “nonactionable statements of opinion." Id
+p022| at 1225
+=== p023 [layer] ===
+p023| page 63
+p023| In the instant case, however, plaintiff does fit the profile of the murderer set out in the book and was discussed in detail as a
+p023| viable suspect in the murder investigation Indeed, in recognition ofthese substantial differences between the Hoffman
+p023| Pugh case and the case pending before this Court, the Eleventh Circuit noted that the statements regarding plaintiff were
+p023| "not the situation before us." Id. at 1227 n. 3. In short, the "sting" or “gist” of the passages in the Book suggest that plaintiff
+p023| isa viable suspect m the murder. Such an accusation is defamatory.
+p023| Of course, that a given statement is defamatory does not mean that the defamation is actionable. As noted supra and infra,
+p023| truth is a defense to a libel action, as 1s the expression ofan honestly held opinion Certamnly, many of the statements about’
+p023| plainuff Wolf, recounted above, are true. That 1s, Ms. SW did recount the described information about what she believed
+p023| to be plaintiffs suspicious behavior. Likewise, plainuffwas questioned by the police concerning JonBenét’ s murder. 29
+p023| Yet,
+p023| 29 Indeed, defendants arguably understated the police department's interest in plaintiff Since 1997, plaintfThas been a
+p023| Jong standing suspect of both the Boulder Pohce Department and the Boulder County District Attorney's Office in the
+p023| murder investigation. (SMF 285-286, 291; PSMF 285-286, 291 ) Contrary to what the Complaint indicates, Boulder
+p023| authorities have yet to clear plaintiffof possible involvement in the murder (SMF 287, PSMF 287.) Further, he is the only.
+p023| suspect to date to have been arrested m connection with the murder investigation (SMF 290; PSMF 290. )
+p023| page 64
+p023| ulumately, the inference one draws from the passage 1s the defendants’ belief, not that plaintiff actually killed their
+p023| daughter, but that there 1s reason to suspect that he might have, Defendants argue that this 1s a non-actionable opinion
+p023| Plaintiff has argued, however, that this 1s not an honestly held opinion because Mrs Ramsey actually killed her daughter
+p023| ‘and her husband knows this Accordingly, plaintiffs argues, the Ramseys could not believe that plaintff, or anyone else 1s @
+p023| viable suspect, because the Ramseys know that they are the perpetrators of the crime
+p023| ‘This Court likewise concludes that, as to this narrow theory of defamation articulated by plauntif, the statements at issue
+p023| are defamatory.
+p023| 2 Were the statements made with malice?
+p023| In addition to proving that the published statements were indeed defamatory, plaintiff bears the additional burden of
+p023| establishing that defendants acted with "actual malice " Plaintiff bears this addition burden because he has stipulated that,
+p023| for all purposes ofthis litigation, he 1s a "hinuted purpose public figure.” (Stipulation [8] )"A limited purpose public figure
+p023| 1s ‘an individual (who] voluntarily inyeets himselfor 1s drawn into a particular public controversy and thereby becomes a
+p023| public figure for a limited range of issues." Little v Breland, 93 F 3d 755, 757( 1th Cir, 1996) {quoting Gertz v.
+p023| page 65
+p023| Robert Welch, Inc., 418 U.S. 323, 351 (1974". Actual malice, in the New York Times Co. v. Sullivan, 376 U.S. 254, 280,
+p023| (1964) , sense, is knowledge that the defamatory matter was false or that it was published with reckless disregard for
+p023| whether tt was false or not. Morton v. Gardner, 155 Ga App. 600, 604, 271 S.E.2d 733, 737 (1980).
+p023| Plaintiff must prove falsity by clear and convineing evidence. Straw y Chase Revel, Inc., 813 F.2d 356, 361 1.6 (I Ith Cir.
+p023| 1987); Firestone v. Time, Inc., 460 F.2d 712, 721-23 (Sth Cir. 1972) (Bell, J. spectally concurring). 30 Clear and
+p023| convincing evidence:
+p023| produce [8] in the mind ofthe trierof facta firm beliefor conviction as to the truth of the allegations sought to be
+p023| established, evidence so clear, direct and weighty and convinemgas to enable [the factfinder] to come to a clear conviction,
+p023| without hesitancy, of the truth of the precise facts in 1ssue.
+p023| Cruzan v. Director, Missouri Department or Health, 497 U.S. 261, 285 n 11 (1990) (internal quote omutted). In other
+p023| words, the clear and convincing evidence "place {s] in the ultimate fact finder an abiding conviction that the truth of (the)
+=== p024 [layer] ===
+p024| factual contentions are ‘highly probable’ " Colorado v New Mexico, 467 U.S. 310, 316 (1984) (citing C. McCormick,
+p024| LAW OF EVIDENCE § 230, p.679 (1954".
+p024| 30 The Eleventh Circutt has adopted as binding precedent decisions ofthe former Fifth Circuit rendered prior to October 1,
+p024| 1981 See Bonner v. City or Prichard, 661 F 2d 1206 (11th Cir 1981) (en bane) .
+p024| page 66
+p024| Plaintiff attempts to prove actual malice by what he asserts is clear and convincing evidence that defendants actually killed
+p024| JonBenet and, therefore, made the above libelous statements that plaintiffwas a viable suspect, knowing that such
+p024| ‘statements were untrue. As this 1s defendants’ motion for summary judgment, all factual inferences must be drawn in favor
+p024| of planuff Further, as there is litle factual dispute between the parties as to the evidence that exists, the Court will review
+p024| each party's theory ofthe crime and the evidence proffered in support of the respective theory, indicating when an actual
+p024| dispute of fact exists between the partes. The Court will compare the evidence in order to determine whether the record
+p024| supplies clear and convincing support for the proposition that defendants are responsible for the murder of their child. Ifthe
+p024| record does not contain such evidence, . defendants’ motion for summary judgment must be granted. Ifthe record does
+p024| contain sufficient information from which a reasonable factfinder could impute criminal culpability to defendants, however,
+p024| the Court must deny defendants’ motion for summary judgment.
+p024| 3. Evidence 1n Support ofthe Intruder Theory
+p024| Defendants assert that the evidence establishes that Mrs. Ramsey did not murder her daughter JonBenét. {Defs.' Br In
+p024| Supp of Summ. J. (67] at 18.) Specifically, defendants note that:
+p024| {a}fter a half-decade investigation into the murderof JonBenét Ramsey, and year-long grand jury investigation,
+p024| page 67
+p024| no plausible evidence proves Patsy Ramsey had anything to do with the murder of her child Every prosecutor to examine
+p024| this case agreed that no charge or crime should have been brought against [defendants]
+p024| (Def! Br. In Supp Of Summ, J. [67] at 19-20; see also SMF , 85, 91-93, PSME 85, 91-93 ) Defendants contend that
+p024| evidence gathered in the investigation of JonBenét's death instead shows that she was abducted, sexually assaulted, tortured
+p024| and murdered by an intruder. (Id)
+p024| ‘As Andrew Louis Smit, a respected homicide detective lured by the Boulder Police Department to investigate this crime,
+p024| has noted, there are only two possible solutions to this crime" that 1s, either someone in the Ramsey household committed
+p024| the crume or an intruder did st (Smut Dep at 54.) Defendants contend that the weight ofthe undisputed evidence in the case
+p024| 1s consistent with an inference that an intruder killed thetr child (DefS "Br In Supp Of Summ J [67] at 19-20.) The first
+p024| {questions then are whether an intruder could have entered the home and, 1fso, 1s there evidence that an intruder, in tact,
+p024| entered the home on the date ofthe murder Defendants respond that the undisputed evidence supplies an answer of "yes" to
+p024| both questions. First, defendants have indicated that their house was not secure during the night of December 25, 1997, and
+p024| that they had not tuned their secunty alarm on, (SME 127; PSMF, 127.) In addition, at
+p024| page 68
+p024| least seven windows and one door were found "open" 31 on the morning of December 26, 1997 (SMF 126; PSMF 126,) A
+p024| number of windows were accessible from the ground level, includinga window well, with removable grate, over three
+p024| windows that opened into a playroom area of the basement (SMF 128, PSMF 128.) This window-well 1s located on the
+p024| back side ofthe house, hidden from the front of the house and from neighbors (SMF 130; PSMF 130. )
+p024| ‘There 1s kewise undisputed evidence of a disturbance in this window-well area: specifically the leaves and white
+p024| styrofoam packing peanuts that had pooled in the window-well appeared to have been cleared from, or brushed to either
+p024| side of, the center window's sill m the well. SMF 132; PSMF 132.) In addition, this center window had a broken pane and
+p024| ‘was found open on the’ morning of December 26, with a suitcase and a glass shard from the window pane undemeath it.
+p024| (SME 135, PSMF 135.) 32 Green foliage was also found tucked under the movable grate over the window well, indicating
+p024| that the grate had been opened and closed
+=== p025 [layer] ===
+p025| 31 The term “open" was not defined. It is, therefore, not clear if the entrances were ajar or unlocked
+p025| 32 The suitcase contained a pillow sham, duvet and Dr Seuss book. These items belonged to defendants, but they have
+p025| indicated that the items were not normally stored in the suitcase (SMF 146; PSMF 146 ) A lab report indicated that fibers
+p025| from the sham and duvet were found on the shirt that JonBenét was wearing when she was found in the wine cellar. (SMF
+p025| 147, PSMF 147)
+p025| page 69
+p025| recently (SMF 131; PSMF 131 ) Further, the Boulder Police conducted experiments that showed a person could enter the
+p025| ‘basement playroom through the center window. (SMF 133; PSMF 133. ) Moreover, leaves and debris, consistent with the
+p025| leaves and debris found in the window well, were found on the floor under the broken window suggesting that someone had
+p025| actually entered the basement through this window. (SMF 136; PSMF 136.) Likewise, a leaf and whute styrofoam packing
+p025| peanuts, consistent with the leaves and packing peanuts found pooled in the window-well, were found in the wine-cellar
+p025| room ofthe basement where JonBenét’s body was discovered (SMF 134; PSMF 134.) This evidence ts conststent with an
+p025| inference that whoever entered through this window ultimately walked to the wine-cellar room at some pornt,
+p025| Certain undisputed evidence of how defendants’ house was found on the morning of December 26 1s also consistent with
+p025| the intruder theory of the crime. For example, the lights were on in the basement, when first searched at approximately 6:15
+p025| ‘a.m that day, (SMF 129, PSMF" 129.) In addition, the butler’s door to the kitchen was found ajar that morning (SMF 137;
+p025| PSMF 137) Defendants note that the butler’s door was only a short distance away from the spiral staircase where the
+p025| Ransom Note was found and within plain view of where the padof paper used for the Ransom Note was found (SMF 138;
+p025| PSMF 138.) Moreover, contrary to media reports that had discredited an intruder theory, based on
+p025| page 70
+p025| the lack of a "footprint m the snow," there was no snow covering the sidewalks and walkways, to defendants’ home on the
+p025| morning of December 26, 1996. (SMF 139; PSMF 139 ) Hence, person walking along these paths would have left no
+p025| footprints.
+p025| Defendants further aver that the undisputed physical evidence ts not consistent with an “accicental killing followed by
+p025| staging," (Defs.' Br. In Supp. OF Summ J. (67)), but instead 1s more consistent with @ theory that the intruder subdued
+p025| JonBenét in her bedroom and then took her to the basement, where she was sexually assaulted and subsequently murdered.
+p025| Furst, JonBenét’s body was found bound with complicated and sophisticated bondage devices, namely neatly-made rope
+p025| shpknots and a garrote, designed to give control to the user (Defs.’ Br. In Supp. Of Summ J [67] at 19, SMF 161, 163-
+p025| 164; PSMF 161, 163-164.) The parties agree that such devices necessarily were made by someone with expertise in
+p025| bondage. (SMF 162, 169, PSMF 162, 169.) While it 1s certainly possible that defendants" possessed such unusual and
+p025| specialized skills, there 1S no evidence that establishes this fact. Obviously, if defendants lacked the skills
+p025| 33 Of course, plaintiff's primary theory, taken from Detective Steve Thompson's book, 1s that Mrs Ramsey murdered her
+p025| daughter and staged the scene. According to this theory, Mr Ramsey became complicit only the next day, after the Note
+p025| was discovered, when he realized that the handwriting on the Note was his wife's. Supra at 10 Under this proposed
+p025| timeline, he would not have been involved in making the bondage device.
+p025| page 71
+p025| {o fashion this bondage device, then it necessarily had to be an intruder who crafted the implement,
+p025| Further, the end portion of the paintbrush and the cord used to construct the garrote were never found in the house, or
+p025| ‘elsewhere, nor was the latter sourced to defendants. 34 (SMF 159, PSMF 159 ) (SMF 162, PSMF 162 ) The black duct tape
+p025| used on JonBenét’s mouth has also never been sourced to defendants (SMF 170; PSMF 170.) Animal hair, alleged to be
+p025| from a beaver, was found on the duct tape (SMF 183, PSMF 183 ) Yet, nothing in defendants’ home matches the hair
+p025| (SMF 183; PSMF 183 ), thereby suggesting either that the duct tape had been obtained ftom outside the home or that it had
+p025| been carried outside the home at some point. Dark animal hairs were also found on JonBenét’s hands that have not been
+p025| matched to anything in defendants’ home (SMF 184; PSMF 184.)
+=== p026 [layer] ===
+p026| ‘The above evidence arguably suggests that whoever tied up JonBenét used some items brought from outside the home to do
+p026| so In addition, other fiber evidence supports an inference that some of these items from outside the home were, at one time,
+p026| 1 the second floor area near JonBenét's bedroom. That 1s, fibers consistent with those ofthe cord used to make the slip
+p026| knots and garrote were found on JonBenét's bed (SMF 168; PSMF 168.)
+p026| 34 The paintbrush, whose middle piece was used to fashion the garrote, was found in the patnt tray in the boiler room in the
+p026| basement Supra at 14
+p026| page 72
+p026| ‘This evidence 1s inconsistent with plaintiff's proposed timeline of events. That 1s, plaintiff has hypothesized that Mrs
+p026| Ramsey, in a moment of anger, had hit JonBenét's head agaist something hard m the second floor bathroom, thereby
+p026| rendering her child unconscious, and then spent the rest of the night staging an elaborate kidnapping and torture scenario in
+p026| the basement. Discovery of cord fibers, used to tie JonBenét's hands, in the latter's bedroom arguably undermines plaintiff's
+p026| sequence ofevents
+p026| Likewise, other items not belonging on the second floor were found there on the day after the murder, thereby suggesting
+p026| that some preparation or activity was ongomg mn that area on the might of the murder Specifically, a rope was found inside
+p026| 1 brown paper sack in the guest bedroom on the second floor; defendants have indicated that neither ofthese items
+p026| belonged to them, (SMF 181, PSMF 181 ) Regardless of its ownership, there 1s no explanation why a bag containing a rope
+p026| ‘would be in the guest bedroom Further, stall pieces of the material on this brown sack were found in the "vacuuming of
+p026| JonBenét's bed and in the body bag that was used to transport her body (SMF 181; PSMF 181), thereby suggesting that
+p026| ‘either the bag had been near JonBenét or that someone who had touched the bag had also touched JonBenét. 35
+p026| 35 Finally, items were left behind that defendants assert they did not own (Defs' Br In Supp. Of Summ J [67] at 18-19)
+p026| A baseball bat not owned by the Ramseys found
+p026| page 73
+p026| Plaintiff, of course, argues that any evidence suggesting an intruder was staged by defendants Even assuming that all the
+p026| above evidence could have been staged, however, defendants point to other evidence for which a theory of contrivance by
+p026| them seems either impossible or highly implausible Furst, defendants note the existence ofseveral recently-made
+p026| ‘unidentified shoeprints containing a "HI-TEC" brand mark were found 1n the basement imprinted in mold growing on the
+p026| basement floor (SMF 151 152, PSMF 151-152 ) Defendants do not own any "EI-TEC" brand shoes and none of their
+p026| shoes match the shoeprint marks (SMF 153, PSMF 153 ) Likewise, another simular parttal shoeprint was found near where
+p026| JonBenét's body was found (SMF 155, PSMF 155.) The ownerof the "HI-TEC" shoe that made the footprints at the
+p026| ‘murder scene has never been identified (SMF 154, 155, PSMF 154, 155.) In addition,on the wine-cellar door, there 1s a
+p026| palmprint that does not match erther ofdefendants’ palmprints. (SMF 156, PSMF 156 ) The individual to whom tt belongs
+p026| hhas never been identified (SMF 156, PSMF 156)
+p026| Of course, the existence of these shoeprints and palmprint 1s not dispositive, as they could have been made prior to the time
+p026| of
+p026| ‘on the north side of the house has fibers consistent with fibers found in the carpet in the basement where JonBenét’s body
+p026| ‘was found, (SMF 185, PSMF 185 ) Brown cotton fibers on JonBenét’s body, the paintbrush, the duct tape and on the
+p026| ligature were not sourced and do not match anything im the Ramsey home (SMF 181, PSMF 181.)
+p026| page 74
+p026| the murder, but they are clearly consistent with an argument that an intruder was mn the basement area. ‘The defendants also
+p026| offer other undisputed evidence that they contend clearly establishes that another male was rear JonBenét at the time she
+p026| ‘was murdered. Specifically, defendants note that unidentified male DNA -- which does not match that of any Ramsey- -was
+p026| found under JonBenét's fingernails. 36 (SMF 173-174, 177, PSME 173, 177 ) Inaddition, male DNA, again not matching.
+p026| any Ramsey, was found in JonBenét's underwear (SMF 175 ; PSMF 175) Likewise, an unidentified Cauicastan "pubic or
+=== p027 [layer] ===
+p027| auxiliary” hair, not matching any Ramsey, was found on the blanket covering JonBenét' body. (SMF 179-180; PSMF 179-
+p027| 180 ) AS noted, some wood fragments from the paintbrush used to ereate the garrote were found in JonBenét's vagina
+p027| “Thus, given the existence of undisputed evidence that JonBenét was sexually assaulted and the discovery of DNA evidence
+p027| on her person from an unidentified male as well as no DNA from any Ramsey ~- the defendants argue that the inference
+p027| ‘of an intruder becomes almost insurmountable. As to the above described evidence, plaintiff offers no explanation
+p027| consistent with his theory of the crime, Finally, defendants note the existence of evidence that they contend establishes,
+p027| almost to a certainty, that JonBenét was 36
+p027| 36 As noted supra, there s evidence that JonBenét was alive atthe time she was strangled and that she may have struggled
+p027| with her attacker. Supra at 16-17.
+p027| page 75
+p027| taken from her bedroom and held against her will by an intruder Specifically, defendants point to evidence from the
+p027| autopsy report indicating that a stun gun was used on JonBenét. (SMF 140.) Because it is logical to assume that JonBenét
+p027| would struggle against an attacker she did not already know, the use of a stun gun helps to explain why no evidence ofa
+p027| struggle was found in any of the bedroom in defendants’ home. (SME 143, PSMF 143,) Further, defendants state that they
+p027| have never owned nor operated a stun gun (SMF 142 ) In addition, no stun gun was ever located at defendants home nor 1s
+p027| there any evidence that defendants have ever owned such a gun Further, the parties agree that a stun gun could be used and
+p027| not heard in other rooms ofa house (SMF 141; PSMF 140-141.)
+p027| Plaintiff does not agree thata stun gun was used, however, arguing that the evidence establishing the same 1s inconelustve.
+p027| Yet, although plaintiff disputes thata stun gun was used in the murder, he has failed to produce any evidence to suggest
+p027| what caused the bumlike marks on JonBenét. Specifically, defendants have presented photographs of JonBenét taken
+p027| Christmas morning that clearly reveal the absence of any marks on her neck. (See Defs.’ Ex 33 attach. To Summ, J Mot
+p027| {68} .) Yet, the autopsy report clearly shows reddish, burn-type marks on JonBenét's neck and back. (See Autopsy Photos
+p027| attach. as Defs Ex. 27-30 to Smut, Dep.) Moreover, defendants have presented the testimony of
+p027| page 76
+p027| Dr Michael Doberson, a forensic pathologist who examined the Boulder Coroner's autopsy report and autopsy photos, and.
+p027| who concluded that the murtes to "the tight side ofthe face as well as on the lower left back are patterned injuries most
+p027| consistent with the application of a stun gun." (Report of Michael Doberson, M.D., Ph.D. at 5(A) attach as Ex 3 t0 Def’
+p027| Ex Vol I, Part A ) Defendants’ evidence that a stun gun was used, then, stands unrebutted. In other words, plaintiffhas
+p027| faled to produce evidence that creates a material dispute of fact on this point or that offers an alternative explanation for the
+p027| origin ofthese marks, other than a stun gun Accordingly, the Court concludes that the undisputed facts indicate that a stun
+p027| ‘gun was used 1n the commission ofthe murder
+p027| In addition, the Court notes that defendants have provided! compelling testimony from honneide detective Andrew Lows
+p027| ‘Smut, who is widely regarded as an expert investigator, in support of the intruder theory (SMF 168, PSMF 168.) Detective
+p027| ‘Smut has reviewed the evidence and prepared a comprehensive CD presentation that summarizes this evidence and offers
+p027| the inferences that can be logically drawn from that evidence From a review of this evidence, Detective Smit believes that
+p027| JonBenét was subdued by a stun gun, taken from her bedroom by an unknown intruder, and then sexually assaulted,
+p027| tortured and murdered by thts intruder in the basement ofthe defendants’ home 1m Boulder, Colorado. (SME 3;
+p027| page 77
+p027| PSMF 3 ) Detective Smuts conclusion as to the cause and timing of JonBenét’s pre-mortem juries 1s shared by
+p027| defendants’ expert, the coroner of Arapahoe County, Colorado, Dr Michael! Doberson (SMF 4, PSMF 4.)
+p027| Although most of Detective Smit's conclusions derive from his analysts of physical evidence, he has also testified that he
+p027| has been unable to finds any motive for defendants to murder their daughter. ( Smut . Dep. at 146.) Absent from the
+p027| defendants’ family history 1s any evidence of criminal conduct, sexual abuse, drug or alcohol abuse or violent behavior.
+p027| (SMF 117-119; PSMF 117-119 ) In addition, there was no evidence that JonBenét’s bed was wet on the night ofher murder.
+p027| (Smt Dep at 145.) 37
+=== p028 [layer] ===
+p028| 37 The Court has reviewed the autopsy photographs of JonBenét and they are gruesome. They reveal deep ligature marks
+p028| around her neck asa result of being strangled by a garrote. As noted supra at 16-17, the evidence indicates that JonBenét
+p028| was alive when strangled and may have tried to pull the garrote off her neck. Indeed, a neighbor heard the sound of
+p028| screams. Likewise, part ofthe wood from the paint brush was found inside her vagina and the evidence indicates that she
+p028| was sexually assaulted ata time when she was stll alive Sadly, JonBenéts last moments were painful and terrifying.
+p028| Admuttedly, 11s not unprecedented for parents to kill their children, sometimes even brutally Yet, plaintiff's theory of the
+p028| motivation for the crime- -that Mrs Ramsey accidentally int JonBenét’s head on a hard object, thought she was dead, and
+p028| then tried to stage a hoax kidnapping -= seems at odds with his belief that although Mrs Ramsey later became aware that
+p028| JonBenét was alive, she nonetheless proceeded to garrote, torture, and sexually assault her child If Mrs Ramsey had
+p028| aceidentally hit her child's head, one would think that, upon becoming aware that the chtld was stl alive, the mother would
+p028| have been just as likely to call an ambulance, as to commit a depraved torture/murder of the child.
+p028| page 78
+p028| In contrast, Detective Smut opined that there were several factors that could have motivated an intruder to commu this
+p028| homfic crime. First, defendants were prominent in the community and had thrown several large events at their home,
+p028| thereby providing a large number of people the opportunity to learn the house's floor plan Second, Mr Ramsey received
+p028| considerable attention due to the financial success of hus company In fact, news articles were published that detailed the
+p028| company’s financial success and mentioned Mr. Ramsey im great detail (SMF 121 PSMF 121 ) In the weeks leading up to
+p028| the murder, Detective Smut notes that defendants had a large party at their home in which they entertained hundreds of
+p028| people from their church Also, Mr Ramsey had spoken at his company’s Christmas party and praised the employees for
+p028| passing the one billion dollar mark in'sales. (Smut Dep at 148) Third, Detective Smit states that JonBenét was a
+p028| "pedophile's dream come true " (SMF 122; PSMF 122. ) JonBenét received considerable public attention as "Little Miss
+p028| Colorado" and through several beauty pageants in which she participated. (SMF 121; PSMF 121 ) On December 6, 1996,
+p028| three weeks before the murder, she was in the Lights of December Parade, an event thousands of people attended. (Smit.
+p028| Dep. at
+p028| Nevertheless, as any theory behind the motivation for Mrs. Ramsey to murder her ehtld 1s just that ~ a theory -- the Court
+p028| has not factored any of these suppositions into its legal analysis of the evidence in the case
+p028| page 79
+p028| 147. ) In addition, on December 25, 1996, while playing at the home ofa neighborhood friend, JonBenét told her friend's
+p028| ‘mother that "Santa Claus" was going to pay her a "special" visit after Christmas and that st was a secret. (SMF 124; PSMF
+p028| 124 ) The person who may have said this to JonBenét has never been identified (SMF 125; PSMF 125.)
+p028| Based on the above undisputed evidence, defendants contend they are entitled to summary judgment because there is
+p028| virtually no evidence to support plaintiff's theory that they murdered their child, but abundant evidence to support their
+p028| belief that an intruder entered their home at some point during the night of December 25, 1996 and killed their daughter As
+p028| a legal matter, if plaintiff cannot prove, by clear and convincing evidence that defendants committed this crime, he cannot
+p028| demonstrate that thet statement concerning his status as a suspect were made with the requisite malice. (Defs ' Br. In Supp.
+p028| Of Summ J. (67] at 17.) Defendants further contend that their legal position is buttressed by the fact that plaintiffhas not
+p028| yet been cleared asa suspect, by the Boulder Police Department. (Id. at 17-18.)
+p028| 4, Evidence in Support of Plaintif’s Theory
+p028| Plaintiff admits that he has no direct evidence that Mrs. Ramsey commuted the murder (PL's Br In Opp. To Summ. J [88]
+p028| at9, 11 & 21-22 ) Rather, to show malice, he relies solely on circumstantial evidence to prove that Mrs, Ramsey murdered
+p028| her
+p028| page 80
+p028| daughter and Mr. Ramsey assisted in the subsequent coverup. (Id ) A plaintiffin a public figure libel case may successfully
+p028| prove actual malice by circumstantial evidence. Harte-Hanks Communications v. Connaughton, 491 U.S. 657, 668 (1989),
+p028| Herbertv. Lando, 441 U.S. 153, 160 (1979) . See also Hunt v Liberty Lobby, 720 F 2d 631, 643 (Ith Cur, 19B3) ("Absent
+=== p029 [layer] ===
+p029| admission by defendant that he knew his material was false or that he doubted its truth,a public figure in prosecutinga libel
+p029| action must rely upon circumstantial evidence to prove his case.")
+p029| ‘Yet, other than a contention that Mrs Ramsey authorized the Ransom Note, the circumstantial evidence proffered in
+p029| support ofplaintif's claim 1s based almost exclusively on the theories espoused by former Detective Steve Thomas in his
+p029| book.]8 (See ]
+p029| 8 Plaintiff does offer two arguments, not involving the issue of the identity ofthe murderer, in support of a finding of
+p029| ‘malice First, plaintiff argues that Mrs. Ramsey's admission that she destroyed her handwritten book notes is strong
+p029| evidence of malice (PI's Br. In Opp. To Defs' Summ. J. Mot [88] at 21 (citing to Brown & Williamson Tobacco Corp. v.
+p029| Jacobson, 827 F 2d 1119, 1134 (7th Cir. 1987) (stating that intentional destruction ofevidence is "strong evidence of
+p029| ‘malice").) The record, however, establishes that Mrs. Ramsey threw away her handwritten book notes as she was writing
+p029| the Book and did not destroy any documents once this suit was filed. (P. Ramsey Dep. at 21.) Pre-htigation destruction of
+p029| documents does not indicate “actual malice " Strange v. Cox. Enters., Ine., 211 Ga App 731, 734,440 S.E.2d $03,507
+p029| (1994).
+p029| Plaintiff further contends that Mr Ramsey's admission that he avoided mvestigating any of the facts conceming forensic
+p029| evidence 1s also evidence of malice (PI's Sr In Opp To Defs' Summ. J Mot. . (88) at 22.) Mr Ramsey did state that he
+p029| had seen evidence concerning plaintiff's
+p029| page 81
+p029| «generally PI's Sr. In Opp To Def’ Summ. J. Mot. [88] at 6, 21; PSDMF 44-75.) FurtherI whereas Detective Smit's
+p029| ‘summary testimony concerning the investigation 1s based on evidence, Detective Thomas’ theories appear to lack
+p029| substantial evidentiary support. (Id) Indeed, while Detective Smit is an experienced and respected homicide detective,
+p029| Detective Thomas had no investigative experience conceming homicide cases prior to this case. (Smit. Dep at 69.) In short,
+p029| the plaintiff's evidence that the defendants killed their daughter and covered up their erime 1s based on little more than the
+p029| fact that defendants were present in the house during the murder
+p029| ‘As the arguments in his brief opposing defendants’ summary judgment motion are largely restatements of the arguments he
+p029| ‘makes in support of his efforts to have the testimony of his forensic’ document examiners adrmtted, plaintiff implicitly
+p029| acknowledges the dearth ofphysical evidence supporting his argument. (See id at 3, 5-6, 9-10, 13-19 ) In short, the only
+p029| hard evidence, as
+p029| possible association with the case and received summaries of the Boulder authonities' handwriting evidence, which
+p029| concluded that Mrs. Ramsey probably did not write the Ransom Note. (J. Ramsey Dep at 12, 62 & 73-74.) He also asserts
+p029| that he had no reason to doubt any of this information. (Id. at 73-74 ) As a matter oflaw, he is entitled to rely on this
+p029| information. See New York Times Co v Conner, 365 F.2d 567, 576 (Sth Cir. 1966) (defendant entitled to rely on single
+p029| source even if source one-sided) See also McFarlane v. Sheridan Square Press, Inc., 91 F 34 1501, 1510 (D.C. Cir. 1996)
+p029| (stating there is no independent duty to corroborate information, if no reason to doubt truthfulness)
+p029| page 82
+p029| ‘opposed to theories, that plaintiff proffers to support his accusation that Mrs. Ramsey murdered her child 1s evidence
+p029| indicating that she wrote the Ransom Note. The Court agrees with plaintiff that, f plainuff adduced clear and convincing
+p029| evidence from which a reasonable jury could infer that Mrs. Ramsey wrote the Ransom Note, this evidence would then be
+p029| sufficient to create a jury issue as to whether Mrs. Ramsey killed her child. In other words, if Mrs Ramsey wrote the
+p029| Ransom Note, this Court could conchide, as could a reasonable jury, that she was involved in the murder ofher child.
+p029| ‘The question then is whether plantff has proffered such clear and convincing evidence ‘This Court has earlier ruled that
+p029| plaintiffs’ expert, Mr. Epstein, 1s qualified to compare Mrs Ramsey's handwritingwith that contamned in the Ransom Note
+p029| for’ the purposes of pomnting out similarities in the two, The Court, however, has concluded that Epstein cannot properly
+p029| testify that he is certain that Mrs. Ramsey was the author of the Note. For purposes of assessing whether plaintiff has met
+p029| its burden of proof, however, the Court will analyze the evidence, assuming that Epstein could testify as to his proffered
+p029| conclusion, as well as assuming that he could testify only as to simulanties between both the Ransom Note and Mrs
+p029| Ramsey's known handwriting samples
+=== p030 [layer] ===
+p030| page 83,
+p030| 5.. Analysis ofthe Two Theories
+p030| a Consideration of Epstem' Testimony That There Were Similarities Between Mrs. Ramsey’. Handwriting and the Ransom
+p030| Note
+p030| window showed signs that someone may have enteted the house through it. Indeed, some of the foliage and debris from that
+p030| window well was found in the room where JonBenet's body was found Further, the evidence of stun gun injuries to
+p030| JonBeenét suggests that she was taken by someone who wanted to keep her quiet as he removed her from her bedroom; a
+p030| parent would not need a stun gun to remove a child from her bedroom Conversely, the use of a stun’ gun by the killer 1s
+p030| totally at odds with plaintiff’ theory that the violence against JonBenét began by Mrs Ramsey accidentally hut her
+p030| daughter's head on the bathtub or bathroom floor. In addition, the presence of a bag containing a rope in a guest bedroom
+p030| near JonBenét s arguably supports a notion that some premeditation and preparation attended the crime.
+p030| ‘a moldy area in the basement, that matched no shoes owned by the Ramseys There was also a palmprint on the door to
+p030| the small room
+p030| page84
+p030| where JonBenét's body was found that did not match the Ramseys' prints. DNA evidence was further consistent with the
+p030| possibility of an mtruder, as JonBenét had the DNA of an unknown male under some of her fingernails and on her
+p030| underpants. The evidence also indicated that JonBenét had been sexually assaulted and her vagina contained wood fibers
+p030| from the paint brush used to fashion the garrote,
+p030| nBenét was strangled through the use of a garrote and bondage device that was sophisticated and employed the
+p030| use of a series of tightly and neatly made knots that would appear to have taken some time to make There 1s no evidence
+p030| that the defendants had the skill to create such a device. Moreover, tts plamtiffs theory’ that, after thinking she had
+p030| accidentally killed her daughter, Mrs. Ramsey worked quickly, before the household awoke, to set up a staged kidnapping
+p030| scenario, The creation of this bondage device would appear to have required more time and calm than one would think Mrs
+p030| Ramsey could have mustered under the circumstances.
+p030| Plaintiff has the burden ofpro ing by clear and convincing evidence that the Ramseys murdered their child; they have no
+p030| burden to prove that they did not commit the ¢. The above recited evidence falls well short ofthe requisite proof that
+p030| the
+p030| page 85
+p030| defendants killed their child, Plaintiff argues, however, that the Ransom Note provides this necessary proof.
+p030| ‘At first blush, and even without an appraisal of the handwriting, the Ransom Note seems to support plaintiff's argument that
+p030| the kidnapping was a hoax set up by someone in the house It is an extremely long and detailed note of over three pages
+p030| Moreover, an examination of the notepad on which the note was written mdicates that the writer had attempted some earlier
+p030| drafts of the note. In addition, the writer had apparently not even brought his own materials, but instead had used a note pad
+p030| and felt marker from the Ramsey's home, These facts suggest that the killer had not come prepared with a ransom note
+p030| already weitten, as one would expect a diligent kidnapper to do Further, one does not assume that an intruder, intenton
+p030| beatinga hasty retreat, would take the time to practice writing a note or to write a long, detailed note These assumptions
+p030| then might suggest that someone in the house contrived the note
+p030| Defendants have argued, however, that itis just as plausible that the killer had been hiding away in the home for many
+p030| hours, waiting for the household to go to sleep, before he sprung ito action. That waiting time would have allowed him the
+p030| leisure to write a note Further, the length of time that it took to practice and write the note could also conceivably
+p030| undermine a notion that Mrs. Ramsey wrote it. Under plaintiff's scenario,
+=== p031 [layer] ===
+p031| page 86
+p031| Mrs Ramsey was working quickly to create a staged crime scene before her husband and son awoke Given those time
+p031| constraints, and presumably a desire to provide as little handwriting as possible for purposes of future analysis, she
+p031| arguably would not have writen such a long note Accordingly, the existence ofthis pecultar, long Ransom Note does not
+p031| necessarily favor, as the killer, either an intruder or Mrs. Ramsey
+p031| Thus, the only conceivable piece of evidence by which plaintiff can hope to carry his burden of proof 1s evidence that
+p031| indicates that Mrs Ramsey actually wrote the note, Factoring into the analysis the testmony of Mr Epstein that there are
+p031| similarities between Mrs Ramsey's handwriting and the Ransom Note does not, however, enable plaintiffto meet that
+p031| burden The fact that there may be similarities between the two hardly constitutes persuasive evidence that Mrs Ramsey
+p031| actually wrote the Note Without that proof, plaintiff cannot show that Mrs. Ramsey was the killer
+p031| b Consideration of Epstein’ Testimony That He Was Absolutely Certain that Mrs Ramsey Wrote the Ransom Note
+p031| ‘The Court has earlier indicated sts concluston that there 1s insufficient reliability to Mr Epstein methodology to permit
+p031| him to state lus conclusion that Mrs Ramsey wrote the Ransom Note As noted supra, Epstein opined that he "100
+p031| percent certain" that Patsy Ramsey wrote the Ransom Note and that "there
+p031| page 87
+p031| is absolutely no doubt" that she is the author, Supra at 51. The Court believes its conclusion on the admissibility ofthis
+p031| evidence to be correct, Further, as the identify ofthe writer is virtually the only evidence that plaintiff can offer to shoulder
+p031| its burden, then the question of the identity of the wnter 1s synonymous with the underlying question in this huigation dd
+p031| Mrs Ramsey kill her child. Nevertheless, even ifthe Court were to permut Epstein to testify as to the above conclusion, the
+p031| Court does not believe his testimony would provide the “clear and convincing evidence" necessary for a reasonable finder
+p031| of fact to conclude that Mrs. Ramsey wrote the note
+p031| As stated before, "clear and convincing" evidence requires "a clear conviction, without hesitancy ofthe truth." Cruzan v
+p031| Director, Missouri Department of Health, 497 U.S 261, 2BS n_ 11 (1990) . The parties have agreed that handwriting
+p031| analysis 1s, at best, an inexact and subjective tool used to provide probative, but not clear and convincing evidence, of a
+p031| questioned document's author (SMF 212, PSMF 212.) Nonetheless, the Court will assume that there could be cases where
+p031| the handwriting in question 1s either so obviously not the handwriting of a particular individual or so close a match to that
+p031| person's penmanship, that a finder offact could comfortably rely on the handwriting, alone, to reach a particular conclusion
+p031| Indeed, well before the days of forensic handwriting experts, courts have allowed lay witnesses to
+p031| page 88
+p031| testify that they recognized the handwriting of particular documents as the handwriting of someone with whose penmanship
+p031| they were familiar Further, appropriate testimony of forensic experts can greatly assist the jury in its undertaking,
+p031| ‘That said, while there may be cases in which handwriting examination, alone, can be dispositive, this ease 1s not oneof that
+p031| group Here, as noted, several factors necessarily reduce the werght a reasonable juror could give to Epstein's conclusion
+p031| First, Epstein did not consult the origimal Ransom Note nor obtain original exemplars from Mrs. Ramsey Second, as noted
+p031| by defendants, Epstein deviated from the very methodology that he has previously asserted was necessary to make @
+p031| reasoned judgment Most significant to the Court i its determination that Epstem's conclusion cannot carry the day for
+p031| plaintiff, however, 1s the unanimity of opinion among six other experts that Mrs. Ramsey cannot be determined to have
+p031| been the writer of the Note As noted supra, the Boulder Police Department and District Attorney's Office had consulted six
+p031| other handwriting experts, all of whom reviewed the original Ransom Note and exemplars Supra at 21-22 Although two of
+p031| these experts were hired by defendants, four were mdependent experts lured by the police None ofthese six experts were
+p031| able to identify Mrs Ramsey as the author of the Ransom Note. Instead, their consensus was that she "probably did not"
+p031| write the Ransom Note Supra at n 14
+p031| page 89
+p031| Given the contrary opinion ofsix other experts, whose ability to examine the documents was necessarily superior to
+p031| Epstein’, and given Epstem’s failure to explain the methodology by which he can make absolute pronouncements
+=== p032 [layer] ===
+p032| ‘conceming the authorship of a document, this Court does not believe that a reasonable jury could conclude that Mrs
+p032| Ramsey was the author of the Ransom Note, solely on the basis of Epstein’s professed opinion to that effect In reaching
+p032| this conclusion, the Court is aware that it is not permitted to make credibuhty judgments in ruling on summary judgment
+p032| motions For example, were there six eyewitnesses on one side ofa question and one eyewitness on the other side, the
+p032| Court would not take from a jury the factual question on which these witnesses were testifying. With regard to Epstein's
+p032| testimony, however, the Court is not attempting to assess credibility. Mr. Epstein may sincerely believe that Mrs. Ramsey
+p032| wrote the Note and the jury may well credit his sincerity Nevertheless, no matter how eamest Epstein may be, the fact
+p032| remains that he has not explamed his basis for reaching absolute certainty in his conclusion and, accordingly, the weight
+p032| and impact of his testimony would necessarily be less than the weight of the contrary testimony ofsix other experts 39
+p032| 39 The Court's judgment on this matter is the same whether these other six experts were as vague concerning their
+p032| methodology as was Epstein or whether they, 1n fact, gave solid explanations for their reasoning
+p032| page 90
+p032| In sum, plaintiffhas failed to prove that Mrs. Ramsey wrote the Ransom Note and has thereby necessarily filed to prove
+p032| that she murdered her daughter.) Moreover, the weight of the evidence is more consistent with a theory that an intruder
+p032| ‘murdered JonBenét than it is with a theory that Mrs Ramsey did so. For that reason, plaintiffhas failed to establish that
+p032| when defendants wrote the Book, they "in fact entertained serious doubts as to the truth of the publication.” St. Amant v
+p032| ‘Thompson, 390 U.S. 727, 731 (1968), Hemenway v. Blanchard, 163 Ga. App. 668, 671-72, 294 S.B.2d 603, 606 (1982).
+p032| Accordingly, the Court GRANTS defendants! motion for summary judgmentas to plaintiff's libel claim.
+p032| IML, Slander
+p032| In addition to his claims for libel, plaintiff asserts that. several statements made by defendants to the press fit within one of
+p032| the categories ofslander per se recognized by Georgia law imputing to another a crime punishable by law. O.C.G.A. § 51-
+p032| 5-4 (a). In particular, plaintfY refers to defendants’ March 24, 2000 appearance on the Today Show with host Katwe Courie
+p032| During. the course of the broadcast, the following conversation occurred
+p032| = pepper the book with fleeting references to some other people that you seem to question You talk about
+p032| who played Santa at your Christmas party. You also mention his wife who, in a strange twist, wrote a
+p032| page 91
+p032| play years before about a girl murdered in a basement.
+p032| John Ramsey: The point in the book was to clarify from our viewpoint why these people have been mentioned a lot in the
+p032| ‘media, and also to point out that there are legiumate leads that need to be followed.
+p032| You also mention Chns Wolf, a total stranger whose gulfriend reported that he disappeared on Christmas
+p032| night and was very agitated, rather -- when he watched the news of the murder on TV.
+p032| John Ramsey" Uh-hub (affirmative),
+p032| WB. Wy io you mention him
+p032| John Ramsey: Because he'd been widely mentioned n the news, And we wanted to clanfy the fats that we knew.
+p032| John Ramsey. [can tell you when -- when we first started lookmg at ~ at one particular lead early on -- My reaction was, ~
+p032| ‘This is it This isthe killer." And our investigator said, -"Whoa, whoa, whoa." Hed say, "Don't do a Boulder Police on me
+p032| Don't rush to conclusions."
+p032| (Transcript of Today Show, March 24, 2000.) (emphasis added) The parties agree that, as Mr. Ramsey made the last
+p032| statement, NBC displayed a preture of Chris Wolfon the screen.
+=== p033 [layer] ===
+p033| ‘As with the libelous statements discussed above, while not textbook, these statements are arguably slanderous. With the
+p033| page 92
+p033| slander claim, however, the factual predicate for plaintif’s malice arguments weaker than with the libel claim
+p033| Specifically, although the emphasized quote suggests Mr. Ramsey's belief that an unnamed suspect might be the killer -
+p033| ‘which wasa malicious statement, if Mr. Ramsey knew that his wafe was the killer plaintiffhas not demonstrated that
+p033| defendant John Ramsey intended to refer to plaintiff when he made that statement. Moreover, even though the photograph
+p033| of plaintff appeared on the screen when defendant made the statement, it is undisputed that defendant had no control over
+p033| NBC’ edhting decistons.
+p033| Nevertheless, even had defendant intended to refer to plaintiff, the statements are still not malicious, for the reasons
+p033| discussed supra, with regard to the bel claim Accordingly, the Court GRANTS defendants’ motion for summary judgment
+p033| as to, plaintiffs slander claim.
+p033| CONCLUSION
+p033| For the foregomg reasons, the Court GRANTS defendants’ motion for summary judgment (67], GRANTS as to Ms. Wong
+p033| and GRANTS in part and DENIES in part as to Mr. Epstein defendants’ motion in limine to exclude the testimony of Cina
+p033| ‘Wong and Gideon Epsteim [68], and DENIES defendants’ motion for oral argument [79]
+p033| page 93
+p033| ‘SO ORDERED, this 31 day of March, 2003,
+p033| Jule E. Cames
+p033| United States District Judge

@@ -1,0 +1,126 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: Bode_2008-06-20.pdf
+# source sha256: 9880aa3768cd905ec98a3b5afdf9951da3f7882606850fde8a5b11fe259cafaf | builder 2
+# built: 2026-12-04 | pages: 4 | OCRed pages: 4
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [ocr, confidence 91] ===
+p001| ~
+p001| Bode& Technology.
+p001| 10430 Furnace Road, Suite 107
+p001| Lorton, VA 22079
+p001| Phone: 703-646-9740
+p001| Supplemental Forensic Case Report
+p001| June 20, 2008
+p001| To: .
+p001| Andy Horita BODE Case #: 2507-101
+p001| Boulder District Attorney’s Office . Agency Case #: 96DA21871
+p001| 1777 6" Street
+p001| Boulder, CO 80302
+p001| List of Evidence Received on December 3, 2007 for possible DNA analysis:
+p001| BODE Sample # Agency Description
+p001| 2807-101-05 Labeled as “White long underwear bottoms. BPDO20TET, CBI# 6”
+p001| 2807-101-05A exterior top right half of long johns
+p001| 2867-101-05B8 exterior top left half of ong johns
+p001| 2807-101-05C interior top right half of long johns
+p001| 2807-101-05D interior top left half of long johns
+p001| Table One contains Profiler Plus and Cofiler data submitted on March 12, 2008 for the following
+p001| sample:
+p001| BPD # cBi Description .
+p001| 001BP 14B Blood standard JonBenei-Victim
+p001| Table One also contains an “unknown male 1” profile deduced by the Denver PD and submitted to
+p001| Bode by the Boulder County District Attorney's Office December 3, 2007 via a PowerPoint slide
+p001| and June 19, 2008 via a Specimen Detail Report.
+p001| DNA PROCESSING, RESULTS, and CONCLUSIONS:
+p001| Evidence items 2$07-101-05A, -05B, -05C, and -05D were processed for DNA typing by analysis of the
+p001| 13 CODIS Short Tandem Repeat loci, the D2$1338 locus, the D19S433 locus, and the gender
+p001| determining locus Amelogenin using the AmpFLSTR® Identifiler® kit. Appropriate positive and negative
+p001| controls were used concurrently throughout the analysis. The DNA profiles reported in this case were
+p001| determined by procedures that have been validated according to standards established by the Scientific
+p001| Working Group on DNA Analysis Methods (SWGDAM) and adopted as Federal Standards.
+p001| 1. The DNA profile obtained from sample 2S07-101-05A contains a mixture of at least two
+p001| individuals including the victim and at least one male contributor. The individual associated with
+p001| ithe “unknown male 1” profile cannot be excluded as a possible contributor to the mixture DNA
+p001| profile obtained from sample 2S07-101-05A.
+p001| The probability of randomly selecting an unrelated individual who would be included as a possible
+p001| contributor to this mixture at the 13 CODIS loci excluding VWA, TPOX, D5S818, and FGA is:
+p001| 1 in 6.2 Thousand in the US Caucasian population
+p001| 1 in 12.0 Thousand in the US African American population
+p001| 1 in 6.6 Thousand in the US Southwest Hispanic population
+p001| 1 in 6.2 Thousand in the US Southeast Hispanic population
+p001| Page 1 of 4
+=== p002 [ocr, confidence 94] ===
+p002| BODE Case #: 2507-107 Date: June 20, 2008
+p002| Agency Case # 96DA21871
+p002| DNA PROCESSING, RESULTS, and CONCLUSIONS (cont.}:
+p002| 2. The partial DNA profile obtained from sample 2S07-101-05B contains a mixture of at least two
+p002| individuals including the victim and at least one maie contributor. The individual associated with
+p002| the “unknown male 1” profile cannot be included or excluded from the mixture DNA profile
+p002| obtained from 2S07-101-05B.
+p002| The partial DNA profile obtained from sample 2S07-101-05C contains a mixture of at least two
+p002| individuals including a major component victim profile and at least one additional minor
+p002| contributor. The minor contributor is low level, contains allelic drop-out, and therefore is not
+p002| suitable for comparison.
+p002| The DNA profile obtained from sample 2S07-101-05D contains a mixture of at least three
+p002| individuals including the victim and at least one male contributor. Due to the complexity of this
+p002| mixture it was deemed unsuitable for any further comparison purposes.
+p002| See Table Two for summary of alletes reported for these samples.
+p002| NOTES:
+p002| 1.
+p002| A supplemental report was issued due to a request by the client to compare the “unknown male
+p002| 1” profile to the profiles obtained from item 2S07-101-05. Additional reporis are dated March 24,
+p002| 2008 and May 12, 2008.
+p002| The DNA extracts and submitted evidence will be returned to Andy Horita at the Boulder District
+p002| Attorney's Office. ;
+p002| Report submitted by:
+p002| Aim aut
+p002| Amy Jeanguenat, MFS
+p002| DNA Analyst Il
+p002| Page 2 of 4
+=== p003 [ocr, confidence 83] ===
+p003| BODE Case #: 2507-101
+p003| Agency Case #: 96DA21871
+p003| Date: June 20, 2008 _
+p003| Table One: Analysis of Short Tandem Repeat Loci provided to Bode.
+p003| JonBenet | “unknown
+p003| Locus Ramsey male 1”
+p003| D8S1179 12,13 13,14
+p003| D21S811 29,32.2 29,31.2
+p003| D7S820 8,10 12
+p003| CSF1PO 10,13 12
+p003| D3$1358 16,17 15,16
+p003| THO4 9.3,9.3 7,9
+p003| D13S317 44,12 11,13
+p003| D16S539 9,12 re
+p003| D281338 iINOT TESTEDINOT TESTED
+p003| D19S433 NOT TESTEDINOT TESTED).
+p003| vWA 16,16 18,19
+p003| TPOX 8,9 8
+p003| D18S51 14,14 11,16
+p003| Amel. XX KY
+p003| D5S818 41,12 10,12
+p003| FGA 20,23 22,26
+=== p004 [ocr, confidence 75, rotated 90] ===
+p004| BODE Case #: 2507-101 Date: June 20, 2008
+p004| Agency Case #: 96DA21871
+p004| Table Two: Analysis of Short Tandem Repeat Loci
+p004| 2$07-101-05A1 |2507-101-05B1/ 2S07-101-05C1 | 2S07-101-05D1
+p004| Locus
+p004| D881179 (12),13,(14) (12),713,(14) 12,13,(14) (11),12,13,14
+p004| D21814 | 29, (31.2),32.2 | 29,31.2,32.2 29" (29),30,31.2,(32.2)
+p004| D7S820 8,10,(12) 12* 8,10 8,9,10,12
+p004| CSF1PO 10,12,13 10,12 NO RESULTS 10,(11),12
+p004| D3S1358 | (15),16,17,(18) | (15),16,(17) | (415),16,17,(18) | (14),15, 16,17,(18)
+p004| THO1 | (6),(7),(9),9.3 7,9.3 9,3" 6,(7),9,9.3
+p004| D138317 | 11,12,(43) 11,12,13 11,12 44,(12),(13)
+p004| D168539| 9,(11),12 9,12 9,12 9,10,11,12,13
+p004| D281338 19,25 25* 25* 18,25
+p004| D198433 14,15 14,(15) 14,15 (12),14,(15)
+p004| vWA 46,(18) 16,(19) 16* (14),16,(18)
+p004| TPOX 8,9 8,9 8* 8,(9)
+p004| D18ss1 | (11),14,(16) 14* 14* 14,15,16
+p004| Amel. X,(Y) X,(Y) x" X,(Y)
+p004| D58818 | (10),11,12 ~ 12* 11,42 10,11,(12)
+p004| FGA 20,23 NO RESULTS | NO RESULTS 20"
+p004| Key: ()— Minor allele, * — Allele below threshold for homozygosity
+p004| Page 4 of 4
+p004| beso-Llvd

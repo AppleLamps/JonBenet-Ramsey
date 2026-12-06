@@ -1,0 +1,196 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1997-03-06 Michigan Search Warrant - Det Harmer.pdf
+# source sha256: 1fced5425ab5a4c9950177c82be13d95f9bd0bbec3a62b72099f0732055accc6 | builder 2
+# built: 2026-12-04 | pages: 7 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| ‘STATEOF MICHIGAN. CASE NO.
+p001| Soe DISTRICT COURT AFFIDAVIT FOR
+p001| [SEARCH WARRANT
+p001| Potce Agency 7
+p001| Report Number PA:-21871.
+p001| aon Harmar efor, snes hat:
+p001| 1. The parton, place, of thing to be searched le described a8 and is located et:
+p001| ‘A nome located at 112 Belvedere Avenus, mare fly dererbed at e white two atory Victorian style hm with 8
+p001| ‘combinationof np and ced siding with an attached {wo oar garage wth "wo garage doocs an 8 cle ent oot
+p001| [tan ange facing Hutu Street inthe chy of Chaleveix«
+p001| 2." The PROPERTYto be searched for ané seized, found, i speificly danorbed ox: any and sll encwrinen
+p001| Cocumenss in the home ineludlng but net lrited to witan oommunicons of tes,
+p001| Durnees record, lagu! form, appBatione or any other handwritten dacuments or
+p001| puores.
+p001| ‘3. Tho FACTS establishing probable cause of te groundsfor search are
+p001| ‘Your Affant is Jone Harmar 1am 9 Detective with the Boulder Colored Potice Deparment, and ha
+p001| ‘employed ot a0 since January of 1982, Ihave been pafce ole for te Cyof Bouse! located in the County
+p001| ot Boulder, Stateof Calera, since January at 1888, | am curently etsgnado the Far Cmoe Uni within the
+p001| ‘sion and nave bean werking 6 the Raméey Homicide singe December 29, 1898 Bang duly worn, You!
+p001| sant states the fobowing"
+p001| {nave perzonaly spoken to Det. Jim Bytild ofthe Boulder Police Department and have view bit prior search
+p001| tevinti lovestigavon wih hn That eebech wcrat wae ngned by Boulder County Court Joege
+p001| MacDonald on January 30th, 1897. The following is thet afidevit:
+p001| APPIOAVIT FOR SEARCH WARRANT
+p001| ‘Your Affant is Jim Bytes, curentyeetigned tothe Detecsve Division with
+p001| the Boulder Paboe Deperiment. Your Affiant har been aeigned to the Detective
+p001| Division for two yours ond served. a5 e Pavol Offer wlth the Boulder Police
+p001| Department sce Jonuary 8, 1881. Arter beng duy aver, Your Atlan states the
+p001| telowieg
+p001| Through oficial polee repons and conversations with other member ofthe
+p001| Bouider Pole Department, including oomminsioned ofiers Unde An, Mahwot
+p001| ‘Evaret Flk Franch, Tom Tle end Lamy Mason. Your Alfa prvoraly loemad the
+p001| ouowing fom the offiere!
+p001| (On Dscember 26, 1996, t approximately 6:52 a.m. Souder Palca OMfiers
+p001| Kart Vetch and Fick French teepondad to 758 16th St. Bouse, Colorado,
+p001| ‘mgnrcige possible Kdnepng, The celéents of 785 15th 8, John ant Patay
+p001| Ramany, Informed th offers ofthe fohOvang:
+p001| ‘Toe Ramany’sruide ot 755 16h St, and are tw pete of JonBanet
+p001| Fameay, wo in ax yore1,
+p001| ‘Ths momingat approximately 5:48 s.m.. Patty Rameey dacovered
+p001| ‘tat JonBena ameny was rating fom te residence. JonBenet wes
+=== p002 [layer] ===
+p002| Search, Warrant Affidavit PAGE 12
+p002| (Dut, Jone Harte) personaly spoke with Ortectve Linda Amt and ahe provided me with the
+p002| Detective Amdt states she wos present when numarout_handwtingsamples wore colected
+p002| ‘rom JonBanet Ramaey's inmadite tary members. ‘These family members insuger ioe,
+p002| Bennet Remy JonBonet's father; Pails “Paty Paugh Ramey, Jondenet's mother na
+p002| Burke Hamiton Remeey, JonBanet's 10 year oi brother, Theve Rangviing semplas were brated onthe folowing dato
+p002| DATE = PERSQNCOMPLEMNGSAME = EME
+p002| December 26, John Romany aKa
+p002| Decomber 26, ‘om Ramey Tha
+p002| Deoemoor 28,1 atey Rarooy 2 UA,
+p002| December 28, 1996 Burke Ramaoy KA
+p002| anuary 4, 1697 Patsy Rarany 58 OKA
+p002| ‘Sanam 6, 1987 ote Ramsey TOS KA,
+p002| ‘These somin ware aunt to the Colorado Buroou of Investignion (CBI wporetory for
+p002| ompaison tothe reporied ranaom note. The handwiting experta Cis Cet Usowen, Supervisor forthe ab
+p002| The rr rnaom note had been writenin punting wating sya. OacesiveTha Arnct
+p002| ‘had personaly abtlned and views» copy afte ranaom nate an the moning of Desens
+p002| 26, 1886 and wos lotr 1015 by Detective Tom Trae tat Dey TOON the note fo GO foe ‘compaivon.
+=== p003 [layer] ===
+p003| Search Warrant Affidavit PACE 22
+p003| ‘when Dexecive Amat had met with John and Panay Ramey at thal hom on the moming of
+p003| Dacombar28, 1896 nether John noe Patey mentioned that Wy haa hear any noon ae?
+p003| aazh of thom had gone to bed. Patsy had made the stetament so Detective amt * Why
+p003| fie’ hear my baby?TM
+p003| Pavol Sgt Paul Raicnanbach hes boon st the ocene ofthe reported kldnaping of JonBenst
+p003| Farmay on the moming of December 28, 1996, Detezive Art hed personaly tet with
+p003| ‘St. oichoech on the moming of December 26, prt to erving at the Ramey resiaence,
+p003| Detective Arne had els personaly reviewedthe report competed by Set, Reichenbach and
+p003| ‘dated Decombw 28, 1898. Sg. Relzhenbach sate in he topor thet he had atived 8 the
+p003| Ramaoy home at aproximataly O80D hours on December 26, snd tat he hod examined he
+p003| nse of hw Remany home sh wal ar tho yard. Sgt, Relshenbach noted thet tht at
+p003| roeratae was ppronimatly 10 degtees Fuhrer. Sat, Relshenbach noted in renar.
+p003| ‘that ara wa very Tight dusting of anaw nd fost an the exmcaad gras inthe Yu ouside
+p003| ‘the Ramsay home Some of tho gess and Yard was covered with snow fam previous
+p003| rowland this snow was dencbe as belng GU) and manmuring one = Two inches Seep.
+p003| Bat alchenbach ees that he saw no tesh foc petein any ofthe anowof Inthe Host on
+p003| the grasa. Sgt. Relohanbach alo aatesin is report that he visual examined the exterior
+p003| ‘ors 8nd windows of Ui Ramaay residence and found no one of forced eney.
+=== p004 [layer] ===
+p004| Search Warrant A£fidavit PAGE 12
+p004| [Peet ns ae aeaany sate win coi Labctoy Auto Chet Usa on Maren 4
+p004| 1987. (CB Agent Ubowal is tho laboratory agent in charge. Oneof he species inthe
+p004| Detective Arn it he folowing internet:‘aren of quesvonad documents, CBI Agent Ubowsi provided ¢
+p004| + Feed Parereon told Det, Harmer thot Chet UDowsl told him thar he hae
+p004| ‘ompored the tears wt the op of the ransom note th the paper vemaning on
+p004| ‘ne a the note pade taken (om the Ramay Roms. From ve Chet Unowal
+p004| Geterminaa thatthe note popar on which the tres Page ransom note wes
+p004| ‘writen hes come ftom one of the note pads John Rameey hed given to
+p004| Detsetve Fred Pttarsan on the morning of Deesmber 26, 1988 K was the
+p004| sume poe pad that hed tree pages mieiogfom the mile of On he page
+p004| Immadately preceding the missing tree pages, the words “Me. and hrs
+p004| ‘Remsoy" had been wrtan with whet append tobe the tome fot iy pen oe
+p004| the thse page rancom nore MF Ubowat old Detective Paterson thet he
+p004| teound Inaiatane that tha wring on th page precasing the torn out poges
+p004| ‘was conalseat wh the handorng contd in the tives pope renvorn note
+p004| ‘This noe pa ato onmined other handwriting hat woe lotr anahyaed By Chet
+p004| LUbowskl This handvcting showed Indcetions tt the wrrter svat Petey
+p004| Femeoy,
+p004| {he enatysis of tne Randurting somples obtained trom John Ramey showed
+p004| “indcoions"thot John Ramey didnot we the reported renter note
+p004| + Tha analysis ofthe handwriting samples obtainad fiom Burke Ramsey showed that
+p004| ‘twas probable“ that Burke Rameey Gi not write the repented ransom note.
+p004| 1+ Toe ansiysis of the handwriting samples obtenes trom Patsy Ramsey showed
+p004| “Indications” which suggee ha Peay Ramsey may have vnan the reported ransom
+p004| * i wouid be helpful 10 ebuin edcionalnisteeal samples of Patty Ramsey's
+p004| handing s0 that e more conclave detnminaon could be made onthe snalaie of
+p004| har handwnting comoare tothe handwting contoines in th reported ransom fe
+p004| * cB Agent Ubowst Informed Detective Amdt thet samples of Patsy Ramsey's
+p004| handwring which hee bean competed pro to Ovcamber 28, 1986 might not ete
+p004| or contain any slaments of sterion, etampts w aguse andwiing, oF
+p004| ‘Rerouuners. Agent Ubowsh ure tated tht thoes handwriting samples woxss hab
+p004| 10" inpnyofl rangeof Oe varsionof tho wrker" Shoe the honGwritng ofthe
+p004| reported ransom note was dane In a prnting sty, Ik wes suggested thet “pamadly
+p004| Prmting® eamesof hanahting be cbt
+p004| * C81 Agent Ubowsk! had been present when a thins handwrting sample hed been
+p004| bined fom Patsy Remgey on Eis 28. 1067. The han
+p004| ina eandurs block a.
+p004| DuTples obahed from PateyGo not euggeat the ful range of har
+p004| hendeing.
+=== p005 [layer] ===
+p005| Search Marrant Affidavit PAGE 14
+p005| “aed medic! corte from JonBanet’s doctor to CB Dr, Francico Gat ethe pediaticlan who
+p005| was JonBener's doctor _Outactive Tujlo told me thet contlned in these medal records were
+p005| tendering cometed by Pevicie Remacy ‘Thane were logged in ae #4STET on 01-1097.
+p005| | personaly spoke to Ost Barry Harkop of the Boulder Police Dapartmant, wh informed me that on
+p005| ‘ee. 31 1996, he colocted «note Book with printed Randwting fam the Ramwey house in Boulet,
+p005| Colorado Thai logged os #S7BAN,
+p005| ‘Ax ofthe above handwriting wae cviewad by CBI Agent Chet Ubowakl. He detarminadtt tha is
+p005| ‘evigenoe wien ingletee the rantom note may hove been writen by Petia Ramsey. but "Ne
+p005| ‘vince tals short of tet necaesary to suppor a define concuto.” | peronaly spcla wih Agent
+p005| ‘Ubowal by tlsphone on March &, 1987 and obtalnas thi Information. Agent UbowaRi further ols
+p005| ‘On Feb. 28. 1967, Mre. Ramsay compsted snothar set of handwiking samples. These
+p005| Inewased copies of the ransom nove twice end copying he London Lata Mr. Ubolwak wes
+p005| Drosent at thet timp end stated thet bo again observed the same mesons, But reauives
+p005| Fandwritng Inthe formof Petree wring.
+p005| ‘Agent Usowakt tod me wt since people do someties set thal sta of wring wisn giving
+p005| ‘andvwtingeampee, hor to draw conchalon, hei requesting “norvreguotted”, normal
+p005| course of busiest etondards, which would Include, UC not be levied tor writen
+p005| {communion eters, cenesled checks, and other witten conespondant. These types oF
+p005| ‘andetng nhs opinion, woul betarexempiy fhe Tul range of variation ofthe wer
+p005| Deective Are sald that approximately 16 pages of handoriting have been provided by Petay Ramsey
+p005| 1the Boulder Police Deparunertto dat.
+p005| ‘That handwriting analysis es a mathod for determining ieniy hes basn demonstrated to be
+p005| ssl raable and admdasile evidence tn emi tale.
+p005| (On Jen.6, 1997 mel an Det. Ran Gonage receivesearch warant forthe Ramsey residence in
+p005| ‘Chorlevolt, Michigan and onteresBis reslenen to excite the beeen warent I personally real
+p005| ‘btening handvwrinan documents Bwvoughou the homo. These handwritten documents were iso
+p005| observed by Chariavaor ity Poca Cust Danni Halverson who sccomparied Gosage and Ion the
+p005| ‘s00rch. Someof th hanwng | real seeing Iaido the home inckados wephone mumbers 2n6
+p005| ares and handerttan pring onaga sod pe fostad inthe marta! bedroom. Through personal
+p005| ‘expanenct, | babave that examples of parsn’s handvring are often found In thle homes. The
+p005| isto nan requested handwing samples cought are necessary and we possible coaberabve Ins
+p005| In he chain of evidence far reaction of the fue of crimanalreaponluey forthe homseie of
+p005| sonBenet Ramey.
+p005| “The Ramsey rexidence lt more pertoulry deseroed oso white te story Vistoion syle home with
+p005| ‘Combination of lpp ahd coder aling with an attached two car garage with two gerage door on
+p005| 8 fucte tran door at an angle faaing Hurlbut Sueet in the ety of Chaves, Adon, 1 ha
+=== p006 [layer] ===
+p006| Search Warrant Affidavit PAGE 15
+p006| obtained trom the Chovevalx County Register of Dende office « copy of 8 waranty deed doves
+p006| December23, 1982 lating John and PalsP Rampeyex the owners of 112Beevedors averne ‘Charlove, Michigan.
+p006| | fool that itis ressonabe to bale that historical wetings completed by Mis. Ramsey ext atthe rmsidnce of se Rarsoy Famly at 112 Balvagere Aven, lectad inte Cy ol hanes ot coat Gharevsx, State of Michigan. Ihave pereonal knowndge that the homo was purchoncé cry ‘asrany’ in 1982. Tho fal renovate the propery and hav vince Wed the ressence oe ooo vacation hams. Ihave been loformed by persone fanaa withthe Remaoy famiy that Nee Rensd he two ghee (ark and SonBanetBved a the be dutog the eure’ months ot 19Be 196k, ns 3006.
+p006| WHEREFORE, vourattant prays that «search warrant wl issue tothe of Shes any peace officer of he Stae of Michigan, accorsing tothe law of Michigan, him or commanding her to obtan ios tneamy residence any ad alt handoitan documents in the heme inclodng Sut ot ranea' ee ee, ‘ommerscasons o note, letter, cancel checks, Buenest record, gu! arma, eppliceese eee ‘other handwritten documents for ansvial ag comparative purperes foreaue, Sori ee cet ‘3nd tabusation thereof m accord with Ue statue in such ease ase ad peas |
+p006| Tris atten consins ot ZT pn S30
+p006| —
+p006| Reviewed on 3-6-£7
+p006| oy
+p006| ary ath Kur, Preseouting “age Richara W. May
+p006| (Bc 21 (6/841 AFFIDAVIT FOR SEARCH WARRANT
+=== p007 [layer] ===
+p007| Search Warrant Affidavit PAGE 18
+p007| (Copy of etidevi, warn, and tabulation served ne
+p007| —<>—_—<——_______
+p007| Tare
+p007| ‘Tebuaton Ma
+p007| #1 Gh) 13 news con toms ale wet encam see
+p007| #2 (ney une arewer on Fa ud Khten, dertcty he
+p007| HHT Re ste eb ite Some
+p007| M feloweat woe “Ysetleegs Coven,
+p007| W518 int oad
+p007| 73 (uly ) Mogren oe ate a smaecanaer Coats ne 8)
+p007| sts” Seam
+p007| BN GF iiain) Toe seen Coos fos encite FROM TBE oS Ly — tacos | my tonee.
+p007| 5 (done) cares du cetean dPerees4 Rane Wet SB Caderen) efits daar sag heres+ Mae
+p007| = (me) gee he ass fe9 SE HELE bance soem
+p007| 4?
+p007| BY Gea) 2 Seeseo wma Bree
+p007| cy wi 1) 3 Neos Ton Keto COL Brain

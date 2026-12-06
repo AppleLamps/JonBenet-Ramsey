@@ -1,0 +1,116 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 2002-12-10 CODIS Memo.pdf
+# source sha256: 58690bfa054f64b4b76474ea66f34c98670476ae43ecc91cbe020b1a40085aa8 | builder 2
+# built: 2026-12-04 | pages: 5 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| December 10, 2002
+p001| To: Joe DeAngelo ‘
+p001| From: Andy Horita i
+p001| Re: Notes from phone conversation with Pam |
+p001| On 12/10/02, at approximately 0930 hours, I spoke with Pam Schaner, the CODIS administrator
+p001| for CBI, as a first step in determining the process necessary to run a forensic DNA sample
+p001| against known offender samples for every state in the country. I never mentioned any specific
+p001| case names, and did not go into detail about what, if anything, I was authorized to actually do
+p001| with the samples already collected and analyzed. Rather, my focus was directed toward “how”
+p001| the process worked and “what would need to happen”. I did mention that the samples I would
+p001| want to run would have been collected by Denver, because I needed to know specifically about
+p001| the status of that lab. Schaner informed me that Denver has completed all the necessary actions
+p001| to become part of the CODIS system, but their paperwork needed to be submitted and approved
+p001| by the FBI. She had no idea how long this final step in the process would take, but she said that
+p001| Denver was assured that they would be able to submit all of their existing forensic DNA profiles
+p001| once they were online.
+p001| Schaner informed me that as of last week, all fifty states are connected to the CODIS system
+p001| (Hawaii was the most recent state to be added), Shaner further referred me to Smith, Alling,
+p001| Lane (a research group sponsored by Applied Biosystems [the company that manufactures the
+p001| forensic DNA testing kits used by CBI]), and I was able to get a nation-wide list of state
+p001| legislation related to DNA testing of convicted offenders (updated, May, 21, 2002, see attached).
+p001| T asked Schaner what would need to be submitted- in terms of profile data assuming a mixed
+p001| sample, and how the profile would be transmitted to local-level labs. Schaner advised me that
+p001| forensic samples would need a minimum of 10 loci and consist of no more than four alleles at
+p001| four loci in order to be accepted for a search. Further, she added that the “interpretation” of a
+p001| mixed sample would have to be done by the lab submitting the profile. Regarding the process of
+p001| running the query, she advised me that the FBI uses a “DNA search request by facsimile” form
+p001| which she would then transmit to the FBI. The FBI would then forward the fax to local-level labs
+p001| and also post the profile on the CODIS (secure) website for state-level administrators to run the
+p001| search, I gave Schaner the investigations fax number and requested a copy of the form so that I
+p001| could get an idea of what needs to be included on the form, Schaner agreed to fax the form to my
+p001| attention. I also asked her how I could get a list of state-designated CODIS administrators in case
+p001| we needed to contact them to make sure that the profile submitted to the CODIS website was
+p001| being checked against each state’s databank.
+p001| At approximately, 1030 hours on this date, I received a second call from Schaner informing me
+p001| that she had been in touch with Gregory LeBerge at Denver PD, and they had decided to just
+p001| have Pam fax the form to Denver and Denver would submit “the profile” to her. I advised
+p001| Schaner that I was not authorized to go ahead with that and my purpose in contacting her was to
+p001| get an idea of how the process works, I asked Schaner for LeBerge’s phone number so that I
+p001| [(0A11-0298
+=== p002 [layer] ===
+p002| could clarify with him that I was not in a position to authorize any profile submissions. Schaner
+p002| said that she could not “give out” his phone number, but that she would contact him and advise
+p002| him that we did not want to submit any profiles at this time.
+p002| At 1300 hours, I spoke to Schaner a third time to confirm what, if anything, was happening with
+p002| “the profile”. Schaner informed me that LeBerge had submitted a profile to her from Boulder PD
+p002| “quite a while ago” and that profile has been searched against the Colorado database of profiles
+p002| every week since the submission. Further, Shaner said that LeBerge “did not realize he could do
+p002| (a DNA search request by facsimile)”, and “since he just became aware of this, he has decided to
+p002| submit the search request by facsimile”.
+p002| Schaner advised that the original purpose of the DNA search request by facsimile was twofold.
+p002| First, the form was used to run searches in states that were not connected to the CODIS system.
+p002| As of last week, all fifty states are connected to the CODIS system. The second purpose of the
+p002| fax request form is to be able to contact local-level labs and provide forensic profiles with as few
+p002| as six loci (fewer than the 10 loci required for submission to the main CODIS databank).
+p002| Apparently, this had not been done by Denver PD, but will be submitted very soon.
+p002| End
+=== p003 [layer] ===
+p003| Q 10 10 10 10 210 10 10 10 iv samoyay
+p003| 10 10 ts) 10 10 Le Sayuaung
+p003| 10 be} Le} 10 10 0 10 0} 0 10 10 10 10 0 ssdwany
+p003| Q 10 pe) amog aug
+p003| 10 10 10 10| 10 10 10 10 10 10 10 20 10 10 10 ue} Lndang
+p003| VTSMV'T
+p003| se} se) se} be} 10 10 10 10 20 » 10 10 10 10 10 10 10 10 10 ASV! (002 Suddoupry
+p003| dv. “17“IZ |
+p003| 10 10 Le} 10 10 ue) 10 10 10 10 | 10 10 10 10 10 10 doy Croqqoy
+p003| VN Jo
+p003| sy)
+p003| y be) be) 10 9 10 pe} 10 10 10 10 | 10 20 10 ie} 10 10 dnossy TangyaSVaVLVdALVIS
+p003| 10 10 10 2 ” ue} 10 10 10 10 10 10| 10 pe} 10 10 10 0 10
+p003| Q 0 10 10| 00 10 pe) 10 10 10 10 10 101 10 10 10 | 10 | 10 10 10 10 supsy
+p003| Le} Le) 10 ” 10 10 ue} 10 10 10| 10 10 10 10 10 10 10 10 10 10 pe) 295
+p003| VINNOAI amis VMOL aNIVAL SVSNV) UVMVYH Onval SIONITTT VNVIONI Varota viguoay VAVaVIV vsSvTy YNOZIUY SVSNYMUY AMONINIY VNVISINOT IVD LNILLOINNOD SLLUSNHOVSSVI
+=== p004 [layer] ===
+p004| LOso-L
+p004| ba}
+p004| nv Q 20 10 10
+p004| 10 10 10 10 0 10 10 10 pe) 10 10 sapuaang
+p004| 10 He) 10 10 10 10 10 20 10 10 10 le) 10 10 10 10
+p004| 10 10 0 %” 10 amos Sniq
+p004| 10 be) 10 10 10 10 90120)10 0 10 10 10 10 0 10 Cnj3.ng
+p004| io 10 10 20 10 10 10| 20 10 10 10 10 20 10 10 0 Ee} 10
+p004| 10 0 He} 10 10 10| 10 10 Le} 10 10 10 10 10 10 10 Gaqqoy
+p004| Pv Q 20 10 10 10 20 10} 10 210 10 10 | 90 | 200 10 10 10 10 10 10 10ynwssy Gaypg
+p004| 10 a 10| 10 20 10| 10 10 10 10 0) 10 0 10 10 10 10 10 10 20 10 10
+p004| te) 0 10 10 10 210 10 10 10 10 10 10 10 10 | 10}00 20 10 %” ” ” ssupay
+p004| 22 10 Le) 10 10 10 ed 10 20 90} 10] 10 20 10 10 10 20 10 10 10 10 20 10 120
+p004| VLONVG AOOIXd WNITOUVD aris OulO aIHSdWVH SVX4L HVLL NVOTHOIAL PaNOssIA MaN HLNOS MIN HLNOS
+=== p005 [layer] ===
+p005| Q Fy Itav °° ere
+p005| |
+p005| 2° 8 8 senwoane
+p005| |
+p005| Q 9°° Q 9 2 Le sxdwony
+p005| |
+p005| Fy2 Q Q Q otamos8mq sasuaffo
+p005| |
+p005| Q FyQ Q Q Q se dimpSinq
+p005| |
+p005| 2 2° ° Q Fy a Sunddoupry
+p005| |
+p005| Q Q° 2 ° ° 6e cogqoy
+p005| |p Q °Q 2 Q 2 eyynwssy Giang
+p005| |
+p005| 2 QPy Q Q Q ly sapanyy
+p005| |
+p005| 2 22 @ ° Q 8sasuaffosmosyMaspyyD
+p005| Q QQ 2 Q Q oss seo
+p005| VINIDUIA awig STVLOL NONA VINIDUIA NISNODSIAA ONIWOAAK NOLONIHSVA, LS3AN

@@ -1,0 +1,399 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1996-12-26 Search Warrant - Det Byfield.pdf
+# source sha256: 75f43e00be16e6a3c99d680dcea458c2b3da7b60c3c34e9cbae61ca8b2257e8d | builder 2
+# built: 2026-12-04 | pages: 15 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| Inthe Canty Coun ) Beforethe Honorable:
+p001| d
+p001| ‘County of Boulder d
+p001| d
+p001| DAveR.mscpowpl)“The People of the )
+p001| State of Colorado }) Judge
+p001| SEARCH WARRANT
+p001| NO KNOCK — Yes No
+p001| TO Detective James R_ Byfield. or any officer authorized by law to execute search warrants within the County
+p001| cof Boulder, State of Colorado, having this date fled an affidavit for search warrant, which is incorporatedherein
+p001| by reference and which states probable cause in conformity with the provisions of Colorado Rules of Criminal
+p001| Procedure (Rule 41), for the following described property, to-wit: See AttachmentB
+p001| believed to be situated at the place known as: 755 15th Street, City and County of Boulder, State of Colorado
+p001| ‘including the premises, a 1995 Jaguar 4 door with Colorado passenger license plates #MAN8301 which is located
+p001| in atached garage, a 1996 Jeep Cherokee utility vehicle wit Colorado license plate FMAH5615 which is located
+p001| in the atached garage, and the curtilage of the premises. The property is described as a multiple story wood
+p001| frame house with an atached garage which contains two vehicles, a 1995 Jaguar 4 door with Colorado passenger
+p001| ficense FMANB301, and a 1996 Joep Cherokee utlity vehicle with Colorado passenger license ¥MAHSOIS; the
+p001| house has a brown brick exterior with tan siding, with brown and white trim. ‘The numbers "755" appear to the
+p001| left (south) side of the front doar. It is the third house south of Cascade Steet, on the west side of 15th Street,
+p001| with the front door facing east, towards 15th Street, :
+p001| ‘County of Boulder, State of Colorado. Upon one or moreof the groundsset forth in Rule 41, Colorado Rules
+p001| of Criminal Procedure, namely:
+p001| Certain property which is designedoF intended for use or which is or has been usbd’as a means of committing
+p001| a criminal offense, or the possession of which is illegal or which would be material evidence in a subsequent
+p001| ‘riminal prosecution
+p001| 1am satisfied that there1s probable cause to believe that the property so described is located on the premises
+p001| above described. YOU ARE THEREFORE COMMANDED to search forthwith the place or person described
+p001| for the property described: (during the daytime) (at any time), and to make return of this warrant to the
+p001| undersigned Judge with ten days thereof, and to deliver to the person from whom the property is taken or from
+p001| the premises from which the property is taken, a copy of this Warrant together with a receipt for the property
+p001| taken, of, in lieu thereof, to leave a copy of the Warrant and receipt at the place from which the property is
+p001| taken, and to deliver to the undersigned Judge a written inventory ofthe property taken with the return of this
+p001| Warrant
+p001| Dated this DO. day of DeOWMLN__ 19%6 in tne County of Boulder, State of Colorado,
+p001| me
+p001| Signature ofJudge --
+=== p002 [layer] ===
+p002| AFFIDAVIT FOR SEARCH WARRANT
+p002| ‘Your Affiant is Jim Byfield, a Detective with the Boulder Police Department. After being
+p002| duly sworn, Your Affiant states the following:
+p002| ‘Through official police reports and conversations with other members of the Boulder
+p002| Police Department, including commissioned officers Linda Amdt, Michael Everett, Rick French,
+p002| ‘Tom Trujillo and Larry Mason, Your Affiant personally learned the following from those officers:
+p002| ‘On December 26, 1996, at approximately 5:52 a m,, Boulder Police Officers Kart Veitch
+p002| ‘and Rick French respondedto 755 15th St, Boulder, Colorado, regarding a possible
+p002| kidnapping. The residents of 755 15th St, John and Patsy Ramsey, informed the officers
+p002| ofthe following:
+p002| ‘The Ramsey'sseside at 755 15th St, and are the parents of JonBenet Ramsey, who
+p002| is six yearsold.
+p002| ‘This moming at approximately5:45 am, Patsy Ramsey discovered that JonBenet
+p002| ‘Ramsey was missing from the residence. JonBenet was last seen by Patsy Ramsey
+p002| in the residenceat approximately 10:00 p.m, December25th.
+p002| ‘On the floor of the residence the Ramseys found a hand written note, a copy of
+p002| ‘which is attached hereto as “Attachment A” and incorporatedinto this affidavit.
+p002| According to Officers French and Veutch there were no obvious signs of forcible
+p002| ‘entry ino their residence and the Ramsey's believed that the house was locked
+p002| when they went to bed.
+p002| ‘Your Affiant, through Boulder Regional Communications Center Dispatch, was advised at
+p002| approximately 1:05 p:m. on December 26th, 1996, that the body of JonBenet Ramsey was
+p002| discovered in the basementof 755 15th St, Boulder, Boulder County, State of Colorado, Your
+p002| ‘Afffant personally met with BPD Detective Linda Amdt, Det. Amdt personally provided Your
+p002| ‘Affiant with the following information: .
+p002| ‘Det. Amdt had been inside the residence located at 755 1Sth St. Boulder, Boulder
+p002| ‘County, Colorado from approximately 0800 hours uatil 1435 hours on December
+p002| 26, 1996. Det Arndt had been called out to respond to this residence ealir this
+p002| ‘oming on the report of the 6 year old female child at this residence who had
+p002| reportedly been kidnapped. There was no sign of forced entry to this residence.
+p002| ‘The female child, JonBenet Ramsey, had last been seen by her father, John Ramsey,
+p002| «tt approximately 2200 hours on December 25, 1996. This information had
+p002| personally been told to Det. Amdt by John Ramsey. JonBenethad last been seen in
+p002| her bed. JoaBenet’s bedroom is located on the second floor ofthe residence,
+p002| ‘Accordingto John Ramsey, the only persons at this residence from approximately
+p002| 2200 hours on December 25, 1996 until 0545 hours on December 26 were: John
+p002| ‘Ramsey father of JonBenet; Patricia “Patsy” Ramsey -oother of JonBenet); and
+p002| ‘Burke (10-11 year old brother of FonBenet). When Det. Amdt arived at the
+p002| Ramsey residence, persons present included: John Ramsey, Patsy Ramsey, Priscilla
+p002| ‘and Fleet White (friends of the family), Barbara and John Femie (fiends ofthe
+p002| {amily) the pastor from St, John's EpiscopalianChurch (1400 block in Boulder),
+p002| [BPD officers Rick French and Barry Weiss. Ofe. Fench personally told Det, Amdt
+=== p003 [layer] ===
+p003| that the White's and Femie’s had been phoned by either John or Patsy Ramsey
+p003| ‘shortly after the note was found and had immediately come over to the Ramsey
+p003| residence. The pastor also responded to the Ramsey residence shortly after the note
+p003| was found.
+p003| Patsy told Det. Amdt that she found a note atthe bottom of the staircase leading,
+p003| from the first floor to the second floor. Refer to AttachmentA .The note was found
+p003| at approximately 0545 hours on December 26. Det. Amdt had personally viewed
+p003| this note, The note was written on white lined paper with a felt type writing utensil
+p003| with black ink, The note stated that JonBenet had been kidnapped. The note stated
+p003| that JonBenet would be decapitated ifthe demands of the note were not met. The
+p003| note stated that poice were not to be contacted. The note stated that $118,000was
+p003| demandedas ransom. The author(s) ofthe note stated that they would phone Mr.
+p003| Joha Ramsey “tomorrow”between 0800-1000 hours.
+p003| Detective Amdt monitored incoming phone cals to the Ramsey residence from
+p003| approximately0800 - 1300 hours. John Ramsey answered the incoming phone
+p003| calls, Noneof the incoming calls were from the reported kidnappers. At
+p003| approximately 1300 hours Detective Amdt asked John Ramsey, Fleet (friend of the
+p003| family, and John Femie to check the interior of the residence for any sign of
+p003| YonBenet, or anything that may have been left or taken that belonged to JonBenet.
+p003| TonBenet's bedroom had been sealed off by Detectives Amat and Fred Patterson
+p003| lt approximately 1030 hours. John Ramsey immediately went to the basement of
+p003| the house, followed by Fleet White and John Fernie. Within a few minutes, Fleet
+p003| ‘came running upstairs, grabbed the telephone in the back office located on the first
+p003| floor, and yelled for someone to call for an ambulance,
+p003| Detective Amat ran to the front of the house, where the door leading tothe
+p003| basement was located. Det. Amdt saw John Ramsey ran up the basement stairs.
+p003| John Ramsey was carying a young gil in his arms, Both arms of the gil were
+p003| raised above her head. There appeared to bea string hanging from the gil’ nght
+p003| ‘wrist The gts lips were blue; she appeared to have vor mort on her back side
+p003| fof her body she had rigor morts she was not breathing. JonBenetwas dressed ins
+p003| light colored long-sleeved tundeneck and light-colored pants (simile 0 pajama
+p003| bottoms). Joba Ramsey placed the gui onto the floor, inside the front door. The
+p003| irl was identified by John Ramsey as being JonBenet. JoaBenet was not
+p003| breathing; her body was coo! to the touch; she had a white cloth string around her
+p003| ‘neck, similar to the cloth string around hee wrist; there was a red circular mark in
+p003| the font of her neck, about the size of quarter, a the base of her throat; she had an
+p003| ‘odor of decay to her, she had dried mucous from one of hér nostrils. Basedon Det
+p003| ‘Ammat's experience, JonBenet appeared to be dead, and appeared to have been dead
+p003| {fora periodof time. John Ramsey told Det. Arndtthat he had found JonBenet in
+p003| the wine cellar in the basement, undereatha blanket, with her wrists tied above
+p003| ther head and a piece of tape covering her mouth, John Ramsey had removed the
+p003| tape from her mouth before he carried JonBenet upstairs tothe first flor. Detective
+p003| ‘Arndt personallytold Your AMfant JonBenet’s body was left inside the residence.
+p003| Det. Michael Everet informed Your Affiant that after the discovery ofthe gitl’s body that
+p003| he walked through the basement area of the house to attempt to determine if any persons
+p003| ‘were present in the basement. In the area where Det. Amdt had told Det. Everett tht the
+=== p004 [layer] ===
+p004| ‘The seene is currently being secured by members ofthe Boulder Police Department.
+p004| ‘Your Affiant has investigated numerous crime scenes including atleast ten homicide crime
+p004| scenes, Your Affiant knows through personal expetience, raining, and the details stated within
+p004| this affidavit thatthe followingitems may be found at this potential homicidecrime scene and can
+p004| 'be material evidence in a subsequent criminal prosecution;
+p004| ‘Suill and video photography, measurements, implements orarticlesof every kind
+p004| ‘that could have caused or contributed tothe injuries of the victim, trace material of
+p004| ‘every kind such as clothing, fibers, hair, body fluids, latent prints and the objects on
+p004| ‘which they are found, documentary evidence tending to establish the motive,
+p004| identityofthe victim, any suspects or witnesses, the body of JonBenet Ramsey,
+p004| ‘any writing paper or pads lined and white in color, any examples of handwrit
+p004| REMMIany Flugpe wting atesoloedwithclothblacksingink, Mncluding shoesor
+p004| ‘clothing missing drawstrings or shoestrings, and footprints or other physical
+p004| evidence of intruders either inside or outside ofthe residence,
+p004| ‘Your Affiant requestsa search warrant forthe premises, fora 1995 Jaguar4 door with
+p004| Colorado passenger license plate #MANS301 which isin the garage of the premises, fora 1996
+p004| ‘Teep Cherokee utility vehicle with Colorado license plate #MAHS615 which is located in the
+p004| ‘garage of the premises, and for the curtilage of the premises which is located at 755 15th St,
+p004| Boulder, Colorado to search for the items listed in AtachmentB, which is atached and
+p004| meorporated into this affidavit, Your Affant believes that a search of these areas at 755 15th St,
+p004| Boulder, Colorado, might lead to the discovery oftems that would be material evidence in a
+p004| ‘subsequent criminal prosecution. The residence at 755 15th St, Boulder, Cotorado is described
+p004| bby Detective Linda Amdt to Your Affiant as a multiple story wood frame house with an attached
+p004| ‘garage which has a brown brick exterior with tan siding and brown and white trim. The numbers
+p004| 755" appear to the left (south) ofthe front door. Tt1s the third house south of Cascade Street on
+p004| the westsideof lSth Street. The front door to the residence faces east, toward 15th Street.
+p004| Det. Arndt told Your Affiant that she briefly viewed the two (2) vehicles parked inside the attached
+p004| ‘garage. She deseribed one ofthe vehicles asa Jaguar4 door and the other vehucle asa utility type
+p004| ‘Vehicle, Detective Amdt obtained a Cosin printout ofthe vehicles listing to Tohn Ramsey. The
+p004| Cosin printout indicated that John Ramsey 1s the dnver of a 1995 Jaguar 4 door with Colorado
+p004| passenger license #MANS301. Cosin indicated that John Ramsey isthe driver of a 1996 Jeep
+p004| utility vehicle with Colorado passenger license #MAHS615,
+p004| ‘Swom to and subseribed in my presence ths 26th day of December, 1996, in Boulder,
+p004| olorado.
+p004| : ne}
+p004| iE
+=== p005 [layer] ===
+p005| Mr. Ramsey, =
+p005| Lista careSiV);Ut tte a
+p005| a of indiidodl|
+p005| — TEA fee a ido
+p005| _. ar bssiness ut not the
+p005| —_—— oon Ae “it scans. Atshis
+p005| bine We have_yeur_d, beet ware
+p005| —_. ween — She lis sve and. unarmed
+p005| _ ® Yos want fer f xe 1997,
+p005| yor rue Pillow our jastucteas
+p005| the leffee.
+p005| $118,000.00 nn sil ssithdraw
+p005| Le eur guomt $fogcoo willbe
+p005| _ iawi bills and iPemaining
+p005| “hee ta #20 bil, Male sive ___
+p005| zak yorkbring an dde quate oe _
+p005| Be bank her|
+p005| a a,haone fo cl pet. the me
+p005| Ke e paper foes“b xza
+p005| ast antuted 8. oxd 10 ant
+p005| insted you, on deleliver.
+p005| Seo oe wll be “exhausting so.
+p005| EZ advise ae & be rested
+p005| we rtonte you etiinny the movey
+p005| eatly, we mide Eall yoS early
+p005| arrarce an daelier delivery of the ~-
+=== p006 [layer] ===
+p006| Say pine a caditer
+p006| or
+p006| oration oF my fees
+p006| ill wtjn the tank eds
+p006| execution: fa UK,odeoshin ae
+p006| a Selesa sen Air fern ins
+p006| proper bun «tue
+p006| eA wl a Ye Cc
+p006| ‘Spepiriuiear Weeee a Pgh
+p006| ise you net f proweke Her,
+p006| Speak we any me about youn
+p006| sitvati aas Glie, FBZ. e%.,
+p006| wll reset your daughter bek
+p006| behealed. peswe catd you "aie
+p006| Set toe eeeaene ls _
+p006| ts
+p006| a OEY _er neLhe
+p006| gies Yeu will Segeod Ro
+p006| electronic devices and [F an are _
+p006| Raed, she dies fou can
+p006| derive vs Sot be werned wae
+p006| we dre Familiar tA Law enfgreeneat
+p006| ferprecoures ant tachies. You
+p006| “Sean a ia chance of fies
+p006| 4 iFyes try
+p006| aoegoogterBilled sort ee hes
+=== p007 [layer] ===
+p007| ad you stand loo% chance
+p007| ie) te her Bak. ane and__
+p007| yo Famity are undte constant_
+p007| soak, Well as. the avitecities,
+p007| - __Dedt ayy te gma brala
+=== p008 [layer] ===
+p008| ATTACHMENT B
+p008| 1)A11 material evidence to be developed by a thorough scene
+p008| investigation of the premises, including but not limited to: still
+p008| and video photography, measurements, implements or articles of
+p008| every Kind that could have caused or contributed to the injuries of
+p008| the Victim; trace material of every kind such as clothing, fibers,
+p008| hair, body fluids, latent prints and the objects on which they are
+p008| found; documentary evidence tending to establish the motive,
+p008| identity of the victim, any suspect or witnesses.
+p008| 2)The body of JonBenet Ramsey
+p008| 3)Any and all writing paper or pads, lined and white in color.
+p008| 4)Any and all examples of handwriting found in the hone.
+p008| 5)any felt-type writing utensil with black ink.
+p008| 5)Light colored cloth string type material
+p008| 6)Shoes or clothing missing drawstrings or shoestring
+p008| 7)The curtilage of the home including the garage, the
+p008| vehicles in the garage and outbuildings for footprints and physical
+p008| evidence of intruders.
+=== p009 [layer] ===
+p009| RETURN AND INVENTORY
+p009| COUNTY OF BOULDER
+p009| STATE OF COLORADO
+p009| L Nemes A yest Dd » Feceived the within Search
+p009| Warrant on mec. Aue + 19Sile_, and duly executed it as follows:
+p009| “Kee. Ale » WL, at Boo, o'clock © M, 1 searched (the person)
+p009| {the premises) described in the search warrant and Teft a copy of the Search warrant with
+p009| together with an fnventory of
+p009| Wane of person searched, oF at the place oF search)
+p009| ‘the property.
+p009| The following is an inventory of property taken pursuant to the search warrant:
+p009| ra Jon Binet “Pam sit RLMTECERTEST 3
+p009| Ses orcS 2G, eases| Fa RSE,
+p009| re dive SABE Tt Lok Suc RAEN
+p009| BGS fae anes Ba erm Gee
+p009| TEieath thom WETS)
+p009| Dostsssnte coasan nae suaay CAPERS,
+p009| En
+p009| ee =
+p009| ESS — me i
+p009| x Gakey
+p009| ‘This tnventory was made by
+p009| in the presence of =
+p009| TSignature of Another O*ficer or Credible Person)
+p009| and is 2 true and detailed account of al] property taken pursuant to the search warrant.
+=== p010 [layer] ===
+p010| RETURN AND INVENTORY
+p010| COUNTY OF BOULDER
+p010| ‘STATE OF COLORADO
+p010| 1 Names, A Syeerp » received the within Search
+p010| Narrant on mre Ze , WP, and duly executed tt as follows:
+p010| oy ee, Dre 1 199lo_, at roo, o'clock © M, I searched (the person)
+p010| (the premises) described in the search warrant and left 2 copy of the search warrant with
+p010| together with an inventory of
+p010| ‘Waneof person searched, oF at the place of search)
+p010| the property.
+p010| The following is an inventory of property taken pursuant to the search warrant:
+p010| sh Fret Se (Spe
+p010| Gems in Ga ha Bact (SEBO
+p010| Sea Sethe CRE
+p010| 7
+p010| § a
+p010| Taseeeyesc thas SoRabSPen vores Bons CD
+p010| Tesh Shan Wome4 en (5 KEY
+p010| ats Pus SFE REP
+p010| eeia tee ns we CHR Al
+p010| AOE Men FAG Feu wens Files ASO spooes (SORE)
+p010| HAR Ae wished Glenys. ~
+p010| Hai. Seca feos mes Banat Boe UReer
+p010| This inventory was made by
+p010| in the presence of 37H
+p010| (Signature Of Another Officer or Credible Person)
+p010| and 4s a true and detafled account of all property taken pursuant to the search warrant.
+=== p011 [layer] ===
+p011| RETURN AND INVENTORY
+p011| ‘COUNTY OF BOULDER
+p011| STATE OF COLORADO
+p011| 7 Deuces OG, Breen received the within Search
+p011| Warrant on “esc. Ze 19% lo __, and duly executed it as follows:
+p011| On ee Ble IWQL_, at@:eo, o'clock P_M. I searched (the person)
+p011| (the premises) described in the search warrant and left a copy of the search warrant with
+p011| together with an inventory of
+p011| ‘Wane of person searched,oF at the place ofsearch)
+p011| the property.
+p011| The following 1s an inventory of property taken pursuant to the seerch warrant:
+p011| Ran (UF ee)
+p011| SER areata ae
+p011| 5=e
+p011| This Inventory was made by
+p011| in the presence of
+p011| and 1s 2 true and detailed account of all property taken pursuant to the search warrant.
+=== p012 [layer] ===
+p012| RETURN AND INVENTORY
+p012| ‘COUNTY OF BOULDER
+p012| STATE OF COLORADO
+p012| h Names BremoB » received the within Search
+p012| Warrant on mec. BE » 199te__, and duly executed tt as follows:
+p012| On “xe, 2 » Qo _, at Bec, o'clock P_M, I searched (the person)
+p012| (the premises) described in the search warrant and left 2 copy of the search warrant with
+p012| together with an fnventory of
+p012| (Wane oF person searched, or st the place OF search)
+p012| the property.
+p012| The following is an inventory of property taken pursuant to the search warrant:
+p012| Manan Gears G KdV)
+p012| o
+p012| ThemC32 a8?
+p012| TBaattesaanef tcc GSS
+p012| Fishes e2.uTS = had Pisin. Coe BAAD
+p012| 82 Aad
+p012| Thee SCREEN wT
+p012| Toes Ga
+p012| fn the presence of 7 ost
+p012| [Signature of Another Officer or > Crea FaaOAT
+p012| ‘and 1s 8 true and detailed account of all property taken pursuant to the search warrant.
+=== p013 [layer] ===
+p013| RETURN AND INVENTORY
+p013| COUNTY OF BOULDER
+p013| STATE OF COLORADO
+p013| in Jace fy, “EVE IELD. recetved the within Search
+p013| Warrant on Tee Abe + 19.4(4_, and duly executed it as follows:
+p013| On “Dec. le 1 19Sle_. atBiom. o'clock © M, I searched (the person)
+p013| (the premises) described in the search warrant and left a copy of the search warrant with
+p013| together with an inventory of
+p013| (Wane of person searched, oF at the place oF search)
+p013| the property.
+p013| The following is an inventory of property taken pursuant to the search warrant:
+p013| This inventory was made by
+p013| in the presence of we Tsignatire oF Sa Sere ‘OF CredtBle Persony
+p013| and is a true and detailed account of all property taken pursuant to the search warrant.
+=== p014 [layer] ===
+p014| RETURNAND IKVENTORY
+p014| COUNTY OF BOULDER
+p014| STATE OF COLORADO
+p014| th Names A. Breen » recefved the within Search
+p014| Warrant on meee. 2b » QL, and duly executed ft as follows:
+p014| 1 “bec, al + 19Xles at Saw o'clock OM, 1 searched (the person)
+p014| (the premises) described in the search warrant and left 2 copy of the search warrant with
+p014| together with an taventory of
+p014| Wane of person searched,OF at the place oF search)
+p014| the property.
+p014| The following 1s an inventory of property taken pursuant to the search warrant:
+p014| ‘ sh
+p014| Ast.
+p014| zSeOe
+p014| TT AkaMen Aestaromee Cet KY
+p014| Atle ‘This inventory was made by are eer
+p014| in the presence of é
+p014| ignature of Another Officeror Credible Person)
+p014| and {s a true and detailed account of all property taken pursuant to the search warrant,
+=== p015 [layer] ===
+p015| COUNTY OF BOULOER
+p015| STATE OF COLORADO
+p015| 1, wemes G, Byeiern received the within Search
+p015| Warrant on Teta Ve 19%6 __, and duly executed it as follows:
+p015| On Tee le 19GL_, at seo. o'clock P_M, I searched (the person)
+p015| (the premises) described in the search warrant and left 2 copy of the search warrant with
+p015| together with an inventory of
+p015| (Wane of person searched, or at the place of serch)
+p015| ‘the property.
+p015| ‘The following 1s an inventory of property taken pursuant to the search warrant
+p015| —Ken_(e? Ker t
+p015| eee35 fads
+p015| = TEONCTYYS
+p015| ateens wade
+p015| 2.
+p015| Tasile ‘This inventory was made by gra jeer)
+p015| 4m the presence of
+p015| {Signature of Another Officer orCredible Person)
+p015| and 15 2 true and detatled account of all property taken pursuant to the search warrant.

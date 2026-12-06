@@ -1,0 +1,101 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: CBI_2009-01-13.pdf
+# source sha256: 5d7381e17647a029907a739a4713dc7639df277c5bce3640d5a042461fd19de0 | builder 2
+# built: 2026-12-04 | pages: 3 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| COLORADO BUREAU OF INVESTIGATION
+p001| Denver Lab Mon1Jose Lab Puebkllab Northern Lab Annex Dumngo lab Annex
+p001| 690 Kipling St 301SNevadaAve 3416 N Elizabeth St P.O. Box410 160 Roc:kpoint Drive,
+p001| Denver, C080215 Monlrose, co 81401 Pueblo. CO 81008 Greeley, co 80632 Suite B
+p001| (303) 23943113 (970) 249-$21 (719) 542-1133 (970) 3924620 Dura~o. CO 81301
+p001| Ronald C. Sloan FAX (303) 239-9859 FAX (970) 249-6308 FAX (719) 542-8411 FAX (970) 336-7258 (970) 375-1646 An ASCI..D/LAB
+p001| Dii8Cior FAX (970) 537-1619 Accredited Laboraloly
+p001| slnce2003
+p001| PeEr B. Mang
+p001| Deputy Diredor
+p001| Forensic Laboratory Examination Report
+p001| Lab Case#: D96-4153 Agency Case #: DA96-21871
+p001| Agency: D A 20TH JUDICIAL DISTRICT- Investigated by: . Andy Horita
+p001| BOULDER COUNTY C0007015A Submitted by: Jane Harmer, Andy Horita
+p001| co
+p001| Date Reported: January 13, 2009
+p001| Date of Submission: September 26, 2008, October 21,
+p001| 2008 Offense Code: 0999
+p001| Reporting Section: Biological Sciences
+p001| Nature of Offense: HOMICIDE
+p001| Involved Subjects
+p001| Suspec;t: PATSY RAMSEY D08: SID:
+p001| Suspect: JOHN RAMSEY D08: SID:
+p001| Suspect: DAVID LORD D08: 11/18/1963 SID:
+p001| Suspect: ROBERT C FERBRACHE D08: 04/02/1980 SID:
+p001| Suspect: Tarin Michael Worthington D08: 07/01/1966 SID:
+p001| Victim: JONBENET RAMSEY DOB: 08/06/1990 SID:
+p001| Item#: Description of Evidence: - Neck Ligature ItemS
+p001| Item 166 Wrist Ligature
+p001| Item 657 buccal swab, RCMP Corp. (Ret.l John Van Tassel
+p001| Item 658 Envelope with toothpick
+p001| Item 659 Envelope with sunflower seed
+p001| Item 660 Envelope with toothpick
+p001| Item 661 SWabs from steering wheel
+p001| Item 662 Arm rest fabric
+p001| Results/Opinions and Interpretations:
+p001| Examinations on item 660 did not reveal any material of evidentiary value.
+p001| DNA Packet# H containing collections from items 8, 166, 657, 658, 659, 661 and 662 has been forwarded for
+p001| analysis.
+p001| DNA analysis was conducted on items 8-1, 166-1, 657-1, 658-1, 659-1, 661·1 and 662-1 at the Profiler Plus and
+p001| COfiler loci.
+p001| IDA10.{)595I
+=== p002 [layer] ===
+p002| CBI Forensic Labontory Report: lab Case #: D96-4153
+p002| Reporting Section: Biological Sciences
+p002| Date of Report: January 13, 2009
+p002| Date of Release: January 13, 2009
+p002| The DNA profile developed from item 659-1 revealed the presence of a mixture. The major component of this
+p002| mixture was of apparent female. The minor component of this mixture was uninterpretable.
+p002| An interpretable DNA profile was not obtained from Item 662-1 other than to note that it was of apparent male
+p002| origin.
+p002| The DNA profile developed from item 8-1 revealed the presence of a mixture. The major component of this mixture
+p002| matched the DNA profile developed from Jon Benet Ramsey (item 14) at the interpretable loci. The following
+p002| Individuals are excluded as potential contributors to the minor component of this mixture: J. A. Ramsey, M.
+p002| Ramsey, J. B. Ramsey, P. Ramsey, B. Ramsey (items 32-36), L. Hoffman-Pugh (item 48), L. Budman (item 390A-
+p002| 2}, 0. Barber (item 509), M. Falcon (item 512), G. Hoogstraton (Item 548), F. White, Jr. (Item 587), M. Archuleta
+p002| (item 618), R. Ferbrache (item 643), P. Wolf (item 644), M. Reynolds (item 646). J. Stanton (item 647), J. Plckerlog
+p002| (item 653-;1), B. Perry (item 654-1), L. Demuth, Ill (item 655-1), Van Tassel (item 657-1); as well as, donors of the
+p002| profiles developed from underwear (item 7) by Denver PO, gum (item 641), pillowcase (item 645}, tissue sample
+p002| (lteril656C-1 ), toothpick (item 658-1 ), the major component developed from the seed (item 659-1 ).
+p002| The DNA profile developed from item 166-1 revealed the presence of a mixture. The following Individuals are
+p002| excluded as contributors to this profile: J. A. Ramsay, M. Ramsey, J. B. Ramsey, P. Ramsey, B. Ramsey (items
+p002| 32-36}, L. Hoffman-Pugh (item 48), L. Budman (item 390A-2), 0. Barber (item 509). M. Falcon (item 512), G.
+p002| Hoogstraton (item 548}, F. White, Jr. (item 587), M. Archuleta (Item 618), R. Ferbrache (item 643), P. Wolf (item
+p002| 644), M. Reynolds (item 646), J. Stanton (item 647), J. Pickering (item 653-1), B. Perry (Item 654-1), L. Demuth, Ill
+p002| (Item 655-1), Van Tassel (item 657-1); as well as, donors of the profiles developed from underwear (item 7) by
+p002| Denver PO, gum (item 641), pillowcase (Item 645), tissue sample (item 656C-1), toothpick (item 658-1), the major
+p002| component developed from the seed (item 659-1 ). JonBenet Ramsey (item 14) cannot be excluded as a potential
+p002| contributor to this mixture.
+p002| Further analysis can be done when additional standards are submitted for comparison.
+p002| Evidence Disposition:
+p002| The DNA packet will be kept frozen and may be stored at the CBI for up to one year from the original date of
+p002| submission. All other items will be returned to the submitting agency.
+p002| Remarks:
+p002| DNA (deoxyribonucleic acid) analysis utilizes polymerase chain reaction technology (PCR) to analyze short tandem
+p002| repeats (STRs). It may also be used to analyze STRs on theY chromosome (YSTRs).
+p002| Page2
+p002| IDA10..()596I
+=== p003 [layer] ===
+p003| CBI Forensic Laboratory Report: Lab Case #: 096-4153
+p003| Reporting Section: Biological Sciences
+p003| Date of Report: January 13, 2009
+p003| Date of Release: January 13, 2009
+p003| For partial profiles, only the loci used In the statistical calculation are listed. The remaining loci were either
+p003| inconclusive or provided no results. Statistically inconclusive loci may still be used for interpretation purposes.
+p003| Amelogenin is not utilized in statistical calculations.
+p003| Applied Blosystems ProfilerPius/COfilerm Amelogenin, 0351358, vWA, FGA, 0851179, D21S11, D18S51,
+p003| D5S818, D13S317, D7S820, D16S539, TH01, TPOX, and CSF1PO
+p003| Examined by:
+p003| Sheri L. Murphy
+p003| Laboratory Agent/Criminalist
+p003| Biological Sciences
+p003| SLM/slm
+p003| Page3
+p003| IDA10~597I

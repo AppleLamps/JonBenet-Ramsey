@@ -1,0 +1,236 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1996-12-27 Search Warrant - Det Byfield.pdf
+# source sha256: cf25c9abfbb6e771260acf19fd0998fa369a72217cfcaeb562c50945f4a4f338 | builder 2
+# built: 2026-12-04 | pages: 7 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| {In tho County Court } Before the Honorable:
+p001| Countyof Boulder}
+p001| } .
+p001| ‘The Peopleof the) DaweB tucpecls
+p001| ) Judge
+p001| Statoof Colorado)
+p001| NO KNOCK yes no 1%.
+p001| SEARCH WARRANT
+p001| TO: Det. James R. Byfield or any officer authorized by law to execute search warrants within the County
+p001| of Boulder, State of Colorado Being duly advised that the affiant, Det. James R. Byfield hes this dete filed
+p001| ‘affidavit for a search warrant, whichis incorporated herein by reference and which states probable causo
+p001| in conformity with the provisions of the Colorado Revised Statutes and the Colorado Rules of Criminel
+p001| Procedure, for the following described property, to-wit:
+p001| bludgeon, green “garland” ike decorating material, dark cloth, clothing or dark fabri, hairs, trace amounts,
+p001| of blood, trace amounts of semenor seminal fluid, clothing or fabric with trace amounts of blood, semen
+p001| (er seminal fluid
+p001| believed to be situated at the place known as: 755 18th Street, City and County of Boulder State of
+p001| Colorado, including the premises, 1995 Jaguar 4 door with Colorado passenger license plates #MANE3O1
+p001| which is located in attached gerage, @ 1996 Jeep Cherokee utility vehicle with Colorade license plato
+p001| #MAHS615 which is located in the attached garage, and the curtilage of the premises. The property is
+p001| described as a multiple story wood frame house with attached garage which contains two vehicles,a 1995
+p001| Jaguar 4 door with Colorado passenger license ¥MANE3O1 and a 1996 Jeep Cherokee utility vebicle with
+p001| Colorado passenger license #MAHS615; the house has a brown brick exterior with tan siding. with brown
+p001| ‘and white trim: thhe humbers "755" appear to the left (south) side of the front door; It isthe third house
+p001| South of Cascade Street, on the west side of 18th Street, with the front door facing east, towards 15th
+p001| Streat, County of Boulder, State of Colorado. Upon one or more of the grounds set forth in the Colorado
+p001| Rovised Statutes and the Colorado Rules of Criminal Procedure, namely:
+p001| Certain property which is designed or intended for use or which is of has been used as a means of
+p001| ‘committing @ criminal offense, oF the possession of which is illegal, oF which would be material evidence
+p001| in a subsoquent criminal prosecution.
+p001| Based upon the affidavit of Detective James R. Byfield, which is incorporated by referance herein | em
+p001| Satisfied that there is probable cause to boliave that the propertyso dascribed is located at the place above
+p001| described. YOU ARE THEREFORE COMMANDED to search forthwith the place or person described for the
+p001| Property described dung the dayume, and to make return of this warrant to the undersigned Judge within
+p001| {ten days thereof, and to deliver to the person from whom the property is taken o to the promises from
+p001| Which the property is taken, a copy of this Warrant together with a receipt for the property taken, of, in ow
+p001| thereot, to leave @ copy of theWarrant and receipt at the place from which the proporty is taken, and to
+p001| oliver to the undersigned Judge @ written inventory of the property taken with the return of this Warrant.
+p001| ated thisd7_day otzaak_, 19%6in the County of Bouider, State of Colorado.
+p001| “Signature of Jodgo
+=== p002 [layer] ===
+p002| ADDENDUMTO SEARCH WARRANT
+p002| Your affiant James Byfield, is a duly commissioned officer
+p002| vith the Boulder Police Department. Your Affiant is currently
+p002| igned to Detective Division of the Boulder Police Department and
+p002| fs carrentiy involved in the investigation of the circumstances
+p002| jeading to the death of JonBenet Ramsey, a six year old girl whos
+p002| death was discovered on December 26, 1996.
+p002| on December 26, 1996, Your Affiant made an application for a
+p002| search varrant for the premises of 755 ith St., Boulder County,
+p002| Colorado. The warrant was signed by the Honorable Judge Diane R.
+p002| Macdonald. A copy of this warrant, attachnents, and the approved
+p002| affidavit are attached hereto and incorporated by reference herein.
+p002| Your Affiant vas present during the search of the premises of
+p002| 755 15th St. The search was commenced at approximately 20:20 on
+p002| December 26, 1996. The body of the deceased was renoved by Pat
+p002| Dunn of the Boulder County Coroners Office, pursuant to the
+p002| warrant. The child was transported to Boulder Community Hospital.
+p002| On December 27, 1996 a post mortem examination was conducted by Dr.
+p002| John Meyer, the Boulder County Coroner.
+p002| on December 27, 1996, Det. Linda Arndt of the Boulder Police
+p002| Departuent was in attendance at the post nortem examination of the
+p002| body of JonBenet Ramsey examination conducted by Dr. John Meyer.
+p002| Det. Arndt informed Your Affiant that the clothing that the child
+p002| was wearing at the time of Dr. Meyer’s post mortem examination was
+p002| the Sane clothing that she observed the child to be wearing when
+p002| the body was initially discovered.
+p002| At approximately 11:20 hours on December 27, 1996, Det. Arndt
+p002| informed Your Affiant of the following information:
+p002| pet. Arndt informed Your Affiant that she observed
+p002| entangled in the hair of the child a green substance. Based
+p002| upon her observations while at the residence on December 26,
+p002| 1596, she believed that the green substance observed in the
+p002| hair of the child was consistent with the green "garland" like
+p002| Gecorative Christmas material that she had observed to be
+p002| decorating the spiral staircase inside the child’s hone.
+p002| Det. Arndt stated to your Affiant that she was present
+p002| and observed a visual examination by Dr. Meyer of the shirt
+p002| Gorn by the child. She observed and br. Meyer preserved dark
+p002| fibers and dark hair on the outside of the shirt
+p002| bet. Arndt told Your Affiant that she personally observed
+p002| br. John Meyer examine the vaginal and pubic areas of the
+p002| deceased, Dr. Meyer stated that he observed numerous traces
+p002| of a dark fiber. aafyalt?
+=== p003 [layer] ===
+p003| In the presence of Det. Arndt, Det. Ton Trujillo of the
+p003| Boulder Police Department, used a black florescent light to
+p003| View the body including the pubic area of the victim in an
+p003| attempt to observe the possible presence of semen or seninal
+p003| fluid. (Your afgiant knows fron previous experience and
+p003| training that substances such as senen or seminal fluid, not
+p003| visible to the unaided eye, may becoze visible when viewed
+p003| Under a black florescent light). Det. Arndt stated that she
+p003| observed florescent areas of the upper inner and outer left
+p003| thigh, as well ae the upper and inner right thigh. Det. Arndt
+p003| Stated that her observations of the result of the black
+p003| florescent light observation is consistent with the presence
+p003| of semen or seminal fluid.
+p003| Det. Arndt informed Your Affiant that she observed Dr.
+p003| Meyer swab these florescent areas. Dr. Meyer was also
+p003| Observed by Det. Arndt to obtain vaginal, oral and anal swabs
+p003| from the child’s body.
+p003| Det. Arndt informed Your Affiant that Dr. Meyer stated to
+p003| her that he observed red stains in the crotch area of thé
+p003| panties that the child was wearing at the time that the
+p003| bhila’s bedy was subjected to the external visual examination.
+p003| Dr. Meyer stated to Det. Arndt that the red stain appeared to
+p003| be consistent with blood. Det. Arndt further informed the
+p003| Réfiant that Dr. Meyer stated to her that after examining the
+p003| panties (as described above), he observed the exterior pubic
+p003| Brea of the child’s body located next to the areas of the
+p003| panties containing the red stains and found no visible reddish
+p003| Stains in that area. Dr. Meyer stated to Det. Arndt that his
+p003| opinion is that the evidence observed is consistent with the
+p003| child’s pubic area having been wiped by a cloth.
+p003| At approximately 14:00 hours on December 27, 1996 your affiant
+p003| was called by Det. Arndt. Detective Arndt stated she was present
+p003| When Dr. Meyer, as part of the autopsy procedure on JonBenet,
+p003| examined the skull of the child. Dr. Meyer stated to Det. Arndt
+p003| that the right side child's skull had a linear fracture which ran
+p003| the entire length of the skull, measuring 8.5" in length front to
+p003| Fear. Dr. Meyer observed recent fresh henorrhage to the brain
+p003| Consistent with the skull fracture line and running its entire
+p003| Yength. A’ rectangular shaped, displaced piece of skull was
+p003| observed measuring 1.75" x .5". ‘The placement of bruising and the
+p003| Skull fracture on the same side of the child’s skull, in the
+p003| Opinion of Dr. Meyer, was consistent with a blow to the head.
+p003| Your Affiant believes that probable cause exists to amend the
+p003| previously issued search warrant for the prenises of 755 15th St.
+p003| Eley and County of Boulder, Colorado, as described on the face of
+p003| fhe’ previously issued search warrant for that premises (which is
+p003| Attached hereto and incorporated by reference) in order to search
+p003| for and seize the following items of evidence vhich may be of
+p003| Raterial aid in the investigation of the facts surrounding the
+p003| Geath of JonBenet Ramsey. to wit:
+p003| 40 athe,
+=== p004 [layer] ===
+p004| Bludgeon.
+p004| Green "garland" 1ike decorating material.
+p004| Darkcloth, dark clothing or dark fabric.
+p004| Haire.
+p004| Trace anounts of blood.
+p004| ‘Trace amounts of semen or seminal fluid.
+p004| Clothing or fabric with trace amounts of blood, semen or
+p004| seninal fluid.
+p004| Sworn to and subscribed in my presence this 27th day of
+p004| December, 1996, in Boulder, Colorado.
+p004| See Obuoll
+p004| 40
+p004| wot
+p004| we
+=== p005 [layer] ===
+p005| RETURN AND INVENTORY
+p005| COUNTY OF BOULOER
+p005| STATE OF COLORADO
+p005| 1 dames B. Sretus . recetved the within Search
+p005| Warrant on "DEC, AF 19G lo _, and duly executed it as follows:
+p005| On Dec. 2» VL. at Sige, o'clock @_M, I searched (the person)
+p005| (the premises) described in the search warrant and left a copy of the search warrant with
+p005| together with an inventory of
+p005| Wane of person searched, or at the place oFsearch)
+p005| the property.
+p005| ‘The following 1s an inventory of property teken pursuant to the search warrant:
+p005| Mesa £10604 Stan wee nes Rants TAD Coated
+p005| isinME, Ramses Renmin (ot
+p005| lem
+p005| This fnventory was made by Ostia
+p005| ents
+p005| in the presence of
+p005| (Signature of 7 ‘OF Credible Person)
+p005| and is a true and detailed account of all property taken pursuant to the search warrant.
+=== p006 [layer] ===
+p006| RETURN AND INVENTORY
+p006| COUNTY OF BOULDER
+p006| STATE OF COLORADO
+p006| L Names A Rutieun received the within Search
+p006| ‘Warrant on as » 19Qe » and duly executed it as follows:
+p006| On Ree. Az. 19 Slo, at 3:20, o'clock P_M, I searched (the person)
+p006| (the premises) described in the search warrant and left a copy of the search warrant with
+p006| ‘together with an inventory of
+p006| ‘Waneof person searched, oF at the place oF search}
+p006| the property.
+p006| The following is an inventory of property taken pursuant to the search warrant:
+p006| AbssbitieBat (e119
+p006| LaYeND
+p006| NESTON CES TES) [aeRO
+p006| Tyne macnn Co Gad.
+p006| Ben Cai Rese(HR Bats
+p006| TS case(Ce GAEY
+p006| “Wot.CS1 ae)
+p006| Sis
+p006| Age a eens er AY,
+p006| Dineces aes TS —phaars CS fd
+p006| tins sa aioehintas CSE Babs
+p006| S
+p006| Sete
+p006| Brac Eta] eteces cua stm ks Seca Tee fie SAB)
+p006| TBA GGeet GatesPane Ct
+p006| This inventory was made by mS Teer)
+p006| fn the presence of a ogame OF ARBRE OFT Tear OF CRRTTOTS Parzon]
+p006| and 5 a true and detailed account of all property taken pursuant to the search warrant,
+=== p007 [layer] ===
+p007| RETURN AND INVENTORY
+p007| COUNTY OF BOULDER
+p007| ‘STATE OF COLORADO
+p007| 1 _\ames O, Serie + received the within Search
+p007| Warrant on sx. 2? » 1994 __, and duly executed ft as follows:
+p007| on rec. BH __, 19Alo_, at Brew. o'clock P_M, I searched (the person)
+p007| (the premises) described in the search warrant and left & copy of the search warrant with
+p007| together with an faventory of
+p007| Wane OF person searched, oF at the placeoF search)
+p007| the property.
+p007| ‘The following is an inventory of property taken pursuant to the search warrant:
+p007| —<cc ——— ieeeCB SEES
+p007| Teseiepe wllenapar Samp Gane
+p007| Times Teme bin SS.
+p007| Tapers Cie tee
+p007| Dimas, ewEESNTST Sis nasa Genes CS aes
+p007| ooastuncndWO Gieis reerORES Cate GaitBandTRANNYSORIAT
+p007| PAWAVIE Satara(92 SAH)Tob aver Gar i) incu ye ae
+p007| CREERTE SY
+p007| Moe
+p007| GG Gee
+p007| : Ce his
+p007| COR CRS
+p007| es eee Sees
+p007| This tnventory wes mode by
+p007| 5 in the presence of
+p007| (Signature OF Another OFFI cer oFOFeaTTSPereOR)
+p007| and 15 a true and detailed account of a1? property taken pursuant to the search warrant.

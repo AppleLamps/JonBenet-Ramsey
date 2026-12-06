@@ -1,0 +1,67 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 2013-10_Garnett_Daily_Camera_editorial_Woodward.pdf
+# source sha256: 5b60900d2cccce51db7b33b0d933b1584e9d15abe3734349518c34d7f3df7676 | builder 2
+# built: 2026-12-04 | pages: 2 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| OFFICE OF THE DISTRICT ATTORNEY
+p001| TWEr-HIE.TH JUDICIAL DISTRICT
+p001| Stanll'Y L Gamet!.. District AUorney
+p001| The lessons for a DA from the tragic murder of Jon Benet Ramsey are many. I have studied this case
+p001| closely both before and after becoming DA.
+p001| The first lesson is the incomparable value of jury trials. Jury trials are public and fair: all witnesses are
+p001| subject to cross examination and the ultimate decision makers are juries: people with no stake in the
+p001| matter who have heard all the evidence. An excellent DA's office must have a cadre of top trial lawyers,
+p001| capable of ethically presenting tough cases to juries, which requires practice and skill. The over 200
+p001| felony jury trials that my office has handled since 2009, including nearly 1S homicides, represents more
+p001| than 3 times the average number of cases tried annually in this judicial district in the 20 years prior to
+p001| my taking office. Without a verdict at a jury trial, or a plea of guilty, the justice system provides no
+p001| meaningful resolution of any particular case. Because no case has ever been brought against anyone in
+p001| Ramsey, the community has had no resolution and the tabloid press has been free to speculate,
+p001| sometimes recklessly, based on only parts of the evidence. There has been no public airing of all the
+p001| evidence in open court, nor can there be, unless and until a case is filed, which has been an
+p001| understandable frustration to the community.
+p001| Second is the importance of law enforcement relationships. The Boulder DA must have strong relations
+p001| with all 10 agencies with which it works. Up and down the chain of command, my staff works closely
+p001| advising, training and listening to the Sheriff, police departments, state patrol, FBI and DEA and we have
+p001| a strict on-call protocol to advise police 24/7 and immediately send senior lawyers to all significant crime
+p001| scenes.
+p001| Third is the importance of having excellent grand jury lawyering. Though this Judicial District, as one of
+p001| Colorado's largest, has for decades had the statutory right to a standing grand jury, until 2009, the grand
+p001| jury was used only sporadically. Since 2009, my office has handled regular grand jury cases and returned
+p001| over 20 public indictments, mainly on complex cases.
+p001| Finally, it's important to understand the proper role of the DA in the justice system. A DA's job is to file
+p001| cases where ethical standards are met and to pursue them to justice. District attorneys are not priests;
+p001| our job is not to forgive, and rarely to "exonerate", and straying from this role can be very confusing to
+p001| the public and can create false impressions of certainty about uncertain evidence, subject to
+p001| conflicting inferences, that has never been presented and tested in open court. Under our system of
+p001| justice everyone is presumed innocent (or, is "exonerated"), unless charges are brought and there is a
+p001| conviction by a jury in open court.
+p001| Which brings me to the "true bills" from the Ramsey Grand Jury. I became aware of the existence of
+p001| these documents when I took office in 2009. I asked my appellate department to review them and was
+p001| told that they related to charges for which the statute of limitations had run years ago. My staff
+p001| evaluated the Ramsey case to determine if there was any charge for which the statute of limitations
+p001| BOULDEROFFICE: JUSTICE CENTER, 1777 6TH ST., BOULDER,COLORADO80302 303.441.3700 FAX:303.441.4703
+p001| LONGMONTOFFICE: 1035 KIMBARK, LONGMONT.COLORADO80501 303.441.3700 FAX:303.682.6711
+p001| WWW.BOULDERCOUNTYDA.ORG EMAIL.: BOULDER.OA@eOULDERCOUNTY.ORG TDDN: 303.441.4774
+=== p002 [layer] ===
+p002| had not run and for which there was conclusive evidence. Because there was none, we focused
+p002| on other matters (including four murders we tried in 2009, two of which were cold cases). My, or my
+p002| staffs view of what the evidence in the Ramsey case proves will only be stated in open court if a case is
+p002| ever filed. In the meantime, everyone, including the Ramsey family, is entitled to the full presumption
+p002| of innocence.
+p002| When the plaintiffs in the recent lawsuit first requested these documents, I checked with investigators
+p002| as to whether such disclosure would jeopardize the investigation. Being assured that it would not, as the
+p002| Custodian of these archival documents, I responded repeatedly to the plaintiffs that I wouid not release
+p002| any document absent a court order to do so, both to protect the viability of grand jury secrecy and due
+p002| to the extremely unusual nature of this situation for which there is virtually no legal precedent
+p002| anywhere. When ordered by Judge Lowenbach to do so, we turned over the documents.
+p002| These documents mean that this grand jury believed there was "probable cause" (a lower threshold
+p002| standard of proof than "beyond a reasonable doubt") based on the evidence they had heard, that the
+p002| named defendants had committed the crimes listed. That they were not pursued within the statute of
+p002| limitations means that the DAs with the authority to do so believed that the evidence did not rise to the
+p002| necessary level to prove guilt beyond a reasonable doubt at a jury trial. I don't know if I would have
+p002| made the same decision, but I know how difficult these decisions are.
+p002| I will continue, together with my excellent staff, to focus on the cases where we can take action, taking
+p002| as many as possible to jury trial, as we continue to have the honor to serve the People of the 20th
+p002| Judicial District.

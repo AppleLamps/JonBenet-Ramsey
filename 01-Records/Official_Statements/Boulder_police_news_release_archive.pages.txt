@@ -1,0 +1,2747 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: Boulder_police_news_release_archive.pdf
+# source sha256: 7af58f35706980b01de1ad9085cd6787fb1780e8ee63517539f2282780ab19cb | builder 2
+# built: 2026-12-04 | pages: 78 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| FOR IMMEDIATE RELEASE
+p001| December 27, 1996
+p001| Contact:
+p001| Leslie Aaholm, Media Relations, 303-441/3090
+p001| Pager: 303-441-3851/pager #4060
+p001| Ramsey Case New Release Index
+p001| Update on Homicide Investigation
+p001| Boulder Police are continuing their investigation of the death of six-year old JonBenet Ramsey
+p001| (DOB:8/6/90) which was reported on Thursday, Dec. 26. Detective Commander John Eller
+p001| provided the following chronology at a news briefing on Friday, Dec. 27:
+p001| • Police responded, on Dec. 26, to the home of John and Patsy Ramsey, 755 15th Street in
+p001| Boulder following a 9-1-1 call. The call, from Patsy Ramsey, stated a note had been found
+p001| indicating their daughter had been kidnapped.
+p001| • Officers initiated an investigatory response to a possible kidnapping for ransom.
+p001| • The Boulder and Denver offices of the FBI were requested to assist, as was the District
+p001| Attorney's Office.
+p001| • The initial stages of the investigation were directed towards preparing to comply with the
+p001| ransom note instructions. Detectives remained on the scene with the family. At
+p001| approximately 2 p.m., a search of the family home produced the body of the missing girl.
+p001| • An autopsy was conducted on Friday, Dec. 27 and the Boulder Co. Coroner's Office has
+p001| determined the cause of death is asphyxia due to strangulation. The manner of death is
+p001| homicide.
+p001| • The victim, JonBenet Ramsey, as a student at High Peaks elementary school, 3740 Martin
+p001| Park Drive. The parents are John Ramsey, CEO and President of Access Graphics and Patsy
+p001| Ramsey. There is an older brother who lives at home and two adult siblings who live
+p001| outside the home.
+p001| Commander Eller added, "The family has been cooperative and our investigation is continuing. The
+p001| Boulder Police Department's Victim Services Unit is coordinating crisis services with the Boulder
+p001| County Mental Health Center and school district officials. Parents may call the Victim Services
+p001| Unit at 441-3332 for information or assistance."
+p001| As of 4 p.m. Friday, Dec. 27 no arrests have been made and there are no suspects. The
+p001| investigation is ongoing and updates will be provided as new information becomes available.
+p001| -CITY-
+=== p002 [layer] ===
+p002| FOR IMMEDIATE RELEASE
+p002| December 28, 1996
+p002| Contact:
+p002| Leslie Aaholm, Media Relations, 303/441-3090
+p002| Pager: 303/441-3851; pager #4060
+p002| Ramsey Case New Release Index
+p002| Update on Ramsey Case
+p002| Boulder Police are continuing their investigation into the murder of 6-year-old JonBenet Ramsey.
+p002| They are methodically searching the principal crime scene, the family home. This is a large
+p002| residence and the search is being conducted in stages. This search has required additional
+p002| resources and Boulder County Sheriff Department investigators and crime scene personnel are
+p002| assisting.
+p002| Police anticipate it will take at least until Monday morning to complete the preliminary processing
+p002| of the family home.
+p002| Approximately 30 officers are working this case, including Sheriff department investigators as
+p002| needed. Additionally, there are two workers from the Division of Social Services involved.
+p002| In a case like this it is understandable that people are anxious for a resolution, however it is
+p002| important for the police to carefully investigate all leads and that sometimes means presenting a
+p002| limited amount of information to the public to protect the integrity of the case. The family is
+p002| cooperating with the investigation which is ongoing.
+p002| At this point, we have not been advised of any public memorial service.
+=== p003 [layer] ===
+p003| FOR IMMEDIATE RELEASE
+p003| December 29, 1996
+p003| Contact:
+p003| Leslie Aaholm, Media Relations, 303/441-3090
+p003| Pager: 303/441-3851; pager #4060
+p003| Ramsey Case New Release Index
+p003| Update on Ramsey Case
+p003| Sunday, December 29
+p003| The body of JonBenet Ramsey has been released to the family and it's expected the body will be
+p003| flown to Atlanta for burial by the family. The family will accompany the body to Atlanta. We
+p003| believe this probably occurred today, Sunday.
+p003| The family continues to cooperate with the police investigation, although police have not yet
+p003| conducted interviews with the father and mother. They have been in no condition to be
+p003| interviewed up to this point. There are a number of people, including some family members, who
+p003| have provided lengthy interviews and non-testimonial evidence. The non-testimonial evidence
+p003| includes hair, blood and handwriting samples.
+p003| Police are continuing their investigation of the Ramsey home, the principal crime scene. Police
+p003| have not ruled out any suspects. There are no further details of the case which will be released at
+p003| this time.
+=== p004 [layer] ===
+p004| FOR IMMEDIATE RELEASE
+p004| January 3, 1997
+p004| Contact:
+p004| Leslie Aaholm, Media Relations
+p004| 303/441-3090
+p004| Pager: 303/441-3851; pager #4060
+p004| or
+p004| Kelvin McNeill
+p004| Media Relations
+p004| (Same phone and pager)
+p004| Ramsey Case New Release Index
+p004| Incident News Release #7
+p004| Jan. 3 Update on Ramsey Case
+p004| Boulder Police continue to investigate the Ramsey homicide. This case has been designated as the
+p004| highest priority of the Boulder Police Department until further notice. The latest information
+p004| Police can release includes the following:
+p004| • Police anticipate releasing the crime scene later tonight (Friday) or tomorrow (Saturday).
+p004| • Police are planning to have their field officers who went to Atlanta back on Monday.
+p004| • Police are aware that the Ramsey family flew into the Jefferson County Airport early this
+p004| morning. Police have not confirmed a time to speak with the Ramseys, but are in the
+p004| process of setting up that appointment.
+p004| • The voice mail tip line which was set up yesterday has received a substantial number of
+p004| calls. Police have assigned personnel to log and monitor the calls and will respond to those
+p004| that show promise. The calls have included opinions, suggestions, theory and possible
+p004| leads.
+p004| In response to comments and criticism about not confirming rumors or providing extensive details
+p004| of the case, the Police Department states they will continue to investigate this case with the
+p004| highest professional standards. The Boulder Police Department has a long history of highly
+p004| competent police work and enjoys the support of the community. There are certain facts in this
+p004| case that only the killer and police are aware of and it is vital to our investigation that the
+p004| integrity of the information remain intact. The likelihood of getting a successful conclusion to this
+p004| case is based on maintaining the security of this information.
+p004| -CITY-
+=== p005 [layer] ===
+p005| FOR IMMEDIATE RELEASE
+p005| 8 p.m., Saturday, Jan. 4, 1997
+p005| Contact:
+p005| Kelvin McNeill
+p005| City of Boulder Media Relations
+p005| Pager 303-441-3851 #4060
+p005| Ramsey Case New Release Index
+p005| Incident News Release #8
+p005| Update on Ramsey Case
+p005| The Boulder Police Department investigation into the Ramsey homicide continues. This case is the
+p005| highest priority of the Boulder Police Department. This is an active and ongoing investigation.
+p005| There are no named suspects, there have been no arrests and there are no arrests pending.
+p005| Boulder Police have talked with the counsel for the Ramsey family and made arrangements to
+p005| return possession of the home to the family and their representatives effective 6:30 p.m. tonight.
+p005| Procedures for returning the home included giving the family or their representatives control of
+p005| the property and the Police Department providing an inventory of what items were removed from
+p005| the house.
+p005| It is unknown if the family intends to resume residency at the home. We have no comment on the
+p005| whereabouts of the family at this time. Police are in the process of setting up an appointment to
+p005| formally interview the Ramsey family. We expect the family to continue to be cooperative with
+p005| investigators and the interview is now a matter of scheduling.
+p005| Boulder Police continue to request that anyone with possible information on this case to please
+p005| contact the voicemail tip line at 303-441-4310. The tip line has received over 250 calls as of
+p005| today. Police are screening the calls and will make return phone calls as are appropriate.
+p005| The detectives who were sent to the Atlanta area are all expected back in Boulder by Monday
+p005| night. The returning investigative team will be debriefed by the case supervisors to determine the
+p005| next steps in the investigation.
+p005| -CITY-
+=== p006 [layer] ===
+p006| FOR IMMEDIATE RELEASE
+p006| January 6. 1997
+p006| Contact:
+p006| Leslie Aaholm Kelvin McNeill
+p006| Media Relations / (303) 441-3090
+p006| Pager: (303) 441-3851 #4060
+p006| Ramsey Case New Release Index
+p006| Incident News Release #9:
+p006| Next Media Briefing Scheduled
+p006| The next regularly scheduled news briefing regarding the Ramsey homicide investigation will be
+p006| Tuesday, Jan. 7, 1997 at 10:30 a.m., in the Boulder Municipal Building, located at 1777 Broadway
+p006| at the corner of Broadway and Canyon.
+p006| The purpose of the media update will be to provide the public with current information we are
+p006| able to release regarding this ongoing Boulder Police investigation.
+p006| FOR IMMEDIATE RELEASE
+p006| December 30, 1996
+p006| Contact:
+p006| Leslie Aaholm, Media Relations, 303/441-3090
+p006| Pager: 303/441-3851, Pager #4060
+p006| Ramsey Case New Release Index
+p006| Monday, Dec. 30 Update on Ramsey Case
+p006| Additional Information (4 P.M. mst):
+p006| The adult children were out of state at the time of the incident.
+p006| Boulder Police are extending their investigation at the Ramsey home, 755 15th St. in Boulder.
+p006| There is a tremendous amount of material to evaluate and it's taking more time than previously
+p006| expected. The Colorado Bureau of Investigation (CBI) will be assisting in the forensic examination
+p006| of the evidence.
+=== p007 [layer] ===
+p007| The CBI will also be handling the analysis of the non-testimonial evidence; the hair, blood and
+p007| handwriting samples taken from friends and some family members. Samples have been taken from
+p007| the father and siblings. Some of the analysis may take weeks to complete.
+p007| Boulder Police have not detained anyone, nor have they identified any suspects at this time.
+p007| Police want to let neighbors know there is no cause for concern. There are police on duty in the
+p007| area 24 hours a day. Boulder Police have received a number of calls from around the country and
+p007| if people have information they would like to provide to the police, they can call CRIMESTOPPERS
+p007| at 441-7867 or long distance to 1-800-444-3776.
+p007| FOR IMMEDIATE RELEASE
+p007| Jan. 2, 1997
+p007| Contact:
+p007| Leslie Aaholm, Media Relations, 303/441-3090
+p007| Pager: 303/441-3851; pager #4060
+p007| Ramsey Case New Release Index
+p007| Jan 2 Update on Ramsey Case
+p007| Boulder Police last night sent five police investigators to Atlanta to continue their investigation of
+p007| the Ramsey case. They will continue to interview family members, friends, and gather background
+p007| information. The officers have been authorized to approach the family to schedule an interview
+p007| with them in Boulder at a later time. The five Boulder Police Officers are: Larry Mason, Tom
+p007| Trujillo, Jane Harmer, Steve Thomas and Ron Gosage. The officers are expected back sometime
+p007| Monday.
+=== p008 [layer] ===
+p008| Boulder Police were completely taken by surprise by the Ramsey's CNN interview, but have no
+p008| comment on the contents of that interview. However, they do concur with Mrs. Ramsey's
+p008| statement that she has provided police with hair, blood and handwriting samples.
+p008| Evidence is still being taken from the Ramsey home and police hope to conclude that portion of
+p008| their investigation sometime late Friday or Saturday.
+p008| The police have received numerous calls from people around the country and have set up a voice
+p008| mail number which people call if they wish to leave a message. That number is 303-441-4310.
+p008| -CITY-
+p008| FOR IMMEDIATE RELEASE
+p008| January 7. 1997
+p008| Contact:
+p008| Leslie Aaholm Kelvin McNeill
+p008| Media Relations / (303) 441-3090
+p008| Pager: (303) 441-3851 #4060
+p008| Ramsey Case New Release Index
+p008| Incident News Release # 10
+p008| Jan. 7 Update on Ramsey Case
+p008| The Boulder Police Department continues to actively investigate the Ramsey homicide. Police
+p008| investigators who were in Georgia and Michigan have all returned to Boulder and will be debriefed
+p008| by the case supervisors to determine the next steps in the investigation. In both Michigan and
+p008| Georgia, investigators continued obtaining background information and talking with friends and
+p008| family members of the Ramseys. In Michigan, investigators executed a search warrant for the
+p008| Ramsey's home in Charlevoix. That search warrant has been sealed by a judge in Michigan.
+p008| Investigators were in Michigan from Friday, Jan. 3 through Monday, Jan. 6.
+p008| Police were in court this morning requesting that the search warrant for the Ramsey's Boulder
+p008| home be sealed. Judge MacDonald has sealed that warrent for 30 days.
+p008| Other procedural updates are:
+p008| • The Ramsey's legal counsel have offered to respond to some questions supplied by Boulder
+p008| police last week. We cannot confirm if those responses have been returned to Police at
+p008| this time. Police will not be releasing information on the questions and answers.
+p008| • Police have nothing further to add on the issue concerning the formal questioning of the
+p008| Ramsey family.
+p008| • The Colorado Bureau of Investigations continues to process material related to this
+p008| investigation. Depending on the type of examination needed, the test results would take
+p008| weeks to months to complete. Police do not plan to release the results of those lab tests
+p008| except in court.
+p008| • Police have received almost 300 calls on their voice mail tip line. They are monitoring and
+p008| logging those calls and responding to those that show promise.
+=== p009 [layer] ===
+p009| • We are aware the Ramsey family has hired private investigators. Private investigators who
+p009| are looking into this case are entitled to the same information as that being released to
+p009| the public. These investigators are private citizens.
+p009| • The role of the Boulder District Attorney's Office is to provide counsel and legal advice to
+p009| the Police Department on the preparation of the case. The FBI continues to provide
+p009| counsel on an as needed basis.
+p009| Boulder Police Chief Tom Koby has indicated he will make a statement to the Boulder community
+p009| later this week. We will inform the public as to the specific time when it is confirmed.
+p009| FOR IMMEDIATE RELEASE
+p009| January 7, 1997
+p009| Contact:
+p009| Leslie Aaholm or Kelvin McNeill
+p009| Media Relations/303-441-3090
+p009| pager 303-441-3851 x4060
+p009| Ramsey Case New Release Index
+p009| Ramsey Incident News Release #11
+p009| (Note to Editor: Boulder City Manager Tim Honey provided the following remarks to the Boulder
+p009| City Council on Tuesday, Jan. 7, 1997)
+p009| Statement from Boulder City Manager Tim Honey:
+p009| "As all of Council and members of our community are aware, Boulder is in the national media
+p009| spotlight following the tragic death of JonBenet Ramsey. This spotlight has resulted in some
+p009| criticism, observations and comments about how police are handling the investigation.
+p009| I want to publicly express my 100% support for our police chief, Tom Koby, and the men and
+p009| women of the Boulder Police Department. They are doing an outstanding job of staying focused on
+p009| our collective goal in this situation: finding out who killed JonBenet and securing a conviction. We
+p009| have committed a tremendous amount of resources to this investigation and I have assured the
+p009| Chief of the continued support of everyone in the City organization, especially our
+p009| communications division staff, Leslie Aaholm and Kelvin McNeill.
+p009| To the community, I remind you that the Boulder Police Department has a long history of
+p009| accomplished and professional police work. Certainly emotions in the community may run high at
+p009| times seeing our community in the national spotlight, please know that your police department is
+p009| doing everything possible to ensure that this tragic crime is solved and that your community
+p009| remains a safe place for you and your family."
+p009| -CITY-
+=== p010 [layer] ===
+p010| FOR IMMEDIATE RELEASE
+p010| January 8. 1997
+p010| Contact:
+p010| Leslie Aaholm Kelvin McNeill
+p010| Media Relations / (303) 441-3090
+p010| Pager: (303) 441-3851 #4060
+p010| Ramsey Case New Release Index
+p010| Incedent News Release #12
+p010| Boulder Police Chief to Hold Live-Broadcast Community Update and Media Roundtable on Ramsey
+p010| Case
+p010| On Thursday, Jan. 9 at 7 p.m., Boulder Police Chief Tom Koby will participate in a community
+p010| update on the Ramsey homicide investigation. The update will air live on Boulder Municipal Cable
+p010| Channel 8 and will be followed by roundtable questioning and discussion with five local
+p010| journalists.
+p010| Chief Koby understands that Boulder citizens are very concerned about the death of Jon Bonet
+p010| Ramsey. As the Chief of the Boulder Police Department he is interested in providing some insight
+p010| into this investigation from the police perspective directly to the public. He looks forward to
+p010| exploring those issues that he can publicly discuss with members of the Boulder media who have
+p010| worked with the department on many issues.
+p010| The live broadcast will be moderated by City Communications Director Leslie Aaholm and will
+p010| begin with remarks from Chief Koby addressed to the Boulder community. He will then be joined
+p010| by local journalists who will ask questions. This is an active and ongoing investigation so some
+p010| information about the case may not be available for release.
+p010| Invited local journalists include:
+p010| • Alli Krupski, reporter, Boulder Daily Camera
+p010| • Kevin McCullen, Boulder County Reporter, Rocky Mountain News
+p010| • Mike McPhee, Reporter, Denver Post
+p010| • Jim Burrus, Managing Editor, Boulder Planet
+p010| • Ron Baird, Staff Writer, Colorado Daily
+p010| The Community Update and Media Roundtable will be re-broadcast on Channel 8 for the next
+p010| several days. A limited number of copes of the broadcast will be made available to other members
+p010| of the media as requested. Copies of the tape also will be available for check out at the Boulder
+p010| Public Library.
+=== p011 [layer] ===
+p011| FOR IMMEDIATE RELEASE
+p011| Jan. 9, 1997
+p011| Contact:
+p011| Leslie Aaholm/Kelvin McNeill
+p011| Media Relations / (303) 441-3090
+p011| pager (303) 441-3851 #4060
+p011| Ramsey Case New Release Index
+p011| Ramsey Case News Release #13
+p011| Boulder Police Chief Thomas G. Koby delivered the following message to the Boulder community in
+p011| a live broadcast on City Municipal Cable Channel 8.
+p011| "Two weeks ago today, a violent criminal act took away from this community one of our innocents,
+p011| JonBenet Ramsey. She did not deserve to be killed, for she had done nothing in her young life to
+p011| harm anyone.
+p011| We are grieving as a community for our loss. I hope to use this forum as a means to aid that
+p011| process. I hope to provide insight into this event that has been difficult to communicate because
+p011| of the inherent conflict between the media's desire to provide all of the information they can
+p011| obtain and the Boulder Police Department's desire to protect the integrity of our investigation.
+p011| I have had many members of this community ask me about comments indicating that there is a
+p011| killer loose in our community. The question this raises: Is there a need for community members to
+p011| be fearful?
+p011| There is no question that there is a person or persons responsible for this act who have not been
+p011| apprehended. It is my advice now, as it is at any time, that we need to be vigilant with respect to
+p011| persons who may do harm to us. But this needs to be kept in perspective. In this country for the
+p011| last two years, 65% of the homicides have been cleared. That means that in 35% of the cases of
+p011| murder in the United States, the person responsible has not been apprehended. The reality we all
+p011| live with every day is that we have many dangerous people in this community and communities
+p011| across the country who are walking the streets.
+p011| We all know this intellectually. However, we really never have to deal with it until it strikes close
+p011| to us. We were not living in fear before this incident, and we cannot be forced to live in fear now.
+p011| It is the best judgement of the Boulder Police Department that this is a one-time occurrence. The
+p011| killing of JonBenet does not appear to be linked to any other similar event. What this means is
+p011| that we do not believe we have a serial situation to deal with. Should the Boulder community be
+p011| concerned and vigilant? Yes. Should we be living in fear? No. Can I guarantee that this will not
+p011| occur again? No.
+p011| There have been many stories and much speculation about who killed JonBenet. This is an area
+p011| that I know will be explored in greater detail in the questions to follow. Let me offer a
+p011| perspective on this issue. Prejudging and media hype have never solved a crime. Crime solving
+p011| requires diligent and careful police work and that is exactly what the Boulder Police Department
+p011| is committed to doing.
+=== p012 [layer] ===
+p012| It is a natural response to a tragedy like this for the community to want to know immediately who
+p012| is responsible. It is often an effort to assure ourselves that such a tragedy will never happen to us.
+p012| The reality of the situation is that often these types of investigations may take time to solve.
+p012| The integrity and competence of the men and women of the Boulder Police Department have been
+p012| challenged. Let me first say that I have never had the privilege of working with more competent,
+p012| dedicated professionals. They are getting the job done. We will not lose the focus of this
+p012| investigation to respond to meaningless and unfounded remarks. This organization is well
+p012| respected in our community. That respect has been earned over many years because of the level
+p012| of competent service we have provided. Again, it is unfortunate that those who have anointed
+p012| themselves as experts have seized the opportunity to offer criticism which has no basis in fact.
+p012| Let me assure the citizens of Boulder that the men and women of this department are doing
+p012| everything that can be done to solve this case. All of the resources that my people have needed to
+p012| do their work have been provided. Our success is very good in Homicide investigations. Over the
+p012| last five years, 1990-1995, we have had fifteen homicides in Boulder. We have solved thirteen of
+p012| them. That means we have an 85% rate of success with these investigations.
+p012| We are not working on this investigation alone. When we have needed assistance, we have
+p012| reached out to those who could provide help. Alex Hunter, the District Attorney, has had his
+p012| personnel working with us from the first hours of this investigation. George Epp, Boulder County
+p012| Sheriff, has provided us support in the areas of the crime scene search and interviewing of
+p012| witnesses.
+p012| Pat Alstrom, Director of the Colorado Department of Public Safety, has the Colorado Bureau of
+p012| Investigations processing the evidence we have submitted as quickly and effectively as possible.
+p012| The Federal Bureau of Investigation, Denver and Boulder Offices, has provided us its expertise as
+p012| we have asked for it.
+p012| This violent act has deeply affected the members of the Boulder Police Department. We are
+p012| fortunate that we work in an environment where we have not built up the hardened shell which
+p012| you often find in other communities. But that means we still feel for the victims of violent crime.
+p012| We are vulnerable. Many of us are parents who have felt this loss very deeply. We are doing our
+p012| own debriefings within the organization to deal with our grief just as community members are
+p012| participating in debriefings to help themselves cope. The support we have received from the
+p012| community means a great deal to us. Thank you.
+p012| On behalf of the Boulder Police Department, I would like to publicly acknowledge the political
+p012| leadership of this community. As much publicity as there has been around this incident, it would
+p012| be very easy for it to have become very political. That has not happened. Mayor Leslie Durgin, our
+p012| City Council, and City Manager, Tim Honey, have never wavered in their support of this
+p012| organization. Their steady hand in this matter has enabled us to go forward with this investigation
+p012| without distraction. Because of their steadfast support, they have enhanced our capacity to solve
+p012| this case. They have honored their roles as community leaders.
+p012| Last, before we get into the questioning: Let me be very clear about the focus of the Boulder
+p012| Police Department in this matter. Our allegiance is solely to JonBenet Ramsey. We have a mission.
+p012| We have dedicated ourselves to bringing to justice the person or persons responsible for her
+p012| death. Everything else is secondary. We will not be deterred.
+p012| Closing Comments:
+=== p013 [layer] ===
+p013| The Boulder Police Department has this investigation well in hand. It is our intention to bring it to
+p013| resolution through a successful prosecution. Our community is now in the healing process to
+p013| recover from our loss. If you have not been a part of one of the many debriefings that have been
+p013| offered during the last two weeks and feel you would like some assistance in dealing with our
+p013| tragedy, contact the Mental Health Center, Boulder Police Victim Assistance, or your place of
+p013| worship.
+p013| Last, to the members of the Boulder Police Department, continue to provide for the well-being
+p013| and safety of this community. The citizens of Boulder do not expect you to be perfect. What they
+p013| appreciate is the effort and concern that you show them. Take care of yourselves both physically
+p013| and emotionally during this time of great stress. As always, take care of each other. I respect and
+p013| admire every one of you."
+p013| FOR IMMEDIATE RELEASE
+p013| Jan. 10, 1997
+p013| Contact:
+p013| Leslie Aaholm/Kelvin McNeill
+p013| Media Relations / (303) 441-3090
+p013| Ramsey Case New Release Index
+p013| Ramsey Case News Release #14
+p013| Channel 8 to Rebroadcast Community Update and Media Roundtable with Tom Koby
+p013| On Thursday, January 9, Boulder Police Chief Tom Koby participated in a community update on
+p013| the Ramsey homicide investigation. The live broadcast was moderated by City Communications
+p013| Director Leslie Aaholm and began with remarks from Chief Koby addressed to the Boulder
+p013| community. He was then joined in a roundtable discussion by five local journalists. The show was
+p013| produced in the Channel 8 studio and shown live on Municipal Cable Channel 8 in Boulder and on
+p013| channel 12 in Denver.
+p013| Municipal Cable Channel 8 will rebroadcast the Community Update And Media Roundtable With
+p013| Tom Koby the following dates and times:
+p013| DATE TIME
+p013| Friday, January 10 6:00p.m.
+p013| Saturday, January 11 6:00p.m.
+p013| Sunday, January 12 6:00p.m.
+p013| Monday, January 13 1:30p.m.
+p013| Tuesday, January 14 4:30p.m.
+p013| Wednesday, January 15 5:30p.m.
+p013| Thursday, January 16 7:30p.m.
+p013| A limited number of copies of the broadcast will be made available to other members of the
+p013| media as requested. Copies of the tape will also be available for the public to check out at the
+p013| Boulder Public Library.
+=== p014 [layer] ===
+p014| -CITY-
+p014| FOR IMMEDIATE RELEASE
+p014| Jan. 10, 1997
+p014| Contact:
+p014| Leslie Aaholm/Kelvin McNeill
+p014| Media Relations / (303) 441-3090
+p014| Ramsey Case New Release Index
+p014| Ramsey Case News Release #15
+p014| Police Review 9-1-1 Hang-up Call on Dec. 23
+p014| Boulder Police have reviewed records detailing the 9-1-1 hang-up call from the Ramsey house, 755
+p014| 15th St., on Dec. 23, 1996 at 6:47 p.m. (a copy of the call report is included with this news
+p014| release) A Boulder Police officer was dispatched to the location and confirmed the following
+p014| information: It appears that during a party at the home a telephone user mis-dialed while making
+p014| a long distance call.
+p014| Public Calls following Media Roundtable
+p014| Over 150 calls of support from the public have been received by Boulder Police and the City
+p014| Manager's Office, following Police Chief Tom Koby's media roundtable last night on Municipal Cable
+p014| Channel 8. These calls have come in from all across the country.
+p014| -CITY-
+p014| FOR IMMEDIATE RELEASE
+p014| Jan. 13, 1997
+p014| Contact:
+p014| Leslie Aaholm/Kelvin McNeill
+p014| Media Relations / (303) 441-3090
+p014| Pager (303) 441-3851 #4060
+p014| Ramsey Case New Release Index
+p014| Ramsey Case News Release #16
+p014| City Responds to Unauthorized Publication of Coroner Photos
+p014| The City of Boulder strongly deplores the unauthorized distribution and publication of coroner
+p014| photos related to the death of JonBenet Ramsey.
+=== p015 [layer] ===
+p015| Boulder Police are confident that the investigation by Boulder County Sheriff George Epp and his
+p015| deputies, being conducted in cooperation with Boulder County Coroner Dr. John Meyer, will be
+p015| thorough and will find who is responsible for this violation.
+p015| Boulder police believe that this unauthorized release will not impede the ongoing investigation.
+p015| However, any information which becomes public or common knowledge prior to an arrest will
+p015| restrict the police department's ability to confront the person(s) responsible for the homicide with
+p015| specific facts in the case which would otherwise only be known to the perpetrator.
+p015| -CITY-
+p015| FOR IMMEDIATE RELEASE
+p015| Jan. 14, 1997
+p015| Contact:
+p015| Leslie Aaholm/Kelvin McNeill
+p015| Media Relations / (303) 441-3090
+p015| Ramsey Case New Release Index
+p015| Ramsey Case News Release #17
+p015| Media Update for Jan. 14
+p015| The City of Boulder is pleased that Boulder County and Globe Magazine have reached a settlement
+p015| concerning the unauthorized distribution of the Coroner's photographs related to the JonBenet
+p015| Ramsey homicide. The City commends the County Commissioners and the County Attorney for
+p015| their swift and decisive action in this matter and are grateful for their continued partnership and
+p015| support.
+p015| The Boulder Police Department stresses that this matter has not distracted from the investigation
+p015| or from the sole focus in this matter; finding out who is responsible for the murder of JonBenet
+p015| and ensuring a successful prosecution. The homicide investigation is moving forward according to
+p015| plan.
+p015| The Boulder County Crime Stoppers is coordinating a reward of up to $100,000 for information
+p015| related to the homicide investigation. Under a pending agreement, the Ramsey family and others
+p015| will place this reward money with the Boulder County Crime Stoppers program. The Boulder
+p015| County Crime Stoppers is a non-profit corporation which assists police by anonymously gathering
+p015| information on crimes.
+p015| Boulder Police have offered former FBI agent John Douglas, who has been hired by the Ramsey
+p015| family, an opportunity to provide insight on the case. Mr. Douglas has been contacted and
+p015| interviewed by Boulder detectives.
+p015| -CITY-
+p015| FOR IMMEDIATE RELEASE
+p015| Jan. 23, 1997
+p015| Contact:
+p015| Leslie Aaholm/Kelvin McNeill
+p015| Media Relations / (303) 441-3090
+=== p016 [layer] ===
+p016| Ramsey Case New Release Index
+p016| Ramsey News Release #18
+p016| The Boulder Police investigation into the death of JonBenet Ramsey continues. The investigation is
+p016| moving forward according to plan. A formal interview with the Ramsey family has not been
+p016| scheduled and no timeline has been established for scheduling. Police have not requested a
+p016| polygraph examination of the Ramsey family.
+p016| There is a core group of 10-15 Boulder police personnel assigned full-time to the investigation.
+p016| The police investigators are responsible for the day-to-day management of the case and other
+p016| personnel are brought in as needed.
+p016| In addition, a daily public inventory of what test results have been completed will not be
+p016| provided. Any test results returned to Boulder Police will only be discussed in a court of law.
+p016| -CITY-
+p016| FOR IMMEDIATE RELEASE
+p016| Jan. 24, 1997
+p016| Contact:
+p016| Leslie Aaholm/Kelvin McNeill
+p016| Media Relations / (303) 441-3090
+p016| Ramsey Case New Release Index
+p016| Ramsey Case News Release #19 (Revised Version)
+p016| Fact Sheet on Investigation Statistics
+p016| The following is current statistical information concerning the Boulder Police investigation in to
+p016| the JonBenet Ramsey homicide. There have been no arrests in this case, there are no arrests
+p016| pending and police have not named any suspects.
+p016| • Boulder police investigators have committed more than 3,000 hours of staff time to this
+p016| case. The number of staff hours committed to this case is nearly the equivalent of one and
+p016| a half full-time police officers working for an entire year (one full-time is 2,080 hours per
+p016| year).
+p016| • Boulder police have interviewed over 90 individuals during the course of the investigation;
+p016| both in Colorado and out of state.
+p016| • The voicemail tip line established for this case (303-441-4310) and the Boulder County
+p016| Crime Stoppers program (1-800-444-3776) have collectively received over 1,100 telephone
+p016| calls since the start of the case. Five percent of these calls have necessitated some form
+p016| of follow-up by police.
+p016| • The Boulder County Crime Stoppers Program is coordinating a reward for up to $100,000
+p016| for information in the case. The money is being provided by the Ramsey family and others.
+p016| • Boulder Police have received over 500 letters from members of the public regarding this
+p016| case. Police do not have an Internet site so information is not being received through the
+=== p017 [layer] ===
+p017| Internet.
+p017| -CITY-
+p017| FOR IMMEDIATE RELEASE
+p017| 3:30 p.m., Jan. 24, 1997
+p017| Contact:
+p017| Leslie Aaholm/Kelvin McNeill
+p017| Media Relations/303-441-3090
+p017| Pager 303-441-3851 pin #4060
+p017| Ramsey Case New Release Index
+p017| Ramsey Case News Release #20
+p017| CORRECTION: Fact Sheet on Investigation Statistics
+p017| Attention Media: Please disregard the item in News Release #19 concerning an address to send
+p017| letters intended for the Ramsey family. The address we provided is not valid. The City of Boulder
+p017| Media Relations office will provide a valid address, if available, next week. Thank you.
+p017| -CITY-
+p017| FOR IMMEDIATE RELEASE
+p017| 3:30 p.m., February 4, 1997
+p017| Contact:
+p017| Leslie Aaholm/Kelvin McNeill
+p017| Media Relations/303-441-3090
+p017| Ramsey Case New Release Index
+p017| Ramsey Case News Release #21
+p017| Update for Feb. 4
+p017| • Boulder County Judge Diane MacDonald has sealed the search warrant, affidavits, and
+p017| return and inventories related to the Ramsey homicide investigation for an additional 15
+p017| days. The court-ordered seal on information related to the search warrant executed in
+p017| Colorado was set to expire on Feb. 6. A copy of the court's latest order may be picked up
+p017| at the Clerk of the Court's Office in the Criminal Justice Center, located at 1777 6th
+p017| Street, at 6th and Canyon.
+p017| • In addition, a court date of Feb. 12 at 1:30 p.m., has been set for consideration of a
+p017| motion by Boulder County to seal the Coroner's autopsy report. The hearing will be held in
+p017| Division 5 of the Boulder District Court in the Criminal Justice Center, located at 1777 6th
+p017| Street, at 6th and Canyon.
+p017| Information concerning arrangements for any possible television coverage for that hearing will be
+p017| provided when details are finalized.
+=== p018 [layer] ===
+p018| The investigation into the death of JonBenet Ramsey continues. There have been no arrests, there
+p018| are no arrests pending, and Boulder police have not named any suspects.
+p018| -CITY-
+p018| FOR IMMEDIATE RELEASE
+p018| February 5, 1997
+p018| Contact:
+p018| Leslie Aaholm/Kelvin McNeill, 441-3090
+p018| Ramsey Case New Release Index
+p018| Ramsey Case News Release #22:
+p018| City Calculates Costs for Ramsey Investigation
+p018| City Manager Tim Honey today received an update on expenditures related to the Ramsey
+p018| investigation. The police department has incurred expenses relating to overtime, travel and
+p018| related investigative expenses.
+p018| 1996 expenditures related to Ramsey case:
+p018| Item Cost
+p018| Overtime Expenses (604.75 Hrs.) $ 20,340.80
+p018| Travel Expenses $ 248.38
+p018| Investigative Expense $ 788.55
+p018| 1996 Total $ 21,377.73
+p018| 1997 expenditures related to Ramsey case:
+p018| Item Cost
+p018| Overtime Expenses $ 40,842.79
+p018| Travel Expenses $ 11,491.96
+p018| Investigative Expense $ 4,251.90
+p018| 1997 Total to Date $ 56,586.65
+=== p019 [layer] ===
+p019| The total expenditures for 1996 and for 1997,
+p019| through January 26, 1997,
+p019| are: $ 77,964.38.
+p019| City Manager Tim Honey adds, "These figures need to be viewed within the overall context of the
+p019| total Police Department budget of $14 million for 1997. The City's 1997 general fund budget for is
+p019| $68 million. At this point in time, these expenditures do not necessitate any adjustment to our
+p019| budget. These budgetary issues, as well as any other City budgetary issues, will be evaluated
+p019| throughout the course of the year."
+p019| -CITY-
+p019| FOR IMMEDIATE RELEASE
+p019| Feb. 6, 1997
+p019| Contact:
+p019| Leslie Aaholm/Kelvin McNeill
+p019| Media Relations/303-441-3090
+p019| Ramsey Case New Release Index
+p019| Ramsey Case News Release #23
+p019| Police Seek Information on Author of Letter
+p019| Boulder Police today requested assistance from the Shreveport, Louisiana Police Department in
+p019| attempting to locate the author of an anonymous letter sent to Boulder Police earlier this week.
+p019| The letter was postmarked in late January, 1997 in Shreveport. The letter contained potentially
+p019| significant information which is of interest to Boulder investigators.
+p019| Boulder Police have not determined if any field investigation trip to Louisiana will be necessary
+p019| and at this point Boulder police simply want to make contact with the author of the letter to ask
+p019| some follow-up questions.
+p019| The letter was one of the 600 letters Boulder Police have received regarding the Ramsey case.
+p019| Police also have received over 1300 telephone calls regarding the case. These calls and letters are
+p019| logged and assigned to follow-up as necessary. To date only 5% of the calls and letters have
+p019| warranted some form of follow-up.
+p019| The author of this letter is asked to contact Boulder Police Detectives at 303-441-3330.
+p019| -CITY-
+p019| FOR IMMEDIATE RELEASE
+p019| Feb. 7, 1997
+p019| Contact:
+p019| Larry Wieda - 303-441-3327
+p019| Brad Harvey - 303-451-1146
+p019| Stacy Cornay - 303-651-6612
+p019| Ramsey Case New Release Index
+=== p020 [layer] ===
+p020| Ramsey Case News Release #24
+p020| Boulder Crime Stoppers Announce
+p020| $100,000 Reward in Jonbenet Ramsey
+p020| Boulder County Crime Stoppers officials announced today that a reward fund totaling the amount
+p020| of $100,000 has been established for information leading to the arrest and indictment of the
+p020| person or persons responsible for the murder of JonBonet Ramsey in December of 1996. Earlier
+p020| reports stated that an award fund has been established by the Ramsey family in the amount of
+p020| $50,000 and by a national publication in the in the amount of $50,000.
+p020| "This information is incorrect," notes Brad Harvey, co-chairman of the non-profit Crime Stoppers
+p020| organization. "We have been working with the Ramsey family attorneys for the past several weeks
+p020| as they worked to establish a foundation which will be responsible for the funds," he adds. The
+p020| Crime Stoppers board of directors will direct the distribution of the funds and make any decisions
+p020| concerning possible recipients.
+p020| The Crime Stoppers programs exist internationally and are designed to assist in solving difficult
+p020| crimes. Due to the program's ability to take information anonymously, and provide rewards, the
+p020| program has been very successful. The Ramsey family suggested using the program to assist with
+p020| the apprehension of the person or persons responsible for the death of their daughter.
+p020| "Although this case is somewhat unusual, we hope to provide assistance that will lead to the
+p020| eventual closure of the case," says Harvey. Individuals who have information that may be
+p020| pertinent to the case should call the Crime Stoppers hotline at 1-800-444-3776. All callers remain
+p020| anonymous.
+p020| Note: Officer Larry Wieda is the President of Crime Stoppers International. He is recognized
+p020| world wide as an authority on the program. He is the coordinator of the Boulder County Crime
+p020| Stoppers program.
+p020| -CITY-
+p020| FOR IMMEDIATE RELEASE
+p020| 3:30 p.m., February 4, 1997
+p020| Contact:
+p020| Leslie Aaholm/Kelvin McNeill
+p020| City of Boulder Media Relations
+p020| 303-441-3090
+p020| or
+p020| Jana Petersen
+p020| Boulder County/303-441-3399
+p020| Ramsey Case New Release Index
+p020| Ramsey Case News Release #25
+p020| Felony Menacing Incident Involving
+p020| Media Covering Ramsey Case
+p020| Boulder Police today arrested Jay Elowsky on charges of felony menacing and carrying a concealed
+p020| weapon following an incident in the 4900 block of North Broadway. It appears that Mr. Elowsky
+p020| accosted members of the media that were waiting in an area where members of the Ramsey
+p020| family may have been residing. Around 10 a.m. this morning, Mr. Elowsky threatened three
+=== p021 [layer] ===
+p021| individuals with a baseball bat. A loaded weapon also was recovered from the scene. Mr. Elowsky
+p021| was arrested at the scene without further incident and booked at the Boulder County Jail.
+p021| The arrest occurred in the jurisdiction of the Boulder County Sheriff's Department. The Sheriff's
+p021| Department will conduct any necessary follow-up to this incident. A copy of the arrest report is
+p021| attached to this news release.
+p021| Author of Letter from Shreveport Has Not Been Located:
+p021| The Boulder Police Department has not contacted the author of a letter postmarked in
+p021| Shreveport, Louisiana. Three to four individuals have contacted Boulder police about the letter,
+p021| but those contacts have not been legitimate. The request for the letter writer to come forward
+p021| remains in effect.
+p021| -CITY-
+p021| FOR IMMEDIATE RELEASE
+p021| 2 p.m., Feb. 11, 1997
+p021| Contact:
+p021| Leslie Aaholm/Kelvin McNeill
+p021| Media Relations 303-441-3090
+p021| Ramsey Case New Release Index
+p021| Ramsey Case News Release #26
+p021| Parameters for the Conduct of
+p021| Formal Police Interviews
+p021| Since this incident began, the Boulder Police Department has articulated to counsel for the
+p021| Ramsey family the parameters for the conduct of formal police interviews. These parameters are
+p021| the Boulder police department's standard operating procedures. Among these typical parameters
+p021| are requirements that:
+p021| 1. parties be interviewed separately;
+p021| 2. interviews be conducted by Boulder police detectives at a time and location conducive to
+p021| a productive interview;
+p021| 3. the interviews be video and/or audio taped;
+p021| 4. the person being interviewed may be represented by legal counsel and police officers
+p021| advise them of their legal rights, including the right to not talk to police, and that they
+p021| may exercise their rights at any time; and
+p021| 5. only the individual being interviewed, their legal counsel and police be present in the
+p021| room during the interview.
+p021| The conversations and discussions with counsel for the Ramsey family concerning a formal
+p021| interview continue. However, as of this week, counsel for the family have refused to consent to
+=== p022 [layer] ===
+p022| the parameters for formal police interviews. The interviews with the family have not been
+p022| scheduled.
+p022| -City-
+p022| FOR IMMEDIATE RELEASE
+p022| 12:30 p.m., Feb. 12, 1997
+p022| Contact: Leslie Aaholm/Kelvin McNeill
+p022| Media Relations 303-441-3090
+p022| or
+p022| Jana Petersen
+p022| Boulder County Public Information/303-441-3399
+p022| RAMSEY CASE NEWS RELEASE #27
+p022| JOINT NEWS CONFERENCE SCHEDULED FOR THURSDAY, FEB. 13
+p022| Boulder County and the City of Boulder have scheduled a joint news conference for 10:30 a.m.,
+p022| Thursday, Feb., 13 in City Council Chambers, 1777 Broadway, at the corner of Broadway and
+p022| Canyon. Boulder County District Attorney Alex Hunter and Boulder Police Chief Tom Koby are
+p022| scheduled to speak at the joint news conference. There are no arrests pending and police have
+p022| not named any suspects.
+p022| Please note the following logistical items:
+p022| 1. Satellite trucks must be in the parking area by 9:30 a.m., and parking is available on a first
+p022| come, first served basis.
+p022| 2. Two pool television cameras will be allowed in the Council Chambers. One camera will be a
+p022| fixed shot on the podium and the second camera will provide cut-away shots of the audience.
+p022| KUSA Channel 9 will provide the pool cameras and will uplink the news conference for other
+p022| stations on G-Star 4, transponder 15 full, standard audio. Uplink to the satellite will begin at 10:15
+p022| a.m. NO OTHER TELEVISION CAMERAS WILL BE ALLOWED IN COUNCIL CHAMBERS.
+p022| 3. Space in Council Chambers is limited to about 150 seats.
+p022| 4. Satellite trucks and other media vehicles may remain parked in the Municipal complex area for
+p022| up to 2 hours following the news conference, after which time all parking regulations will be
+p022| enforced.
+p022| The information which is planned for release on Thursday will be released at the news conference.
+p022| The joint news conference will be aired live on Boulder Municipal Cable Channel 8.
+p022| FOR IMMEDIATE RELEASE
+p022| Feb. 13, 1997
+p022| Contact:
+p022| Leslie Aaholm or Kelvin McNeill
+p022| Media Relations/303-441-3090
+p022| or
+p022| Jana Petersen
+p022| Boulder County Public Information/303-441-3399
+=== p023 [layer] ===
+p023| Ramsey Case New Release Index
+p023| Ramsey Case News Release #28
+p023| Expert Prosecution Task Force Formed
+p023| Boulder County District Attorney Alex Hunter and Boulder Police Chief Tom Koby today announced
+p023| the creation of an Expert Prosecution Task Force, which includes Dr. Henry Lee and four Colorado
+p023| district attorneys to assist in the investigation and preparation of the JonBenet Ramsey homicide
+p023| case, saying "we intend to pursue this case as aggressively as possible."
+p023| Criminologist Dr. Henry Lee is the Director of the Connecticut State Police Lab. He is an expert in
+p023| the field of crime scene reconstruction and evidence collection. He is assisting in this case with
+p023| the support of Connecticut Gov. John Rowland.
+p023| Four Colorado district attorneys have agreed to serve on the Task Force, making their offices'
+p023| expertise and other resources available on call. The participants are: Bill Ritter of Denver, Dave
+p023| Thomas of Jefferson, Bob Grant of Adams and Jim Peters of Arapahoe counties. Other members of
+p023| the task force may be announced in the near future.
+p023| Although not a member of the Task Force, noted criminal defense attorney Barry Scheck will be
+p023| advising the Task Force as an expert in DNA evidence and other matters. Scheck is a professor at
+p023| the Cardosa Law School in New York. He is a private practice attorney and heads the Innocence
+p023| Project, which has used DNA evidence to exonerate 40 individuals wrongly convicted of crimes.
+p023| Scheck also is a commissioner for the New York State Commission on Forensic Science, which
+p023| regulates the work of state crime labs.
+p023| According to District Attorney Hunter, "As this case has proceeded, we have sought outside
+p023| expertise when it has been needed. We are entering a long-term strategy phase and the Expert
+p023| Prosecution Task Force will be a valuable asset and resource."
+p023| In addition to announcing the Expert Prosecution Task Force, Chief Tom Koby also stated: "We
+p023| have received the results of some evidence in this case. Specifically, the testing on the DNA
+p023| evidence has been completed by the Colorado Bureau of Investigations. We will now send the DNA
+p023| samples to Cellmark Laboratories for additional testing. These tests could take four to six weeks.
+p023| Let me remind you, the results of these tests, although important, are not the final piece of this
+p023| complex investigation."
+p023| Hunter and Koby both asserted, "This case does not lend itself to a quick solution and we are sure
+p023| everyone agrees that we need to be methodical and professional in our approach to ensure a
+p023| successful prosecution."
+p023| There have been no arrests, there are no arrests pending and police have not named any suspects
+p023| in the murder of JonBenet Ramsey.
+p023| -CITY-
+p023| FOR IMMEDIATE RELEASE
+p023| February 17, 1997
+p023| Contact:
+p023| Leslie Aaholm, Media Relations,
+p023| (303) 441-3090
+p023| Pager: (303) 441-3851, pager #4060
+=== p024 [layer] ===
+p024| Ramsey Case New Release Index
+p024| Statement from City of Boulder Media Releations
+p024| (Ramsey Update #29)
+p024| The Boulder Police Department's field investigation in the Roswell, Georgia area is expected to be
+p024| completed today. Our investigators plan to leave the area late tonight. No determination has been
+p024| made concerning possible return trips to the area.
+p024| Once completed today, our investigators will have:
+p024| 1. Conducted more than 20 formal police interviews this weekend, bringing to about 110 the
+p024| number of total interviews conducted in this case both in Colorado and out of state.
+p024| 2. Conducted more than 35 hours of interviews this weekend, all of which were either video
+p024| or audio taped. Some interviews were multi-hour interviews.
+p024| "Our two investigators in Georgia worked tirelessly this weekend and are taking the time they
+p024| need to get the job done professionally. The work in Roswell is another piece in the puzzle as our
+p024| investigators try to determine who killed JonBenet.
+p024| The weekend visit to Roswell was very focused and without distractions. The investigators
+p024| reinterviewed some people they talked to on their previous visit, talked to some new people, and
+p024| gathered some new information in an attempt to tie up some loose ends.
+p024| Police are not at the point in the investigation where any suspects can be named. Again, we want
+p024| to thank the Roswell community for their patience and especially thank our host agency, the
+p024| Roswell police department for their logistical support."
+p024| FOR IMMEDIATE RELEASE
+p024| February 20, 1997
+p024| Contact:
+p024| Leslie Aaholm/Kelvin McNeill
+p024| Media Relations / (303) 441-3090
+p024| Ramsey Case New Release Index
+p024| Ramsey Case #30 - Update for Feb. 20
+p024| Boulder police are not at a point in the investigation when possible suspects can be identified.
+p024| There are no arrests pending and the investigation continues day-to-day with 8 detectives working
+p024| on the case full-time.
+p024| The Boulder Police field investigative team, as you are aware, completed its work in Roswell, GA
+p024| on Monday, Feb. 17. The investigators had no contact with Mr. John Ramsey or Ms. Patricia
+p024| Ramsey during our coincidental visits to Georgia last weekend. We do not have specifics of who
+p024| else may or may not have been interviewed.
+p024| A formal interview with the Ramsey family has not been scheduled and no timeline has been
+p024| established for scheduling those interviews.
+=== p025 [layer] ===
+p025| The investigators have left Georgia and remain out of state. As a matter of policy, we cannot
+p025| provide an itinerary for the duration of their trip after leaving Georgia. Essentially, they are
+p025| pursuing additional information in the case in various other cities.
+p025| Police have conducted more than 115 formal interviews both in Colorado and out of state.
+p025| Police have received more than 600 letters and 1,840 telephone calls concerning the case.
+p025| Approximately 15% of these items require some form of follow-up by police.
+p025| The author of the letter which was postmarked in Shreveport, Louisiana, has not been positively
+p025| identified.
+p025| The cost of the investigation is currently being funded out of existing police and communication
+p025| department funds. City Manager Tim Honey is briefed daily on the case and the related fiscal
+p025| impacts. Should there be a need to request additional funds, the City Manager will present this
+p025| information to the City Council. The City Manager will, by the way, provide a comprehensive
+p025| report on various budgetary issues to the City Council in April.
+p025| FOR IMMEDIATE RELEASE
+p025| February 21, 1997
+p025| Contact:
+p025| Kelvin McNeill, Media Relations / (303) 441-3090
+p025| Ramsey Case New Release Index
+p025| Ramsey Case News Release #31
+p025| Death Report of Elizabeth Ramsey
+p025| The Boulder Police Department has removed the 1992 death report of Elizabeth Ramsey from the
+p025| JonBenet Ramsey homicide investigative file.
+p025| According Boulder Police Detective Commander John Eller, "The medical examiner's report on the
+p025| death of Elizabeth Ramsey was obtained from the Cook County, Illinois Medical Examiner's offices
+p025| early in our investigation. The document is a public record. The Cook County Chief Medical
+p025| Examiner and I have conferred and find it appropriate to be released. The report contains no
+p025| information which, if made public, would harm our investigation."
+p025| "It is unconscionable that some media factions have chosen, irresponsibly, to speculate publicly on
+p025| contents of the death report, and in so doing have caused renewed grief for friends and family
+p025| members of the deceased," added Commander Eller.
+p025| -CITY-
+p025| FOR IMMEDIATE RELEASE
+p025| March 6, 1997
+p025| Contact:
+p025| Leslie Aaholm/Kelvin McNeill
+p025| Media Relations / (303) 441-3090
+p025| Ramsey Case New Release Index
+=== p026 [layer] ===
+p026| Ramsey Case News Release #32
+p026| March 6 Update
+p026| Various items in the case have been sent to CellMark Diagnostics in Maryland for DNA testing. The
+p026| items were delivered on Tuesday, Feb. 28. The testing by CellMark could take up to six weeks for
+p026| results.
+p026| Boulder Police are in receipt of a third set of handwriting samples from Ms. Patricia Ramsey.
+p026| These items were collected by Boulder Police on Friday, Feb. 28. Police had difficulty obtaining
+p026| satisfactory samples because Ms. Ramsey is reported to have been taking medication since Dec.
+p026| 26.
+p026| Based on the information Boulder Police have to date, police are now able eliminate John Andrew
+p026| and Melinda Ramsey as a potential suspects. John Andrew and Melinda are being publicly cleared
+p026| of involvement to relieve them of stress caused by inappropriate speculation.
+p026| Boulder Detectives traveled to Roswell, Georgia for the express purpose of collecting conclusive
+p026| evidence that would allow us to eliminate John Andrew and Melinda from suspicion in this case.
+p026| Upon arrival, we were informed that John B. Ramsey had retained attorney James Jenkins in
+p026| Atlanta to represent Lucinda Johnson, Melinda and John Andrew. Mr. Jenkins declined to allow his
+p026| clients to speak with us. As a result, alternative sources of information had to be developed which
+p026| delayed our ability to publicly issue this information.
+p026| The Boulder Police internal investigation process which was initiated to examine a concern that
+p026| Detective Sgt. Larry Mason was involved in an unauthorized release of information has been
+p026| completed. The process has determined this concern to be unfounded.
+p026| -CITY-
+p026| FOR IMMEDIATE RELEASE
+p026| March 7, 1997
+p026| Contact:
+p026| Leslie Aaholm, Media Relations, (303) 441-3090
+p026| Ramsey Case New Release Index
+p026| Ramsey Update #33
+p026| (Sent out over AP wire)
+p026| Boulder Police today confirmed that a detective flew to Charlevoix, Michigan and executed a
+p026| search warrant at the Ramsey's summer home. The detective has returned to Colorado.
+p026| Information on the purpose of the search warrant or the results of that warrant will not be
+p026| available.
+p026| -CITY-
+p026| FOR IMMEDIATE RELEASE
+p026| March 10, 1997
+p026| Contact:
+p026| Leslie Aaholm/Kelvin McNeill
+p026| Media Relations / (303) 441-3090
+=== p027 [layer] ===
+p027| Ramsey Case New Release Index
+p027| Ramsey Case News Release #34
+p027| City confirms Dr. Lee's visit to Boulder
+p027| Boulder Police today confirmed that Dr. Henry Lee was in Boulder, Colorado on Saturday, March 8
+p027| and Sunday, March 9 to review material in the JonBenet Ramsey murder investigation.
+p027| Criminologist Dr. Henry Lee is the Director of the Connecticut State Police Lab. He is a member of
+p027| the JonBenet Ramsey homicide Expert Prosecution Task Force as an expert in the field of crime
+p027| scene reconstruction and evidence collection. He is assisting in this case with the support of
+p027| Connecticut Gov. John Rowland. Dr. Lee has since returned to Connecticut.
+p027| -CITY-
+p027| FOR IMMEDIATE RELEASE
+p027| March 20, 1997
+p027| Contact:
+p027| Leslie Aaholm/Kelvin McNeill
+p027| Media Relations / 303-441-3090
+p027| Ramsey Case New Release Index
+p027| Ramsey Case News Release #35
+p027| Update for March 20
+p027| Boulder Police have conducted more than 176 formal police interviews both in Colorado and out of
+p027| state. The investigation is on track and moving forward. Currently no police investigators are out
+p027| of state.
+p027| • The Colorado Bureau of Investigation (CBI) continues to analyze handwriting samples,
+p027| including those provided by Mrs. Patricia Ramsey. The Boulder Police Department has
+p027| given substantial samples to CBI for analysis and CBI is working on this analysis on a daily
+p027| basis. The examination of non-testimonial samples continues to be extended as new
+p027| samples are taken as needed and as police talk to other people who may have had access
+p027| to the crime scene.
+p027| • The material sent to Cellmark on March 4 is in the analysis process. Police will be advised
+p027| when the tests are completed. Typically these tests take four to six weeks to complete.
+p027| • Boulder Police did initiate a request to meet with the private investigators who have been
+p027| retained by the legal counsel for the Ramsey parents. Two of such meetings were held in
+p027| the past week. Boulder Police will talk with anyone who may have information of use in
+p027| this investigation.
+p027| • Police investigative expenses to date:
+p027| Total expenditures since Dec. 1996: $110,071.68
+p027| Some expenses include:
+p027| Police over time (thru 3/9/97) $63,336.86
+p027| 1,777 overtime hours in 1997
+p027| Travel (thru 2/28/97) $17,769.28
+=== p028 [layer] ===
+p028| Investigative (thru 3/1/97) $5,843.60
+p028| -CITY-
+p028| FOR IMMEDIATE RELEASE
+p028| April 3, 1997
+p028| Contact:
+p028| Leslie Aaholm, Media Relations, 441-3090
+p028| Ramsey Case New Release Index
+p028| Ramsey Briefing for April 3, 1997
+p028| Release #36
+p028| The following updates were presented at the weekly City of Boulder briefing on the Ramsey
+p028| investigation:
+p028| Cellmark Update
+p028| The District Attorney has sent formal authorization to Cellmark Diagnostics to proceed with the
+p028| testing of material sent on March 4. This authorization was sent once the Ramsey family declined
+p028| to have someone present at the testing. Testing at Cellmark has begun and normally this testing
+p028| takes a minimum of 6 weeks to complete.
+p028| Colorado Bureau of Investigation Update
+p028| The Colorado Bureau of Investigation is still conducting tests on material collected by Boulder
+p028| Police during this investigation. The CBI has been given substantial samples to analyze and that
+p028| work continues.
+p028| Status of the Investigation
+p028| Boulder Police and the DA's Office will be reviewing thousands of pages of material that has been
+p028| gathered during this case. Boulder Police continue to follow up on leads, conduct interviews. and
+p028| await test results from CBI and Cellmark. Boulder Police. The DA's Office and Police will consult
+p028| with other professionals as needed and they remain focused on the investigation into the death of
+p028| JonBenet Ramsey.
+p028| During this phase of the investigation we plan to discontinue our weekly updates and will instead
+p028| provide information in a written form.
+p028| -CITY-
+p028| FOR IMMEDIATE RELEASE
+p028| April 8, 1997
+p028| Contact:
+p028| Leslie Aaholm, Media Relations, (303) 441-3090
+p028| Ramsey Case New Release Index
+=== p029 [layer] ===
+p029| Ramsey Investigation Update #37
+p029| Boulder Police today confirmed that Detectives Steve Thomas and Ron Gosage visited Charlotte,
+p029| North Carolina to follow up on the Ramsey investigation. The detectives were in Charlotte April 6
+p029| and 7. Charlotte Police contacted Boulder Police following their arrest of John Brewer Eustice
+p029| because of similarities in his case and that of JonBenet Ramsey. Following an extensive interview
+p029| with Eustice, Detectives Thomas and Gosage were able to conclusively rule him out as a suspect in
+p029| the Ramsey case. Detective Commander John Eller adds, "We are appreciative of this help from
+p029| the Charlotte Police Department, as we have been of other law enforcement agencies throughout
+p029| this investigation."
+p029| Detectives from the Boulder Police Department are currently in the Atlanta area continuing to
+p029| gather information.
+p029| Eller explains, "Right now we're in an analytical phase of the investigation. As we read through
+p029| over 200 interviews and review material, our investigators will be in and out of state on a myriad
+p029| of tasks, but we're not going to provide an itinerary. We have indicated throughout this case that
+p029| we will talk to experts and interview people who may have information. That will occasionally
+p029| take us out of state. However, there have been instances where people decided not to talk with
+p029| our detectives because of the attention this case is receiving. Obviously, that does not help move
+p029| the case forward."
+p029| Other updates:
+p029| DNA testing continues at Cellmark Diagnostics in Maryland. Completion of tests and analysis is
+p029| expected in four to six weeks.
+p029| CRIMSTOPPERS continues to monitor calls on the Ramsey case. In Colorado, people with
+p029| information can call (303) 440STOP or from outside Colorado, call 18004443776.
+p029| -CITY-
+p029| FOR IMMEDIATE RELEASE
+p029| April 10, 1997
+p029| Contact:
+p029| Leslie Aaholm, Media Relations, 441-3090
+p029| Ramsey Case New Release Index
+p029| Statement Concerning Ramsey Case
+p029| (Ramsey Update #38)
+p029| "The Boulder Police Department has requested, through the District Attorney's Office, a fourth
+p029| handwriting sample from Patsy Ramsey and police expect that request to be accommodated in the
+p029| near term."
+p029| We have no additional information on this matter.
+p029| -CITY-
+=== p030 [layer] ===
+p030| FOR IMMEDIATE RELEASE
+p030| April 15, 1997
+p030| Contact:
+p030| Contact: Leslie Aaholm, 441-3090
+p030| Ramsey Case New Release Index
+p030| Fifth Handwriting Sample Requested
+p030| (Ramsey Update #39)
+p030| The Boulder District Attorney and Boulder Police Department have made a request for a fifth
+p030| handwriting sample from Patsy Ramsey and have set forth reasons for that request. Lawyers for
+p030| the Ramsey family are considering the appropriateness of this request.
+p030| -CITY-
+p030| (Note: There is no additional information on this issue at this time.)
+p030| FOR IMMEDIATE RELEASE
+p030| April 16, 1997
+p030| Contact:
+p030| Leslie Aaholm, Media Relations, 303-441-3090
+p030| Ramsey Case New Release Index
+p030| Ramsey Update April 16 (#40)
+p030| • Expenses incurred by the Boulder Police Department through March 30, 1997 are $119,141.
+p030| This includes $21,377 expended in December 1996 and an additional $97,763 through
+p030| March 30, 1997. The 1997 expenditures include: $69,406 for overtime; $18,506 for travel
+p030| and $9,851 for investigative expenses.
+p030| • In response to media inquiries and to clarify inaccurate statements, Boulder Police Chief
+p030| Tom Koby has the following statement:
+p030| • "Mr. and Mrs. Fleet White, Jr. are not suspects in the JonBenet Ramsey murder
+p030| investigation. They are considered key witnesses. The Boulder Police Department
+p030| appreciates the full cooperation they have received from the Whites since the beginning of
+p030| their investigation. I feel this response is necessary due to the inaccurate portrayal of Mr.
+p030| and Mrs. White in certain media publications."
+p030| • The request by the Boulder District Attorney's Office and Boulder Police Department for a
+p030| fifth handwriting sample from Patsy Ramsey is still being considered by lawyers for the
+p030| Ramsey family. Colorado Bureau of Investigation continues to analyze samples previously
+p030| submitted.
+=== p031 [layer] ===
+p031| • All Police investigators have returned to Boulder following out-of-state trips to conduct
+p031| interviews and gather additional information.
+p031| • The DNA testing continues at Cellmark. Testing began the week of March 31 and is
+p031| expected to take four to six weeks to complete.
+p031| -CITY-
+p031| FOR IMMEDIATE RELEASE
+p031| April 23, 1997
+p031| Contact:
+p031| Leslie Aaholm, Media Relations, 441-3090
+p031| Ramsey Case New Release Index
+p031| Boulder Police Department Response
+p031| To Ramsey Attorney's Letter of 4/23/97
+p031| (Ramsey Update #41)
+p031| The Boulder Police Department has been interested in conducting interviews with John and
+p031| Patricia Ramsey since the murder of their daughter, JonBenet Ramsey. To date, there have been
+p031| three specific attempts to schedule interviews with the Ramseys.
+p031| The first attempt was immediately following the murder. It was the Boulder Police Department's
+p031| expectation that John and Patricia Ramsey would provide interviews prior to leaving Boulder to
+p031| attend their daughter's funeral in Atlanta. However, Police were advised by the Ramseys that
+p031| they had no intention of talking to Police prior to taking the body to Atlanta to be buried.
+p031| Police were reluctant to release JonBenet's body because they were not sure all the necessary
+p031| forensic work had been completed nor had they had an opportunity to discuss the circumstances
+p031| of JonBenet's death with the parents. The body was released to the Ramseys within 24 hours of
+p031| their request.
+p031| The second attempt to obtain an interview was in January. Police had identified the terms of a
+p031| productive interview and the response from the Ramsey attorney's, on less than a one-day's
+p031| notice, was that they would be willing to present John and Patricia Ramsey only under the
+p031| following conditions:
+p031| • That the interviews be done together.
+p031| • That the interviews be conducted at the Ramsey's attorney's office.
+p031| • That Patricia Ramsey's doctor be present during the interview.
+=== p032 [layer] ===
+p032| • That the attorney's would specify which Boulder Police Department Officers would
+p032| conduct the interview.
+p032| • That the interview with Patricia Ramsey would not be more than one hour.
+p032| These conditions were totally unacceptable to the Boulder Police Department.
+p032| The third effort to obtain interviews with the Ramseys has occurred over the last few weeks. In an
+p032| effort to move the interview process forward, the Boulder Police agreed to consider deviating
+p032| from their normal interview procedures. The last offer of conditions received by the Boulder
+p032| Police Department from the Ramseys was reviewed with the FBI's Child Abduction and Serial Killer
+p032| Unit and based on their advice Police concluded that the conditions were unacceptable. As a
+p032| result of this review, the times that had been scheduled for an interview were canceled because it
+p032| was felt the interviews would not be productive.
+p032| The Boulder Police continue to request interviews with John and Patricia Ramsey, and their
+p032| reluctance to provide witness information continues to hinder the Police investigation into the
+p032| murder of their daughter.
+p032| Boulder Police remain willing to discuss conditions for a productive interview.
+p032| -CITY-
+p032| FOR IMMEDIATE RELEASE
+p032| April 30, 1997
+p032| Contact:
+p032| Leslie Aaholm, Media Relations, 441-3090
+p032| Ramsey Case New Release Index
+p032| Statement from Boulder Police Chief Tom Koby and
+p032| Boulder County District Attorney Alex Hunter
+p032| (Ramsey Update #42)
+p032| Two Boulder police detectives today conducted interviews with John and Patricia Ramsey at the
+p032| Offices of the Boulder County District Attorney.
+p032| Also present for the interviews were a representative from the Boulder County District Attorney’s
+p032| Office, an attorney for the Ramsey family, and a Ramsey family investigator. The interviews began
+p032| at 8 a.m.
+p032| Conditions of the interviews met the specifications outlined last week by the Boulder Police
+p032| Department:
+p032| 1. John and Patricia Ramsey would be interviewed separately.
+p032| 2. Patricia Ramsey would be interviewed first.
+=== p033 [layer] ===
+p033| 3. There would be an open-ended time frame for the interviews, with reasonable breaks.
+p033| 4. The interviews would be tape recorded.
+p033| 5. The interviews would be conducted by two Boulder police detectives selected in
+p033| consultation with District Attorney Hunter. Each interviewee would be accompanied by
+p033| his/her attorney.
+p033| 6. The location of the interviews would be acceptable to the Boulder Police Department.
+p033| Neither the Boulder Police Department nor the Boulder County District Attorney’s Office will
+p033| comment further on today’s interviews.
+p033| -CITY-
+p033| FOR IMMEDIATE RELEASE
+p033| May 12, 1997
+p033| Contact:
+p033| Suzanne Laurion, District Attorney’s Office,
+p033| 441-4702 or 530-9242
+p033| Ramsey Case New Release Index
+p033| District Attorney reacts to Ramsey Ad:
+p033| Redaction of autopsy report extended
+p033| (Ramsey Release #43)
+p033| There follows a letter from Boulder District Attorney Alex Hunter responding to the Ramsey's ad
+p033| in the May 11, 1997 Boulder Daily Camera.
+p033| Second, is the petition from the Boulder County Coroner to extend the redaction of the autopsy
+p033| report in the JonBenet Ramsey case. The District Court finds that the existing order restricting
+p033| disclosure should be continued until the Court has ruled on the Coroner’s Petition.
+p033| We will have no additional comment on these issues.
+p033| -CITY-
+p033| Note: For a copy of this correspondence
+p033| contact Suzanne Laurion,
+p033| District Attorney's Office
+p033| at 441-4702 or 530-9242
+p033| FOR IMMEDIATE RELEASE
+p033| May 15, 1997
+p033| Contact:
+p033| Leslie Aaholm, Media Relations, 441-3090
+=== p034 [layer] ===
+p034| Ramsey Case New Release Index
+p034| RAMSEY UPDATE #44
+p034| • Boulder Police received DNA test results from Cellmark Diagnostics on Tuesday, May 13.
+p034| This material was sent to Cellmark on March 4, 1997; tests began the week of March 31.
+p034| There will be no additional information provided on the content of the test results by the
+p034| Boulder Police.
+p034| • Boulder Police Detectives Melissa Hickman and Jane Harmer were in Tucson, Arizona this
+p034| week to conduct a pre-arranged interview with Kim Ballard. This interview had been
+p034| arranged through the Tucson Police Department, however, after waiting four hours to
+p034| conduct the interview, Ms. Ballard declined to be interviewed. This was the second
+p034| attempt by Boulder Police to interview Ms. Ballard; there will be no additional attempts to
+p034| interview her. According to Detective Commander John Eller, "At this point, we would
+p034| have to consider anything Ms. Ballard may say as suspect. We don't plan to set up other
+p034| interviews with her."
+p034| • Police are still requesting a fifth handwriting sample from Patricia Ramsey. This request is
+p034| being coordinated through the Boulder District Attorney's Office.
+p034| • Boulder Police are in the in the process of analyzing and evaluating over 13,000 pages of
+p034| transcripts and various test results. During this phase of the investigation there will be a
+p034| core group of five Boulder Police detectives, two to four attorney's from the Boulder DA's
+p034| Office, and two investigators from the DA's Office dedicated to this case.
+p034| Since January 1, 1997, 470 cases have been assigned to the detective division for follow-up; 364
+p034| have been completed. There are 111 cases that merit follow-up, which have not been assigned
+p034| due to the Ramsey investigation, the investigation of last Friday's murder of Ruediger Jakob-
+p034| Chien, and other critical cases. Adds Eller, "We need to work other important cases and thus have
+p034| reassigned some officers. Should there be a need for more assistance on the Ramsey investigation,
+p034| we will call in officers as needed."
+p034| NOTE TO MEDIA: Unless otherwise warranted, media inquiries will be responded to between 9
+p034| a.m. and 5 p.m. (MST), Monday through Friday.
+p034| -CITY-
+p034| FOR IMMEDIATE RELEASE
+p034| May 20, 1997
+p034| Contact:
+p034| Leslie Aaholm, Media Relations, 441-3090
+p034| Suzanne Laurion, District Attorney's Office,
+p034| 441-4702 or 530-9242
+p034| Ramsey Case New Release Index
+=== p035 [layer] ===
+p035| Fifth handwriting sample obtained
+p035| (Ramsey Release #45)
+p035| A fifth handwriting sample was obtained today from Patricia Ramsey. Attorneys for Mrs. Ramsey
+p035| and representatives from the Boulder Police Department and District Attorney's Office were
+p035| present, along with a handwriting expert from the Colorado Bureau of Investigation.
+p035| No additional comment on this matter will be provided
+p035| -CITY-
+p035| NOTE TO MEDIA:
+p035| There follow 20 pages of material including:
+p035| • Judge Glowinsky's ruling to deny the Motion for Stay Pending Appellate Review
+p035| • Statement from Deputy Boulder Co. Attorney Madeline Mason
+p035| • Complete Motion for Temporary Stay
+p035| NOTE: for the above material contact Suzanne Laurion,
+p035| District Attorney's Office at 441-4702 or 530-9242
+p035| FOR IMMEDIATE RELEASE
+p035| May 22, 1997
+p035| Contact:
+p035| Leslie Aaholm
+p035| Ramsey Case New Release Index
+p035| Arrest made in theft of log pages
+p035| (Ramsey release #46)
+p035| Boulder Police today arrested James Michael Thompson (DOB: 9/23/63) on charges of theft under
+p035| $100 and criminal mischief related to the theft of log pages from the morgue at Boulder
+p035| Community Hospital.
+p035| Thompson, who resides at 25 16th Avenue, Room 512, Denver was formally charged by Boulder
+p035| Police at 2:42 today. His bond has been set at $1,000.
+p035| Motion Filed to Continue Seal on Ramsey Search Warrants
+=== p036 [layer] ===
+p036| The District Attorney's Office, late this afternoon, filed a motion and supporting brief to continue
+p036| in effect the order sealing warrants, affidavits, returns, inventories, and other documents
+p036| submitted in connection with the warrants.
+p036| A copy of the motion can be obtained at the Centeral Records office, 1777 Broadway
+p036| -CITY-
+p036| FOR IMMEDIATE RELEASE
+p036| CITY OF BOULDER, COLORADO
+p036| June 12, 1997
+p036| Contact:
+p036| Leslie Aaholm, Media Relations, 441-3090
+p036| Ramsey Case New Release Index
+p036| Boulder Police to ask for investigation of
+p036| possible theft of computer documents
+p036| Ramsey Update # 47
+p036| Boulder Police have asked for an investigation by the Colorado Bureau of Investigation into a
+p036| possible theft of computer documents from a police department computer located in the
+p036| combined offices of the Boulder County District Attorney and the Boulder Police Department. This
+p036| is the "war room" used by investigators assigned to the investigation of the JonBenet Ramsey
+p036| murder.
+p036| The police department has confirmed that someone gained access to a computer containing
+p036| Ramsey case information at approximately 1 a.m. on Saturday, June 7. The office was protected
+p036| by electronic security and there were no signs of forced entry. Boulder police detectives
+p036| discovered an anomaly in the computer on Monday morning, June 9 and immediately called for
+p036| technical assistance. An assessment, conducted by in-house technicians from the police
+p036| department and the city's information technology services department, determined the likelihood
+p036| that a theft of information had occurred.
+p036| Technicians from the Colorado Bureau of Investigation were asked to begin an investigation and
+p036| have made a preliminary examination of the computer equipment that was accessed. They are in
+p036| the process of conducting further tests. It is not known at this time whether specific information
+p036| has been removed or not.
+p036| Boulder police have hard-copies of the information contained on the computer, however there will
+p036| be additional work required to verify the accuracy of all computerized reports. Electronic copies
+p036| will need to be compared against hard copies for any evidence of tampering. According to
+p036| Detective Commander John Eller, "We don't believe anything has been lost, but we don't know
+p036| what, if anything, has been copied. Whether this will have an impact on this case depends on the
+p036| outcome of the investigation."
+p036| Additional steps have been taken since this discovery to upgrade the security on individual
+p036| computers and Commander Eller has asked the investigators to work with the DA's Office on
+p036| trying to quickly improve security on the room.
+p036| Police moved into the "war room" on June 2. People assigned to this office from the Boulder
+p036| Police department include one detective supervisor and four detectives. Two attorneys from the
+=== p037 [layer] ===
+p037| District Attorney's Office, one investigator "on loan" from the Sheriff's Office, and a third
+p037| investigator from the DA's office also are assigned to this room
+p037| -CITY-
+p037| FOR IMMEDIATE RELEASE
+p037| June 17, 1997
+p037| Contact:
+p037| Leslie Aaholm, Media Relations, 441-3090
+p037| Ramsey Case New Release Index
+p037| Police Re-enter Ramsey's Boulder Home
+p037| (Ramsey Update #48)
+p037| Ramsey Home
+p037| Boulder Police today confirmed they intend to re-enter the home of John and Patricia Ramsey
+p037| later this month. The primary purpose is to develop an architectural model of the home to assist
+p037| in the investigation and presentation of the case. The Ramsey's have consented to this re-entry by
+p037| the Boulder Police and a search warrent will not be required.
+p037| Handwriting Sample
+p037| Boulder Police have not received the technicians report from the Colorado Bureau of Investigation
+p037| relating to their analysis of the fifth handwriting sample provided by Patricia Ramsey. Tests
+p037| continue and the results will be sent to the Boulder Police Department upon completion.
+p037| -CITY-
+p037| FOR IMMEDIATE RELEASE
+p037| June 26, 1997
+p037| Contact:
+p037| Leslie Aaholm, Media Relations, 441-3090
+p037| Ramsey Case New Release Index
+p037| CBI Concludes Investigation of Computers
+p037| (Ramsey Update #49)
+p037| The Colorado Bureau of Investigation today provided an oral report to Boulder Police Chief Tom
+p037| Koby, Boulder District Attorney Alex Hunter and Detective Commander John Eller on the findings
+p037| of their investigation into possible computer tampering. CBI Agent in Charge Mark Wilson's
+p037| investigation has concluded the problem was equipment failure, not human intervention, and that
+p037| no crime was committed.
+p037| CBI conducted interviews with all people who have access to information, took the computer
+p037| apart for examination, and fingerprinted the inside and outside of the computer. A complete
+p037| computer analysis by CBI's computer crime division showed there was an intermittent short circuit
+p037| in the battery back-up to the CMOS BIOS chip (this is the chip that supplies key memory functions
+=== p038 [layer] ===
+p038| such as time, date and password to the computer). The resulting loss of power made it appear as
+p038| if there might have been improper access of the computer.
+p038| The power lapse was caused by a malfunction in the computer. CBI experts determined this was
+p038| not an electrical power surge or a weather related phenomenon. In the course of the investigation
+p038| all the computers were examined and all electrical connections were checked.
+p038| Both Chief Koby and Boulder District Attorney Hunter said, "We appreciate the great work of the
+p038| Colorado Bureau of Investigation in this instance. They were quick to respond and reach a
+p038| resolution. This incident needed to be investigated and we're relieved that the investigation
+p038| hasn't been compromised. We have an outstanding group of officers working together and they
+p038| will continue to work together as the analysis of this case continues."
+p038| The Colorado Bureau of Investigation was called in on June 13 and they began investigating and
+p038| interviewing people on June 16. In the course of their investigation, they eliminated the
+p038| possibility of burglary or any breach of security.
+p038| -CITY-
+p038| FOR IMMEDIATE RELEASE
+p038| June 30, 1997
+p038| Contact:
+p038| Leslie Aaholm, Media Relations, 441-3090
+p038| Ramsey Case New Release Index
+p038| Boulder Police and DA Investigators
+p038| Re-Enter Ramsey Home
+p038| (Ramsey Update #50)
+p038| Members of the Boulder Police Department and District Attorney investigators, accompanied by
+p038| Colorado Bureau of Investigation personnel, today went back into the Ramsey house. Earlier the
+p038| Ramsey's had consented to police re-entering the home without a search warrant.
+p038| The reason for going back into the home is to take measurements to build an architectural model.
+p038| The model will be used for the case presentation to the DA for a filing decision at some point and
+p038| ultimately for use in a court presentation. Investigators also are re-photographing some areas of
+p038| the house from different angles and in different light and may role play some scenarios.
+p038| Investigators may be in the home for up to a week.
+p038| In other developments:
+p038| • Boulder Police have received the report of the handwriting analysis from CBI. The results
+p038| of the analysis remain part of the ongoing investigation.
+p038| • A detective is assigned to the investigation of possible unauthorized access of confidential
+p038| computer files at the Boulder County Department of Social Services and a number of
+p038| interviews will be conducted in the near future. At this time, there doesn't appear to be
+p038| anything missing.
+=== p039 [layer] ===
+p039| -CITY-
+p039| Note: Information on issues in the courts related to this case can be obtained on a recorded
+p039| message at (303) 441-1620.
+p039| FOR IMMEDIATE RELEASE
+p039| July 3, 1997
+p039| Contact:
+p039| Leslie Aaholm, Media Relations, 441-3090
+p039| Ramsey Case New Release Index
+p039| Police Conclude Work at Ramsey Home
+p039| (Ramsey Update #51)
+p039| Members of the Boulder Police Department and District Attorney investigators, accompanied by
+p039| Colorado Bureau of Investigation personnel, are expected to conclude their work at the Ramsey
+p039| home today (July 3).
+p039| According to Detective Commander John Eller Police, "We accomplished the work we intended to
+p039| do which included taking measurements to build an architectural model, re-photographing some
+p039| areas of the house from different angles and in different light, and role playing some scenarios.
+p039| We are pleased with the results of our work in the Ramsey home."
+p039| -CITY-
+p039| Note to Media: There will be no PIO responding to Ramsey questions until Monday, July 7. Have a
+p039| good July 4th!
+p039| FOR IMMEDIATE RELEASE
+p039| Aug. 1, 1997
+p039| Contact:
+p039| Leslie Aaholm, Media Relations, 441-3090
+p039| Ramsey Case New Release Index
+p039| Police to Work with Legal Experts to
+p039| Prepare Ramsey Case
+p039| (Ramsey Update #52)
+p039| The Boulder Police Department is confirming that three prominent Colorado attorneys have been
+p039| engaged to provide legal advice in connection with the Ramsey investigation. The attorneys
+p039| Richard N. Baer, of Sherman & Howard, L.L.C., Dan Hoffman, of McKenna & Cunio, and Robert N.
+p039| Miller, of LeBoeuf, Lamb, Greene & MacRae, L.L.P., were approached by detectives and asked to
+p039| assist in this matter.
+p039| Boulder Police Chief Tom Koby, Commander John Eller, and the investigators assigned to the
+p039| Ramsey homicide investigation met with Hoffman, Miller and Baer at the Boulder Police
+p039| Department on Thursday, July 24, to discuss the possibility of such a partnership and the scope of
+p039| services that might be provided. That afternoon, Koby and Eller met with District Attorney Alex
+=== p040 [layer] ===
+p040| Hunter and advised him of their intent to hire this group of attorneys. Hunter endorsed the action,
+p040| and police confirmed their intention to accept the pro bono services of Miller, Baer and Hoffman.
+p040| According to Eller, "We have begun discussing the components of the case with our attorneys.
+p040| They are committed to this case for the duration, and we are extremely pleased and grateful for
+p040| their interest and assistance." In response to early inquiries regarding the motivation for seeking
+p040| out additional legal assistance on the case, Eller stated, "The investigators assigned to this case
+p040| have diligently and quietly conducted their investigation into this homicide. They have from the
+p040| beginning sought out the very best consultation available in a number of disciplines, seeking
+p040| experts in forensics, law, medicine, psychology and numerous technological fields. The addition of
+p040| these prominent and civic-minded attorneys to provide legal advice is in character with how we
+p040| have approached our work in this case.
+p040| "Miller, Baer and Hoffman bring an incredible amount of experience in criminal law and complex
+p040| civil litigation to this case, added Eller.
+p040| -CITY-
+p040| FOR IMMEDIATE RELEASE
+p040| August 19, 1997
+p040| Contact:
+p040| Leslie Aaholm, Media Relations, 441-3090
+p040| Ramsey Case New Release Index
+p040| Ramsey Investigation Expenses
+p040| (Ramsey Release #53)
+p040| 1996 expenditures related to Ramsey Homicide Investigation:
+p040| Item Cost
+p040| Overtime Expenses (604.75 Hrs.) $ 20,340.80
+p040| Travel Expenses $ 248.38
+p040| Investigative Expense $ 788.55
+p040| Total Expenditures for 1966 $ 21,377.73
+p040| 1997 Expenditures related to Ramsey Homicide Investigation:
+p040| Item Cost
+p040| Overtime Expense through 7-27-97 P.P. #15 2,855.25 hours $ 98,734.77
+p040| Travel Expenses through 8-15-97 $ 25,494.80
+p040| Investigative Expense through 8-15-97 $ 17,406.60
+p040| Total Expenditures for 1997 $ 141,636.80
+=== p041 [layer] ===
+p041| Total expenditures related to Ramsey Homicide
+p041| for 1996 & 1997:
+p041| $ 163,014.53
+p041| (Does not include on-duty costs of investigation)
+p041| -CITY-
+p041| FOR IMMEDIATE RELEASE
+p041| Sept. 4, 1997
+p041| Contact:
+p041| Leslie Aaholm, Media Relations, 441-3090
+p041| Ramsey Case New Release Index
+p041| Statement from the Boulder Police:
+p041| (Ramsey Update #54)
+p041| The Boulder Police Department is responding to questions raised concerning possible leaks in the
+p041| Ramsey investigation. At this time there is no evidence that this has occurred within the police
+p041| department, and to initiate an internal inquiry would be extremely disruptive to our criminal
+p041| investigation.
+p041| We have put numerous security controls in place and continuously scrutinize these controls. Our
+p041| number one priority continues to be the successful completion of this investigation for
+p041| prosecution.
+p041| The Boulder police have not responded to speculation about this case and do not intend to do so
+p041| now. There will be no additional official response on this issue.
+p041| -CITY-
+p041| FOR IMMEDIATE RELEASE
+p041| September 26, 1997
+p041| Contact:
+p041| Leslie Aaholm, Media Relations, 441-3090
+p041| Jennifer Bray, Media Relations, 441-3090
+p041| Ramsey Case New Release Index
+p041| No Ethical Problem or Conflict of Interest Issues
+p041| Involving Outside Attorneys
+p041| Police Chief Koby Clears Up
+p041| Misstatements in News Coverage
+p041| (Ramsey Update #55)
+p041| Because of blatant misstatements contained in recent news media coverage, Boulder Police Chief
+p041| Tom Koby feels compelled to clear up what appears to be much confusion regarding the three
+p041| outside attorneys asked by the Boulder Police to serve as counsel to them regarding their work on
+p041| the Ramsey case.
+=== p042 [layer] ===
+p042| As stated in the Boulder Police Department's news release (Attached) on August 1, 1997, these
+p042| three individuals (Richard N. Baer, of Sherman & Howard, L.L.C.; Daniel S. Hoffman, of McKenna
+p042| & Cunio; and Robert N. Miller of LeBoeuf, Lamb, Greene & MacRae, L.L.P.) Were approached by
+p042| the Boulder Police Department. According to Chief Koby, "These three attorneys were asked by
+p042| our Department if they would be interested in counseling members of our team. As a result, all
+p042| three have worked diligently with us over the past several months."
+p042| After being invited to participate, a meeting to discuss their assistance was held at the Police
+p042| Department. In attendance at that meeting was Chief Koby, Commander Eller and the entire
+p042| Police team investigating the JonBenet Ramsey murder.
+p042| At that meeting, Mr. Miller and Mr. Hoffman opened by making a full disclosure to everyone
+p042| present about their relationships with the law firm of Haddon, Morgan & Foreman . Not a single
+p042| member of the Police team believed that relationship presented any ethical problems or conflicts
+p042| of interest. "Indeed, the investigating team was pleased and excited about having the assistance
+p042| of three such highly qualified and experienced lawyers. There were no surprises." said Koby.
+p042| As the Boulder City Attorney was later drafting a formal letter for the arrangement, the
+p042| relationship between the attorneys and the Haddon law firm was once again fully disclosed. He
+p042| did not believe there was any conflict of interest.
+p042| According to Koby, "During the last two months, these three extremely competent lawyers have
+p042| provided a great deal of time and valuable advice and counsel to the Ramsey investigation team -
+p042| and on a voluntary, pro bono basis."
+p042| "Instead of criticism, these three talented professionals deserve praise for their commitment to
+p042| the community and their civic contribution."
+p042| -- CITY --
+p042| FOR IMMEDIATE RELEASE
+p042| October 8, 1997
+p042| Contact:
+p042| Leslie Aaholm, Media Relations, 441-3090
+p042| Ramsey Case New Release Index
+p042| News Conference Scheduled for Friday, Oct. 10
+p042| (Ramsey Update #57)
+p042| Boulder Police Chief Tom Koby will hold a news conference to provide an update on the Ramsey
+p042| investigation including some re-organization of staff and related issues. There are no arrests
+p042| pending and police have not named any suspects.
+p042| WHEN: Friday, Oct. 10 - 10 a.m.
+p042| WHERE: Boulder City Council Chambers
+p042| Municipal Building
+=== p043 [layer] ===
+p043| 1777 Broadway (at Broadway and Canyon)
+p043| Boulder, CO
+p043| Please note the following logistical items:
+p043| 1. Satellite trucks must be in the parking area by 9 a.m., and parking is available on a first
+p043| come, first served basis.
+p043| 2. Two pool television cameras will be allowed in the Council Chambers. One camera will be
+p043| a fixed shot on the podium and the second camera will provide cut-away shots of the
+p043| audience. KUSA Channel 9 will provide the pool cameras and provide a feed to Denver
+p043| TelePort. Contact Denver Teleport at 303-397-4100. NO OTHER TELEVISION CAMERAS
+p043| WILL BE ALLOWED IN COUNCIL CHAMBERS.
+p043| 3. Space in Council Chambers is limited to about 150 seats.
+p043| 4. Satellite trucks and other media vehicles may remain parked in the Municipal complex
+p043| area for up to 2 hours following the news conference, after which time all parking
+p043| regulations will be enforced.
+p043| Boulder Municipal Cable Channel 8 will carry the news conference live at 10 a.m. and will re-air
+p043| the news conference at 6 p.m. on Friday, Oct. 10.
+p043| -CITY-
+p043| FOR IMMEDIATE RELEASE
+p043| October 10, 1997
+p043| Contact:
+p043| Leslie Aaholm, Media Relations, (303) 441-3090
+p043| Ramsey Case New Release Index
+p043| Boulder Police Chief Tom Koby’s
+p043| Remarks to Media on Oct. 10, 1997
+p043| (Ramsey Update #58)
+p043| "I am adding personnel to the investigation. We will have three additional investigators reassigned
+p043| to the case: Carey Weinheimer, Kim Stewart, and Michael Everett. All of them were involved in
+p043| the initial days of the case and I feel are needed to give us enough resources to get the work
+p043| completed.
+p043| I have made the assessment that more resources are necessary after being briefed by the team
+p043| upon their return from their meetings with the F.B.I. in Quantico. At those meetings we gained a
+p043| confirmation of the quality of the work which has been done to date. We also had time to get
+p043| really clear about the work that is still needed to complete this investigation.
+p043| I am also assigning Commander Mark Beckner, to work full time with Sergeant Tom Wickman, to
+p043| manage the investigators. Commander Beckner will be assuming this responsibility from
+=== p044 [layer] ===
+p044| Commander John Eller who has had to split his time between this case and the ongoing day to day
+p044| work in the Investigative Bureau. Commander Eller will be able to focus his full attention on all
+p044| the other investigations that we are attempting to manage in his division. These include the
+p044| ongoing investigation of the spring riots, other ongoing homicide investigations, the recent surge
+p044| in drug related deaths, and many other criminal investigations that we are trying to manage with
+p044| the staff available.
+p044| I am also relocating the investigative team back to the Public Safety Building for now and intend
+p044| to manage the case in a more traditional police/prosecutor relationship. A more traditional
+p044| relationship is one where the staff of the District Attorney are available to advise us, but are not
+p044| involved in the day to day investigation of the case.
+p044| Our purpose continues to be staying focused on getting the work done in order that a
+p044| determination can be made whether we have a case to present to the District Attorney for
+p044| prosecution. Although this has been our focus from the beginning, I think it is obvious to everyone
+p044| that we have been scrutinized on this case from day one by the media to a degree seldom, if ever,
+p044| experienced in any other case. This had made a difficult investigation even more stressful for all
+p044| of those involved and our agencies.
+p044| My restructuring of this investigation is being done to serve two specific purposes:
+p044| 1. I intend to see that we finish the work we have started in a professional way that this
+p044| department and this community can be proud of.
+p044| 2. I intend to see that we do everything possible to bring this case to a successful
+p044| prosecution.
+p044| General Issues:
+p044| What is the quality of the investigation?
+p044| In spite of all of the speculation about this issue, the work done on this case by the members of
+p044| both the police department the District Attorney's Office is of a very high caliber.
+p044| Were there mistakes made on the case in the early hours following the reporting of the case?
+p044| The officers and detectives who first went to the Ramsey residence responded to the report of a
+p044| kidnapping, and did what was necessary to manage a kidnapping situation.
+p044| Those involved in this first day also were able to transition the focus once we understood that we
+p044| were really dealing with a homicide. It is accurate to say that if we had it to do all over again we
+p044| would do it differently. It is also accurate to say that we responded well to what we thought we
+p044| were confronted with. Remember, this is a one of a kind case. There are few, if any, agencies
+p044| that would have done it differently than we did in those first few hours.
+p044| We all know in this business that you have to deal with what is in front of you with an eye to what
+p044| is possible outside your immediate situation. What was in front of us was a kidnapping. We
+p044| pursued that until we understood we had something different.
+p044| Has the Boulder Police Department tried to present the Boulder District Attorney's Office with a
+p044| warrant for the arrest of anyone in this case?
+p044| No, we do not yet have a case that would warrant the pursuit of an arrest.
+=== p045 [layer] ===
+p045| Is an arrest in this case going to be made?
+p045| We will know that when we get the work done. We have not finished the work.
+p045| What is the relationship between the District Attorney's Office and the Boulder Police
+p045| Department?
+p045| Our relationship is strained. In the Criminal Justice System there is often tension between the
+p045| police and the prosecutors. This is to be expected. Remember, the Criminal Justice System by
+p045| design is an adversarial system. People often disagree.
+p045| From the beginning of this investigation there have been disagreements between the investigators
+p045| and the prosecutors. These disagreements have generally been in two areas. First has been in the
+p045| approach to this investigation with respect to dealing with all of the possible suspects. One side of
+p045| the investigation has favored a hard line on pursuing this matter. The other has been supportive of
+p045| a less antagonistic approach.
+p045| Both of these approaches are legitimate. They both set a tone and are workable. Boulder County's
+p045| approach to most matters over the years has been to follow the second and it has worked quite
+p045| well for this community. In this case there was and still is a difference of opinion about which is
+p045| more appropriate.
+p045| The second major area of disagreement has been over the management of the media. Whereas
+p045| both the District Attorney and I believe strongly in being open with the press, in this case we have
+p045| had differing opinions on the proper course to follow. My position, as you know, has been to be
+p045| very close with the information. The District Attorney has felt a need to be more communicative.
+p045| Again, both approaches are viable. Our difference of opinion on this matter has added to the
+p045| strain.
+p045| These differences are normal and usually manageable. However, in the pressure cooker
+p045| environment that we have been working in the last nine months small things get exaggerated and
+p045| create difficulties.
+p045| I know that you have more issues that you would like me to respond to and I will try to
+p045| accommodate you. But before I do that let me reiterate one thing: There are many hardworking
+p045| dedicated police officers, prosecutors, attorneys, lab people and others working on this case. All
+p045| of us are doing our best, under difficult circumstances, to find the person or persons responsible
+p045| for the death of JonBenet. We are dedicated to this case.
+p045| Thank you."
+p045| -CITY-
+p045| FOR IMMEDIATE RELEASE
+p045| October 10, 1997
+p045| Contact:
+p045| Leslie Aaholm, Media Relations, (303) 441-3090
+p045| City Web site: www.bouldercolorado.gov
+p045| Ramsey Case New Release Index
+=== p046 [layer] ===
+p046| Boulder Police Commander Mark Beckner
+p046| to manage Ramsey investigation
+p046| (Ramsey Update #59)
+p046| Boulder Police Chief Tom Koby today announced Commander Mark Beckner would be managing the
+p046| Ramsey investigation on a full-time basis effective immediately. Beckner, 41, joined the Boulder
+p046| Police Department in June, 1978 and was promoted to commander in May, 1994.
+p046| Following three years as an officer in the department, Beckner worked in property crimes in the
+p046| detective division from 1981 to 1983. He was promoted to sergeant in 1983. From 1983 to 1986 he
+p046| was a patrol sergeant and was involved in tactical field training. From Jan., 1987 to Jan., 1989, he
+p046| was in charge of the tactical patrol team, handling undercover investigations, bank robberies,
+p046| criminal trespass cases, drug crimes, and burglaries. From 1989 to 1991 he was in the patrol
+p046| division and from Jan., 1991 to Oct., 1991 he was the traffic supervisor. From Oct., 1991 to 1994,
+p046| Becker was the department's internal affairs investigator. In May, 1994 he was promoted to
+p046| commander and served as the watch 2 patrol commander until the present. From May, 1994 to
+p046| Sept., 1997 he also served as the SWAT commander.
+p046| Beckner said, "I intend to spend the next couple of weeks reviewing the Ramsey case with our
+p046| investigative team. This is a good team and we're committed to moving the case forward as best
+p046| we can."
+p046| -CITY-
+p046| FOR IMMEDIATE RELEASE
+p046| Dec. 3, 1997
+p046| Contact:
+p046| Leslie Aaholm, Media Relations, (303) 441-3090
+p046| Ramsey Case New Release Index
+p046| Ramsey Briefing Scheduled for Friday, Dec. 5
+p046| (Ramsey Update #60)
+p046| Boulder Police Commander Mark Beckner will provide a status report on the Ramsey investigation.
+p046| Commander Beckner was placed in charge of the investigation in October. There are no arrests
+p046| pending and police have not named any suspects.
+p046| WHEN: Friday, Dec. 5 at 9 a.m.
+p046| WHERE: Boulder City Council Chambers,
+p046| Municipal Building, 1777 Broadway
+p046| (at Broadway and Canyon)
+p046| Please note the following logistical items:
+=== p047 [layer] ===
+p047| 1. Satellite trucks must be in the parking area by 8 a.m., and parking is available on a first
+p047| come, first served basis.
+p047| 2. Two pool cameras will be allowed in the Council Chambers. One camera will be a fixed
+p047| shot on the podium and the second camera will provide cut-away shots of the audience.
+p047| KCNC Channel 4 is coordinating pool camera production and satellite time. KCNC will
+p047| transmit an identifier from 8:30 to 8:55 a.m., replacing it with programming a few minutes
+p047| before the press conference. The following is satellite information:
+p047| Satellite: SBS6
+p047| Transponder: 12 Full -- Vertical Downlink 11995
+p047| Audio: 6.2 ONLY
+p047| Time: 10:30 a.m. ET (8:30 a.m. MT) to conclusion
+p047| Space Segment: Conus Communications
+p047| Pool Cameras, Audio, and Switching: KMGH
+p047| Transmission: KCNC/CBS
+p047| NO OTHER TELEVISION CAMERAS WILL BE ALLOWED IN COUNCIL CHAMBERS.
+p047| 3. Space in Council Chambers is limited to about 150 seats.
+p047| 4. Satellite trucks and other media vehicles may remain parked in the Municipal complex
+p047| area for up to 2 hours following the news conference, after which time all parking
+p047| regulations will be enforced.
+p047| Boulder Municipal Cable Channel 8 will carry the news conference live at 9 a.m. and will re-air the
+p047| news conference at 6 p.m. on Friday, Dec. 5.
+p047| -CITY-
+p047| FOR IMMEDIATE RELEASE
+p047| December 5, 1997
+p047| Contact:
+p047| Leslie Aaholm, Media Relations, 441-3090
+p047| Jennifer Bray, Media Relations, 441-3090
+p047| Ramsey Case New Release Index
+p047| Commander Mark Beckner's Statement to Media on December 5, 1997
+p047| (Ramsey Update #61)
+p047| Good morning. Here in support with me today are the investigators that make up our investigative
+p047| team. They are: Case Supervisor, Sgt. Tom Wickman; Detective Tom Trujillo; Detective Steve
+p047| Thomas; Detective Jane Harmer; Detective Ron Gosage; Detective Kim Stewart; Detective Carey
+p047| Weinheimer; and Detective Michael Everett.
+p047| The purpose of today's news conference is to provide an update on the investigation into the
+p047| JonBenet Ramsey homicide and to put to rest some of the speculation that has occurred. As you
+=== p048 [layer] ===
+p048| know, the investigative team was restructured approximately 9 weeks ago and is now operating
+p048| out of the police department under my direction. Two of my objectives are to keep the team
+p048| focused and to move the case forward to a point at which a decision can be made. I am very
+p048| pleased with the progress we have made in meeting those objectives.
+p048| During these past 9 weeks, we have taken the time necessary to review the information and
+p048| evidence that has been gathered to date. A review of the case was necessary for two reasons. 1.
+p048| To provide me the opportunity to become familiar with the facts of the case and 2. To have an
+p048| understanding of what still needs to be accomplished and to know where to go from here. It
+p048| became clear additional work is still ahead.
+p048| First, we have reviewed and updated a case management task list to identify and assign tasks that
+p048| need to be completed as part of this investigation. That task list currently consists of 72 items. Of
+p048| those 72 items, 28 have already been completed and about a dozen or so others are in the process
+p048| of being completed. Of the remaining task list items, some are in process and others are yet to be
+p048| started. It is important to understand that this is an evolving list which sometimes grows as
+p048| additional information is uncovered. Investigation often leads to additional investigation. With the
+p048| complexities involved in this case and the number of people that have been interviewed, it is easy
+p048| to understand how time consuming an investigation of this nature can be.
+p048| Some examples of the tasks that have been recently completed include:
+p048| 1. The re-interviewing of some significant witnesses.
+p048| 2. Additional consultation with forensic experts.
+p048| 3. We have reviewed close to 200 video tapes that were taken from the Ramsey home.
+p048| 4. We have also completed a review of the computer files taken from the Ramsey home.
+p048| 5. We have completed a review of all trace evidence gathered in the case and have identified
+p048| some additional testing that is needed. We are in the process of getting this testing
+p048| completed. However, most of this work must be completed by outside agencies. When this
+p048| occurs, it takes time to get results back, sometimes weeks or even months.
+p048| 6. We continue to review all information and tips that are received.
+p048| Some examples of tasks yet to be completed include the following:
+p048| 1. The re-interviewing of other identified significant witnesses and neighbors.
+p048| 2. The collection and analysis of additional evidentiary items.
+p048| 3. The completion of all forensic analysis.
+p048| 4. One of the most important tasks yet to do is the re-interviewing of some family members
+p048| specifically Mr. and Mrs. Ramsey and their son, Burke Ramsey. We have made a formal
+p048| request for these interviews and expect this to be completed in the near future.
+p048| We are confident that once all our identified tasks are completed, we will be in a position to
+p048| make a decision in this case as to the next step. There are several options;
+p048| • We could seek an arrest warrant and prosecution
+p048| • We could ask for a grand jury investigation, or
+p048| • We could inactivate the case until such time that additional information becomes
+p048| available.
+p048| What direction we take will depend on the facts of the case as they are developed and on the
+p048| level of cooperation we receive from witnesses. While I can not give you an estimate of how long
+p048| it will be until we reach a decision point, I can tell you that we are going to be focused and
+=== p049 [layer] ===
+p049| aggressive in moving this investigation forward. Regardless of what has happened in the past, we
+p049| are only looking forward with the goal of solving this case. Our investigative team is dedicated,
+p049| committed, and positive in their approach. I have been very impressed with the work they have
+p049| done and continue to do and greatly appreciate their dedication.
+p049| I would also like to take this time to say that since my assignment to this investigation, the
+p049| relationship with the District Attorney's office has been positive and professional. I have had
+p049| regular contact and conversations with Pete Hofstrom. They continue to provide counsel and
+p049| advice in this investigation that has been very helpful. I have been impressed with the
+p049| commitment and dedication of the District Attorney's office and appreciate the help they have
+p049| provided. Let me also say that we have not yet submitted a case for prosecution, nor have we
+p049| prepared an arrest warrant. The investigation is still ongoing and we are still making progress.
+p049| Boulder Police Investigators Assigned to Ramsey Case
+p049| Commander Mark Beckner, 41, is managing the Ramsey investigation. He has served with the
+p049| Boulder Police Department 19.5 years.
+p049| (Ramsey investigators are listed in the order introduced by Commander Beckner)
+p049| Detective Sgt. Tom Wickman, 44, is the case supervisor. He has served with the Boulder Police
+p049| Department for 19 years.
+p049| Det. Thomas Trujillo, 36, is the lead investigator and has served with the Boulder Police
+p049| Department for 12 years.
+p049| Det. Steve Thomas, 35, has 12 years of law enforcement experience and has served with the
+p049| Boulder Police Department for 7 years.
+p049| Det. Jane Harmer, 35, has served with the Boulder Police Department 11 years.
+p049| Det. Ron Gosage, 31, has 10 years of law enforcement experience and has served with the
+p049| Boulder Police Department for 5 years.
+p049| Det. Kim Stewart, 37, has served with the Boulder Police Department 7.5 years.
+p049| Det. Carey Weinheimer, 33, has 11 years of law enforcement experience and has served with the
+p049| Boulder Police Department for 7.5 years.
+p049| Det. Michael Everett, 33 has served with the Boulder Police Department for 10 years.
+p049| -- CITY --
+p049| FOR IMMEDIATE RELEASE
+p049| December 5, 1997
+p049| Contact:
+p049| Leslie Aaholm, Media Relations, (303) 441-3090
+p049| Jennifer Bray, Media Relations, (303) 441-3090
+=== p050 [layer] ===
+p050| Ramsey Case New Release Index
+p050| Report of Expenses Related to Ramsey Investigation
+p050| (Ramsey Update #62)
+p050| 1996 expenditures related to Ramsey Homicide Investigation:
+p050| Item Cost
+p050| Overtime Expenses (604.75 Hrs.) $ 20,340.80
+p050| Travel Expenses $ 248.38
+p050| Investigative Expense $ 788.55
+p050| Total Expenditures for 1966 $ 21,377.73
+p050| 1997 Expenditures related to Ramsey Homicide Investigation:
+p050| Item Cost
+p050| Overtime Expense (through 11/16/97) 3,757 hours $ 131,260.95
+p050| Travel Expenses (through 10/31/97) $ 33,060.55
+p050| Investigative Expenses (through 12/3/97) $ 19,222.06
+p050| Total Expenditures for 1997 $ 183,543.56
+p050| Total expenditures related to Ramsey homicide
+p050| for 1996 and 1997:
+p050| $ 204,921.29*
+p050| (*Does not include on-duty costs of investigation or overtime for management exempt employees, such as chief,
+p050| commander and legal advisor)
+p050| Note: All 62 news releases issued by the Boulder Police Department can be accessed on the City's
+p050| Home Page listed above.
+p050| FOR IMMEDIATE RELEASE
+p050| Jan. 16, 1998
+p050| Contact:
+p050| Leslie Aaholm, Media Relations, 441-3090
+p050| Ramsey Case New Release Index
+p050| Ramsey attorneys decline request for interviews
+p050| (Ramsey Update #63)
+=== p051 [layer] ===
+p051| The Boulder Police Department has received written communication through John and Patsy
+p051| Ramsey's counsel that John and Patsy will not submit to a second interview with investigators
+p051| under the reasonable conditions set by investigators. The Boulder Police Department's position in
+p051| requesting the second interviews has been clear and straightforward. There are questions the
+p051| police have that are related to clarifications of previous statements and questions related to
+p051| information that was not available during the first interviews.
+p051| According to the latest communication from the Ramseys' counsel, if the Police Department
+p051| wants further assistance in solving this crime from John and Patsy Ramsey, the police will have to
+p051| show "good faith" by first allowing the Ramseys to review the evidence in this case. This is
+p051| unacceptable to police investigators. To allow such disclosure could severely hamper the
+p051| effectiveness of the investigation, and damage the reliability of information provided by witnesses
+p051| or potential suspects. To do so would also be contrary to accepted investigative protocols and
+p051| something the police have not done for any other witness or suspect in this case. The Ramseys'
+p051| counsel again offered to have John and Patsy Ramsey only answer written questions. This is also
+p051| unacceptable to police investigators and well beyond reasonable investigative processes.
+p051| According to Commander Mark Beckner, "I am disappointed in the position they have taken. I
+p051| expected the Ramseys to agree to another interview because I believed their public and private
+p051| statements about their desire to do whatever was necessary to help resolve this case. While this
+p051| development will certainly hinder our investigation, we continue to make progress and will not
+p051| give up in our efforts to find JonBenet's killer." Furthermore, Beckner stated, "It is even more
+p051| important now for anyone who has relevant information in this case to come forward and help us
+p051| resolve this."
+p051| The police are still waiting to receive clothing requested from the Ramseys in Nov., 1997, and for
+p051| a final decision on whether they will be allowed to interview Burke Ramsey.
+p051| The investigative task list, described by Beckner at his Dec. 5 news conference, continues to be a
+p051| working list that is evaluated and updated as needed. It now consists of 78 items. Of those 78
+p051| items, 38 have been completed and another 9 tasks are near completion. An additional 5 task list
+p051| items will be completed once the results of analysis is received from outside agencies assisting in
+p051| the investigation. Of the remaining 26 items, some are ongoing and long term tasks that the team
+p051| continues to work on. These would include tasks such as reinterviewing significant witnesses and
+p051| following up new information as it is developed.
+p051| Recent media reports that a flashlight had been lost and recently found are incorrect. The
+p051| flashlight recovered from the Ramsey home was taken to CBI in March, 1997 for forensic analysis.
+p051| After the completed analysis, it was returned to the custody of the Police Department in Oct.,
+p051| 1997 and has never been missing.
+p051| Year end expenditures for Ramsey Investigation
+p051| The Boulder Police Department expenditures to date for the Ramsey investigation total $219,555.
+p051| In 1996 overtime, travel and investigative expenses totaled $21,377 and through the end of 1997
+p051| the overtime, travel and investigative expenses totaled $197,634. These expenditures do not
+p051| include on-duty costs of investigations.
+p051| -CITY-
+p051| Boulder Police have no additional comments at this time.
+=== p052 [layer] ===
+p052| FOR IMMEDIATE RELEASE
+p052| Feb. 19, 1998
+p052| Contact:
+p052| Leslie Aaholm, Media Relations (303) 441-3090
+p052| Ramsey Case New Release Index
+p052| Statement from Commander Mark Beckner
+p052| (Ramsey Update #64)
+p052| While I see little value in perpetuating the verbal volley that seems to be rampant in the Ramsey
+p052| case, I feel I must respond to comments Mr. Jim Jenkins sent to the media today. My investigators
+p052| and I are committed to finding the murderer of JonBenet Ramsey. We continue to conduct our
+p052| investigation with integrity and professionalism in the face of many obstacles. As stated in my
+p052| December 5 news conference, there are three key interview that need to be conducted with John
+p052| Ramsey, Patsy Ramsey, and Burke Ramsey. Our request for interviews with John and Patsy were
+p052| declined. Negotiations with Burke Ramsey were progressing until Saturday, February 15th, at
+p052| which time Mr. Jenkins informed me he believed someone in the Boulder Police Department
+p052| provided information to the media in reference to our discussions.
+p052| There is absolutely no advantage to me or to the Boulder Police Department to disclose any
+p052| information regarding the discussion with Mr. Jenkins. In fact, just the opposite. Our need is to
+p052| interview witnesses in this case. After looking into Mr. Jenkin's assertion, I am confident that the
+p052| information did not come from the Boulder Police Department. I have since discovered that there
+p052| are other sources where the information could have come from. It is unfortunate that unfair
+p052| accusations continue to be made in this case.
+p052| The focus of this investigation should be on finding the murderer of JonBenet. That is where it will
+p052| remain for me and my investigators. The fact remains, it is in the best interest of this
+p052| investigation that Burke be interviewed, and we are ready to interview him.
+p052| Given the refusal, for whatever reason, of some people to cooperate in this investigation, we will
+p052| attempt other investigative avenues to obtain the information necessary to complete this
+p052| investigation.
+p052| -CITY-
+p052| NOTE: The Police Department will have no additional comment.
+p052| FOR IMMEDIATE RELEASE
+p052| March 12, 1998
+p052| Contact:
+p052| Jennifer Bray, Media Relations, 441-3090
+p052| Ramsey Case New Release Index
+=== p053 [layer] ===
+p053| Police ask District Attorney to convene
+p053| a grand jury in Ramsey investigation
+p053| (Ramsey Update #65)
+p053| Boulder Police Chief Tom Koby and Commander Mark Beckner today requested and recommended
+p053| that the Boulder District Attorney convene a grand jury investigation into the homicide of
+p053| JonBenet Ramsey. While there is still some investigation left to be done, both Chief Koby and
+p053| Commander Beckner believe the investigation has progressed to the point at which the authority
+p053| of a grand jury is necessary in order to have a complete investigation. A grand jury can be utilized
+p053| to obtain sworn testimony, to obtain items of evidentiary value not otherwise available through
+p053| routine investigative methods, and to review the case for purposes of seeking an indictment
+p053| against the person or persons responsible for the death of JonBenet.
+p053| Commander Beckner has worked closely with the District Attorney's Office in recent weeks in
+p053| preparation of the recommendation for a grand jury. According to Beckner, "We only make this
+p053| request/recommendation after 14 grueling months of investigation, much consideration and
+p053| thought, and after consultation with attorneys familiar with, and experienced in the use, of grand
+p053| juries. We believe the investigation has reached the point at which a grand jury will be very
+p053| helpful in completing the investigation, thus, our recommendation to the District Attorney."
+p053| As the investigation progressed in recent weeks, the direction the investigation should take
+p053| became very clear. As stated at a Dec. 5, 1997 news conference, the police were working toward
+p053| one of three options:
+p053| • Seek an arrest warrant and prosecution
+p053| • Ask for a grand jury investigation, or
+p053| • Inactivate the case until such time that additional information becomes available
+p053| Out of a task list that has now grown to 90 tasks, 64 tasks have been completed or worked on as
+p053| thoroughly as possible. "The longer we worked on the case, the clearer it became that
+p053| inactivating the case would not be appropriate," said Beckner. "The appropriate step at this time
+p053| is to ask for a grand jury to assist us in gathering additional admissible evidence."
+p053| The next step will be for the police to assist the District Attorney's Office in the review of case
+p053| files and evidence. Given the volume of information gathered to date, it is expected that it will
+p053| take some time for the District Attorney's Office to complete it's review of the case files prior to
+p053| any decision being made. "We have worked well with the DA's Office in the last five months and I
+p053| expect to work even closer with them in the months to follow," added Beckner.
+p053| --CITY--
+p053| FOR IMMEDIATE RELEASE
+p053| May 6, 1998
+p053| Contact:
+p053| Leslie Aaholm, Media Relations, 441-3090
+p053| Ramsey Case New Release Index
+=== p054 [layer] ===
+p054| Boulder Police update Ramsey costs
+p054| (Ramsey Update #66)
+p054| The Boulder Police Department's expenses related to the JonBenet Ramsey homicide are listed
+p054| below. This reflects expenditures and overtime through May 1, 1998, but does not include any on-
+p054| duty costs of the investigation or overtime for Chief Tom Koby or Commander Mark Beckner:
+p054| 1996 expenditures
+p054| Item Cost
+p054| Overtime Expenses (604.75 Hrs.) $ 20,340.80
+p054| Travel Expenses $ 248.38
+p054| Investigative Expense $ 788.55
+p054| Total Expenditures for 1966 $ 21,377.73
+p054| 1997 expenditures
+p054| Item Cost
+p054| Overtime Expense (3,929.5 Hours) $ 134,621.66
+p054| Travel Expenses $ 57,392.46
+p054| Investigative Expense $ 30,830.08
+p054| Total Expenditures for 1997 $ 222,844.20
+p054| 1998 expenditures (through May 1, 1998)
+p054| Item Cost
+p054| Overtime expenses (417.25 hours) $ 15,840.39
+p054| Travel expenses $ 6,053.72
+p054| Investigative expenses $ 9,244.10
+p054| Total Expenditures for 1998 $ 31,138.21
+p054| Total expenditures (through May 1, 1998)
+p054| $ 275,360.14
+p054| -CITY-
+=== p055 [layer] ===
+p055| FOR IMMEDIATE RELEASE
+p055| May 27, 1998
+p055| Contact:
+p055| Leslie Aaholm, Media Relations, 303-441-3090
+p055| City Web site: www.bouldercolorado.gov
+p055| Ramsey Case New Release Index
+p055| MEDIA ADVISORY
+p055| Police to present Ramsey case to DA
+p055| (Ramsey update #67)
+p055| Boulder Police Commander Mark Beckner will present the JonBenet Ramsey case to Boulder
+p055| District Attorney Alex Hunter on June 1 and 2. The presentation will take place at the CU Coors
+p055| Events Center.
+p055| Commander Beckner will be joined by the seven detectives who have worked on the JonBenet
+p055| Ramsey investigation: Case Supervisor, Sgt. Tom Wickman, Detective Tom Trujillo, Detective
+p055| Steve Thomas, Detective Jane Harmer, Detective Ron Gosage, Detective Carey Weinheimer, and
+p055| Detective Michael Everett.
+p055| At the conclusion of the presentation on June 2, Commander Beckner will make some brief
+p055| comments to the media, although no details of the case will be released. The exact time of these
+p055| remarks is dependent upon when the presentation concludes, although it will probably take place
+p055| in the afternoon.
+p055| Parking is available at meters along Regent Drive and just north of the CU Coors Event Center in
+p055| Lot 440. Large vehicles can park in Lot 436 on the east side of the parking garage. Permits are
+p055| required and cost $5 per day. Permits can be purchased at the CU Police Department, 1050 Regent
+p055| Drive, for one or two days. Space, especially for large vehicles, is limited.
+p055| -CITY-
+p055| FOR IMMEDIATE RELEASE
+p055| June 2, 1998
+p055| Contact:
+p055| Commander Mark Beckner, (303) 441-4370
+p055| Jennifer Bray, Media Relations, (303) 441-3153
+p055| City Web site: www.bouldercolorado.gov
+p055| Ramsey Case New Release Index
+p055| Boulder Police conclude presentation
+p055| of Ramsey case to the DA
+p055| (Ramsey Update #68)
+=== p056 [layer] ===
+p056| Boulder Police detectives today concluded their presentation of the Ramsey investigation to
+p056| Boulder District Attorney Alex Hunter. The presentation was made by the seven detectives who
+p056| have worked on the JonBenet Ramsey investigation: Case Supervisor, Sgt. Tom Wickman,
+p056| Detective Tom Trujillo, Detective Steve Thomas, Detective Jane Harmer, Detective Ron Gosage,
+p056| Detective Carey Weinheimer, and Detective Michael Everett.
+p056| At the conclusion of the presentation, Commander Beckner said, "This has been a very productive
+p056| two days. After exhaustively reviewing the 30,000 pages of this investigation, we identified 24
+p056| investigative topics which were covered during the presentation. Some of the areas we covered
+p056| included forensics information, analysis of evidence, what we learned from the ransom note and
+p056| the hundreds of different items found in the house, what was not found in the house, and
+p056| evidence supporting or not supporting an intruder. We discussed the interviews we've conducted
+p056| and the people we've looked at as suspects. We covered a lot of ground in a very complex case."
+p056| Commander Beckner added, "We have made a very strong case for a grand jury and believe a
+p056| grand jury will give us the best opportunity to find the final pieces needed in this case. We have
+p056| been and will continue to be committed to working closely with the District Attorney's office to
+p056| complete this investigation."
+p056| "To give you some perspective of the enormity of this investigation and the effort that has been
+p056| put forth in solving this case, let me give you some statistics. Since we began our investigation in
+p056| December, 1996, we have formally interviewed 590 people, some more than once; we have
+p056| utilized 64 outside experts and consultants; we have investigated 68 people as possible suspects,
+p056| plus an additional 54 convicted sex offenders as possible suspects; we have logged 1,058 items of
+p056| evidence into property; over 500 pieces of evidence have been tested through federal, state and
+p056| private labs; we conducted the investigation in 17 states; we have received approximately 3,400
+p056| letters and 700 phone tips; and we have spent approximately 22,000 hours investigating the case.
+p056| Through the 28th of May we have spent $282,180 to cover overtime, travel and investigative
+p056| expenses on this case."
+p056| Since October 1997, the investigative team has identified 94 tasks of which 67 have been
+p056| completed. Of the remaining 27 tasks, some will require the subpoena authority of a grand jury to
+p056| complete.
+p056| --CITY--
+p056| Following are some of the questions asked and Commander Beckner's answers after the conclusion
+p056| of the presentation to the DA's Office today:
+p056| Q: Could you summarize why you would like this case to go to a grand jury?
+p056| A: There are still interviews we would like to do with people who are not cooperating with the
+p056| investigation.
+p056| Q: Have you now turned the Ramsey case over to the DA's Office?
+p056| A: I would say that it is more of a team approach with the DA's Office now.
+=== p057 [layer] ===
+p057| Q: Do you know who did it?
+p057| A: I have an idea who did it.
+p057| Q: Do you still want to question John and Patsy Ramsey?
+p057| A: Yes, the Ramseys are among those that we want to question.
+p057| Q: What are some of the tasks you have left to complete?
+p057| A: There are additional evidence tests we would like to do.
+p057| Q: What happens if it doesn't go to the grand jury?
+p057| A: We'll make the best of it.
+p057| Q: How solid of a case do you have now?
+p057| A: That's difficult to answer, it's certainly a circumstantial case.
+p057| Q: How long do you expect the grand jury to take with this case?
+p057| A: 3 to 6 months minimum, I would say.
+p057| Q: How did Barry Scheck's comments help during this presentation?
+p057| A: He helped us identify the strengths and the weaknesses of the case, and he was able to offer
+p057| the defense perspective.
+p057| Q: Are there less people under the umbrella of suspicion now?
+p057| A: There are certainly less people under the umbrella of suspicion now than there were in
+p057| October.
+p057| Q: Do you think Alex Hunter will take this case to the grand jury?
+p057| A: I think there is a good chance.
+p057| FOR IMMEDIATE RELEASE
+p057| Aug. 6, 1998
+p057| Contact:
+p057| Leslie Aaholm, Media Relations, (303) 441-3090
+p057| Ramsey Case New Release Index
+p057| Ramsey detective resigns; statement from Boulder Police Chief Mark Beckner
+p057| (Ramsey update #69)
+p057| "Detective Steve Thomas today resigned from the Boulder Police Department. Det. Thomas was
+p057| one of seven detectives working on the Ramsey investigation. It is with regret that I accept his
+p057| resignation. His work and effort on the Ramsey case will always be appreciated.
+p057| Unfortunately, in his resignation letter, Detective Thomas has chosen to criticize the progress of
+p057| the Ramsey investigation and the role of the DA's Office. This comes at a critical juncture in the
+p057| investigation. I am disappointed that Steve felt the need to vent his frustrations in the
+p057| investigation.
+=== p058 [layer] ===
+p058| When I took over the Ramsey investigation last October, I acknowledged that this case was
+p058| extremely complex and that disagreements were to be expected. However, we continue to work
+p058| closely with the DA's Office on completing assigned tasks. I continue to have confidence in the
+p058| investigative team, Alex Hunter, and special prosecutor Michael Kane and we are meeting with
+p058| them on an almost daily basis.
+p058| While we continue to pursue investigative tasks in the Ramsey case, I do not plan to assign
+p058| another detective to the Ramsey team to replace Det. Thomas. Detective Sgt. Wickman, the team
+p058| leader, has assured me the work load can be handled by the existing team members.
+p058| Further comment on Det. Thomas' resignation would not be in the best interest of the
+p058| investigation.
+p058| -CITY-
+p058| FOR IMMEDIATE RELEASE
+p058| Aug. 7, 1998
+p058| Contact:
+p058| Leslie Aaholm, City Media Relations, 441-3090
+p058| Suzanne Laurion, DA Media Liaison, 441-4702
+p058| Ramsey Case New Release Index
+p058| Joint Statement from the Boulder Police Department and
+p058| the Boulder District Attorney's Office
+p058| (Ramsey Update #70)
+p058| Members of our offices met this morning to further discuss the resignation letter submitted by
+p058| Steve Thomas.
+p058| We talked about responding in detail to the allegations presented in the letter, but agreed that
+p058| our primary responsibility is to gather sufficient evidence to prosecute the JonBenet Ramsey
+p058| homicide, and to further address these charges would only sidetrack the case.
+p058| Police Chief Mark Beckner said, "As I said yesterday we do not agree with Thomas's opinion that
+p058| the case cannot be successfully concluded. In the six weeks that Thomas has been gone from the
+p058| department our agencies have worked closely together to complete additional interviews, prepare
+p058| and submit additional evidence for testing, and review other investigative materials. We have not
+p058| finished this investigation and we will continue to work on this case pending a decision regarding
+p058| convening the grand jury."
+p058| -CITY-
+p058| News Release
+p058| October 11, 1999
+p058| Contact:
+p058| Jennifer Bray, Media Relations
+p058| Jana Petersen, Media Relations, 303-441-3090
+=== p059 [layer] ===
+p059| Ramsey Case New Release Index
+p059| Updated Ramsey homicide expenses
+p059| Ramsey News Release #71
+p059| 1996 expenditures related to Ramsey Homicide Investigation:
+p059| Item Cost
+p059| Overtime Expenses (604.75 Hrs.) $ 20,340.80
+p059| Travel Expenses $ 248.38
+p059| Investigative Expense $ 788.55
+p059| Total Expenditures for 1966 $ 21,377.73
+p059| 1997 Expenditures related to Ramsey Homicide Investigation:
+p059| Item Cost
+p059| On-duty Salary Expense $ 308,630.81
+p059| Overtime Expense (3,929.5 Hours) $ 134,621.66
+p059| Travel Expenses through 12-31-97 $ 57,392.46
+p059| Investigative Expense through 12-31-97 $ 30,830.08
+p059| Total Expenditures for 1997 $ 531,475.01
+p059| 1998 Expenditures related to Ramsey Homicide Investigation:
+p059| Item Cost
+p059| On-duty Salary Expense - P.P.#26 $ 562,149.72
+p059| Overtime Expense 954 Hours $ 37,541.46
+p059| Travel Expenses through 12-31-98 $ 11,319.01
+p059| Investigative Expense through 12-31-98 $ 19,946.74
+p059| Total Expenditures for 1998 $ 630,956.93
+p059| 1999 Expenditures related to Ramsey Homicide Investigation:
+p059| Item Cost
+p059| On-duty Salary Expense - P.P.#20 $ 175,744.91
+p059| Overtime Expense through 10-04-99 P.P.#20, 203.25 hours $ 8,026.10
+=== p060 [layer] ===
+p060| Travel Expenses through 10-11-99 $ 3,842.36
+p060| Investigative Expense through 10-11-99 $ 2,858.00
+p060| Total Expenditures for 1999 $ 198,891.77
+p060| Total expenditures related to Ramsey Homicide
+p060| for 1996, 97, 98 & 99:
+p060| $1,382,701.44
+p060| (Does not include on-duty costs of investigation, or overtime for Management Exempt employees, such as Chief,
+p060| Commander and Legal Advisor)
+p060| News Release
+p060| October 15, 1999
+p060| Contact:
+p060| Jennifer Bray, Media Relations
+p060| Jana Petersen, Media Relations, 303-441-3090
+p060| Ramsey Case New Release Index
+p060| Statement from News Conference on
+p060| October 14, 1999
+p060| Mark Beckner, Chief of Police
+p060| Ramsey News Release #72
+p060| I want to first publicly thank the twelve citizens of this grand jury for their service to the
+p060| community. Although by law, I cannot comment on the grand jury's work as it relates to this case,
+p060| I am grateful to the District Attorney, Alex Hunter, for allowing a grand jury investigation.
+p060| Contrary to public perception, we have made progress in this case over the past 13 months
+p060| because of the work of the grand jury. If you recall, when investigators asked for a grand jury in
+p060| the spring of 1998, it was for the purpose of assisting us in our investigation. In this regard, it has
+p060| been a successful grand jury.
+p060| I also want to thank Mike Kane, Mitch Morrisey and Bruce Levin for their hard work. There's been a
+p060| great deal of speculation about the working relationship between the DA's office and the police.
+p060| Let me just say that we have a great deal of respect for one another, and the working relationship
+p060| on this case has never been better. Over the past 15 months, we have worked hand in hand with
+p060| the prosecutors on this case and have been very pleased with how things have been handled.
+p060| There has also been speculation that charges have not been filed in this case because of
+p060| reluctance on the part of the District Attorney's office. In addition to Alex Hunter, we have had 3
+p060| experienced prosecutors working on this case. None of these prosecutors, in my opinion, would
+p060| hesitate in taking this case to trial once the evidence is sufficient to do so.
+p060| The next obvious question is...where do we go from here? From the police perspective, this will
+p060| remain an open, ongoing investigation. Contrary to the public perception and the rampant
+p060| speculation that the investigation is over, this case is not dead in the water. I know you have
+p060| grown tired of hearing this, but yes, we still have forensic evidence we are working on. We are
+=== p061 [layer] ===
+p061| committed to not giving up on this investigation. Like any other open homicide, we will continue
+p061| to process and test evidence as necessary, and follow any reasonable leads that are developed.
+p061| (Anyone who's been in law enforcement can tell you of cases that finally come to resolution, often
+p061| after many months or years of investigation, and sometimes when you least expect it. That's what
+p061| keeps us going.)
+p061| If you believe what some of the pundits are saying, you might think it's futile to keep trying. Those
+p061| of us close to the case know better. We know that the right and just thing to do is to keep going.
+p061| Quite frankly, too much has been made of the conclusion of the grand jury. We have simply
+p061| completed another phase of this difficult investigation.
+p061| In addition to the possibility of new evidence developing, new forensic technology is advancing at
+p061| a rapid pace. As a result, cases that were once unsolvable have been solved. New technology in
+p061| the last 2 1/2 years has helped us in this case. We never know what the next month, year, or
+p061| several years will bring.
+p061| As Police Chief, there is something else I know I can count on. And that is the dedication of the
+p061| four investigators who have been on this case from the beginning.
+p061| These four individuals, as well as all members of the Boulder Police Department, are committed
+p061| to finding a resolution in this case, and they will not be swayed from that commitment.
+p061| Much has been made out of alleged mistakes early in this case. Yes, there are things we should
+p061| have done differently and wish we would have done differently. Any time a crime scene is
+p061| disturbed, it creates problems for the investigation. However, to say that mistakes have made this
+p061| an unsolvable case is not accurate. Circumstances and evidence that raise questions for us today
+p061| are not the result of a contaminated crime scene.
+p061| I know that this case has been frustrating for everyone, but I can assure you it has not been more
+p061| frustrating than for the detectives who have worked full time on this case for almost three years.
+p061| While we will continue to be criticized by those who fail to understand the complexities in this
+p061| case, I am proud of the work our detectives have done to get us where we are today. For any
+p061| mistakes that may have been made early on, there have been many times more right things that
+p061| have been done in this case.
+p061| I would also like to say that while the intense scrutiny has not always been pleasant, there have
+p061| been positives. We are not the same police department we were 3 years ago. As a result of
+p061| learning from our experiences, we have taken steps to make some changes in how we operate. We
+p061| have developed some new policies and procedures, adjusted some of our training, and made some
+p061| changes in our detective section. And, we have also developed a more open philosophy when
+p061| dealing with the media. As a result of these changes, I believe we are a better prepared, better
+p061| trained police department.
+p061| I must take a moment to thank the local Boulder community for its support. City council, the city
+p061| manager, and the many citizens of this city have been understanding and supportive in our efforts.
+p061| For this, we are appreciative.
+p061| In the end, all of the media attention doesn't matter. All of the speculation doesn't matter. Legal
+p061| analysts who will find fault with the work we've done doesn't matter. What matters is finding
+p061| justice for JonBenet Ramsey.
+=== p062 [layer] ===
+p062| To this day, two years and nine months after her death, we are as intent on that objective as we
+p062| were from day one.
+p062| News Release
+p062| April 10, 2000
+p062| Contact:
+p062| Jana Petersen, Media Relations, (303) 441-3090
+p062| Ramsey Case New Release Index
+p062| Boulder Police Chief responds to
+p062| Ramsey-related media questions. #73
+p062| In response to inquiries from the media about the status of the Ramsey investigation, Chief Mark
+p062| Beckner has issued the following statements.
+p062| Related to whether the Ramseys will be asked to take a polygraph examination:
+p062| • "Boulder Police investigators did meet today with members of the DA's office and agents
+p062| from the FBI to further explore the issue of whether to offer a polygraph examination to
+p062| John and Patsy Ramsey. The process is ongoing and we will not disclose the content of the
+p062| discussion or make any further statement at this time."
+p062| Related to Steve Thomas' book:
+p062| • "We are not releasing information on strategies or tactics used on our investigation."
+p062| • "I have not read the book, therefore I am unable to comment on its contents."
+p062| Chief Beckner also has made the following statement on the book in recent days:
+p062| • "Although I have not seen a copy of Steve Thomas' book, it's my understanding that he is
+p062| highly critical of me for not being more aggressive in investigating the Ramsey parents.
+p062| This stands in sharp contrast to past assertions made by the Ramsey attorneys and the
+p062| Ramseys themselves in recent weeks, and a former investigator with the DA's office, who
+p062| accused the Boulder Police of being too aggressive. Perhaps that contrast in opinion
+p062| illustrates the fairness and objectivity with which we have approached this investigation."
+p062| Chief Beckner will have no further response at this time.
+p062| --CITY--
+p062| News Release
+p062| April 11, 2000
+p062| Contact:
+p062| Jana Petersen, Media Relations, (303) 441-3090
+p062| Ramsey Case New Release Index
+=== p063 [layer] ===
+p063| Statement from Police Chief Mark Beckner
+p063| regarding polygraph tests in the Ramsey case:
+p063| (Ramsey Update #74)
+p063| "In recent weeks, John and Patsy Ramsey have publicly offered their willingness to take a
+p063| polygraph examination. The Boulder Police Department, after consultation and agreement with
+p063| the Boulder County DA's office and the FBI, has decided to accept the Ramsey's offer. D.A. Alex
+p063| Hunter now agrees that the polygraph exam would be a worthwhile tool for the investigation.
+p063| Arrangements have been made to conduct an exam in accordance with the conditions identified
+p063| by John Ramsey in late March, 2000. We have notified the Ramsey's through their attorneys and
+p063| await a reply to schedule a date for the exam."
+p063| No further comment will be made at this time.
+p063| --CITY--
+p063| News Release
+p063| April 25, 2000
+p063| Contact:
+p063| Jana Petersen, Media Relations, (303) 441-3090
+p063| Ramsey Case New Release Index
+p063| No Polygraph exams scheduled for John and Patsy Ramsey #75
+p063| After several discussions with Boulder Police, an attorney for John and Patsy Ramsey today
+p063| informed police Chief Mark Beckner that the Ramseys will not take polygraph examinations.
+p063| On April 11, the Boulder Police Department accepted John and Patsy Ramsey's public offer to take
+p063| polygraph exams regarding the death of their daughter, JonBenet. The department agreed to the
+p063| conditions as set forth by John Ramsey in a March 23 television interview as follows:
+p063| • The exam be conducted by an examiner independent from the Boulder Police Department
+p063| • The exam be conducted in Atlanta
+p063| • The results of the exam be made public.
+p063| Boulder Police arranged to have FBI specialists conduct the examination in Atlanta. After
+p063| consulting with others in law enforcement, Boulder Police selected the FBI polygraphers
+p063| specifically for their international reputation in criminal polygraphs and their independence from
+p063| the Boulder Police Department. Other factors that weighed heavily in selecting the FBI were the
+p063| specialist training received by FBI examiners, the quality control implemented in their
+p063| examinations and supervisory oversight that is provided for every exam.
+p063| During subsequent discussions, Ramsey attorney Lin Wood told Boulder Police that the Ramseys
+p063| were reluctant to take an exam administered by the FBI, as they believed involvement of the FBI
+p063| and the FBI laboratories in the JonBenet Ramsey murder investigation prevented them from being
+p063| "independent" examiners.
+=== p064 [layer] ===
+p064| As a compromise to the Ramseys' concerns, the FBI agreed to assign an examiner who had no prior
+p064| knowledge or involvement in the Ramsey case, and the Boulder Police Department agreed not to
+p064| be involved in selecting the specific FBI examiners
+p064| This did not satisfy Ramsey concerns with the FBI involvement, and the Boulder Police Department
+p064| is not willing to further compromise on this issue, so there will be no polygraph exams at this
+p064| time.
+p064| "Obviously, we're disappointed that the Ramseys have declined to take the polygraph exams, after
+p064| very publicly saying they would," Beckner said. "However, our offer still stands, should the
+p064| Ramseys decide to change their position."
+p064| -City-
+p064| News Release
+p064| May 15, 2000
+p064| Contact:
+p064| Jana Petersen, Media Relations, (303) 441-3090
+p064| Ramsey Case New Release Index
+p064| Boulder Police end investigation into California woman's report
+p064| Boulder Police and prosecutors have concluded an investigation that began in February when a 37-
+p064| year-old California woman reported her belief that JonBenet Ramsey was murdered as part of a
+p064| child sex ring. The investigation found no additional evidence to support this theory.
+p064| In February, the woman contacted the Boulder Daily Camera with allegations of a child sex abuse
+p064| conspiracy involving her own family members, the Ramsey family and close friends of the
+p064| Ramseys. The woman also claimed that some of her own family members were at a party attended
+p064| by JonBenet Ramsey and her parents on December 25, 1996, just prior to JonBenet's death. The
+p064| woman believed JonBenet was likely killed at the party by adults who sexually and physically
+p064| abused her.
+p064| Boulder Police spent about 11 weeks investigating the allegations, which included conducting 22
+p064| interviews, reviewing medical and psychological records, reviewing photographs and recordings,
+p064| consulting with a forensic psychiatrist, and comparing the allegations against physical evidence
+p064| and current knowledge of the case. As a result, Boulder Police and prosecutors working on the
+p064| case have concluded that other than the woman's statements, there is no evidence to support this
+p064| theory of JonBenet's murder.
+p064| "The Boulder Police have spent a significant amount of time investigating the claims made by this
+p064| woman and her attorney," Prosecutor Mike Kane said. "There is simply no credible evidence to link
+p064| anything she alleges to the death of JonBenet. The expenditure of additional police and
+p064| prosecutorial resources is unwarranted."
+p064| Boulder Police have made no judgments or conclusions about abuse the woman may have suffered
+p064| in prior years in California. It is well established that she was a victim of sexual abuse in 1979-80,
+p064| for which a suspect was arrested and convicted. However, the current investigation did not find
+p064| any connection between the abuse she suffered and the death of JonBenet Ramsey.
+=== p065 [layer] ===
+p065| Boulder Police have forwarded information to the FBI in reference to some of the woman's
+p065| allegations regarding the operation of a child sex ring. Police also advised her to contact
+p065| California authorities with any information she has regarding crimes that may have occurred in
+p065| California.
+p065| This is the second time Boulder Police have investigated the possibility of JonBenet's death being
+p065| connected to a "sex ring" or pornographic operation involving numerous people. On each occasion,
+p065| no credible evidence was found to support such speculation.
+p065| "We needed to take the time to complete a thorough investigation," Police Chief Mark Beckner
+p065| said. "Unfortunately, the allegations have led to speculation that Fleet and Priscilla White, former
+p065| close friends of the Ramseys and hosts of the 1996 Christmas party, were somehow involved in the
+p065| sexual abuse and death of JonBenet. We have no evidence whatsoever to support this and have
+p065| never had evidence to support such an allegation. Nor do we have any evidence that John and
+p065| Patsy Ramsey were part of or participated in a child sex ring operation."
+p065| Because she is a sexual assault victim, Boulder Police are not releasing the name of the California
+p065| woman.
+p065| News Release
+p065| May 24, 2000
+p065| Contact:
+p065| Jana Petersen, Media Relations, (303) 441-3090
+p065| Jennifer Bray, Media Relations, (303) 441-3090
+p065| City Web site: www.bouldercolorado.gov
+p065| Ramsey Case New Release Index
+p065| Ramsey Release #77
+p065| Statement from Boulder Police Chief Mark Beckner regarding Ramsey news conference
+p065| "We did receive a fax this morning from the Ramseys' attorney at the same time the press
+p065| conference was happening. We will accept any information they are willing to provide regarding
+p065| the polygraph examinations, just as we're happy to receive any information from others who come
+p065| forward. That's part of our job, to collect all information, no matter what the source, and add it
+p065| to the investigation. Certainly, how information is obtained and under what circumstances affects
+p065| the reliability of the information, no matter who provides it.
+p065| "At this point, nothing has changed the way this case will be investigated. We remain committed
+p065| to solving this crime through legitimate, accepted, credible investigative methods. Contrary to the
+p065| myths of the pundits and lawyers, we have not focused our investigation solely on the Ramseys. In
+p065| fact, we've spent well over half of our investigative time in the past three-and-a-half years on
+p065| information not specific to the Ramsey family. The Ramseys and their attorneys are fully aware of
+p065| this.
+p065| "What's unfortunate about our position as a law enforcement agency is that we don't have the
+p065| luxury to provide many explanations. This is an active homicide investigation, and we can't afford
+p065| to compromise our ability to provide justice in this case simply to satisfy public curiosity."
+=== p066 [layer] ===
+p066| ---CITY---
+p066| News Release
+p066| August 1, 2000
+p066| Contact:
+p066| Jana Petersen, Media Relations, (303) 441-3090
+p066| Jennifer Bray, Media Relations, (303) 441-3090
+p066| City Web site: www.bouldercolorado.gov
+p066| Ramsey Case New Release Index
+p066| Ramsey Update #78
+p066| Boulder Police Chief responds to questions about 1997 sexual assault case
+p066| A report published this morning in the Dallas Morning News raises the possibility that the murder
+p066| of JonBenét Ramsey is related to the unsolved sexual assault on a 14-year-old Boulder girl that
+p066| occurred nine months later, in September 1997.
+p066| Chief Mark Beckner said Boulder Police have known about this case for two years and previously
+p066| looked at the sexual assault in association with the Ramsey murder. While the two cases have
+p066| some similarities, detectives found no definitive connection at the time. Beckner has asked for
+p066| detectives to again review the case file to determine if anything more can be done. While
+p066| detectives again pursue the possibility, Beckner clarified that the two cases have more differences
+p066| than similarities. "However, in this line of work, you never rule anything out until you've answered
+p066| all the questions," he said. Because of upcoming interviews with John and Patsy Ramsey, Beckner
+p066| has decided to decline requests for media interviews at this time. "I don't want to do anything that
+p066| would potentially jeopardize this opportunity to talk with the parents," he said.
+p066| ---CITY--
+p066| News Release
+p066| August 29, 2000
+p066| Contact:
+p066| Jana Petersen, Media Relations, (303) 441-3090
+p066| Jennifer Bray, Media Relations, (303) 441-3090
+p066| Ramsey Case New Release Index
+p066| Boulder Police Chief comments on Ramsey interviews (#79)
+p066| Boulder Police Chief Mark Beckner today commented on interviews with John and Patsy Ramsey
+p066| that took place over the past two days.
+p066| "We appreciate the opportunity to speak with John and Patsy Ramsey. We need some time to
+p066| digest and debrief the interviews and the information we obtained, and we're not in a position to
+p066| draw any conclusions at this time," he said.
+p066| "Due to the parameters of the interviews, we were not able to go into everything we had hoped to
+p066| in this setting," he said. "In that respect, it was less than we had hoped for."
+=== p067 [layer] ===
+p067| Regarding criticism of Special Prosecutor Mike Kane, Beckner said: "We certainly do not agree with
+p067| the way Mike Kane was characterized by the Ramseys' attorney. Mike Kane has been an integral
+p067| part of moving this investigation forward and has been a knowledgeable adviser to the
+p067| investigation for more than two years. Just as it's the job of the Ramseys' attorney to aggressively
+p067| defend his clients, it's the prosecutor's job to aggressively pursue justice in this case."
+p067| The interviews began on Monday, with investigators questioning Patsy Ramsey for more than seven
+p067| hours. Today, interviewers met with Patsy Ramsey for about 30 minutes and with John Ramsey for
+p067| about 2½ hours.
+p067| News Release
+p067| August 30, 2000
+p067| Ramsey Case New Release Index
+p067| Expenses update (#80)
+p067| TO: Mark R. Beckner, Chief of Police
+p067| FROM: Joseph Pura, Director Financial Services
+p067| DATE: June 15, 2000
+p067| SUBJ: Expenses related to Ramsey Homicide
+p067| 1996 expenditures related to Ramsey Homicide Investigation:
+p067| Item Cost
+p067| Overtime Expenses (604.75 Hrs.) $ 20,340.80
+p067| Travel Expenses $ 248.38
+p067| Investigative Expense $ 788.55
+p067| Total Expenditures for 1966 $ 21,377.73
+p067| 1997 Expenditures related to Ramsey Homicide Investigation:
+p067| Item Cost
+p067| On-duty Salary Expense $ 308,630.81
+p067| Overtime Expense (3,929.5 Hours) $ 134,621.66
+p067| Travel Expenses through 12-31-97 $ 57,392.46
+p067| Investigative Expense through 12-31-97 $ 30,830.08
+p067| Total Expenditures for 1997 $ 531,475.01
+p067| 1998 Expenditures related to Ramsey Homicide Investigation:
+p067| Item Cost
+p067| On-duty Salary Expense - P.P.#26 $ 562,149.72
+=== p068 [layer] ===
+p068| Overtime Expense 954 Hours $ 37,541.46
+p068| Travel Expenses through 12-31-98 $ 11,319.01
+p068| Investigative Expense through 12-31-98 $ 19,946.74
+p068| Total Expenditures for 1998 $ 630,956.93
+p068| 1999 Expenditures related to Ramsey Homicide Investigation:
+p068| Item Cost
+p068| On-duty Salary Expense - P.P.#25 $ 220,780.26
+p068| Overtime Expense (218.75 Hours) $ 10,554.11
+p068| Travel Expenses through 12-30-99 $ 3,842.91
+p068| Investigative Expense through 12-30-99 $ 3,010.70
+p068| Total Expenditures for 1999 $ 238,187.98
+p068| 2000 Expenditures related to Ramsey Homicide Investigation:
+p068| Item Cost
+p068| On-duty Salary Expense P.P. #9 $ 41,521.94
+p068| Overtime Expense 47.5 hours $ 2,949.17
+p068| Travel Expenses through 12-31-2000 $ 3,157.00
+p068| Investigative Expense $ 645.00
+p068| Total Expenditures for 2000 $ 44,471.11
+p068| Total expenditures related to
+p068| Ramsey Homicide Investigation
+p068| for 1996, 97, 98, 99,& 2000
+p068| $ 1,466,468.76
+p068| (Does not include on duty costs of investigation for Management Exempt employees, such as Chief, Commander and Legal
+p068| Advisor)
+p068| Ramsey Case Update #81
+p068| CITY OF BOULDER NEWS RELEASE
+p068| April 30, 2001
+=== p069 [layer] ===
+p069| Contact:
+p069| Jana Petersen, Media Relations, (303) 441-3090
+p069| Jennifer Bray, Media Relations, (303) 441-3090
+p069| City Web site: www.bouldercolorado.gov
+p069| Ramsey Case New Release Index
+p069| NEWS
+p069| Ramsey case update #81
+p069| Chief Mark Beckner responds to media questions
+p069| about Lou Smit's television appearance
+p069| In response to questions about Lou Smit and his Ramsey case theories, the Boulder Police
+p069| Department believes it would be improper to debate the merits of the evidence in the public
+p069| arena.
+p069| Both Police and District Attorney investigators have been aware of Lou Smit's theories and
+p069| interpretation of the evidence since 1997. Lou Smit left the investigation in the fall of 1998 and
+p069| has not been involved for the last 2 ½ years of ongoing investigation. The case and development
+p069| of evidence has changed significantly over that period of time.
+p069| "We certainly do not know what Mr. Smit hopes to accomplish, but we do not wish to have public
+p069| debate about what evidence we do and do not have," Chief Mark Beckner said. "We will simply
+p069| continue to do the work we've been doing."
+p069| • Current facts and figures related to the investigation are as follows:
+p069| • Number of people formally interviewed to date:
+p069| More than 600.
+p069| Note: Many have been interviewed more than one time.
+p069| • Number of outside experts and consultants utilized to date:
+p069| More than 60.
+p069| • Number of persons investigated as possible suspects to date:
+p069| About 140.
+p069| • Number of items of evidence logged into property to date:
+p069| About 1,400.
+p069| • Approximate size of investigative case file to date:
+p069| About 40,000 pages.
+p069| • Number of phone tips: About 5,200
+p069| • Number of letters received in reference to Ramsey case:
+p069| More than 3,500.
+p069| • Number of states investigation has taken Boulder Police to: 17
+p069| There will be no further comments by the Police Department.
+p069| ---CITY--
+p069| Ramsey Case Update #82
+p069| TO: Mark R. Beckner, Chief of Police
+p069| FROM: Joseph Pura, Director Financial Services
+=== p070 [layer] ===
+p070| DATE: May 1, 2001
+p070| SUBJ: Expenses related to Ramsey Homicide
+p070| 1996 expenditures related to Ramsey Homicide Investigation:
+p070| Item Cost
+p070| Overtime Expenses (604.75 Hrs.) $ 20,340.80
+p070| Travel Expenses $ 248.38
+p070| Investigative Expense $ 788.55
+p070| Total Expenditures for 1966 $ 21,377.73
+p070| 1997 Expenditures related to Ramsey Homicide Investigation:
+p070| Item Cost
+p070| On-duty Salary Expense $ 308,630.81
+p070| Overtime Expense (3,929.5 Hours) $ 134,621.66
+p070| Travel Expenses through 12-31-97 $ 57,392.46
+p070| Investigative Expense through 12-31-97 $ 30,830.08
+p070| Total Expenditures for 1997 $ 531,475.01
+p070| 1998 Expenditures related to Ramsey Homicide Investigation:
+p070| Item Cost
+p070| On-duty Salary Expense - P.P.#26 $ 562,149.72
+p070| Overtime Expense 954 Hours $ 37,541.46
+p070| Travel Expenses through 12-31-98 $ 11,319.01
+p070| Investigative Expense through 12-31-98 $ 19,946.74
+p070| Total Expenditures for 1998 $ 630,956.93
+p070| 1999 Expenditures related to Ramsey Homicide Investigation:
+=== p071 [layer] ===
+p071| Item Cost
+p071| On-duty Salary Expense - P.P.#25 $ 220,780.26
+p071| Overtime Expense (218.75 Hours) $ 10,554.11
+p071| Travel Expenses through 12-30-99 $ 3,842.91
+p071| Investigative Expense through 12-30-99 $ 3,010.70
+p071| Total Expenditures for 1999 $ 238,187.98
+p071| 2000 Expenditures related to Ramsey Homicide Investigation:
+p071| Item Cost
+p071| On-duty Salary Expense - P.P.#26 $ 133,648.28
+p071| Overtime Expense $ 4,898.78
+p071| Travel Expenses through 12-31-2000 $ 3,157.00
+p071| Investigative Expense $ 4,369.25
+p071| Total Expenditures for 2000 $ 146,073.31
+p071| 2001 Expenditures related to Ramsey Homicide Investigation:
+p071| Item Cost
+p071| On-duty Salary Expense through 5-1-01 $ 39,518.11
+p071| Overtime Expense through 5-1-01 $ 1,247.22
+p071| Investigative Expense $ 550.00
+p071| Total Expenditures for 2001 $ 41,315.33
+=== p072 [layer] ===
+p072| Total expenditures related to
+p072| Ramsey Homicide Investigation
+p072| for 1996, 97, 98, 99, 2000, & 2001.
+p072| $1,609,386.29
+p072| (Does not include on duty costs of investigation for Management Exempt employees, such as Chief, Commander and Legal
+p072| Advisor)
+p072| Ramsey Case Update #83
+p072| CITY OF BOULDER NEWS RELEASE
+p072| Oct. 3, 2001
+p072| Contact:
+p072| Jana Petersen, Media Relations, (303) 441-3090
+p072| Jennifer Bray, Media Relations, (303) 441-3090
+p072| City Web site: www.bouldercolorado.gov
+p072| Ramsey Case New Release Index
+p072| NEWS
+p072| Boulder Police determine that online "confession" to Ramsey murder was hoax
+p072| Boulder Police detectives have determined that an online "confession" to the murder of JonBenet
+p072| Ramsey was a hoax.
+p072| A tip was forwarded to the police department several weeks ago that a "confession" to the Ramsey
+p072| murder was posted on an Internet bulletin board. Investigators filed a search warrant for America
+p072| Online (AOL) to discover the identity of the person who posted the message. The message claimed
+p072| that the person had been a witness and reluctant participant in the murder.
+p072| After learning the identification of the AOL subscriber known as, "BnJazzy4ever45" detectives
+p072| went to the person's location and interviewed them. Detectives determined from their
+p072| investigation that the "confession" was a hoax and that "BnJazzy4ever45" has no connection to the
+p072| homicide. The person who posted the "confession" message is a 14-year-old juvenile.
+p072| "We would like to thank the local law enforcement agencies and the FBI for their assistance in this
+p072| location," said Police Chief Mark Beckner.
+p072| ---CITY--
+p072| Dec. 17, 2001
+p072| Contact:
+p072| Jana Petersen, Media Relations, (303) 441-3090
+p072| Jennifer Bray, Media Relations, (303) 441-3090
+p072| City Web site: www.bouldercolorado.gov
+=== p073 [layer] ===
+p073| Ramsey Case New Release Index
+p073| Ramsey Update #84 Police mark fifth anniversary of investigation
+p073| As the fifth anniversary of the murder of JonBenet Ramsey approaches, Boulder Police have
+p073| compiled updated statistical information related to the case.
+p073| Number of people formally interviewed to date:
+p073| More than 650
+p073| Note: many have been interviewed more than one time
+p073| Number of outside experts and consultants utilized to date:
+p073| More than 60
+p073| Number of persons investigated as possible suspects to date:
+p073| About 140
+p073| Number of items of evidence logged into property to date:
+p073| About 1,400
+p073| Approximate size of investigative case file to date:
+p073| About 43,000 pages
+p073| Number of phone tips:
+p073| About 5,300
+p073| Number of letters received in reference to Ramsey case:
+p073| More than 4,800
+p073| Number of states investigation has taken PD to: 18
+p073| Total cost of investigation for Boulder PD: $1,705,251.21
+p073| The case remains an open, active investigation, with up to four detectives working on the case on
+p073| an as-needed basis. The work includes following up on tips received, reviewing the case file,
+p073| occasional laboratory analysis, and keeping current on new forensic technologies that may assist
+p073| the case. "Any homicide, but particularly the death of a small child, has a tremendous impact on
+p073| the community," Police Chief Mark Beckner said. "We know that there are some cases we will
+p073| never bring to a resolution. We also know that there are some cases we solve many years after the
+p073| crime. We will never give up hope for finding justice in this case."
+p073| ---CITY---
+p073| Memo
+p073| TO: Mark R. Beckner, Chief of Police
+p073| FROM: Joseph Pura, Director Financial Services
+p073| DATE: December 17, 2001
+p073| SUBJ: Expenses related to Ramsey Homicide
+p073| 1996 expenditures related to Ramsey Homicide Investigation:
+=== p074 [layer] ===
+p074| Item Cost
+p074| Overtime Expenses (604.75 Hrs.) $ 20,340.80
+p074| Travel Expenses $ 248.38
+p074| Investigative Expense $ 788.55
+p074| Total Expenditures for 1966 $ 21,377.73
+p074| 1997 Expenditures related to Ramsey Homicide Investigation:
+p074| Item Cost
+p074| On-duty Salary Expense $ 308,630.81
+p074| Overtime Expense (3,929.5 Hours) $ 134,621.66
+p074| Travel Expenses through 12-31-97 $ 57,392.46
+p074| Investigative Expense through 12-31-97 $ 30,830.08
+p074| Total Expenditures for 1997 $ 531,475.01
+p074| 1998 Expenditures related to Ramsey Homicide Investigation:
+p074| Item Cost
+p074| On-duty Salary Expense - P.P.#26 $ 562,149.72
+p074| Overtime Expense 954 Hours $ 37,541.46
+p074| Travel Expenses through 12-31-98 $ 11,319.01
+p074| Investigative Expense through 12-31-98 $ 19,946.74
+p074| Total Expenditures for 1998 $ 630,956.93
+p074| 1999 Expenditures related to Ramsey Homicide Investigation:
+p074| Item Cost
+p074| On-duty Salary Expense - P.P.#25 $ 220,780.26
+p074| Overtime Expense (218.75 Hours) $ 10,554.11
+p074| Travel Expenses through 12-30-99 $ 3,842.91
+p074| Investigative Expense through 12-30-99 $ 3,010.70
+p074| Total Expenditures for 1999 $ 238,187.98
+p074| 2000 Expenditures related to Ramsey Homicide Investigation:
+=== p075 [layer] ===
+p075| Item Cost
+p075| On-duty Salary Expense - P.P.#26 $ 133,648.28
+p075| Overtime Expense $ 4,898.78
+p075| Travel Expenses through 12-31-2000 $ 3,157.00
+p075| Investigative Expense $ 4,369.25
+p075| Total Expenditures for 2000 $ 146,073.31
+p075| 2001 Expenditures related to Ramsey Homicide Investigation:
+p075| Item Cost
+p075| On-duty Salary Expense (through 12/17/01) $ 133,624.66
+p075| Overtime Expense (through 12/17/01) $ 3,005.59
+p075| Investigative Expense $ 550.00
+p075| Total Expenditures for 2001 $ 137,180.25
+p075| Total expenditures related to
+p075| Ramsey Homicide Investigation for
+p075| 1996, 97, 98, 99, 2000, & 2001.
+p075| $ 1,705,251.21
+p075| (Does not include on duty costs of investigation for Management Exempt employees, such
+p075| as Chief, Commander and Legal Advisor)
+p075| Friday, December 20, 2002
+p075| Contact:
+p075| Contact: Amy Mueller, Media Relations, (303) 441-3090 (before 5 p.m.)
+p075| Jennifer Bray, Media Relations, (303) 441-3851, ext. 6004 (after hours)
+p075| City Web site: www.bouldercolorado.gov
+p075| Ramsey Case New Release Index
+p075| Ramsey Update #85: Ramsey Investigation Takes New Direction
+p075| Boulder Police Chief Mark Beckner today announced that the JonBenet Ramsey investigation will
+p075| be taking a new direction. Boulder County District Attorney Mary Keenan and Chief Beckner have
+p075| agreed that the District Attorney will follow-up on new leads and information in the case. This will
+p075| involve the assignment of DA investigators who have not previously worked on the Ramsey case.
+p075| This is an investigative strategy that has been discussed in the District Attorney's Office and the
+p075| Police Department for several weeks.
+p075| "The primary reason for this change is an attempt to further the investigation in a positive
+p075| manner," said Chief Beckner. "The interests of the Boulder Police Department have always been to
+=== p076 [layer] ===
+p076| do what is in the best interests of the investigation. This is a strategy to address concerns
+p076| expressed by the Ramseys and their attorney that the Boulder Police Department is not following
+p076| up additional leads. This may provide the Ramseys and their attorney greater comfort in
+p076| forwarding what they believe is new information or leads that need to be investigated."
+p076| "It is our hope that by changing the dynamics of the investigation, information maintained by the
+p076| Ramseys will be forwarded to the DA's Office for follow-up," stated Chief Beckner. "Obviously, it
+p076| is impossible to investigate information you do not have access to. We also realize that a fresh
+p076| look at the case from time to time is healthy and could lead to new progress in the investigation.
+p076| This will be the fourth time over the course of the 6-year investigation that changes in strategy
+p076| and responsibility have been made in an effort to further the investigation. Each time, we have
+p076| had some success in moving the case forward."
+p076| Chief Beckner further stated, "It is important for all of us to remember that the ultimate goal is to
+p076| solve the case for the victim, JonBenet Ramsey. We are willing to try just about any strategy in
+p076| order to accomplish that goal. We will continue to work in cooperation with the District
+p076| Attorney's Office and provide consultation as needed. Any tips or new information received by the
+p076| Police Department will be forwarded to the District Attorney's Office for follow-up."
+p076| "We don't care how or who solves this case, and if this helps, then it is the right thing to do,"
+p076| added Beckner.
+p076| Wednesday, June 4, 2003
+p076| Contact:
+p076| Mark Beckner, Police, (303) 441-4370
+p076| Jodie Carroll, Media Relations, (303) 441-3155
+p076| City Web site: www.bouldercolorado.gov
+p076| Ramsey Case New Release Index
+p076| Unlawful e-mails sent under Chief Beckner's name
+p076| The Boulder Police Department recently became aware that someone was unlawfully sending e-
+p076| mails using the name of Chief Beckner. On April 25, 2003, Rocky Mountain News columnist Charlie
+p076| Brennan received an e-mail titled as being from "Chief Beckner" complementing Mr. Brennan for a
+p076| recent column he had written on the JonBenet Ramsey case. According to embedded information
+p076| within the message, the e-mail was sent from a MSN Hotmail account,
+p076| becknerbpd(at)hotmail.com. The e-mail was then signed off with "Regards, Mark." Please see
+p076| below message text:
+p076| From: Chief Beckner
+p076| Sent: Friday, April 25, 2003 1:16 PM
+p076| To: brennanc@rockymountainnews.com
+p076| Subject: Great articles!
+=== p077 [layer] ===
+p077| Charlie,
+p077| Just want you to know I thought those two articles you wrote today were excellent. You got
+p077| everything right, as you always do.
+p077| Thanks for all your support. Eventually, we'll be proven right.
+p077| Regards,
+p077| Mark
+p077| Being skeptical of the message's authenticity, Mr. Brennan telephoned Chief Beckner to ask him
+p077| about the message. Chief Beckner confirmed that he did not send the message. The Chief was
+p077| alarmed that someone was apparently using his title and name without authorization to
+p077| communicate about the JonBenet Ramsey case with members of the media.
+p077| Search warrants were obtained and executed for MSN Hotmail in California. According to MSN
+p077| Hotmail, the becknerbpd(at)hotmail.com account was established in 2000. The account creator
+p077| provided information stating that the owner was "Chief Beckner" from "Boulder, Colorado," and
+p077| furthermore, provided an accurate birth year for the Chief.
+p077| Further investigation led police to the Internet Protocol (IP) numbers from where the suspect had
+p077| been accessing the becknerbpd(at)hotmail.com account. Since early March 2003, all access to the
+p077| becknerbpd(at)hotmail.com account were from a single Netcom (now owned by Earthlink) dial-up
+p077| account.
+p077| A search warrant was obtained and executed for Earthlink in Georgia. According to Earthlink's
+p077| records, the account holder that has been accessing the becknerbpd(at)hotmail.com e-mail
+p077| account is Susan B. Stine, 5760 Long Grove Drive, Atlanta, Georgia. Susan Stine is known as a close
+p077| friend of John and Patsy Ramsey and has been interviewed as a witness in reference to the
+p077| Ramsey investigation.
+p077| The search warrants also yielded other messages that had been received by the
+p077| becknerbpd(at)hotmail.com account. A number of these messages indicate that the
+p077| becknerbpd(at)hotmail.com user had been attempting to convince others that he/she was Chief
+p077| Mark Beckner. Others appeared to be nonsensical. Please note that investigators were able to
+p077| confirm that the messages to and from Rocky Mountain News reporter Charlie Brennan and Rita
+p077| Johnson were received/sent by those individuals. The other messages were not confirmed as
+p077| received or sent by those parties.
+p077| At the request of the Boulder Police Department, members of the Georgia Bureau of Investigation
+p077| (GBI) went to Ms. Stine's residence in an attempt to interview her on June 3, 2003. However, she
+p077| refused to talk with the GBI agent.
+p077| Chief Mark Beckner is alarmed by the discovery that his name and position as Boulder Police Chief
+p077| has been used in an effort to communicate with others. "Given the history of the Ramsey case and
+p077| the concerns we have had with information being distributed to the public, often times inaccurate
+p077| information, this discovery is disturbing," stated Chief Beckner. "I want the media and public to
+p077| know that if they have received communications from this e-mail address purporting to be me,
+p077| that it is bogus. My official e-mail address is public and is becknerm@bouldercolorado.gov."
+=== p078 [layer] ===
+p078| Under Colorado law, Criminal Impersonation is a class 6 felony and Impersonating a Police Officer
+p078| is a Class I Misdemeanor.
+p078| The Boulder Police Department and the Boulder County District Attorney's Office have agreed to
+p078| issue a letter to Susan Stine advising her of the unlawful conduct and that the use of Chief
+p078| Beckner's name in such a manner must cease immediately. The becknerbpd(at)hotmail.com
+p078| account has been frozen by MSN Hotmail.
+p078| The Boulder Police Department would like anyone receiving e-mail messages from any reported
+p078| member of the Boulder Police Department to know that official e-mail addresses use the members
+p078| last name and first initial followed by @bouldercolorado.gov. If you are not sure that a message is
+p078| legitimate, please call the department member to confirm that they did in fact send the message.
+p078| "We are concerned that there could be other messages out there reportedly from either me or
+p078| other department members that are fake in an attempt to either receive information or
+p078| communicate false information," stated Beckner.
+p078| On June 3, 2003, Chief Beckner did receive an e-mail from Susan Stine in which she apologized for
+p078| using the hotmail account, describing it as a sophomoric prank and apologizing for any distress she
+p078| may have caused.
+p078| Anyone with additional information is encouraged to call Boulder Police Detective Jim MacPherson
+p078| at (303) 441-3330.
+p078| Jonbenet Ramsey (Homicide) (bouldercolorado.gov)

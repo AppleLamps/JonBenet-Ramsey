@@ -1,0 +1,609 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1997-01-30 Colorado Search Warrant - Det Byfield.pdf
+# source sha256: ce53865e5f0d9864bf122bf9474502e8acddea510145e9403c948d1a648f579b | builder 2
+# built: 2026-12-04 | pages: 15 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| January 30, 1997 Search Warrant
+p001| 755 15" Street, Boulder, Colorado
+p001| In the County Court
+p001| County of Boulder
+p001| The People of the
+p001| State of Colorado
+p001| Before the Honorable
+p001| Diane R. MacDonald
+p001| Judge
+p001| SEARCH WARRANT
+p001| TO Detective Jim Byfield, or Agent Charles Davis, or any officer authorized
+p001| by law to execute search warrants within the County of Boulder, State of
+p001| Colorado, having this date filed an affidavit for search warrant in conformity
+p001| with the provisions of Colorado Rules of Criminal Procedure (Rule 41), for
+p001| the following described property, to-wit:
+p001| 1. Any data of a sexual nature including adult pornography, adult nudes, child
+p001| pornography, child nudes and any related correspondence, electronic mail (e-
+p001| mail), including letters, notes, memorandum, or other communications in
+p001| written or oral firm, stored on the computer system described below. These
+p001| material could be stand alone files attached to or contained within the e-mail,
+p001| and/or possibly stored in the form of data, files, documents, graphics, or
+p001| fragments or partially deleted fragments of the same, or other magnetically
+p001| stored format, stored on floppy disks, hard disk drives, magnetic tapes or
+p001| other media capable of storing information in either a magnetic or optical
+p001| form.
+p001| 2. Any and all graphic images stored in various formats, to include both color
+p001| and black-and-white, as well as sequential frame and full-motion video. These
+p001| images would be of a sexual nature including adult pornography, adult nudes,
+p001| child pornography, child nudes. believed to be situated (in or on the items) or
+p001| (at the place) known as:
+p001| Computer-Compag CNT 75MB, | Computer disk, NEC Computer Disk,
+p001| Computer Hard drive, NEC Disk, HyperCard, Computer Book Computer
+p001| Disk, 8 CD Rom. Computer Disks (Macintosh), Computer Disk with box, 8
+p001| Computer Disks (3.5"), 2 CD Roms, 3 Floppy disk's, 2 CD Rom. Computer
+p001| Disks, 1 Computer Disk, 7 CD Rom. Computer Disks, 2 Computer Disks, 2
+p001| Computer Disks, 1 NEC Computer Disk, Nec Computer Disk, CD Rom.
+=== p002 [layer] ===
+p002| Titles Books, Apple guide, Supra Modem Disk, Computer Disk NEC floppy
+p002| disc, 8 computer Disks (Macintosh), 10 Computer Disks, 1 Computer Disk, 3
+p002| Computer Disks, Macintosh Computer; including the Electronic data
+p002| processing and storage devices, computers and computer systems including
+p002| central processing units; internal and peripheral storage devices such as fixed
+p002| disks, external hard disks, floppy disk drives and diskettes, tape drives and
+p002| tapes, optical storage devices or other memory storage devices included
+p002| within the items herein described and which were seized from 755 15th St.,
+p002| Boulder, Colorado; and which are currently located and stored at The
+p002| Colorado Bureau of Investigation at 690 Kipling Street, Denver, County of
+p002| Jefferson, State of Colorado.
+p002| Upon one or more of the grounds set forth in Rule 41, Colorado Rules of
+p002| Criminal Procedure, namely; Certain property which is designed or intended
+p002| for use or which is or has been used as a means of committing a criminal
+p002| offense, or the possession of which is illegal, or which would be material
+p002| evidence in a subsequent criminal prosecution.
+p002| I am satisfied that there is probable cause to believe that the property so
+p002| described is located (in or on the items) and (premises) above described.
+p002| YOU ARE THEREFORE COMMANDED to search forthwith the place or
+p002| items described fro the property described (during the daytime) (at any time),
+p002| and to make return of this warrant to the undersigned Judge with ten days
+p002| thereof, and to deliver to the person from whom the property is taken or from
+p002| the premises from which the property is taken, a copy of this Warrant together
+p002| with a receipt for the property taken, or, in lieu thereof, to leave a copy of the
+p002| Warrant and receipt at the place from which the property is taken, and to
+p002| deliver to the undersigned Judge a written inventory of the property taken
+p002| with the return of this Warrant.
+p002| Dated this 30 day of January, 1997 in the County of Boulder, State of
+p002| Colorado.
+p002| Diane R MacDonald
+p002| Signature of Judge
+p002| AFFIDAVIT FOR SEARCH WARRANT
+p002| Your Affiant is Jim Byfield, currently assigned to the Detective Division with
+p002| the Boulder Police Department. Your Affiant has been assigned to the
+p002| Detective Division for two years and served as a Patrol Officer with the
+p002| Boulder Police Department since January 5, 1981. After being duly sworn,
+p002| Your Affiant states the following:
+p002| Through official police reports and conversations with other members of the
+=== p003 [layer] ===
+p003| Boulder Police Department, including commissioned officers Linda Arndt,
+p003| Michael Everett, Rick French, Tom Trujillo and Larry Mason. Your Affiant
+p003| personally learned the following from those officers:
+p003| On December 26, 1996, at approximately 5:52 a.m., Boulder Police Officers
+p003| Karl Veitch and Rick French responded to 755 15th St, Boulder, Colorado,
+p003| regarding a possible kidnapping. The residence of 755 15th St., John and
+p003| Patsy Ramsey, informed the officers of the following:
+p003| The Ramsey's reside at 755 15th St., and are the parents of JonBenet Ramsey,
+p003| who Is six years old.
+p003| This morning at approximately 5:45 a.m., Patsy Ramsey discovered that
+p003| JonBenet Ramsey was missing from the residence. JonBenet was last seen by
+p003| Patsy Ramsey in the residence at approximately 10:00 p.m. December 25th.
+p003| According to Officers French and Veitch there were no obvious signs of
+p003| forcible entry into their residence and the Ramsey's believed that the house
+p003| was locked when they went to bed.
+p003| Your Affiant, through Boulder Regional Communications Center Dispatch,
+p003| was advised at approximately 1:05 p.m. on December 26th, 1996, that the
+p003| body of JonBenet Ramsey was discovered in the basement of 755 15th St.,
+p003| Boulder, Boulder County, State of Colorado. Your Affiant personally met
+p003| with BPD Detective Linda Arndt. Det. Arndt personally provided Your
+p003| Affiant with the following information:
+p003| Det. Arndt had been inside the residence located at 755 15th St. Boulder,
+p003| Boulder County, Colorado from approximately 0800 hours until 1435 hours
+p003| on December 26, 1996. Det. Arndt had been called out to respond to this
+p003| residence earlier this morning on the report of the 6 year old female child at
+p003| this residence who had reportedly been kidnapped. There was no sign of
+p003| forced entry to this residence. The female child, JonBenet Ramsey, had last
+p003| been seen by her father, John Ramsey, at approximately 2200 hours on
+p003| December 25, 1996. This information had personally been told to Det. Arndt
+p003| by John Ramsey. JonBenet had last been seen in her bed. JonBenet's bedroom
+p003| is located on the second floor of the residence. According to John Ramsey,
+p003| the only persons at this residence from approximately 2200 hours on
+p003| December 25, 1996 until 0545 hours on December 26 were: John Ramsey
+p003| (father of JonBenet); Patricia "Patsy" Ramsey (mother of JonBenet); and
+p003| Burke Ramsey (11 year old brother of JonBenet). When Det. Arndt arrived at
+p003| the Ramsey residence, persons present included: John Ramsey, Patsy
+p003| Ramsey, Priscilla and Fleet White (friends of the family), Barbara and John
+p003| Fernie (friends of the family), the pastor from St. John's Episcopalian Church
+p003| (1400 block in Boulder), BPD officers Rick French and Barry Weiss. Officer
+p003| French personally told Det. Arndt that the White's and the Fernie's had been
+p003| phoned by either John or Patsy Ramsey shortly after the note was found and
+=== p004 [layer] ===
+p004| had immediately come over to the Ramsey residence. The pastor also
+p004| responded to the Ramsey residence shortly after the note was found.
+p004| Patsy told Det. Arndt that she found a note at the bottom of the staircase
+p004| leading from the first floor to the second floor. Refer to Attachment A. The
+p004| note was found at approximately 0545 hours on December 26. Det. Arndt had
+p004| personally viewed this note. The note was written on white lined paper with a
+p004| felt type writing utensil with black ink. The note stated that JonBenet had
+p004| been kidnapped. The note stated that JonBenet would be decapitated if the
+p004| demands of the note were not met. The note stated that police were not to be
+p004| contacted. The note stated that $118,000 was demanded as ransom. The
+p004| author(s) of the note stated that they would phone Mr. John Ramsey
+p004| "tomorrow" between 0800-1000 hours.
+p004| Detective Arndt monitored incoming phone calls to the Ramsey residence
+p004| from approximately 0800 - 1300 hours. John Ramsey answered the incoming
+p004| phone calls. None of the incoming calls were from the reported kidnappers.
+p004| At approximately 1300 hours Detective Arndt asked John Ramsey, and his
+p004| friends Fleet White and John Fernie, to check the interior of the residence for
+p004| any sign of JonBenet, or anything that may have been left or taken that
+p004| belonged to JonBenet. JonBenet's bedroom had been sealed off by Detectives
+p004| Arndt and Fred Patterson at approximately 1030 hours. John Ramsey
+p004| immediately went to the basement of the house, followed by Fleet White and
+p004| John Fernie. Within a few minutes, Fleet White came running upstairs,
+p004| grabbed the telephone in the back office located on the first floor, and yelled
+p004| for someone to call for an ambulance.
+p004| Detective Arndt ran to the front of the house, where the door leading to the
+p004| basement was located. Det. Arndt saw John Ramsey run up the basement
+p004| stairs. John Ramsey was carrying a young girl in his arms. Both arms of the
+p004| girl were raised above her head. There appeared to be a string hanging from
+p004| the girl's right wrist. The girl's lips were blue; she appeared to have livor
+p004| mortis on her back side of her body; she had rigor mortis; she was not
+p004| breathing. JonBenet was dressed in a light colored long-sleeved turtleneck
+p004| and light-colored pants (similar to pajama bottoms). John Ramsey placed the
+p004| girl onto the floor, inside the front door. The girl was identified by Jon
+p004| Ramsey as being JonBenet. JonBenet was not breathing; her body was cool to
+p004| the touch; she had a white cloth string around her neck, similar to the clothe
+p004| string around her wrist; there was a red circular mark in the front of her neck,
+p004| about the size of a quarter, at the base of her throat; she had an odor of decay
+p004| to her; she had dried mucous from one of her nostrils. Based on Det. Arndt's
+p004| experience, JonBenet appeared to be dead, and appeared to have been dead
+p004| for a period of time. John Ramsey told Det. Arndt that he had found JonBenet
+p004| in the wine cellar in the basement, underneath a blanket, with her wrists tied
+p004| above her head and a piece of tape covering her mouth. John Ramsey had
+p004| removed the tape from her mouth before he carried JonBenet upstairs to the
+=== p005 [layer] ===
+p005| first floor. Detective Arndt personally told Your Affiant JonBenet's body was
+p005| left inside the residence.
+p005| Det. Michael Everett informed Your Affiant that after the discovery of the
+p005| girl's body that he walked through the basement area of the house to attempt
+p005| to determine if any persons were present in the basement. In the area where
+p005| Det. Arndt had told Det. Everett that the decedent had been found by her
+p005| father he observed two blankets on the floor in the center of the room.
+p005| Detective Linda Arndt describe, to Your Affiant, the resident at 755 15th St.,
+p005| Boulder Colorado as a multiple story wood frame house with and attached
+p005| garage which has a brown brick exterior with tan siding and brown and white
+p005| trim. She said the number "755" appear to the left (south) of the front door,
+p005| and it is the third house south of Cascade Street on the West side of 15th
+p005| Street. She added that the front door to the residence faces east, toward 15th
+p005| Street. Detective Arndt told Your Affiant that she briefly viewed two vehicles
+p005| parked inside the attached garage of the residence. She told Your Affiant that
+p005| one of the vehicles was jaguar 4 door and the other vehicle was a utility type
+p005| vehicle. Detective Arndt also told me that she obtained a Cosin printout of the
+p005| vehicles listing to John Ramsey. She said the Cosin printout indicated that
+p005| John Ramsey is the driver of a 1995 Jaguar 4 door with Colorado passenger
+p005| license #MAN8301, and that he is the driver of a 1996 Jeep utility vehicle
+p005| with Colorado passenger license #MAHS5615.
+p005| On December 26, 1996, Your Affiant made an application for a search
+p005| warrant for the premises of 755 15th St., Boulder County, Colorado. The
+p005| warrant was signed by the Honorable Judge Diane R. MacDonald.
+p005| Your Affiant was present during the search of the premises of 755 15th St.
+p005| The search was commenced at approximately 20:20 on December 26, 1996.
+p005| The body of the deceased was removed by Pat Dunn of the Boulder County
+p005| Coroners Office, pursuant to the warrant. The child was transported to
+p005| Boulder Community Hospital. On December 27, 1996 a post mortem
+p005| examination was conducted by Dr. John Meyer, the Boulder County Coroner.
+p005| On December 27, 1996, Det. Linda Arndt and Det. Tom Trujillo of the
+p005| Boulder Police Department were in attendance at the post mortem
+p005| examination of the body of JonBenet Ramsey examination conducted by Dr.
+p005| John Meyer. Det. Arndt informed Your Affiant of this, and that the clothing
+p005| that the child was wearing at the time of Dr. Meyer's post mortem
+p005| examination was the same clothing that she observed the child to be wearing
+p005| when the body was initially discovered.
+p005| At approximately 11:20 hours on December 27, 1996, Det Arndt informed
+p005| Your Affiant of the following information:
+=== p006 [layer] ===
+p006| Det. Arndt informed Your Affiant that she observed entangled in the hair of
+p006| the child a green substance. Based upon her observations while at the
+p006| residence on December 26, 1996, she believed that the green substance
+p006| observed in the hair of the child was consistent with the green "garland" like
+p006| decorative Christmas material that she had observed to be decorating the
+p006| spiral staircase inside the child's home.
+p006| Det. Arndt stated to Your Affiant that she was present and observed a visual
+p006| examination by Dr. Meyer of the shirt worn by the child. She observed and
+p006| Dr. Meyer preserved dark fibers and dark hair found on the outside of the
+p006| shirt
+p006| Det. Arndt told Your Affiant that she personally observed Dr. John Meyer
+p006| examine the vaginal and pubic areas of the deceased, Dr. Meyer stated that he
+p006| observed numerous traces of a dark fiber.
+p006| Detective Arndt told Your Affiant that she witnessed the autopsy of JonBenet
+p006| Ramsey which was conducted by Dr. John Meyer on December 26, 1996.
+p006| Detective Arndt told Your Affiant that she observed Dr. Meyer examine the
+p006| vaginal area of the victim and heard him state that the victim had received an
+p006| injury consistent with digital penetration of her vagina. Detective Arndt told
+p006| Your Affiant that Dr. Meyer told her that is was his opinion that the victim
+p006| had been subjected to sexual contact.
+p006| In the presence of Det. Arndt, Det. Tom Trujillo of the Boulder Police
+p006| Department, used a black florescent light the view the body including the
+p006| pubic area of the victim in an attempt to observe the possible presence of
+p006| semen or seminal fluid. (Your Affiant knows from previous experience and
+p006| training that substances such as semen or seminal fluid, not visible to the
+p006| unaided eye, may become visible when viewed under a black florescent
+p006| light). Det. Arndt stated that she observed florescent areas of the upper inner
+p006| and outer left thigh, as well as the upper and inner right thigh. Det. Arndt
+p006| stated that her observations of the result of the black florescent light
+p006| observation is consistent with the presence of semen or seminal fluid.
+p006| Det. Arndt informed Your Affiant that she observed Dr. Meyer swab these
+p006| florescent areas. Dr. Meyer was also observed by Det. Arndt to obtain
+p006| vaginal, oral and anal swabs from the child's body. (According to examination
+p006| conducted at the Colorado Bureau of Investigations, no semen was located on
+p006| the body, panties, or clothing of JonBenet Ramsey).
+p006| Det. Arndt informed Your Affiant that Dr. Meyer stated to her that he
+p006| observed red stains in the crotch area of the panties that the child was wearing
+p006| at the time that the child's body was subjected to the external visual
+p006| examination. Dr. Meyer stated to Det. Arndt that the red stain appeared to be
+p006| consistent with blood. Det. Arndt further informed Your Affiant that Dr.
+=== p007 [layer] ===
+p007| Meyer stated to her that after examining the panties (as described above), he
+p007| observed the exterior pubic area of the child's body located next to the areas
+p007| of the panties containing the red stains and found no visible reddish stains in
+p007| the area. Dr. Meyer stated to Det. Arndt that his opinion is that the evidence
+p007| observed is consistent with the child's public area having been wiped by a
+p007| cloth.
+p007| At approximately 14:00 hours on December 27, 1996 Your Affiant was called
+p007| by Det. Arndt. Detective Arndt stated she was present when Dr. Meyer, as
+p007| part of the autopsy procedure on JonBenet, examined the skull of the child.
+p007| Detective Arndt told Your Affiant that Dr. Meyer said that the right side of
+p007| JonBenet Ramsey's skull had a linear fracture which ran the entire length of
+p007| the skull, measuring 8.5" 1n length front to rear. Detective Arndt told me that
+p007| Dr. Meyer said he observed recent fresh hemorrhage to the brain consistent
+p007| with the skull fracture line and running its entire length, and that there was a
+p007| rectangular shaped displaced piece of skull measuring 1.75" x .5". Detective
+p007| Arndt stated that the placement of bruising and the skull fracture on the same
+p007| side of the child's skull, in the opinion of Dr. Meyer, was consistent with a
+p007| blow to the head.
+p007| On December 27, 1996, Your Affiant applied for a second search warrant for
+p007| the premises of 755 15th Street, City and County of Boulder, State of
+p007| Colorado. The Honorable Judge Diane R. MacDonald signed the second
+p007| warrant. On December 29, 1996, Your Affiant talked to Sergeant Bob
+p007| Whitson of the Boulder Police Department. Seargeant Witson told Your
+p007| Affiant that he responded to 755 15th Street, City and County of Boulder,
+p007| State of Colorado at approximately 0930 hours on December 25, 1996 in
+p007| response to the report of a kidnapping. Seargeant Whitson told Your Affiant
+p007| that when he arrived at the Ramsey residence, he entered through the rear
+p007| exterior kitchen door. He told Your Affiant that as he entered the residence he
+p007| saw what appeared to be a pry-mark in the door jam of this door. He told
+p007| Your Affiant that the mark he observed was on the exterior of the house near
+p007| the door knob and lock on the door, and that the damaged area appeared to
+p007| have been less weathered than the surrounding surfaces on the door and door
+p007| jam. Seargeant Whitson told Your Affiant that he spoke to John Ramsey who
+p007| identified himself as the owner of the residence and the father of JonBenet
+p007| Ramsey who he reported was now missing. Seargeant Witson told Your
+p007| Affiant that Jon Ramsey stated to him that all the doors to the residence were
+p007| locked when he and his family went to bed on the previous evening of
+p007| December 25, 1996. Seargeant Whitson told Your Affiant that John Ramsey
+p007| told him that the doors were still locked this morning when they discovered
+p007| the child was missing. Detective Linda Arndt told Your Affiant that John
+p007| Ramsey stated to her that his daughter is six years old and that he last saw her
+p007| at approximately 2200 hours on December 25, 1996.
+p007| On December 28, 1996 Your Affiant observed that the Ramsey residence has
+=== p008 [layer] ===
+p008| several exterior doors and windows. Your Affiant observed that many of
+p008| these potential entrances into the house are secured with locks or locking
+p008| mechanisms. Your Affiant knows from personal experience and training that
+p008| tools commonly known as lock picks can open locks and locking
+p008| mechanisms. Your Affiant also knows from his personal experience and
+p008| training that the use of tools, such as lock picks, can leave marks on the
+p008| external surfaces or internal workings of a lock. Since all the doors were
+p008| allegedly locked, an examination of any markings on the internal workings of
+p008| their locks would provide material evidence in a subsequent criminal
+p008| prosecution.
+p008| On December 28, 1996 Your Affiant saw a computer, monitor, mouse,
+p008| printer, and removable computer storage media. your Affiant saw this
+p008| equipment in the play room area on the second floor of the Ramsey residence
+p008| at 755 15 Street, Boulder Colorado. Your Affiant knows that Officer
+p008| Yamaguchi of the Boulder Police Department was helping in the search of the
+p008| Ramsey residence. Officer Yamaguchi told Your Affiant that he saw a
+p008| modem near the computer that was in the play room area of the residence.
+p008| Officer Yamaguchi told Your Affiant that he saw a manual on Compuserve
+p008| and Compuserve discs located in the office of the Ramsey residence. Officer
+p008| Yamaguchi told Your Affiant that he has several years experience in the
+p008| operation of computers an that he has five years experience as a consultant in
+p008| the use of computers, software, and the Internet. He further stated that, using
+p008| his personal computer, he found that John Ramsey in Boulder, Colorado was
+p008| a subscriber to Compuserve. Officer Yamaguchi told Your Affiant that
+p008| Compuserve is a company that provides access to the Internet, and that the
+p008| Internet can be used to view text and images involving child pornography.
+p008| Officer Yamaguchi stated to Your Affiant that the text or images of child
+p008| pornography can be collected and saved on the hard drives of computers and
+p008| on removable computer storage media. He stated to Your Affiant that
+p008| computers can make electronic records of Internet sites that were recently
+p008| visited on that computer. With this information, Officer Yamaguchi told Your
+p008| Affiant that an investigator could determine if the computer was used to view
+p008| text or images involving child pornography.
+p008| On December 28, 1996 Your Affiant saw a compact video camera, compact
+p008| video tapes, and standard size video tapes inside the Ramsey residence at 755
+p008| 15th Street Boulder, Colorado. You Affiant personally knows that Detective
+p008| Linda Arndt's duties include the investigation of child sexual assaults and
+p008| molestations, and that she has attended classes on the investigation of child
+p008| sexual assault cases. Detective Arndt told Your Affiant that, based on her
+p008| training and experience, some child molesters keep collections of
+p008| photographs, computer images, or videos of children. She further stated that
+p008| they can conceal such videos within commercially labeled video tapes. She
+p008| further stated to your Affiant that these images may or may not be obviously
+p008| pornographic in nature. Detective Arndt also told Your Affiant that child
+=== p009 [layer] ===
+p009| molesters have been known to video tape the murder of their victim(s).
+p009| Your Affiant is aware that Detective Steve Ainsworth of the Boulder County
+p009| Sheriff's Department was assisting in the processing of the Ramsey residence
+p009| on December 28, 1996. Detective Ainsworth told Your Affiant that the video
+p009| inside the compact video camera depicted children washing fruit in the
+p009| kitchen. He said this tape was dated August of 1996. He also told Your
+p009| Affiant that there was another compact video tape located next to the compact
+p009| video camera that is in the kitchen. Officer Yamaguchi told Your Affiant that
+p009| he saw a standard size Betamax video camera, Betamax video tapes, and
+p009| Betamax player/recorder in the main floor study of the residence.
+p009| Your affiant prepared a third search warrant for the search of 755 15th St.
+p009| Boulder, Boulder County, Colorado was signed by Judge Diane MacDonald
+p009| on December 19, 1996. Your Affiant was present during the search of the
+p009| residence, and Your Affiant was assisted in this search by Detectives Barry
+p009| Hartkopp and Kerry Yamaguchi of the Boulder Police Department. Your
+p009| Affiant knows from personal observations and review of the property reports
+p009| made by Detectives Hartkopp and Yamaguchi that the following items were
+p009| seized from the residence:
+p009| Computer-Compaq CNT 75MB, 1 Computer desk, NEC Computer Disk,
+p009| Computer Hard drive, NEC Disk, HyperCard, Computer Book Computer
+p009| Disk, 8 CD Rom. Computer Disks (Macintosh), Computer Disk with box, 8
+p009| Computer Disks (3.5"), 2 CD Roms, 3 Floppy disk's, 2 CD Rom. Computer
+p009| Disks, | Computer Disk, 7 CD Rom. Computer Disks, 2 Computer Disks, 2
+p009| Computer Disks, 1 NEC Computer Disk, Nec Computer Disk, CD Rom.
+p009| Titles books, Apple guide, Supra Modem Disk, Computer Disk NEC floppy
+p009| disk, 8 computer Disks (Macintosh), 10 Computer Disks, 1 Computer Disk, 3
+p009| Computer Disks, Macintosh Computer
+p009| Seargeant Tom Wickman of the Boulder Police Department told Your Affiant
+p009| that all of these above described items were taken from the Boulder Police
+p009| Department property and evidence section and delivered to the Colorado
+p009| Bureau of Investigation located at 690 Kipling Street, Denver, Colorado.
+p009| On January 30, 1997, Your Affiant consulted with Charles E. Davis, an agent
+p009| with the Colorado Bureau of Investigation concerning the use of computers in
+p009| the commission of crimes including relating to the possession and distribution
+p009| of child pornography, and sexual molestation of children. Charles E. Davis
+p009| told Your Affiant the following:
+p009| Agent Davis is currently employed as the Computer Crime and High
+p009| Technology Investigator for the Colorado Bureau Investigation, specializing
+p009| in the investigation of criminal activities where a computer plays a role in the
+p009| commission of a crime or may hold evidence of a crime. Agent Davis has
+=== p010 [layer] ===
+p010| held this position since February 1995. In his past employment, he has served
+p010| as the Chief of the Computer Crimes Investigations Branch, United States Air
+p010| Force Office of Special Investigations (AFOSI), Detachment 402, Lowry Air
+p010| Force Base, Colorado for three and one half years. Davis has been a computer
+p010| crime investigator since February 1992 and a criminal investigator since
+p010| March 1991. Davis has been trained in the techniques of computer crime
+p010| investigations and data recovery by the Treasury Federal Law Enforcement
+p010| Training Center, the Colorado Association of Computer Crime Investigators,
+p010| and the High Technology Criminal Investigators Association, and has
+p010| attended search and seizure training conferences hosted by the Investigative
+p010| Operations Center, Computer Crime Investigations Division, AFOSI, Bolling
+p010| Air Force Base, DC. In addition, Davis holds a Bachelor of Science degree in
+p010| Computer Science and has over sixteen years in the use and analysis of
+p010| computer systems and magnetically stored data.
+p010| In the past six years, Davis has supervised or participated on over seventy-
+p010| five search warrants and over two hundred and fifty investigations involving
+p010| computer-stored records and evidence. Many of these cases involved the use
+p010| of computers and child pornography. Davis has also been involved in the
+p010| investigations of child molestation cases. Davis informed Your Affiant that
+p010| conducting a search of a computer system, documenting the search, making
+p010| evidentiary determination is a lengthy process. It is necessary to determine
+p010| that no security devices are in place which could cause the destruction of
+p010| evidence during the search. In some cases it is impossible to even conduct a
+p010| search without expert technical assistance, and full seizure of all equipment
+p010| associated with the computer system in question.
+p010| In the experience of Davis, the relation of computers to crimes of a sexual
+p010| nature is common. Computer systems are capable of displaying graphic
+p010| images of a color and resolution equal to or greater than that of photographic
+p010| media. Current computer technology, available in many retail stores, make it
+p010| possible for a computer to display images of sequential frame or full-motion
+p010| video, both of a quality similar to that of video tapes. Computers can also be
+p010| used to access, collect, record, store and transmit written material.
+p010| Davis also stated that in the case of child molestations, it is common for the
+p010| perpetrator to view child pornography (or adult pornography) on computer
+p010| equipment before the molestation occurs. It is also common for this type of
+p010| perpetrator to have documents or correspondents describing or otherwise
+p010| related to child and adult pornography on their computer equipment and
+p010| computer storage devices or materials. Evidence of this type of use computers
+p010| can be located by an examination of the computer equipment and computer
+p010| storage devices or materials involved.
+p010| In addition, Davis related to Your Affiant that under the provision of the
+p010| Electronic Communications Privacy Act of 1986 (18 USC 2711 through
+=== p011 [layer] ===
+p011| 2717), law enforcement officers are required to obtain a search warrant before
+p011| examining any communications stored in an electronic form.
+p011| Davis stated, an examination of this nature would include, but not be limited
+p011| to, a search of any and all electronic mail (E-mail) that might contain letters,
+p011| notes memorandum or other communications in written or oral form, stored in
+p011| the computer system described previously. In addition such a search will
+p011| include the examination of E-mail for evidence of any graphic, picture, or
+p011| textual material that could have been attached to, contained within, or
+p011| otherwise transmitted via E-mail, and possibly stored in the form of data,
+p011| files, documents, graphics, or fragments, or partially deleted fragments of the
+p011| same, or magnetically stored format, stored on floppy disks, hard disk drives,
+p011| magnetic tapes, or other media capable of storing information in either
+p011| magnetic or optical form. Specifically included in this examination would be
+p011| graphic images stored in various formats, to include both color and black-and-
+p011| white, as well as sequential frame and full-motion video.
+p011| Charles Davis also provided your affiant with the following additional
+p011| reasons why an examination must be conducted on the computer equipment
+p011| and materials previously described in this affidavit:
+p011| 1. On the Internet, users send E-mail and connect to other systems through
+p011| several means: E-mail, TELNET, and FTP. E-mail
+p011| RETURN AND INVENTORY
+p011| COUNTY OF BOULDER
+p011| STATE OF COLORADO
+p011| I, James R. Byfield, received the within Search Warrant on January 30, 1997,
+p011| and duly executed it as follows: On Jan. 30 thru Feb. 5, 1997, at 12:10 o'clock
+p011| p.m., I searched the computers described in the search warrant and left a copy
+p011| of the search warrant with Bryan Morgan together with an inventory of the
+p011| property.
+p011| The following is an inventory of property taken pursuant to the search
+p011| watrant:
+p011| Macintosh computer
+p011| 1. Burk document
+p011| a. burk1.doc=1page
+p011| b. burk2.doc = | page
+p011| c. burk3.doc = 1 page
+p011| d. burk4.doc = 4 pages
+p011| e. burk5.doc = | page
+=== p012 [layer] ===
+p012| f. burk6.doc = 4 pages
+p012| h. burk7.doc = 2 pages
+p012| i. burk8.doc = | page
+p012| j. burk10.doc = 2 pages
+p012| k. burk11.doc = 3 pages
+p012| 2. Fashion document
+p012| a. fashion|.doc = 8 pages
+p012| b. fashion2.doc = 2 pages
+p012| c. fashion3.doc = 5 pages
+p012| d. fashion4.doc = 5 pages
+p012| e. fashionS.doc = | page
+p012| f. fashion6.doc = | page
+p012| g. fashion7.doc = 10 pages
+p012| h. fashion8.doc = 3 pages
+p012| 3. JBR Fin doc
+p012| a. JBR finl.doc = 2 pages
+p012| This inventory was made by James R. Byfield #416 in the presence of Sgt.
+p012| Wickman and is a true and detailed account of all property taken pursuant to
+p012| the search warrant.
+p012| RETURN AND INVENTORY
+p012| COUNTY OF BOULDER
+p012| STATE OF COLORADO
+p012| I, James R. Byfield, received the within Search Warrant on January 30, 1997,
+p012| and duly executed it as follows: On Jan. 30 thru Feb. 5, 1997, at 12:10 o'clock
+p012| p.m., I searched the computers described in the search warrant and left a copy
+p012| of the search warrant with Bryan Morgan together with an inventory of the
+p012| property.
+p012| The following is an inventory of property taken pursuant to the search
+p012| watrant:
+p012| 4. JonBen doc
+p012| a. JonBen|.doc = | page
+p012| b. JonBen2.doc = 1 page
+p012| c. JonBen3.doc = 5 pages
+p012| 5. Pasta doc
+p012| a. pastal.doc = 1 page
+p012| b. pasta2.doc = 3 pages
+=== p013 [layer] ===
+p013| c. pasta3.doc = 4 pages
+p013| d. pasta4.doc = 4 pages
+p013| 6. Patsy doc
+p013| a. patsy! .doc = 2 pages
+p013| b. patsy2.doc = 3 pages
+p013| c. patsy3.doc = | page
+p013| d. patsy4.doc = 2 pages
+p013| e. patsy5.doc = 3 pages
+p013| f. patsy6.doc = | page
+p013| g. patsy7.doc = 5 pages
+p013| h. patsy8.doc = 3 pages
+p013| I. patsy 9.doc = | page
+p013| j. patsy10.doc = 3 pages
+p013| k. patsy11.doc = 2 pages
+p013| l. patsy12.doc = | page
+p013| m. patsy13.doc = 2 pages
+p013| This inventory was made by James R. Byfield #416 in the presence of Sgt.
+p013| Wickman and is a true and detailed account of all property taken pursuant to
+p013| the search warrant.
+p013| RETURN AND INVENTORY
+p013| COUNTY OF BOULDER
+p013| STATE OF COLORADO
+p013| I, James R. Byfield, received the within Search Warrant on January 30, 1997,
+p013| and duly executed it as follows: On Jan. 30 thru Feb. 5, 1997, at 12:10 o'clock
+p013| p.m., I searched the computers described in the search warrant and left a copy
+p013| of the search warrant with Bryan Morgan together with an inventory of the
+p013| property.
+p013| The following is an inventory of property taken pursuant to the search
+p013| warrant:
+p013| n. patsy14.doc = 5 pages
+p013| 0. patsy15.doc = 4 pages
+p013| p. patsy16, doc = 3 pages
+p013| q. patsy17.doc = 2 pages
+p013| r. patsy18.doc = 2 pages
+p013| s. patsy19.doc = 4 pages
+p013| t. patsy20.doc = 5 pages
+p013| u. patsy21.doc = 2 pages
+p013| Vv. patsy22.doc = 2 pages
+=== p014 [layer] ===
+p014| w. patsy23.doc = | page
+p014| X. patsy24.doc = 5 pages
+p014| y. patsy25.doc = 3 pages
+p014| z. patsy26.doc = 3 pages
+p014| aa. patsy27.doc = 2 pages
+p014| bb. patsy28.doc = 2 pages
+p014| cc. patsy29.doc = 3 pages
+p014| dd. patsy31.doc = 5 pages
+p014| ee. patsy32.doc = 8 pages
+p014| ff. patsy33.doc = | page
+p014| gg. patsy34.doc = 2 pages
+p014| hh. patsy 35.doc = 2 pages
+p014| ll. patsy36.doc = 5 pages
+p014| jj. patsy37.doc = 2 pages
+p014| This inventory was made by James R. Byfield #416 in the presence of Sgt.
+p014| Wickman and is a true and detailed account of all property taken pursuant to
+p014| the search warrant.
+p014| RETURN AND INVENTORY
+p014| COUNTY OF BOULDER
+p014| STATE OF COLORADO
+p014| I, James R. Byfield, received the within Search Warrant on January 30, 1997,
+p014| and duly executed it as follows: On Jan. 30 thru Feb. 5, 1997, at 12:10 o'clock
+p014| p.m., I searched the computers described in the search warrant and left a copy
+p014| o the search warrant with Bryan Morgan together with an inventory of the
+p014| property.
+p014| The following is an inventory of property taken pursuant to the search
+p014| warrant:
+p014| kk. patsy38.doc = 2 pages
+p014| ll. patsy39.doc = 6 pages
+p014| mm. patsy40.doc = 2 pages
+p014| nn. patsy41.doc = 2 pages
+p014| oo. patsy42.doc = 2 pages
+p014| pp. patsy43.doc = 3 pages
+p014| qq. patsy44.doc = | page
+p014| rr. patsy45.doc = 3 pages
+p014| ss. patsy46.doc = 3 pages
+p014| tt. patsy47.doc = 2 pages
+p014| uu. patsy48.doc = 3 pages
+p014| vv. patsy49.doc = 2 pages
+=== p015 [layer] ===
+p015| ww. patsy50.doc = 4 pages
+p015| XX. patsy51.doc = 3 pages
+p015| This inventory was made by James R. Byfield #416 in the presence of Sgt.
+p015| Wickman and is a true and detailed account of all property taken pursuant to
+p015| the search warrant.
+p015| RETURN AND INVENTORY
+p015| COUNTY OF BOULDER
+p015| STATE OF COLORADO
+p015| I, James R. Byfield, received the within Search Warrant on January 30, 1997,
+p015| and duly executed it as follows: On Jan. 30 thru Feb. 5, 1997, at 12:10 o'clock
+p015| p.m., I searched the computers described in the search warrant and left a copy
+p015| of the search warrant with Bryan Morgan together with an inventory of the
+p015| property.
+p015| The following is an inventory of property taken pursuant to the search
+p015| warrant:
+p015| _PCNSFWIN.INI
+p015| _WIN.INI
+p015| . AMIPRO2.INI
+p015| _CIS.INI
+p015| _CIS.BAK
+p015| . DNAME.IDX
+p015| _2F253208.PLX (2 PAGES)
+p015| . J2EF8F107.PLX (2 PAGES)OOrnANONBWN . WINSIGN.DAT (3 PAGES)
+p015| 10. SIGNUP. INI
+p015| 11. JBR-LW.SAM
+p015| 12. PROXY.CFG
+p015| 13. BOOKMAR.HTM
+p015| 14. MOPBESCT.HTM (6 PAGES)
+p015| 15. FAT (10 PAGES)
+p015| 16. FETCH.LOG (5 PAGES)
+p015| This inventory was made by James R. Byfield #416 in the presence of Sgt.
+p015| Wickman and is a true and detailed account of all property taken pursuant to
+p015| the search warrant.

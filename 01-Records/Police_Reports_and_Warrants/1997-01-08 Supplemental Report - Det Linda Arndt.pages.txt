@@ -1,0 +1,969 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: 1997-01-08 Supplemental Report - Det Linda Arndt.pdf
+# source sha256: 4bf3131224536c0d4d31b23739eac5df3160ff25392c8a832bddd54593914071 | builder 2
+# built: 2026-12-04 | pages: 19 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| Detective Supplemental Report: P96-21871
+p001| First degree murder
+p001| Det. Linda Arndt
+p001| Date of Report: January 8, 1997
+p001| On Dec. 26, 1996 at approx. 0635 hours I received a phone call at
+p001| my home phone number from Det. Sgt. Robert Whitson. Sgt. Whitson
+p001| informed me that officers were on the scene of a _ reported
+p001| kidnapping. The reported kidnapping had occurred at 755 15th St.
+p001| located in Boulder, Boulder County, Colorado. JonBenet Ramsey, a
+p001| 6 year old female, was reported to have been kidnapped from her
+p001| home. JonBenet’s mother had found a ransom letter inside the home
+p001| at approx. 0550 hours this morning. JonBenet had last been seen
+p001| inside her home at approx. 2200 hours on Dec. 25, 1996. There was
+p001| no apparent forced entry to the residence. Other family members
+p001| who were inside the home from the night of Dec. 25 through the
+p001| morning of Dec. 26 had not been harmed. These family members
+p001| included JonBenet’s mother, father, and brother.
+p001| In the note left by the reported kidnappers, the author of the note
+p001| stated the reported kidnappers would phone the Ramseys between 0800
+p001| hours and 1000 hours. Sgt. Whitson requested that I respond to the
+p001| Ramsey address on 15th St. Sgt. Whitson was going to make attempts
+p001| to have US West Communications place a trace on all incoming calls
+p001| placed to the Ramsey home.
+p001| I went to the Boulder Police Dept. and obtained a hand held tape
+p001| recorder as well as my notebook. I met with Det. Fred Patterson at
+p001| the Boulder Police Dept. (BPD). Det. Patterson and I responded to
+p001| the Ramsey address located on i5th St. While at the BPD, I briefly
+p001| met with BPD Ofc. Karl Veitch. Ofc. Veitch informed me that he had
+p001| the ransom note which had been left by the reported kidnappers. I
+p001| requested that Ofc. Veitch make 3 copies of this note. This
+p001| request was carried out. I retained possession of one of the
+p001| copies of the note, another copy was given to Det. Patterson, and
+p001| the third copy was placed ina seal® envelope and left on my desk.
+p001| I quickly reviewed the contents of this 3 page note. Det.
+p001| Patterson and I then responded to the Ramsey residence. Prior to
+p001| arriving at the residence we met with Watch III Sgt. Paul
+p001| Reichenbach. We met with Sgt. Reichenbach at the rear of the
+p001| Basemar shopping center at approx. 0755 hours. Sgt. Reichenbach
+p001| personally provided us with the following additional information:
+p001| After officers had been dispatched to this call, all further
+p001| communication was done by telephone rather than radio traffic.
+p001| The first officer on the scene was Ofc. Rick French. Ofc.
+p001| French had told Sgt. Reichenbach that something didn’t seem
+p001| right. The 6 year old daughter of John Ramsey, JonBenet
+p001| Ramsey, had been kidnapped from her bedroom sometime between
+p001| approx. 2200 hours on Dec. 25, 1996 and 0600 hours on Dec. 26,
+p001| 1996. A 2 1/2 page note had been found by JonBenet’s mother.
+p001| Demands in this note stated that $118,000 be paid to ensure
+p001| the safe return of JonBenet. No police or law enforcement
+p001| were to. be notified, otherwise JonBenet would be
+p001| we co a
+=== p002 [layer] ===
+p002| 2
+p002| P96-21871
+p002| "decapitated." The 2 1/2 page note had been found by
+p002| JonBenet’s mother (Patsy Ramsey) at the bottom of a spiral
+p002| staircase located in the house.
+p002| John Ramsey is the president of Access Graphics. This
+p002| business is located at 1426 Pearl St. in Boulder. This
+p002| business is very successful.
+p002| Sgt. Reichenbach said there was a light dusting of snow on the
+p002| ground when he arrived at the Ramsey residence. Sgt.
+p002| Reichenbach did not notice any footprints or other tracks in
+p002| the snow. Sgt. Reichenbach personally checked the exterior of
+p002| the Ramsey residence. Sgt. Reichenbach did not notice any
+p002| signs of forced entry to the residence.
+p002| Sgt. Reichenbach had arranged through Boulder Regional
+p002| Communications Center (BRCC) dispatcher SmgMMM——Me to have a
+p002| trap placed on the Ramsey home phone number. The home phone
+p002| number for the John Ramsey residence is (303) ——_—B.
+p002| Dispatcher 49MM had spoken with @@MM—M, an employee
+p002| with US West Communications. The trap was activated and in
+p002| place by the time Det. Patterson and I arrived at the Ramsey
+p002| residence. Sgt. Reichenbach informed me that US West
+p002| Communication would need a “letter of demand" on BPD
+p002| letterhead within 48 hours, explaining the necessity for this
+p002| trap.
+p002| Sgt. Reichenbach had informed us that Boulder County Sheriff’s
+p002| Dept. (BCSD) Dep. Scott Williams was a canine officer. Dep.
+p002| Williams was notified that his services may be needed, and was
+p002| placed on standby. Sgt. Reichenbach also suggested that if a
+p002| blooghound’s services were needed, Aurora Police Dept. might
+p002| be able to assist.
+p002| Det. Patterson and I arrived at the Ramsey residence at approx.
+p002| 0810 hours. JI personally met with BPD Ofc. Rick French. Ofc.
+p002| French provided me with a synopsis of who was on the scene and what
+p002| had already been done. BPD crime scene investigator Officers Barry
+p002| Weiss and Sue Barcklow were also at the Ramsey residence. Ofc.
+p002| Weiss was photographing the interior and exterior of the residence.
+p002| Ofc. Barcklow was attempting to obtain latent fingerprints. Areas
+p002| checked included: possible points of entry and exit to the
+p002| residence; as well as the spiral staircase leading from outside
+p002| JonBenet’s bedroom to the first floor; and the door leading into
+p002| JonBenet’s bedroom. Ofc. French provided me with the following
+p002| information:
+p002| Ofc. French told me that when he arrived he met with Patsy
+p002| Ramsey, JonBenet’s mother. Patsy was very upset and
+p002| a@istraught and it was difficult for Ofc. French to obtain
+p002| information from her. Ofc. French also spoke with John
+p002| Ramsey, JonBenet’s father. Ofc. French learned that the
+p002| —
+=== p003 [layer] ===
+p003| a P96-21871
+p003| Ramsey family had been at a friend’s house on the late
+p003| afternoon and evening of Dec. 25, 1996. They returned home at
+p003| approx. 2200 hours on Dec. 25. JonBenet and her brother,
+p003| Burke, went to bed shortly after the family returned home.
+p003| John Ramsey had read to JonBenet after she’d gone to bed, and
+p003| before she went to sleep. JonBenet had last been seen wearing
+p003| a red turtleneck and white long underwear. Patsy woke up this
+p003| morning and discovered the suspected ransom note at the bottom
+p003| of the spiral staircase. Patsy originally thought that the
+p003| note may have been left by the housekeeper. Ofc. French had
+p003| been told that the Ramsey family had been planning to leave
+p003| early this morning for Michigan. The Ramsey family has a home
+p003| in upper Michigan. After Patsy discovered the note she went
+p003| to JonBenet’s bedroom. Patsy discovered JonBenet was missing.
+p003| Ofc. French told me there was no apparent forced entry to the
+p003| Ramsey home. Ofc. French had checked the Ramsey home and had
+p003| not detected any sign of JonBenet. Four friends of the
+p003| Ramsey’s had been notified by the Ramseys of JonBenet’s
+p003| disappearance and were currently at the house. The pastor
+p003| from the Ramsey’s church had also been notified and was also
+p003| present at the house. BPD Victim Advocates had been notified
+p003| and were also present inside the Ramsey home.
+p003| After I had briefly met with Ofc. French I met with John Ramsey.
+p003| I informed John Ramsey that US West Communications had already
+p003| placed a trap on incoming phone calls made to his home. I told Mr.
+p003| Ramsey that I would also like to connect a tape recorder to the
+p003| incoming phone line. John Ramsey gave me his verbal permission.
+p003| I asked John Ramsey for the location of the phones in the house, on
+p003| the first floor. John Ramsey showed me a telephone mounted on the
+p003| wall at the west end of the kitchen, and a telephone located in the
+p003| den. The den is located west of the kitchen. I connected the tape
+p003| recorder to the telephone located in the den. I informed Mr.
+p003| Ramsey that if the author of the suspected ransom note called, we
+p003| would be able to tape record the conversation. John Ramsey was
+p003| informed of my actions and gave his verbal consent. After the
+p003| phone recorder had been connected to the telephone in the den, I
+p003| instructed John Ramsey on the use of the tape recorder. John
+p003| Ramsey told me that he would answer the phone for all incoming
+p003| calls.
+p003| After the tape recorder had been connected to the telephone, I met
+p003| with Patsy Ramsey. Patsy was sitting on a chair in the sitting
+p003| room. This room is located at the southeast corner of the house on
+p003| the first floor. Two of Patsy’s friends were with her, Qua
+p003| WE cnc MED Wim. Patsy spoke softly when she talked to
+p003| me. At times Patsy seemed to be staring off into the distance.
+p003| Patsy seemed to have a vacant look, and seemed dazed. Since Patsy
+p003| was situated in a room at some distance from the den, I had limited
+p003| contact with her. . I asked Ofc. French to remain with Patsy. I did
+p003| bet g
+=== p004 [layer] ===
+p004| 4 P96-21871
+p004| ask Patsy a few questions and was able to receive some information.
+p004| The following is information I received from Patsy:
+p004| Patsy had gotten up on the morning of Dec. 26, 1996 and had
+p004| gone down the stairs from her bedroom to the kitchen. Patsy
+p004| used the back (i.e. west) stairway. The back stairway
+p004| consists of a spiral staircase leading from just outside
+p004| JonBenet’s bedroom to the northwest corner of the first floor
+p004| of the house. At the bottom of this spiral staircase Patsy
+p004| discovered a 3 page handwritten note. The note had been
+p004| written on legal pad sized paper. Patsy said she originally
+p004| thought the note might have been left by her housekeeper.
+p004| After Patsy looked at the note and read it she ran to
+p004| JonBenet’s bedroom. JonBenet was missing.
+p004| I asked Patsy who had keys to her home. Patsy said the woman
+p004| who was responsible for housekeeping at her home, ee
+p004| WOM, bac a key to the home. I asked Patsy if the home had
+p004| an alarm system and if the alarm system had been activated on
+p004| the night of Dec. 25. Patsy told me that the home does have
+p004| an alarm system, however it had not been used for awhile.
+p004| Patsy did tell me that she believed the house had been locked
+p004| when she and the rest of her family went to bed on the night
+p004| of Dec. 25. Patsy said she had not received any suspicious
+p004| phone calls nor hang up phone calls in the past few weeks.
+p004| There had been no unwelcome solicitors nor suspicious persons
+p004| at the Ramsey home in the past few weeks.
+p004| Patsy said that she, her husband, JonBenet, and Berke (her 10
+p004| year old son) had planned on leaving Boulder on the morning of
+p004| Dec. 26. The family was going to fly to Michigan to spend
+p004| time at their summer home. I asked Patsy who knew about this
+p004| trip. Patsy said some of her close friends knew, and the
+p004| housekeeper knew. Patsy had not arranged for the neighbors or
+p004| anyone else to watch their home while the Ramsey family was in
+p004| Michigan.
+p004| I asked Patsy if she could think of anyone who might be
+p004| responsible for JonBenet’s disappearance. Patsy told me that
+p004| her housekeeper, (QED, had asked to borrow money on
+p004| Dec. 24. Patsy told me that she had had a Christmas party at
+p004| her home on Dec. 23. was supposed to clean up
+p004| from this party on the morning of Dec. 24. Linda Hoffman had
+p004| phoned Patsy on the morning of Dec. 24. Linda Hoffman asked
+p004| Patsy if she could borrow some money. Patsy ha said yes.
+p004| Patsy told me she had loaned money to ee in the
+p004| past. ‘MMMM phoned Patsy again on the afternoon of
+p004| Dec. 24. ZRGMEEMNEE was crying. ‘MMUMMMMMB said she
+p004| needed to borrow $2,000. Patsy thought the money was needed
+p004| for dental repair for 9@MMM and her family. Patsy told 7am
+p004| @MMBMMM that she would write a check for $2,000. Patsy said
+p004| she would leave the check on the kitchen counter. Patsy told
+p004| bee mM
+=== p005 [layer] ===
+p005| 5 P96-21871
+p005| me that (MMB was scheduled to be at the Ramsey home
+p005| on Friday morning, Dec. 27, at 0900 hours.
+p005| Patsy told me @@NMMMNNNMB has worked as her housekeeper for
+p005| about the past 2 years. ‘Q§MNMMMNMMB cleans the Ramsey home
+p005| twice a week. Ms QM is paid $200 a week. Patsy told me
+p005| hoe Patsy that Ms QM husband
+p005| provided me with Ms husband’s nane, qi.
+p005| Patsy also supplied me with Ms home phone number,
+p005| ‘ Patsy further told me that Ms MMMM adult
+p005| children have had problems _in the past 2 months. Patsy
+p005| believed that one of Ms MMMM adult daughters had been in
+p005| contact with Safe House because of domestic violence problems.
+p005| Patsy did not know the name of this daughter, nor where she
+p005| lived. Patsy thought the daughter lived in ZA, .
+p005| Patsy thought the adult daughter’s domestic problems might
+p005| have occurred prior to Thanksgiving of 1996.
+p005| After I had spoken briefly with Patsy I returned to the den area of
+p005| the house. Each time the telephone rang I was present when John
+p005| Ramsey answered the phone. There were at least 3 times when John
+p005| Ramsey was not present in the den when the phone rang. I
+p005| personally saw John Ramsey run to the den to answer the phone. For
+p005| each incoming phone call received at the Ramsey home on the morning
+p005| of Dec. 26, John Ramsey told me that the caller was not associated
+p005| with the suspected ransom note.
+p005| SSWhile I was in the den the pastor from
+p005| Church in §$§M9MMM& relayed a message to me. Patsy had told this
+p005| information to the pastor. I believe the pastor’s first name was
+p005| . The pastor told me about a telephone conversation Patsy had
+p005| had with her mother. Patsy’s mother had spoken with the
+p005| housekeeper — while Patsy’s mother had been living in
+p005| the Ramsey home. Ms had reportedly said that JonBenet was
+p005| so cute that someone would kidnap her. I met with Patsy and asked
+p005| her about her telephone conversation with her mother. Patsy told
+p005| me that she had spoken to her mother after she had discovered
+p005| JonBenet was missing. Patsy’s mother is qq). (ap
+p005| lives in Atlanta, GA. eee had told Patsy that Ms 2am
+p005| had said "many times" that JonBenet was such a beautiful girl, and
+p005| wasn’t Ss afraid that someone was going to kidnap her.
+p005| Patsy supplied me with home phone number. This home
+p005| phone number is S
+p005| Det. Patterson was going to follow-up on information regarding Ms
+p005| and her family. Det. Patterson was going to attempt to
+p005| have US West Communications place a trace on Ms ‘MMMM home
+p005| phone number.
+p005| Within about the first 20 minutes of arriving at the Ramsey
+p005| residence I asked John Ramsey if he would consent to having his
+p005| office telephones have a trap placed on them. John Ramsey did give
+p005| nO Pe) i
+=== p006 [layer] ===
+p006| 6 P96-21871
+p006| his verbal authorization. John Ramsey supplied me with the work
+p006| number for himself, as well as his first assistant. These phone
+p006| numbers were: VND and , respectively.
+p006| Arrangements were made through US West to have a trap placed on
+p006| these two phone lines at Access Graphics.
+p006| There were 2 cellular phones at the Ramsey house when Det.
+p006| Patterson and I arrived. These cellular phones were used to make
+p006| phone calls from the Ramsey residence. The telephone at the Ramsey
+p006| house was not used to make outgoing phone calls on the morning of
+p006| Dec. 26. The cellular phones belonged to John Ramsey and ay
+p006| WENN. jvhe friends who had been contacted by the RAnS and
+p006| who were present with the Ramseys when I arrived, were: and
+p006| 7 ;; and Pastor @TMMR from @.EES
+p006| Church in Boulder. Burke, the Ramsey’s 9 year
+p006| old son, had already the residence when I had arrived. Burke
+p006| was staying at the home located at .. on
+p006| Boulder.
+p006| After I had connected the tape recorder to the telephone, and had
+p006| briefly met with Patsy Ramsey, I talked with John Ramsey in the
+p006| den. I talked with John Ramsey about things to say when the
+p006| author(s) of the suspected ransom note called. I told John that he
+p006| shoulda demand to talk to JonBenet. If John Ramsey was going to be
+p006| given instructions for meeting the purported kidnappers, I
+p006| instructed John Ramsey to obtain very specific instructions from
+p006| the caller. John Ramsey was told to say that he would not be able
+p006| to obtain the money until at least 1700 hours this date. I
+p006| supplied John Ramsey with a piece of note paper. I had John Ramsey
+p006| write notes on this piece of paper regarding what to say when the
+p006| author(s) of the suspected ransom note phoned. I retained this
+p006| notebook paper and later placed it into evidence (item 4LKA). The
+p006| third item written by John Ramsey was "must talk to JB." I had
+p006| placed an asterisk by this sentence.
+p006| , a friend of John Ramsey’s, told John Ramsey that he
+p006| would be able to obtain the ransom amount from his bank. Gam
+p006| MMMM Left the Ramee residence after I had arrived and met with
+p006| returned to the Ramsey residence prior tohis banker.
+p006| about 0930 hours. ‘§§MMMMMB told me that he had arranged with
+p006| his banker to have $118,000 in cash be available. This amount was
+p006| available when QR returned to the Ramsey residence. The
+p006| amount had been arranged in the denominations demanded in the
+p006| suspected ransom note. (MMR told me he was able to get this
+p006| amount obtained within approx. one hour of notifying his banker.
+p006| Q@UMMMEII.s 01d me that $118,000 is a relatively insignificant
+p006| amount compared to John Ramsey’s wealth. —— told me that
+p006| the persons who demanded the ransom could easily have asked for
+p006| $10,000,000 and had obtained that amount.
+p006| Prior to 1000 hours I remained in, or near, the den area of the
+p006| house. Patsy Ramsey remained in the front sitting room area. The
+=== p007 [layer] ===
+p007| é P96~-21871
+p007| friends of the Ramsey’s and the pastor divided their time between
+p007| Patsy and John. John Ramsey paced between the area of the den and
+p007| the formal dining room. John was usually by himself. I did not
+p007| see John or Patsy interact with each other. No one in the house
+p007| made any obvious comment to me that it was after 1000 hours and the
+p007| suspected kidnappers had not called. From the time I arrived at
+p007| the Ramsey house until approx. 1000 hours I had a few brief
+p007| conversations with John. I had asked John if the doors to the
+p007| house had been locked when the family went to bed last night. John
+p007| etoid-me that he personally checked all of the doors and all of the
+p007| Windows in the home this morning. All of the doors and windows
+p007| were’ locked. John told me that although the house does have an
+p007| alarm system, the family has not used the alarm system for months.
+p007| I asked John who had keys to the residence. John told me his adult
+p007| son has a key to the house. The son had been in Atlanta since Dec.
+p007| 15, 1996. The adult son, John Andrew, had been attending college
+p007| at the University of Colorado - Boulder. Another family member,
+p007| Patsy’s mother, also had a key to the residence. Patsy’s mother is
+p007| currently living in Atlanta, GA. I asked John if any keys had been
+p007| hidden outside the house. John told me there were no hidden keys.
+p007| I asked John of any keys had been lost or stolen. John told me
+p007| there had been no stolen or lost house keys. John told me that the
+p007| housekeeper, QMMMEMMNNNMNMA,, «id have a key to the house.
+p007| was the only person living in Colorado who had a key to the
+p007| Ramsey house.
+p007| John Ramsey told me that he and his family had been at a dinner
+p007| party held at the (NNN home on the afternoon and evening of
+p007| Dec. 25, 1996. John, Patsy, Burke, and JonBenet had returned home
+p007| at approx. 2200 hours. John told me that Patsy and Burke
+p007| immediately went to bed. John had read a book to JonBenet, tucked
+p007| her into bed, then John went to bed. John said he went to bed at
+p007| approx. 2230 hours.
+p007| John told me that he is the President and CEO of Access Graphics.
+p007| There was an article in the Boulder Daily Camera newspaper within
+p007| this past month about Access Graphics. The news article had been
+p007| written because Access Graphics had just grossed over
+p007| $1,000,000,000. John told me that Access Graphics has over 300
+p007| employees. John told me that Access Graphics resulted from a
+p007| merger of 3 businesses in the mid-1980s. John Ramsey had been the
+p007| founder of one of these businesses. John’s business had been in
+p007| Atlanta, GA at the time. John informed me that Access Graphics has
+p007| business offices located in Mexico City, Mexico and Amsterdam.
+p007| I asked John if he could think of any past, or current, employee of
+p007| Access Graphics who might be responsible for the disappearance of
+p007| JonBenet. John told me he was not directly responsible for hiring
+p007| or firing. John talked about the employees at Access Graphics as
+p007| being all part of a family. John did tell me that there was one
+p007| employee that he was forced to "let go" approx. 5 months ago. The
+p007| name of this employee is QB. John said that MMB and his
+p007| Os
+p007| os ee
+=== p008 [layer] ===
+p008| 8
+p008| P96-21871
+p008| wife, WEA, are currently living in WM, CO. John
+p008| told me he had not seen SE sincc QUMNNNNMM left the
+p008| company. John told me he could not think of anyone with whom he
+p008| had disagreement with.
+p008| I asked John which interior lights, if any, were on when he went to
+p008| bed on the night of Dec. 25. John told me no interior lights were
+p008| on when he went to bed. I asked John which exterior lights were on
+p008| when he went to bed. John told me that he didn’t know if any
+p008| exterior lights were on. John said the Christmas lights located in
+p008| the front of the house may have been left on, and possibly an
+p008| exterior light. There are small white Christmas lights lining the
+p008| sides of the sidewalk extending toward the front of the house.
+p008| These Christmas lights were on when I first arrived at the Ramsey
+p008| residence.
+p008| After WEEN. shad been named as a possible suspect, I asked
+p008| John if he had any photos of QM in the house. John
+p008| Ramsey told me that he had a roll of film in his camera. Pictures
+p008| had been taken of the Christmas party held at the Ramsey home on
+p008| Dec. 23. John told me that ET had attended that party.
+p008| I asked John for the film from that camera. John personally
+p008| provided me with the film from that camera. I gave the roll of 35
+p008| mm film to Ofc. Barry Weiss. I instructed Ofc. Weiss to have the
+p008| file developed ASAP. I asked John if he had any paperwork in the
+p008| house which might contain QM handwriting. John
+p008| checked the kitchen area for any note, but did not locate any. I
+p008| asked John if he had cancelled checks which had been endorsed by
+p008| . John phoned his bank. John was told that the bank
+p008| did have copies of checks which had been written to, and endorsed
+p008| by, ‘QB... «I asked John to have his bank fax those checks
+p008| to me in care of the fax number located at the BPD Detective
+p008| Bureau. This fax number is (303) >.
+p008| I asked John and Patsy for current photos of JonBenet. I explained
+p008| that the photos would be copied and distributed to local law
+p008| enforcement agencies. I was given two 8x10 photographs of JonBenet
+p008| as well as and 8x10 portfolio of JonBenet containing 2 pictures and
+p008| her physical description. I gave these photos to Ofc. Barry Weiss
+p008| and instructed him to have copies made and to relay the copies to
+p008| Sgt. Larry Mason at the Boulder Police Dept. Ofc. Weiss and Ofc.
+p008| Barcklow cleared the Ramsey residence at approx. 1015 hours.
+p008| At an unknown time between approx. 0900 hours and 0945 hours Det.
+p008| Sgt. Robert Whitson arrived at the Ramsey residence. Sgt. Whitson
+p008| talked with John Ramsey in the den area of the house. I was
+p008| present during part of this conversation. Sgt. Whitson informed
+p008| John Ramsey that the FBI had been notified and was assisting in
+p008| this investigation. Sgt. Whitson told John Ramsey that we would
+p008| need a sample of his handwriting. John verbally agreed to supply
+p008| Sgt. Whitson with a handwriting sample. Shortly after Sgt. Whitson
+p008| had requested this sample, John Ramsey wrote and line on a legal
+p008| t 23
+=== p009 [layer] ===
+p009| 9 Pp96-21871
+p009| pad in front of him and signed his name to this pad. I was sitting
+p009| next to John Ramsey when he wrote this. John has written "Now is
+p009| the time for all people," then signed his name. I removed this
+p009| sheet of paper from the legal pad, secured it in my notebook, and
+p009| later placed it into evidence (item 4LKA).
+p009| Before Ofc. Barry Weiss left, I asked him to show me what areas of
+p009| the house he had processed for evidence. The first floor glass
+p009| door located on the north side of the house, east of the spiral
+p009| staircase, had been processed for latent fingerprints. John Ramsey
+p009| had told me that this was the only door in the house that did not
+p009| have a dead bolt to secure it. The spiral staircase located at the
+p009| northwest corner of the house, extending from the first floor to
+p009| the second floor, was processed for latent fingerprints. There was
+p009| a green Christmas garland covering the handrail portion of this
+p009| staircase. At the top of the spiral staircase was an open laundry
+p009| area. JonBenet’s bedroom door was located south of this laundry
+p009| area. Ofc. Weiss walked to the patio door located at the south end
+p009| of JonBenet’s bedroom. Ofc. Weiss told me that there had been
+p009| frost on the patio when officers had arrived. The frost had not
+p009| been disturbed. Det. Patterson had entered JonBenet’s bedroom. I
+p009| walked into JonBenet’s bedroom, only as far as the first bed. I
+p009| did not touch anything. Ofc. Weiss pointed out a bedroom located
+p009| west of JonBenet’s bedroom. I entered into this bedroom a few
+p009| steps, but did not touch anything. Ofc. Weiss then walked east
+p009| along the second floor hallway into the children’s playroom area.
+p009| I noticed that there was a life size Barbie doll standing next to
+p009| the north window. The doll was not clothed. Continuing east down
+p009| this hallway there is a bathroom located on the north side of the
+p009| hallway and a smaller bedroom located across from this bathroom.
+p009| At the east end of the hallway is Burke’s bedroom. Outside of
+p009| Burke’s bedroom is a stairway leading upstairs to the master
+p009| bedroom. The stairway also leads downstairs to the front door. I
+p009| walked upstairs into the master bedroom. I did not touch anything
+p009| in the master bedroom area. I returned to the second floor using
+p009| the west steps. The west steps enter the second floor area just
+p009| east of JonBenet’s bedroom, and just east of the open laundry area.
+p009| Sgt. Whitson requested that the door to JonBenet’s room be sealed.
+p009| Prior to his arrival, the door to JonBenet’s room had been closed
+p009| but not locked. I obtained a police crime scene tape and adhesive
+p009| tape from Sgt. Whitson’s vehicle. Det. Patterson and I sealed the
+p009| entrance to JonBenet’s room at approx. 1030 hours. At approx. 1035
+p009| hours all BPD officers, detectives, and victim advocates cleared
+p009| the Ramsey residence. The only persons remaining in the residence
+p009| were: John Ramse Patsy Ramsey, —_— TCS6=—rl
+p009| , ae RgeOIe. puneTSE
+p009| I talked with John briefly after all of the officers had left.
+p009| John told me that he and Patsy had been married 16 to 17 years.
+p009| Patsy-had been diagnosed with ovarian cancer 3 years ago. Patsy
+p009| recently discovered that she was free of cancer. John’s adult
+p009| nN co i
+=== p010 [layer] ===
+p010| 10 P96-21871
+p010| daughter had been killed in a car accident 4 years ago. I asked
+p010| John if there had been any suspicious people at his residence
+p010| within the last few weeks. John told me no. I asked Jonn if he
+p010| had received any suspicious phone calls or hang up phone calls
+p010| within the last few weeks. John told me no.
+p010| John Ranscy, QD, [CD, Ga, 2nd I were in
+p010| the den area talking at an unknown time after 1040 hours. I had
+p010| placed my copy of the suspected ransom note on the table in the den
+p010| and had asked John to review the note. I had asked John Ramsey to
+p010| tell me what unusual things he detected from reading the note.
+p010| John Ramsey said very little. John Ramsey’s friends asked me my
+p010| opinion of the note. I told John Ramsey’s friends that the note
+p010| appeared to be directed towards John Ramsey. The note also
+p010| appeared to be personal, as it referred to John Ramsey as "John"
+p010| throughout the note. John Ramsey’s friends made the following
+p010| observations about the note: The author of the note directed the
+p010| note to John Ramsey; the amount of $118,000 was an odd amount; the
+p010| author of the note appeared to be somewhat educated, since the
+p010| words "hence" and "attache" were used; the sentence "don’t try to
+p010| grow a brain John" seemed to be a slap in the face to John Ramsey;
+p010| the closure "Victory! S.B.T.C." @id not make sense; and the
+p010| reference to John Ramsey being a southerner indicated to the
+p010| friends the person did not really know John Ramsey because John was
+p010| originally from Michigan. I asked John Ramsey if he had given a
+p010| loan to anyone in the amount of $118,000. John said he had not.
+p010| I asked John if he owed $118,000. John said he did not.
+p010| At an unknown time between approx. 1040 hours and 1200 hours John
+p010| Ramsey left the house and picked up the family’s mail. I was not
+p010| present when John left. I did witness John Ramsey opening his mail
+p010| ‘QM also left the Ramsey home. (QB left ‘in the kitchen.
+p010| sometime after 1015 hours. {§§M—MB told me he had also taken photos
+p010| of the Christmas party held at the Ramsey’s home on Dec. 23.
+p010| left to have his film developed at a one-hour photo lab. (ym
+p010| returned within about 30 minutes to an hour. At approx. noon Patsy
+p010| relocated to the den area. Patsy laid down on the couch in the
+p010| den. ‘QQ remained with Patsy. also
+p010| ceayed een ee A, i , and Jobn Ramsey were in the kitchen area and formal dining room area of the
+p010| house. Patsy asked me what we (i.e. police) w doing. I told
+p010| Patsy that we were attempting to —F I also told
+p010| Patsy that the FBI was involved in this investigation. Patsy had
+p010| asked me these questions when I initially spoke with her. Patsy
+p010| talked with me about the suspected ransom note. Patsy told me that
+p010| QUEM cic not use the language contained within the note.
+p010| Patsy explained to me that iy did not use the words
+p010| "hence" or "attache" case. Patsy did not know why someone would
+p010| ask for the amount of $118,000. Patsy said that amount had no
+p010| significance to her. Patsy asked me why the author of the note had
+p010| not asked for a larger sum of money, or at least a round sum of
+p010| money. Patsy said the author of the note referred to John as being
+p010| fod]
+p010| ¥ Pa |
+=== p011 [layer] ===
+p011| 121 P96-21871
+p011| ay Southerner. Patsy told me that anyone who knows John Ramsey
+p011| knows he’s not from the South. I asked Patsy when
+p011| was next scheduled to be at their home. Le RS was due to
+p011| be at the Ramsey home at 0900 hours on Friday, Dec. 27. While I
+p011| was talking to Patsy she would repeatedly start crying. Patsy
+p011| would be unable to speak. Patsy repeatedly asked “why didn’t I
+p011| HéarSimy' baby?" Patsy looked physically exhausted. Patsy would
+p011| close her eyes, but was not able to rest or sleep.
+p011| When I talked briefly with John Ramsey during the morning of Dec.
+p011| 26 he was able to carry on a conversation and articulate his words.
+p011| John Ramsey had smiled, joked, and seemed to focus during the
+p011| conversation. Patsy seemed to be much less focused when I spoke
+p011| with her. Patsy seemed to have a far-off look in her expression.
+p011| Patsy’s thoughts were scattered and it was difficult to get her to
+p011| stay focused on one thought. Patsy would collapse in tears and
+p011| repeatedly asked why had she not been able to hear her baby. There
+p011| were 2 phone calls received by John Ramsey when I saw him act
+p011| differently than he had all morning. When he received each of
+p011| these phone calls, John stood in front of the north door located
+p011| between the den and the kitchen. John looked outside during the
+p011| phone call. John told the caller that JonBenet had been
+p011| "kidnapped." John was sobbing and had difficulty speaking. At
+p011| times, John was unable to speak. I was told by friends the
+p011| identity of the 2 callers. One caller was John Ramsey’s son, John
+p011| Andrew Ramsey. The other caller was John Ramsey’s daughter,
+p011| Melinda Ramsey. John Ramsey told me that his Boulder family was
+p011| planning on flying to Michigan this morning. John’s adult children
+p011| from another marriage, John Andrew and Melinda, had taken the
+p011| family’s private plane from Atlanta and had flown to Minneapolis,
+p011| MN. John Ramsey, Patsy, JonBenet, and Burke were going to fly to
+p011| Minneapolis, MN and meet with John Andrew and Melinda. The 6
+p011| Ramseys were then going to fly to their summer home located in
+p011| Charlevoix, MI. They were going to return to Boulder on Sunday,
+p011| Dec. 29.
+p011| At approx. noon I paged Det. Sgt. Mason and asked that he phone me
+p011| at the cellular phone number for one of the phones at the Ramsey
+p011| house. Patsy Ramsey had been repeatedly asking me for an update.
+p011| At approx. 1230 hours I again paged Det. Sgt. Mason and asked him
+p011| to phone me. I did not receive a call from either of these pages.
+p011| At approx. 1230 hours I noticed that John Ramsey seemed to be by
+p011| himself. John Ramsey was alone in the formal dining room area of
+p011| the house. John Ramsey seemed to isolate himself from others.
+p011| Earlier in the morning, I noticed that when John Ramsey was sitting
+p011| down, he would look down and his leg would be bouncing. At_an
+p011| unknown time between 1230 hours and 1300 hours I talked with
+p011| WM. 31 told MMMM that I needed his help to keep John Ramsey’s
+p011| mind occupied. I suggested to (MMMM that he and John Ramsey
+p011| check the house "from top to bottom,” excluding JonBenet's bedroom.
+p011| I suggested to Q@MMMMB that John Ramsey check to see if anything
+p011| belonging to JonBenet had been taken or left behind. GHB t01d me
+p011| neo
+p011| tent 20
+=== p012 [layer] ===
+p012| 12 P96-21871
+p012| that he had reported his daughter missing to the Boulder Police
+p012| Dept. this past year. ‘WMMMMB had checked the house and found his
+p012| daughter inside the house. gam said his daughter had been
+p012| hiding. @@MMMB told me it was hard for him at that time not to be
+p012| able to do anything. I then spoke to John Ramsey. I suggested to
+p012| John Ramsey that he and check the house "from top to
+p012| bottom" to see if anything belonging to JonBenet had been taken or
+p012| had been left behind. I talked with John Ramsey in the kitchen of
+p012| the house. After I had spoken to John he immediately went to the
+p012| basement door. I saw following John Ramsey. I then returned
+p012| to the den area. The time was approx. 1300 hours.
+p012| At approx. 1301 hours I received a page to phone BPD number @-
+p012| @TM—. There was no answer. I had tried to make this call using
+p012| one of the cellular phones at the house. I then returned to the
+p012| den. At approx. 1305 hours I saw 3MMMMMMBR run from the area of
+p012| the basement door to the den. I heard some type of shout or scream
+p012| before I saw (MB. I saw $MM grab the phone in the den, dial 2
+p012| to 3 numbers, then hang up the phone. = then ran back towards
+p012| the basement door. g§M@M—MB yelled for someone to call an ambulance.
+p012| I followed JMB to the basement door. The door to the basement
+p012| was wide open. I was standing in the hallway, facing the door to
+p012| the basement, when I saw John Ramsey coming up the final three or
+p012| four stairs. John was carrying a young girl in his arms. The
+p012| young girl had long blonde hair. John Ramsey was carrying the
+p012| young girl in front of him, using both of his arms to hold her
+p012| around her waist area. The young girl’s head was above John
+p012| Ramsey’s head while he was carrying her. From a distance of
+p012| approx. 3 feet, as John was walking up the stairs, I was able to
+p012| make the following observations to this young girl: both of her
+p012| arms were raised above her head and were motionless; her lips
+p012| appeared blue; her body appeared to have rigor mortis; there was a
+p012| white string attached to her right wrist; there was a bright red
+p012| mark, approx. the size of a quarter, at the front of her neck; the
+p012| lower portion of her neck and the right side of her face appeared
+p012| to have livor mortis. I told John to place the young girl’s body
+p012| on the rug just inside the front doorway. John did as he was
+p012| instructed. The young girl was JonBenet. JonBenet appeared to
+p012| have been dead for a period of time. I touched JonBenet’s neck in
+p012| an attempt to locate any sign that she was alive. JonBenet’s skin
+p012| was cool to the touch. There was dried mucus from one of
+p012| JonBenet’s nostrils. My face was within inches of JonBenet’s face.
+p012| I detected an odor of decay. John Ramsey asked me if JonBenet was
+p012| alive. I don’t remember the specific words John Ramsey used. I
+p012| told John Ramsey that his daughter was dead. John Ramsey moaned.
+p012| I told John Ramsey to go back to the den, where the other persons
+p012| in the house were congregated. I told John Ramsey to phone 911 and
+p012| have detectives and a coroner respond. I told John Ramsey to go to
+p012| Patsy.
+p012| After John Ramsey left I picked up JonBenet and carried her into
+p012| the living room. I laid JonBenet on the rug located inside the
+p012| i} 29
+=== p013 [layer] ===
+p013| 13 96-21871
+p013| living room. I noticed that JonBenet was wearing long white cotton
+p013| pajama-like pants. JonBenet was also wearing a long sleeved white
+p013| cotton or knit top. JonBenet’s face was turned to her right side.
+p013| There were no coverings on JonBenet’s feet. JonBenet’s feet
+p013| appeared to be white (i.e. drained of color). I did not notice any
+p013| marks to her feet. Shortly after I had moved JonBenet into the
+p013| living room I heard a loud guttural moan and wail coming from the
+p013| den area of the house. The noise sounded as though it was made by
+p013| a woman.
+p013| John Ramsey came into the living room area approx. 1 to 2 minutes
+p013| after I had sent him back to the den. As John entered the room he
+p013| asked me if he could cover up JonBenet. John grabbed a throw
+p013| blanket that was lying on a chair located immediately inside the
+p013| living room. John placed this blanket over JonBenet’s body before
+p013| I had a chance to speak. I adjusted the blanket on JonBenet’s body
+p013| so that her clothing was covered from her neck down. I also
+p013| covered the neck area of JonBenet. I had covered the wound on
+p013| JonBenet’s neck with her long sleeved shirt before John Ramsey
+p013| arrived in the living room. I told John Ramsey that he could say
+p013| good-bye to his daughter, but he could not move her body, touch her
+p013| hands, or lower the blanket. John knelt on the floor next to
+p013| JonBenet. John repeatedly referred to JonBenet as "my little
+p013| angel." John stroked JonBenet’s hair with one of his hands. John
+p013| Ramsey laid down next to JonBenet, placed an arm around her body,
+p013| and made sounds as though he was crying. I did not notice any
+p013| tears. John Ramsey then rolled away from JonBenet’s body and went
+p013| into a kneeling position. When John rolled away from JonBenet’s
+p013| body he looked around, towards the hallway. John Ramsey then knelt
+p013| by JonBenet’s body, hugged her, and called her his little angel.
+p013| After approx. 5 to 10 seconds John stopped hugging JonBenet and
+p013| again looked toward the hallway. John remained kneeling near
+p013| JonBenet when I looked into the hallway, towards the den. I was
+p013| able to watch JonBenet, John Ramsey, and the people coming from the
+p013| den toward the living room. I saw Patsy Ramsey. It seemed as
+p013| though Patsy was unable to walk without the assistance of someone
+p013| on each side of her, holding her up. eee» Patsy,
+p013| >, Eee, EE, 2s EE 21) cane
+p013| into the living room area. When Patsy saw JonBenet’s body she
+p013| immediately went to her and laid on top of her. As I faced
+p013| JonBenet from the hallway, John Ramsey was to the right of her
+p013| body, SN was near JonBenet’s head, Patsy Ramsey was next to
+p013| next to Patsy (near JonBenet’sSe,6 «Cowes
+p013| feet), and (ED and Qu «were also near the lower
+p013| portion of JonBenet’s body. ‘SMMNNNMNNMMMB left the living room and
+p013| went into the kitchen area. (§§—M—MB seemed to be very upset. When
+p013| WHEEEEENEEE:« @nttiered the living room, she was shaking and her
+p013| eyes were wide. (99MM grabbed onto my arm and repeatedly told me
+p013| not to leave. I asked MMMM to pray for JonBenet and to lead
+p013| everyone in a prayer. I then stood near the piano in the living
+p013| room and was able to watch everyone in the living room, as well as
+p013| , who was still in the kitchen area.
+=== p014 [layer] ===
+p014| 14 P96-21871
+p014| Patsy was crying and moaning while she was with JonBenet. Patsy
+p014| raised herself onto her knees, lifted her arms straight into the
+p014| air, and prayed. Patsy said "Jesus! You raised Lazarus from the
+p014| dead, raise my baby from the dead!" At approx. 1312 hours there
+p014| had been no officer response. There had also been no response from
+p014| the coroner or an ambulance. The closest phone was a cellular
+p014| phone in the kitchen. This phone was located approx. 12 feet away.
+p014| I quickly walked into the kitchen, grabbed the cellular phone, and
+p014| returneda to the area in the hallway right outside the living roon.
+p014| I phoned 911. I reached Dispatcher Santiago. I told the
+p014| dispatcher that I needed a detective response and a coroner at my
+p014| location. I identified myself by my radio number, 156. Within
+p014| approx. 3 to 5 minutes of this 911 phone call I made a second 911
+p014| phone call. I again reached a dispatcher whose voice I did not
+p014| recognize. I was transferred to a supervisor. I informed the male
+p014| supervisor that I needed detective response, the coroner, and an
+p014| ambulance at my present location. I gave my location as 755 15th
+p014| St. I told the dispatcher that I was at the scene of a homicide.
+p014| Prior to making this second 911 phone call I had seen an ambulance
+p014| drive slowly northbound on 15th St., past the Ramsey residence. At
+p014| approx. 1320 or 1325 hours Ofc. Barry Weiss arrived at the Ramsey
+p014| residence. Ofc. Weiss had responded to the first floor north door,
+p014| located off the caterer’s kitchen. Ofc. Weiss had been calling out
+p014| my name. I briefly met with Ofc. Weiss and then returned to the
+p014| hallway outside the living room area. I informed Ofc. Weiss of the
+p014| current situation.
+p014| At an unknown time after JonBenet’s body was found, and prior to
+p014| Ofc. Weiss’ arrival, I instructed re] to stand guard in
+p014| front of the basement door. I told WM that no one was to enter
+p014| the basement area. After Ofc. Weiss arrived I met with the
+p014| following BPD officers: Watch I Sgt. Dave Kicera, Ofc. Alaric
+p014| Morgan, Ofc. Rick French, Det. Bill Palmer, and Sgt. Larry Mason.
+p014| Agent Ron Walker with the FBI had accompanied Sgt. Mason.
+p014| Paramedics from AMR Ambulance also arrived. After Ofc. Weiss
+p014| arrived I had requested that an ambulance respond. Patsy Ramsey
+p014| appeared to be swooning and I was concerned for her health. The
+p014| paramedics did physically check Patsy Ramsey. The paramedics did
+p014| not examine nor touch JonBenet. I was told that Patsy Ramsey was
+p014| obviously very distraught, however she physically did not need to
+p014| have medical attention. The two paramedics cleared the scene after
+p014| Patsy was checked.
+p014| At 1315 hours I received a page from communications. The page
+p014| stated that Sgt. Kicera was at the front door at 875 15th St. Sgt.
+p014| Kicera was unable to find me. I also received a page on my pager
+p014| at approx. 1329 hours. The page stated that my cellular 911 call
+p014| had been received by Weld County. Weld County Communications did
+p014| not understand me. I was instructed to call Boulder Communications
+p014| Center if I needed assistance.
+p014| After BPD officers arrived everyone was cleared out of the living
+p014| ps ioe) bra
+=== p015 [layer] ===
+p015| 15 P96-21871
+p015| room. JonBenet’s body was left where I had placed her. At approx.
+p015| 1340 hours Det. Bill Palmer told me that he overheard a phone
+p015| conversation made by John Ramsey. John Ramsey was making
+p015| arrangements to fly to Atlanta either that afternoon or that
+p015| evening.
+p015| Arrangements were made for John and_Patsy Ramsey, eae
+p015| D to go toSe, WEE aanc
+p015| the d@MMMMMM® residence. The QR live at (a_i in
+p015| Boulder. At approx. 1400 hours I received a page to phone Det.
+p015| Patterson. I phoned Det. Patterson using one of the cellular
+p015| phones in the kitchen. Det. Patterson told me that he was going to
+p015| attempt to contact and interview Burke Ramsey. Det. Patterson
+p015| asked where Burke was staying. I informed Det. Patterson Burke was
+p015| residence located at [izat the SEQB in Boulder. (NB family menbers were watching Burke.
+p015| One of the family members at the house ves Wi
+p015| I cleared the Ramsey residence at approx. 1435 hours. The Ramsey
+p015| residence was vacated after John and Patsy Ramsey and their friends
+p015| had left the residence. Officers cleared the residence and awaited
+p015| a search warrant before returning. John Ramsey had been wearing
+p015| khaki pants and a blue and white long sleeved striped shirt when I
+p015| had last seen him. Patsy Ramsey had been wearing black pants and
+p015| a rea turtleneck sweater when I had last seen her. There had been
+p015| a: paperbag containing children’s clothing which was sitting in the
+p015| doorway to the den throughout most of the morning. After approx.
+p015| 11 a.m. I moved the bag to the cloak room area, which is located
+p015| next to the door leading into the garage. "QB told me
+p015| the clothing contained outer clothing for JonBenet and Burke.
+p015| Winter ski pants, two winter jackets, and boots had been contained
+p015| within this bag. ‘9M removed these items and placed them in
+p015| the cloak room area.
+p015| When I had asked about doors being locked in the house, John Ramsey
+p015| told me that the door leading from the garage into the house is
+p015| always left unlocked. John further told me that the garage area is
+p015| always secured from the outside. Before Ofc. Weiss left the
+p015| residence on the morning of Dec. 26, I believe he opened the door
+p015| leading from the house into the garage area. I briefly saw a
+p015| utility vehicle and a car. Ofc. Weiss told me that the car was a
+p015| Jaguar.
+p015| After I had cleared the Ramsey residence I returned to the Boulder
+p015| Police Dept. I met with Det. James Byfield and assisted him in
+p015| completing a search warrant for the Ramsey residence. I also
+p015| attended a general detective briefing.
+p015| When John Ramsey met with me in the living room, after JonBenet’s
+p015| body had been found, I asked him where he had found JonBenet. John
+p015| Ramsey told me JonBenet had been in the wine cellar. John Ramsey
+p015| told me JonBenet had been lying underneath a blanket. John toid me
+p015| kee nnOe32
+=== p016 [layer] ===
+p016| 16 P96-21871
+p016| that JonBenet’s arms had been tied. JonBenet had a piece of tape
+p016| covering her mouth. John told me he removed the tape from
+p016| JonBenet‘s mouth. John said he then grabbed JonBenet and carried
+p016| her upstairs. One of the first things John told me after he came
+p016| into the living room and had covered JonBenet’s body was, "It has
+p016| to be an inside job." John told me I was right, it had to be
+p016| someone who knew the family. John told me that no one knows about
+p016| the wine cellar in the basement, and therefore it had to be an
+p016| inside job.
+p016| Ofc. French briefly talked with me at the Ramsey residence after
+p016| JonBenet’s body had been found. Ofc. French asked where JonBenet’s
+p016| body had been discovered. I told Ofc. French that John Ramsey said
+p016| JonBenet had been found in the wine cellar in the basement. Ofc.
+p016| French asked me to describe this room. I had not been downstairs
+p016| and could not describe it. Ofc. French told me that when he did
+p016| check the house, he checked the basement area. Ofc. French had not
+p016| checked behind one door in the basement. This door had a latch on
+p016| the top frame of the door. The door was latched. I briefly talked
+p016| with GMM «after officers arrived at the Ramsey residence
+p016| (after JonBenet’s body had been found). I asked ‘WHEN where he was
+p016| when JonBenet’s body was found. @§MMB told me he was a few steps
+p016| behind John Ramsey. John Ramsey had entered the wine cellar room
+p016| located in the basement of the house. MMMM was not able to
+p016| see inside the room because his vision was blocked by the door.
+p016| WMD heard John Ramsey cry out.
+p016| I obtained the following information from the general detective
+p016| briefing held on the late afternoon of Dec. 26:
+p016| Det. Patterson had conducted an interview with Burke Ramsey.
+p016| Burke Ramsey said he and the three other members of his family
+p016| had attended a party held at the gg residence on Dec.
+p016| 25, 1996. The Ramseys were at the dinner party from approx.
+p016| 1630 hours until 2100 to 2130 hours. Crab was served at this
+p016| dinner. John and Patsy Ramsey disciplined each of their
+p016| children by talking to them. John and Patsy Ramsey do not use
+p016| any corporal punishment on their children. Burke said there
+p016| had been no family arguments prior to, nor on, Dec. 25.
+p016| Det. a talked with the houseguests who were staying at
+p016| home. The houseguests told Det. Idler that John
+p016| and Patsy Ramsey treat each of their children fairly. One of
+p016| the houseguests did say that Patsy adored JonBenet. Det.
+p016| Idler was told that an adult daughter of John Ramsey’s, from
+p016| a previous marriage, had been killed ina car accident approx.
+p016| 5 years ago. Det. Idler had also been told that Patsy Ramsey
+p016| had been diagnosed with ovarian cancer. Patsy had recovered
+p016| from the cancer approx. 2 years ago. Det. Idler was told that
+p016| John and Patsy Ramsey had held a Christmas party at their home
+p016| on Dec. 23. Extra caterers had been hired to assist with this
+p016| party.
+p016| 1 33
+=== p017 [layer] ===
+p017| 17 P96-21871
+p017| John Ramsey had told me that he and Patsy had hosted a Christmas
+p017| party at their home for their children’s friends. I thought John
+p017| Ramsey told me this open house had been held on Dec. 24. The
+p017| children who attended the party had decorated gingerbread houses.
+p017| The gingerbread houses decorated by JonBenet and by Burke had been
+p017| sitting on the dining room table located just south of the kitchen
+p017| in the Ramsey residence. John Ramsey told me this information
+p017| after I had asked him about those two gingerbread houses.
+p017| re —— had also talked with me about the gingerbread
+p017| ouses. NB had told me that Patsy Ramsey was the only woman
+p017| she know who would allow young children to —_ their own
+p017| gingerbread houses. children and =>
+p017| had also attended this Christmas gathering.
+p017| Det. Idler had spoken with QD. SEM told Det. Idler
+p017| that he had searched the Ramsey house after he had arrived at
+p017| the Ramsey residence earlier this noe said he had
+p017| opened the door to the wine cellar. was unable to
+p017| locate a light switch for the wine cellar. ‘Cia aid not
+p017| enter the wine cellar. MMM had said the interior of the
+p017| wine cellar was dark and he did not see anything inside.
+p017| SMD said the latch to the wine cellar, located at the top of
+p017| the door, was secured when he checked it. MD x e-secured
+p017| the latch to the wine cellar after he closed the door.
+p017| The search warrant prepared by Det. Byfield was signed by Boulder
+p017| County Judge Diane MacDonald on the early evening of Dec. 26, 1996.
+p017| I was notified that the search warrant had been signed at approx.
+p017| 2000 hours. I responded to the Ramsey residence. Det. Barry
+p017| Hartkopp and I used crime scene tape and secured the exterior
+p017| property of the Ramsey residence with this tape. The crime scene
+p017| tape was placed along the south, east, and north borders of the
+p017| Ramsey property. The crime scene tape was also attached to the two
+p017| wooden fences located on either side of the driveway located at the
+p017| rear (west) of the residence, and along side the alley. BPD
+p017| officers had been positioned in the alley located in the rear of
+p017| the residence, and also-at the front of the residence, to ensure
+p017| the security of the house.
+p017| The Boulder County Coroner, Dr. John Meyers, was the first person
+p017| to enter the Ramsey residence after the search warrant had been
+p017| obtained. Dr. Meyers entered the Ramsey residence at approx. 2023
+p017| hours. Dr. Meyers entered through the front door. Dr. Meyers
+p017| placed protective booties on each of his feet before he entered the
+p017| residence. Dr. Meyers also covered his hands with plastic gloves
+p017| before entering the residence. Dr. Meyers was told the location of
+p017| JonBenet’s body. Dr. Meyers exited the residence through the front
+p017| door. Dr. Meyers told me he had examined JonBenet’s body. Dr.
+p017| Meyers pronounced JonBenet dead. Dr. Meyers told me he had
+p017| observed ligature marks on JonBenet’s neck. Dr. Meyers had noted
+p017| petechial hemorrhage to JonBenet’s eyes. Based on my training and
+p017| experience, it is my experience that petechial hemorrhage to the
+p017| i *
+p017| 5 %
+=== p018 [layer] ===
+p018| 8
+p018| P96-21871
+p018| given. Dr. Meyer invited Dr. Sirotnak to examine JonBenet,
+p018| particularly the trauma to JonBenet’s vaginal area. Dr. Sirotnak
+p018| did conduct an examination on JonBenet after the conclusion of this
+p018| meeting. Det. Trujillo was going to be present for this
+p018| examination.
+p018| At approx. 2130 hours Det. Sgt. Larry Mason and I met with John
+p018| Ramsey at the @@MM—MM® residence. Sgt. Mason and I met with John
+p018| Ramsey in an office area room located in the basement of the =>
+p018| residence. Other persons present in this room included: John
+p018| Ramsey’s brother, Jeff Ramsey; WM, who introduced
+p018| himself as an attorney and a stockbroker with SNM located
+p018| in Atlanta, GA; a, the physician for the Ramsey family; and
+p018| Mike Bynum, who described himself as a friend of John Ramsey and
+p018| also as an attorney who was providing John Ramsey with advice.
+p018| Sgt. Mason and I met with John Ramsey for approx. 40 minutes. The
+p018| following information was learned from this meeting:
+p018| I asked to speak with Patsy Ramsey. I was told by Dr. 7!
+p018| that Patsy Ramsey was too medicated to talk to anyone. Dr.
+p018| MMM hac given Patsy valiun.
+p018| John was told that there was a broken window located in the
+p018| basement of his home. John told us that he had broken out a
+p018| basement window approx. 4 to 5 months.ago. This window was
+p018| located in the room where the Christmas decorations were kept.
+p018| The grate covering the window well to this window was not
+p018| secured. John had been locked out of the house. John told us
+p018| he removed the grate, kicked in the basement window, and
+p018| gained entrance to the house from this window. John told us
+p018| he had not re-secured the window nor had he fixed the window
+p018| which he had broken.
+p018| Sgt. Mason had told John it would be helpful to our
+p018| investigation if we could interview he and Patsy as soon as
+p018| possible. Sgt. Mason requested that we interview John and
+p018| Patsy on Saturday morning, Dec. 28. Dr. Beuff told Sgt. Mason
+p018| he did not know if Patsy would be available for an interview
+p018| at that time. Dr. Beuff said that Patsy was in a fragile
+p018| emotional state and he did not want to subject her to anything
+p018| which would further upset her. No definite answer was given
+p018| regarding the request to interview John.
+p018| I again asked John if he could think of anyone who might be a
+p018| possible suspect in this investigation. John told me that he
+p018| could only think of two persons from Access Graphics who might
+p018| be considered a suspect. John had previously given me the
+p018| name of one of these individuals, (SELMA. The other
+p018| person was a man who had been fired from Access Graphics
+p018| approx. 3 years ago. John told me that he had talked to the
+p018| person in charge of Human Resources at Access Graphics. John
+p018| had asked if potential employees could be asked the question
+p018| i bes tO hee
+=== p019 [layer] ===
+p019| 9 p96-21871
+p019| of whether or not they smoked. John was told this question
+p019| could be asked. The male employee was asked this question.
+p019| The male employee stated that he was not a smoker. After the
+p019| male employee was hired it was discovered that he was a
+p019| smoker. John said the man was fired because he had lied on
+p019| his application, not because he was a smoker. The man sued
+p019| Access Graphics. The lawsuit was reported in the local
+p019| newspaper. John told me that the lawsuit was settled. The
+p019| former employee received a $15,000 settlement. John said he
+p019| had not received any contact from this employee after the
+p019| lawsuit had been settled.
+p019| John told us that this was a difficult time of year for hin.
+p019| John told me that his daughter, Beth, had been killed in a car
+p019| accident on Jan. 8, 1992. John also told me that this was a
+p019| @ifficult time for Patsy. Patsy had been diagnosed with
+p019| ovarian cancer two years ago. Patsy had undergone treatment
+p019| and the cancer had been removed.
+p019| John Ramsey told us that he was thinking about offering a
+p019| reward. John did not ask any questions about the results of
+p019| JonBenet’s autopsy. John told us that there would be a
+p019| private memorial service for JonBenet at St. John’s
+p019| Presbyterian Church in Boulder on Sunday afternoon. The
+p019| memorial service would be held at 1400 hours. The memorial
+p019| service was not open to the public. After the conclusion of
+p019| the memorial service John and his family would be flying to
+p019| Atlanta, GA. JonBenet’s funeral was to be held on Tuesday,
+p019| Dec. 31, in Atlanta, GA. JonBenet was going to be buried next
+p019| to her half-sister, Beth Ramsey. When Sgt. Mason and I left
+p019| John we told him we would phone him in the morning to arrange
+p019| for interviews for he and Patsy.
+p019| End of Report.
+p019| clin

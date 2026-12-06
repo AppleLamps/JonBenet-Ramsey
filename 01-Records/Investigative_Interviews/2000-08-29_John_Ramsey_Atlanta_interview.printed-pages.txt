@@ -1,0 +1,2455 @@
+# DERIVED TEXT, NOT A SOURCE. The source is a web transcription, not a court or agency copy.
+# source file: 2000-08-29_John_Ramsey_Atlanta_interview.htm
+# source sha256: 6afd70a1c2871fd90764a490719b6000e50a3591ab537a6a99373ada23fb2e89 | builder 2
+# built: 2026-12-05 | printed pages: 95
+# prefix p012:05 = printed page 12, printed line 5.
+=== p001 [printed, web transcription] ===
+p001:01| VIDEOTAPED INTERVIEW OF
+p001:02| JOHN RAMSEY
+p001| August 29, 2000
+p001| 2140 The Equitable Building
+p001:07| 100 Peachtree Street
+p001| Atlanta, Georgia
+p001| Alexander J. Gallo, CCR-B-1332
+=== p002 [printed, web transcription] ===
+p002:01| APPEARANCES
+p002:02| .
+p002:03| On behalf of John and Patsy Ramsey:
+p002:04| L. LIN WOOD, Esq.
+p002:05| Law Offices of L. Lin Wood
+p002:06| 2140 The Equitable Building
+p002:07| 100 Peachtree Street
+p002:08| Atlanta, Georgia 30303
+p002:09| .
+p002:10| On behalf of The United States:
+p002:11| MICHAEL KANE, Esq.
+p002:12| BRUCE LEVIN, Esq.
+p002:13| MITCH MORRISSEY, Esq.
+p002:14| MARK R. BECKNER
+p002:15| TOM WICKMAN
+p002:16| TOM TRUJILLO
+p002:17| JANE HARMER
+p002:18| .
+p002:19| Also present:
+p002:20| Ollie Gray
+p002:21| John San Agustin
+p002:22| .
+p002:23| .
+p002:24| .
+p002:25| .
+=== p003 [printed, web transcription] ===
+p003:01| VIDEOTAPED INTERVIEW OF JOHN RAMSEY
+p003:02| August 29, 2000
+p003:03| MR. KANE: Okay. Mr. Ramsey,
+p003:04| good morning.
+p003:05| MR. BECKNER: Just before we get
+p003:06| in, I want to say we appreciate your
+p003:07| willingness to sit down with us and answer
+p003:08| questions. We appreciate the opportunity.
+p003:09| THE WITNESS: Likewise.
+p003:10| MR. BECKNER: I want to make
+p003:11| sure, do you know who everybody is here?
+p003:12| THE WITNESS: Yes. We met. We
+p003:13| met everybody yesterday.
+p003:14| THE VIDEOGRAPHER: All right.
+p003:15| (OFF THE RECORD)
+p003:16| Q. (By Mr. Kane) Okay, Mr. Ramsey,
+p003:17| we've spoken before for quite a period of
+p003:18| time. When I first spoke with you earlier,
+p003:19| I explained to you that, if ever there were
+p003:20| going to be an intruder on trial, the
+p003:21| defense is going to be that you did it. Do
+p003:22| you remember that?
+p003:23| A. I remember that, but I am not
+p003:24| here to prove my innocence. I am here to
+p003:25| find the killer of my daughter.
+=== p004 [printed, web transcription] ===
+p004:01| MR. WOOD: Without getting into a
+p004:02| back and forth, I don't want to, but I think
+p004:03| you raised it and it was raised yesterday.
+p004:04| I just think you all can sell that somewhere
+p004:05| else about the idea that if an intruder is
+p004:06| put on trial you will need to have answers
+p004:07| from the Ramseys because, if you find the
+p004:08| person that killed their daughter, the
+p004:09| intruder, and you put that person on trial,
+p004:10| before that trial date occurs, you will have
+p004:11| every opportunity to talk with John and Patsy
+p004:12| to make sure that they can assist you in the
+p004:13| prosecution of the criminal, including
+p004:14| assisting you in rebutting any defense.
+p004:15| MR. KANE: I thought that is what
+p004:16| we are here for today.
+p004:17| MR. WOOD: Well, you haven't
+p004:18| gotten the intruder yet. All I am saying
+p004:19| is, if you will get the guy, we will always
+p004:20| be available to help you with that.
+p004:21| MR. KANE: Okay.
+p004:22| Q. (By Mr. Kane) How active have
+p004:23| you been involved in the investigation in the
+p004:24| last two years since we last met? How
+p004:25| actively have you taken part in it?
+=== p005 [printed, web transcription] ===
+p005:01| A. Well, that's a relative term. I
+p005:02| don't know how to answer that question. I
+p005:03| am aware somewhat of what is going on.
+p005:04| Bryan Morgan shepherded the effort for a good
+p005:05| while after the grand jury and specifically
+p005:06| told me he didn't want to tell me a lot
+p005:07| because we were talking to the media and I
+p005:08| had a tendency to perhaps say things I
+p005:09| shouldn't.
+p005:10| Q. What kinds of things were you
+p005:11| concerned of saying?
+p005:12| A. He was concerned about keeping the
+p005:13| efforts of the investigation as confidential
+p005:14| as possible.
+p005:15| Q. Why is that?
+p005:16| A. I don't know. You have to ask
+p005:17| him.
+p005:18| Q. In your mind --
+p005:19| A. In my mind, it compromises the
+p005:20| effort.
+p005:21| Q. In your mind it compromises the
+p005:22| effort or in his mind?
+p005:23| A. Yes, in my mind.
+p005:24| Q. It compromises the effort to
+p005:25| disclose things?
+=== p006 [printed, web transcription] ===
+p006:01| A. To find the killer, which is what
+p006:02| we were trying to do.
+p006:03| Q. That wasn't my question, how does
+p006:04| it compromise the effort to not disclose
+p006:05| things you are uncovering?
+p006:06| MR. WOOD: Disclose them publicly?
+p006:07| MR. KANE: Yes, yes.
+p006:08| THE WITNESS: We've always felt
+p006:09| that way.
+p006:10| MR. WOOD: Don't you all feel
+p006:11| that way, with all due respect?
+p006:12| Q. (By Mr. Kane) But you said that
+p006:13| Bryan had to tell you that he wasn't going
+p006:14| to disclose information to you because you
+p006:15| would take it public?
+p006:16| A. He thought that that risk was
+p006:17| there because we were in conversation with
+p006:18| the media. We were in the process of
+p006:19| writing a book.
+p006:20| Q. The first time that you had,
+p006:21| between June of 1998 and the time you wrote
+p006:22| your book, had you given any media
+p006:23| interviews?
+p006:24| A. I think we gave one in Nashville.
+p006:25| That's all I can remember, but I don't
+=== p007 [printed, web transcription] ===
+p007:01| recall the timing.
+p007:02| Q. So you got a limited briefing on
+p007:03| what the progress of the investigation was?
+p007:04| A. Uh-huh (affirmative).
+p007:05| Q. What were the things that were
+p007:06| disclosed you?
+p007:07| A. I think anything substantive has
+p007:08| been turned over to you, first of all, or to
+p007:09| the Boulder Police Department.
+p007:10| Q. No, I understand that, but what
+p007:11| was disclosed to you?
+p007:12| MR. WOOD: Wait. Give him --
+p007:13| MR. KANE: That wasn't my
+p007:14| question.
+p007:15| MR. WOOD: Doesn't matter. Let
+p007:16| him finish saying what he was going to say.
+p007:17| He has the right to answer. If you don't
+p007:18| think it's responsive, then just deal with
+p007:19| it, but I -- John, go ahead and finish.
+p007:20| Don't interrupt.
+p007:21| THE WITNESS: I forgot your
+p007:22| question now.
+p007:23| Q. (By Mr. Kane) The question was,
+p007:24| what was disclosed to you?
+p007:25| MR. WOOD: And you started to
+=== p008 [printed, web transcription] ===
+p008:01| say, John --
+p008:02| THE WITNESS: That I, first of
+p008:03| all, I believe that whatever has been
+p008:04| disclosed to me I am highly confident has
+p008:05| been given to the Boulder Police Department
+p008:06| as information.
+p008:07| We have, I know, pursued a good
+p008:08| number of leads. I don't know that any of
+p008:09| them are the killer. I don't know that one
+p008:10| of them is not the killer. They are
+p008:11| interesting leads, the ones I am aware of.
+p008:12| They need to be pursued. We are pursuing
+p008:13| them to the best of our ability as a private
+p008:14| citizen.
+p008:15| One of the reasons we are here
+p008:16| today is because we realize that there are
+p008:17| powers that the state has that we cannot, as
+p008:18| private citizens, exercise, and that's going
+p008:19| to be necessary to ultimately find the
+p008:20| killer.
+p008:21| Q. (By Mr. Levin) If I can
+p008:22| interrupt. Mr. Ramsey, what I would like
+p008:23| you to do, I mean, as an individual, I am
+p008:24| sure, who has thought about this all day,
+p008:25| every day, is just lay out for us what you
+=== p009 [printed, web transcription] ===
+p009:01| see as the significant lead so that we can
+p009:02| make sure that we have followed these things
+p009:03| up.
+p009:04| A. Well, the -- and this is the file
+p009:05| I've kept of leads that come in on the
+p009:06| internet. And we have a tip line, we get
+p009:07| lots of letters, most of which are not of
+p009:08| any interest or value, but these are ones
+p009:09| that I kept. I sent these on to Ollie, and
+p009:10| I think probably he has sent them on to you.
+p009:11| These aren't necessarily inclusive.
+p009:12| This is just from a psychologist,
+p009:13| who had, I think, a good perspective on the
+p009:14| killer.
+p009:15| This is the Dorothy Allison stuff
+p009:16| which I believe you guys are familiar with.
+p009:17| Chris Wolf is still very much of
+p009:18| interest to me. I don't know that he is
+p009:19| involved. I don't know he's not. But --
+p009:20| Q. (By Mr. Levin) Hang on. I
+p009:21| suppose what I'm -- I don't mean to cut you
+p009:22| off, Mr. Ramsey, obviously. But what I am
+p009:23| interested in, I mean, we had a list of
+p009:24| names that you provided early on, and I was
+p009:25| interested if there are recent people. I
+=== p010 [printed, web transcription] ===
+p010:01| mean, obviously we've looked at Chris Wolf
+p010:02| and we looked at Fleet and we've looked at
+p010:03| Priscilla and we've looked at Merrick, and
+p010:04| those people, and I'm looking for --
+p010:05| MR. WOOD: Have they been
+p010:06| cleared, Bruce? Have they been cleared?
+p010:07| MR. LEVIN: I can't comment on the
+p010:08| status of the investigation.
+p010:09| MR. WOOD: Has he been cleared
+p010:10| from your list. Are we wasting our time?
+p010:11| Tell us so we won't waste Ollie's resources.
+p010:12| They can go elsewhere.
+p010:13| Well, let me go get the 50-page
+p010:14| document which the Ramseys gave to you all
+p010:15| and you ask him what is significant.
+p010:16| MR. LEVIN: Let me get post-98.
+p010:17| MR. WOOD: But you interrupted
+p010:18| him. Post '98, you gave us 51 pages almost
+p010:19| 50 pages. Let's go through that because you
+p010:20| certainly thought that was significant.
+p010:21| Let's get that. Let me get that.
+p010:22| MR. LEVIN: Maybe my question
+p010:23| wasn't clear and maybe this will save you
+p010:24| the trouble.
+p010:25| MR. WOOD: Okay.
+=== p011 [printed, web transcription] ===
+p011:01| MR. LEVIN: What I'm interested
+p011:02| in is --
+p011:03| MR. WOOD: You will not tell us
+p011:04| if the other people are cleared?
+p011:05| MR. LEVIN: No.
+p011:06| MR. WOOD: Thank you for the
+p011:07| cooperation.
+p011:08| MR. LEVIN: I am interested in
+p011:09| what, I'm interested in what Mr. Ramsey felt
+p011:10| was significant, if there were people post
+p011:11| '98 that jumped out.
+p011:12| MR. WOOD: That 50 page document
+p011:13| was felt to be significant.
+p011:14| MR. LEVIN: To a man that it's
+p011:15| at the heart of who murdered his child.
+p011:16| THE WITNESS: Well, I can tell
+p011:17| you that I think you know there was this
+p011:18| whole issue of some strange activity in the
+p011:19| Cherry Knolls, and I've often thought, you
+p011:20| know, we lived there, it was a small town,
+p011:21| we were higher profile, you know, perhaps we
+p011:22| went to the wrong place.
+p011:23| I spent a little time this summer
+p011:24| talking to some of the people that I know
+p011:25| our investigators talked to. Some of the
+=== p012 [printed, web transcription] ===
+p012:01| information that I heard secondhand wasn't as
+p012:02| strong as I thought it was in terms of being
+p012:03| interesting.
+p012:04| We had the incident of someone
+p012:05| sleeping in JonBenet's bed while we were
+p012:06| gone. We had the incident of somebody
+p012:07| running down the hill saying they were going
+p012:08| to get even with me and harm my daughter.
+p012:09| I don't know if there is anything there or
+p012:10| not, but I think it's foolish not to look at
+p012:11| that.
+p012:12| MR. KANE: Can I ask --
+p012:13| MR. WOOD: Wait, let him finish
+p012:14| answering the question.
+p012:15| MR. KANE: He did.
+p012:16| THE WITNESS: I am not finished.
+p012:17| MR. WOOD: I have a 50 page
+p012:18| document we're going to go through,
+p012:19| gentlemen. You are not going to cut him off
+p012:20| and say he doesn't have information that he
+p012:21| thought was significant.
+p012:22| MR. KANE: I just want to ask
+p012:23| one follow-up --
+p012:24| MR. WOOD: Follow up after his
+p012:25| answer. We are going to talk about the
+=== p013 [printed, web transcription] ===
+p013:01| September of '97 incident. We're going to
+p013:02| talk about all of this. You want him to
+p013:03| give you this information. And I hope you
+p013:04| do want it. That's why I would like him to
+p013:05| have that 50 page document in front of him
+p013:06| when he talks about this. Would you like to
+p013:07| have it, John?
+p013:08| THE WITNESS: I have not seen it,
+p013:09| so I would. Here's a lead on a guy named
+p013:10| Pete Flynn who was part of a motorcycle gang
+p013:11| in Casper, Wyoming called the Saints Bike and
+p013:12| Trail Club, SBTC, possible connections to
+p013:13| Linda Hawk, worked at the Tomahawk Lounge in
+p013:14| Casper, in the '70s. It was where the
+p013:15| Saints hung out. I don't know. You know,
+p013:16| I have, I have stretched my imagination to
+p013:17| the limit trying to figure out what SBTC is.
+p013:18| This lady continues to claim that
+p013:19| Larry Petrie is the killer. She goes on and
+p013:20| on. I don't think that is terribly
+p013:21| significant, but what I look for in these
+p013:22| things is, is there something that they know
+p013:23| that really ties it together or is there
+p013:24| something they know that really isn't public,
+p013:25| which is kind of difficult because so much
+=== p014 [printed, web transcription] ===
+p014:01| has been public.
+p014:02| This is a -- these Patricia
+p014:03| letters are incredibly bizarre. When I read
+p014:04| those things, this wasn't just an internet
+p014:05| quack, in my opinion. This was somebody who
+p014:06| was watching us, who knew a lot about us,
+p014:07| who would talk about the killer being
+p014:08| actually a pretty nice guy.
+p014:09| You know, we tried desperately to
+p014:10| track this back. He's a very clever fellow.
+p014:11| He used several servers in his Internet
+p014:12| transmissions. We couldn't, couldn't track
+p014:13| it back. But I still am very interested in
+p014:14| that.
+p014:15| I have an original letter that I
+p014:16| am convinced the same guy sent me that was
+p014:17| written in a different -- supposedly it is a
+p014:18| different author, but it's the same. So I
+p014:19| mean, it could be the killer. I don't know.
+p014:20| But it's a lead.
+p014:21| Here is a, this is a family
+p014:22| that -- oh, this is just some Dorothy
+p014:23| Allison information. This is about a killer
+p014:24| of a six-year-old child.
+p014:25| One of my theories is, frankly,
+=== p015 [printed, web transcription] ===
+p015:01| that the murder of a child is such a
+p015:02| horrible thing and so subhuman that there are
+p015:03| not many people around that do it. Here is
+p015:04| a fellow that murdered a six-year-old child,
+p015:05| or the name of a fellow. My contention is
+p015:06| that --
+p015:07| MR. KANE: Dorothy Allison, can I
+p015:08| ask, is that a psychic?
+p015:09| THE WITNESS: No, no, this was
+p015:10| from --
+p015:11| MR. WOOD: He is talking about
+p015:12| someone else now.
+p015:13| MR. KANE: No, but before you
+p015:14| said --
+p015:15| MR. WOOD: You are going to let
+p015:16| him finish what he's saying.
+p015:17| MR. KANE: Oh, come on. Lin,
+p015:18| I'm just asking who is Dorothy Allison for
+p015:19| the record.
+p015:20| MR. WOOD: Let him finish. Make
+p015:21| a note and --
+p015:22| THE WITNESS: Dorothy Allison was
+p015:23| on a television program. I believe she is a
+p015:24| psychic. I did not see it. I've never
+p015:25| have seen her. These are letters from
+=== p016 [printed, web transcription] ===
+p016:01| people who have sent information based on
+p016:02| what they heard on the television program.
+p016:03| MR. KANE: I just wanted to --
+p016:04| MR. WOOD: It is going to be a
+p016:05| better procedure to let my client finish.
+p016:06| You are going to let my client answer his
+p016:07| question or you're going to leave. You're
+p016:08| not here to interrupt. Show some courtesy
+p016:09| and I will show it to you.
+p016:10| THE WITNESS: Dennis Kelly. This
+p016:11| is actually very interesting.
+p016:12| MR. KANE: If you want to play
+p016:13| that game, I will win.
+p016:14| MR. WOOD: Well, did you
+p016:15| answer -- hold on, John.
+p016:16| What did you say, sir?
+p016:17| MR. KANE: I said, if you want
+p016:18| to play that game, let's take a break.
+p016:19| MR. WOOD: Let's take a break.
+p016:20| I don't know what that means. We'll
+p016:21| consider what that means. I'm going to play
+p016:22| that game, you're going to win? I don't
+p016:23| know.
+p016:24| MR. KANE: You are playing games.
+p016:25| MR. WOOD: I am not playing a
+=== p017 [printed, web transcription] ===
+p017:01| game, Mr. Kane.
+p017:02| MR. KANE: He mentioned Dorothy
+p017:03| Allison, and I said who is Dorothy Allison.
+p017:04| MR. WOOD: Mr. Kane, I am not
+p017:05| going to waste my breath talking to you like
+p017:06| I did yesterday. I am going to take a
+p017:07| break now, but when you make comments about
+p017:08| me playing a game and you are going to win
+p017:09| when I asked you not to interrupt my client,
+p017:10| number one, sir, that was rude. I asked you
+p017:11| not to do it. I told you if you were
+p017:12| going to be discourteous to my client, you
+p017:13| would have to leave.
+p017:14| MR. KANE: I was not
+p017:15| discourteous.
+p017:16| MR. WOOD: If it is a game to
+p017:17| you, as you practice law, it is not a game
+p017:18| for me.
+p017:19| MR. KANE: Are we going to take
+p017:20| a break here?
+p017:21| MR. WOOD: We will get through
+p017:22| this, Chief, no matter what he tries to do,
+p017:23| we will get through it. I promise you.
+p017:24| MR. KANE: This is a stall.
+p017:25| MR. WOOD: And I will get that
+=== p018 [printed, web transcription] ===
+p018:01| 50 page document too.
+p018:02| (WHEREUPON, a brief recess was
+p018:03| taken.)
+p018:04| THE VIDEOGRAPHER: All right.
+p018:05| THE WITNESS: Well, I started to
+p018:06| talk about Dennis Kelly, which interested me
+p018:07| because this is a note from a guy in Boulder
+p018:08| who lived near Kelly who apparently painted
+p018:09| our basement in either '95 or 1996. He's a
+p018:10| fairly dysfunctional fellow. I don't know if
+p018:11| you know his name or not.
+p018:12| Q. (By Chief Beckner) When you say
+p018:13| dysfunctional, what do you mean?
+p018:14| A. Well, I can give you copies of
+p018:15| these things, but he was wearing an ankle
+p018:16| monitor when he was painting our basement,
+p018:17| apparently. I don't know how this was
+p018:18| known, but obviously he was supposed to be
+p018:19| on a restricted duty.
+p018:20| MR. TRUJILLO: Mr. Ramsey, are
+p018:21| you speaking of Mr. Kelly as the person who
+p018:22| painted your basement?
+p018:23| THE WITNESS: Yes, Dennis Kelly.
+p018:24| Do you know that name or --
+p018:25| MR. TRUJILLO: I would have to go
+=== p019 [printed, web transcription] ===
+p019:01| back and look.
+p019:02| THE WITNESS: But anyway, this is
+p019:03| one of those that had a connection, in our
+p019:04| house.
+p019:05| MR. BECKNER: And that is the
+p019:06| type of thing that is particularly of
+p019:07| interest to us are people who have had
+p019:08| connections, because obviously there are a
+p019:09| lot of people that are going to write on the
+p019:10| internet and send letters and things.
+p019:11| THE WITNESS: Right. Yeah. I
+p019:12| mentioned a wealthy friend I visited, da-dah,
+p019:13| da-dah, da-dah, and then Kelly said, yeah, I
+p019:14| know some rich people. Who? The Ramseys.
+p019:15| He seemed to have some sort of grudge
+p019:16| against you which he wouldn't explain.
+p019:17| But -- and this was March 2000. So I can
+p019:18| give you a copy of that.
+p019:19| In terms of the stuff that I have
+p019:20| been keeping track of, that's probably the
+p019:21| most interesting.
+p019:22| This is Randy Simons. I don't
+p019:23| know if there is anything there.
+p019:24| This is a woman who believes that
+p019:25| her brother might have done it. And I
+=== p020 [printed, web transcription] ===
+p020:01| think -- I can give you this too, but I
+p020:02| think you guys know about it.
+p020:03| MR. KANE: Who is that?
+p020:04| THE WITNESS: Well, I don't know.
+p020:05| She didn't give me a name.
+p020:06| Q. (By Mr. Kane) Her, the name of
+p020:07| the brother?
+p020:08| A. She doesn't, but she has an
+p020:09| e-mail address. Well, this actually came from
+p020:10| Jamison, who I am sure you guys are
+p020:11| painfully aware of. But I think she had
+p020:12| been communicating with this woman, or this
+p020:13| person who is a woman.
+p020:14| We had another lady write us that
+p020:15| her ex-husband did it, but in talking to
+p020:16| her, we decided she was really a woman
+p020:17| scorned.
+p020:18| MR. WOOD: We had everybody back
+p020:19| from John Kennedy calling.
+p020:20| THE WITNESS: Yeah, it got really
+p020:21| bizarre in the end. That's the kind of
+p020:22| thing I've been looking for, and that's what
+p020:23| I've learned, yet one of those for every
+p020:24| hundred that really are not particularly
+p020:25| interesting.
+=== p021 [printed, web transcription] ===
+p021:01| Michael Helgoth, I know we gave
+p021:02| you some boots, Hi-Tec boots, that from my
+p021:03| perspective looked like a perfect match to
+p021:04| the footprint.
+p021:05| We also know he has a stun gun
+p021:06| that was an AirTaser. We know he committed
+p021:07| suicide the day after Alex Hunter's speech
+p021:08| about we know who you are, we are going to
+p021:09| get you.
+p021:10| There is the another fellow, I
+p021:11| don't know his name, but I know Ollie has
+p021:12| been working on it that had a shrine of
+p021:13| JonBenet prior to '96.
+p021:14| MR. TRUJILLO: Mr. Ramsey, let me
+p021:15| jump back to Mr. Helgoth for a moment. You
+p021:16| said he had boots that you have seen. Have
+p021:17| you seen the boots?
+p021:18| THE WITNESS: I haven't seen the
+p021:19| boots. I saw a picture that Ollie had taken
+p021:20| earlier of the footprint compared to the
+p021:21| image of the bootprint.
+p021:22| Q. (By Mr. Trujillo) That is my
+p021:23| question, have you seen the actual crime
+p021:24| scene photograph of the boot print there?
+p021:25| A. No, no.
+=== p022 [printed, web transcription] ===
+p022:01| Q. What image have you seen?
+p022:02| MR. WOOD: That is a copy of it.
+p022:03| THE WITNESS: I don't know what
+p022:04| image I have seen, but it was on the
+p022:05| internet.
+p022:06| MR. TRUJILLO: Okay. I don't
+p022:07| know if this is the boot image of -- oh,
+p022:08| here it is, yes.
+p022:09| MR. WOOD: This is a copy.
+p022:10| MR. TRUJILLO: This is an image
+p022:11| off of the internet?
+p022:12| THE WITNESS: And yes, I don't
+p022:13| know --
+p022:14| MS. HARMER: And the internet,
+p022:15| the person who put it on the internet is
+p022:16| purporting it to be the actual footprint that
+p022:17| was found in the cellar?
+p022:18| THE WITNESS: Not necessarily.
+p022:19| His parents, Helgoth's parents finally turned
+p022:20| over his boots, which we turned over to you.
+p022:21| I don't know Helgoth. I don't know that
+p022:22| name. Whether or not there is any
+p022:23| significance there, I don't know.
+p022:24| MS. HARMER: I guess I am not
+p022:25| clear about where you got this image.
+=== p023 [printed, web transcription] ===
+p023:01| THE WITNESS: The --
+p023:02| MR. WOOD: Ollie would be able to
+p023:03| tell us that.
+p023:04| THE WITNESS: Yeah, I don't know.
+p023:05| MR. WOOD: The image of the print
+p023:06| in the wine cellar.
+p023:07| MR. GRAY: I did that comparison
+p023:08| with glue.
+p023:09| THE WITNESS: But here is a guy
+p023:10| that ought to be looked at. I don't know
+p023:11| anything else about it, but he certainly
+p023:12| meets some of the factors that we find
+p023:13| interesting.
+p023:14| I still believe the September '97
+p023:15| incident is significant. I don't know what
+p023:16| you found on that, but that sent chills down
+p023:17| my spine when I read about that, heard about
+p023:18| that a month or two ago.
+p023:19| This person that has a shrine, I
+p023:20| think, had a cane, one of those candycanes
+p023:21| from my front yard in his home. I don't
+p023:22| know how he could have come by that after
+p023:23| the fact. It was secured December 25th.
+p023:24| Those are probably, in my mind,
+p023:25| the most interesting, substantial leads that
+=== p024 [printed, web transcription] ===
+p024:01| I had seen.
+p024:02| Q. (By Mr. Levin) Mr. Ramsey, you
+p024:03| mention --
+p024:04| MR. WOOD: Before we go there,
+p024:05| Bruce, let me say to you, I turned over to
+p024:06| Ollie two expandables of stuff that I have
+p024:07| gotten for him to look at, including, you
+p024:08| may know this, Chief, but I got some really
+p024:09| long and detailed analysis of Fleet White's
+p024:10| letters compared to the ransom notes from a
+p024:11| lawyer in New York. Are you familiar with
+p024:12| it? You may not have gotten it yet.
+p024:13| MR. BECKNER: I don't believe so.
+p024:14| MR. WOOD: He will go through it
+p024:15| and get it all to you. I am trying to
+p024:16| keep up with it to go to Ollie. It is two
+p024:17| expandables of different tips on leads.
+p024:18| MR. BECKNER: What type of
+p024:19| analysis is it?
+p024:20| MR. WOOD: It's a linguistic
+p024:21| analysis of the public letters that Fleet
+p024:22| White and Priscilla White have written about
+p024:23| the case, and they have taken that and done
+p024:24| an analysis of the ransom note. So I am
+p024:25| not making any suggestions except to describe
+=== p025 [printed, web transcription] ===
+p025:01| it.
+p025:02| Q. (By Ms. Harmer) Mr. Ramsey, this
+p025:03| Dennis Kelly that you brought up, the
+p025:04| painter, have your investigators contacted him
+p025:05| or done any follow-up that you are aware of?
+p025:06| A. I don't know of.
+p025:07| MR. GRAY: I beg your pardon?
+p025:08| MR. WOOD: Dennis Kelly, any
+p025:09| follow-up on Kelly yet?
+p025:10| MR. GRAY: I don't know a Kelly.
+p025:11| MR. WOOD: The painter.
+p025:12| MR. GRAY: Uh-uh (negative).
+p025:13| MR. WOOD: Give that to Ollie.
+p025:14| MR. GRAY: There are a couple of
+p025:15| others we followed up on, but not him.
+p025:16| MR. LEVIN: Mr. Ramsey, you
+p025:17| mentioned Dorothy Allison provided you with a
+p025:18| name? I missed it.
+p025:19| THE WITNESS: A woman who had
+p025:20| seen her on television provided us with a
+p025:21| name of a -- I said I can give you what
+p025:22| she sent, but I don't --
+p025:23| Q. (By Mr. Levin) Was that on the
+p025:24| list that you gave us, the name?
+p025:25| A. No, no.
+=== p026 [printed, web transcription] ===
+p026:01| Q. If I can change gears for just a
+p026:02| second, one of the things that you found
+p026:03| significant, and, obviously since you found
+p026:04| it significant, it was of great interest to
+p026:05| us, was the baseball bat, the second baseball
+p026:06| bat, aluminum bat.
+p026:07| And we have, through confidential
+p026:08| grand jury investigations, found that that
+p026:09| bat, that second bat was Burke's. Was there
+p026:10| anything else that you thought about,
+p026:11| assuming that is true?
+p026:12| A. Well, I never have seen the bat,
+p026:13| so -- and I think the best person to say
+p026:14| whether it was Burke's or not is to ask
+p026:15| Burke.
+p026:16| Q. Okay.
+p026:17| A. I don't know.
+p026:18| Q. That's it from your
+p026:19| perspective --
+p026:20| A. No, there was nothing else I know
+p026:21| about the bat.
+p026:22| Q. Okay. Thank you. We received
+p026:23| from your lawyers in January of '97 two
+p026:24| black shirts which we received really
+p026:25| without --
+=== p027 [printed, web transcription] ===
+p027:01| MR. BECKNER: January of '98.
+p027:02| MR. LEVIN: January of '98. I
+p027:03| am sorry.
+p027:04| Q. (By Mr. Levin) January of 1998.
+p027:05| It was in response to Boulder Police
+p027:06| Department's request for the shirt that you
+p027:07| are wearing in the photographs from Christmas
+p027:08| at the White's house. And they were given
+p027:09| to us without explanation of how they got
+p027:10| into their possession. I thought you could
+p027:11| explain that for us.
+p027:12| A. Well, I assume they were the
+p027:13| shirts that, when we were asked to provide
+p027:14| the clothing we had on that night before, we
+p027:15| couldn't remember. We asked for a picture
+p027:16| that was taken that night so we could
+p027:17| remember. As far as I know, those are the
+p027:18| only shirts that we sent.
+p027:19| Q. And that was in response to our
+p027:20| request --
+p027:21| A. Uh-huh (affirmative).
+p027:22| Q. -- for the clothing that you were
+p027:23| wearing?
+p027:24| A. I suspect it was, yes.
+p027:25| Q. What I would like you, if you
+=== p028 [printed, web transcription] ===
+p028:01| recall, did you personally retrieve it, send
+p028:02| it off to your lawyers, and, if so, where
+p028:03| did you retrieve it from?
+p028:04| A. Gosh, I don't know. It would be
+p028:05| in December of '98, we were living in
+p028:06| Atlanta.
+p028:07| MR. TRUJILLO: Actually December
+p028:08| of '97.
+p028:09| MR. WOOD: I think the request
+p028:10| for the clothing was made in December of
+p028:11| '97, a year after the murder.
+p028:12| THE WITNESS: Oh, yes, December
+p028:13| of '97, yeah, yeah.
+p028:14| MR. WOOD: And you turned it over
+p028:15| in January of '98.
+p028:16| MR. LEVIN: I believe that is
+p028:17| correct, sir.
+p028:18| THE WITNESS: We still lived in
+p028:19| Atlanta. So it was either in a box or in
+p028:20| my closet, I suppose.
+p028:21| Q. (By Mr. Levin) Do you recall,
+p028:22| when, on September the 28th, when your
+p028:23| sister-in-law Pam went over to retrieve some
+p028:24| items for the family, was that among the
+p028:25| items that she took out of the house?
+=== p029 [printed, web transcription] ===
+p029:01| A. December?
+p029:02| Q. 28th, 1996. That Saturday
+p029:03| before -- that Saturday after the murder.
+p029:04| A. I don't know.
+p029:05| Q. So just so I am clear, your best
+p029:06| recollection is that that was an item that
+p029:07| was in the house that was packed up by the
+p029:08| movers that was sent off?
+p029:09| A. Uh-huh (affirmative).
+p029:10| Q. You provided us with two shirts.
+p029:11| One of them had a collar, it's a wool shirt
+p029:12| made in Israel. The other one did not have
+p029:13| a collar. Do you have a belief as to which
+p029:14| one was the actual shirt that you were
+p029:15| wearing on Christmas '96?
+p029:16| A. I don't remember, I guess. And
+p029:17| if I -- well, I think the issue, if I
+p029:18| recall was I couldn't remember which one, so
+p029:19| I think we sent you both. But I mean, I'd
+p029:20| have to look at pictures, I guess, to
+p029:21| compare. I don't remember that far back.
+p029:22| Q. Mr. Ramsey, I take it, and
+p029:23| correct me if I am wrong, please, that the
+p029:24| fact that you sent two shirts as opposed to
+p029:25| one indicated you were not certain which of
+=== p030 [printed, web transcription] ===
+p030:01| the two you were wearing?
+p030:02| A. Well, I think that's what we did,
+p030:03| but I don't, I mean, I don't remember
+p030:04| exactly the logic. I know that we were
+p030:05| asked about shoes, and the picture didn't
+p030:06| even show shoes, so I couldn't remember what
+p030:07| shoes we had on. So was it to send all my
+p030:08| shoes or one hundred percent sure.
+p030:09| Q. Those items of evidence, did you
+p030:10| continue, after the clothing was moved down
+p030:11| to Atlanta, after you moved to Atlanta, did
+p030:12| you continue to wear them? Were they
+p030:13| laundered? Were they -- one of them was
+p030:14| wool. I assume that would be dry cleaned.
+p030:15| Do you have any recollection in that regard?
+p030:16| A. No, I don't.
+p030:17| Q. We have been provided, and again,
+p030:18| one of the sources of this information is
+p030:19| confidential grand jury material I can tell
+p030:20| you in the question, but we have been
+p030:21| provided information from two sources that
+p030:22| your son Burke, prior to the murder of your
+p030:23| daughter, owned and wore Hi-Tec boots that
+p030:24| had a compass on them, which makes them
+p030:25| distinctive.
+=== p031 [printed, web transcription] ===
+p031:01| Do you recall -- if you don't
+p031:02| recall that they actually were Hi-Tec, do you
+p031:03| remember Burke having boots that had a
+p031:04| compass on the laces?
+p031:05| A. Vaguely. I don't know if they
+p031:06| were boots or tennis shoes. My memory is
+p031:07| they were tennis shoes, but that is very
+p031:08| vague. He had boots that had lights on them
+p031:09| and all sorts of different things.
+p031:10| Q. But you do have some recollection
+p031:11| that he had some type of footwear that had
+p031:12| compasses attached to them?
+p031:13| A. I don't, I don't specifically
+p031:14| remember them, but my impression is that he
+p031:15| did, in my mind, yeah. But my impression
+p031:16| was that they were tennis shoes.
+p031:17| Q. Sneakers?
+p031:18| A. Sneakers. Yeah. Ask Burke if he
+p031:19| remembers it.
+p031:20| I said, ask Burke, perhaps he --
+p031:21| well, we could certainly ask Burke.
+p031:22| Q. (By Mr. Kane) Mr. Ramsey, page
+p031:23| 266 and 267 of your book, you quote a letter
+p031:24| you sent to Alex Hunter.
+p031:25| A. Okay.
+=== p032 [printed, web transcription] ===
+p032:01| Q. The last full paragraph of that,
+p032:02| finally I am willing, it's on 267, I am
+p032:03| willing and able to put up a substantial
+p032:04| reward, $1 million, through the help of
+p032:05| friends if this would help drive the
+p032:06| investigation.
+p032:07| Now, did you ever put up $1
+p032:08| million reward?
+p032:09| A. No. I was advised that it
+p032:10| wouldn't make any difference.
+p032:11| Q. Who was it that advised you of
+p032:12| that?
+p032:13| A. My attorneys. That $100,000 was
+p032:14| a significant amount of money. And I didn't
+p032:15| have a million dollars at that point. I
+p032:16| would have had to gone to friends for help.
+p032:17| And if it wasn't significant, I wasn't going
+p032:18| to approach my friends for that kind of
+p032:19| help.
+p032:20| Q. Did you talk to anybody else
+p032:21| about whether the amount of money offered
+p032:22| would have any bearing?
+p032:23| A. Well, I never got a response from
+p032:24| Alex on that, but I don't remember that I
+p032:25| did, no.
+=== p033 [printed, web transcription] ===
+p033:01| Q. Was there something about, in your
+p033:02| attorney's experience, that they cited --
+p033:03| MR. WOOD: I don't want to go
+p033:04| into anything further on that, about
+p033:05| attorneys. The things they cited to him,
+p033:06| would go into the privilege.
+p033:07| MR. KANE: Fine. No problem.
+p033:08| Q. (By Mr. Kane) What did you
+p033:09| think? What did your instinct tell you
+p033:10| about a million versus 100,000?
+p033:11| A. Well, in the beginning, I thought
+p033:12| that that would drive information. At the
+p033:13| beginning we couldn't get the police to even
+p033:14| acknowledge or participate in announcing a
+p033:15| reward. It was very frustrating.
+p033:16| And so we, you know --
+p033:17| Q. Do you have a reward outstanding
+p033:18| right now?
+p033:19| A. Yes. As far as I am concerned,
+p033:20| we do.
+p033:21| Q. I am sorry?
+p033:22| A. As far as I'm concerned, we do,
+p033:23| yeah.
+p033:24| Q. Is it publicized anywhere?
+p033:25| A. It is publicized on our internet
+=== p034 [printed, web transcription] ===
+p034:01| site, I believe.
+p034:02| Q. Who maintains that?
+p034:03| A. Ollie and I guess -- you can do
+p034:04| that yourself and have an internet service.
+p034:05| Q. You understand there is a reward
+p034:06| that is listed on your internet site?
+p034:07| A. (Witness nodded head
+p034:08| affirmatively).
+p034:09| Q. Is that that ramseyfamily.com?
+p034:10| A. It was originally. We changed
+p034:11| the number. I guess that is still how you
+p034:12| access it. I think you access it both ways,
+p034:13| don't you? Ramseyfamily.com, and we also set
+p034:14| up a JonBenetinfo@AOL.com.
+p034:15| Q. JonBenetinfo --
+p034:16| A. -- @AOL.com. That's not a
+p034:17| website.
+p034:18| Q. That is an e-mail?
+p034:19| A. Right.
+p034:20| Q. (By Mr. Levin) Mr. Ramsey, I know
+p034:21| that the -- it is my belief, I should say,
+p034:22| that the fact that certain people have
+p034:23| represented to you that there are stun gun
+p034:24| injuries to your daughter is a significant
+p034:25| fact.
+=== p035 [printed, web transcription] ===
+p035:01| A. Uh-huh (affirmative).
+p035:02| Q. And I am curious, if you don't
+p035:03| mind, could you just tell us who has
+p035:04| provided you information in that regard that
+p035:05| has caused you to hold the belief that she
+p035:06| has suffered a stun gun injury?
+p035:07| MR. WOOD: That would be
+p035:08| information provided to him subsequent to
+p035:09| June of 1998?
+p035:10| MR. LEVIN: Yes.
+p035:11| MR. WOOD: Do you understand the
+p035:12| question, John? I know what you said in
+p035:13| June of 1998, but he is talking about since
+p035:14| the time of your last interviews. If you've
+p035:15| got anything else.
+p035:16| Let me ask him a question.
+p035:17| (Mr. Ramsey and his counsel
+p035:18| confer.)
+p035:19| THE WITNESS: We had, under
+p035:20| the -- kind of the direction of Pat Burke a
+p035:21| group of experts assembled to look at the
+p035:22| medical, from the scientific and medical
+p035:23| aspects of this, and that was one of the
+p035:24| things, I believe, that they looked at.
+p035:25| Q. (By Mr. Levin) That would be
+=== p036 [printed, web transcription] ===
+p036:01| Dr. Sperry?
+p036:02| A. Well, that would be one of the
+p036:03| names. There were two to three. I don't
+p036:04| remember the other names because I never met
+p036:05| them, but these are the people we offered to
+p036:06| have meet with you in January.
+p036:07| Q. Right, right. Were you provided
+p036:08| information from those folks that told you
+p036:09| that one of the things that they examined
+p036:10| were photographs of the reported stun gun
+p036:11| injuries, ask Mr. Sperry and his colleagues
+p036:12| if he had --
+p036:13| A. I don't, I don't remember what
+p036:14| they said, I guess. I never talked to him
+p036:15| directly. You know --
+p036:16| MR. WOOD: Bruce, as indicated
+p036:17| by your question, you all have now an
+p036:18| interest in the information from those
+p036:19| individuals and would like to reconsider the
+p036:20| request to meet with them which you earlier
+p036:21| rejected, again, I think I am pretty sure
+p036:22| that I can speak with Pat Burke and that
+p036:23| that can be done. As indicated by your
+p036:24| question, you are obviously interested in
+p036:25| what those people have to say, and we will
+=== p037 [printed, web transcription] ===
+p037:01| give them to you.
+p037:02| THE WITNESS: My position on stun
+p037:03| guns is that the people that have told me
+p037:04| that this was likely the case seemed pretty
+p037:05| qualified.
+p037:06| MR. LEVIN: But that, I am sorry,
+p037:07| Michael.
+p037:08| Q. (By Mr. Levin) But that, just a
+p037:09| follow up so I am clear, that information is
+p037:10| not from this group that was put together
+p037:11| after '98. That is some other individuals
+p037:12| that precede your June '98 interviews?
+p037:13| A. Well, the first time the stun gun
+p037:14| came up was in a meeting with Lou Schmidt
+p037:15| and Tom was there. I don't remember.
+p037:16| MR. WICKMAN: Pete Hoster?
+p037:17| MR. LEVIN: Ainesworth?
+p037:18| THE WITNESS: And he asked me to
+p037:19| keep it very confidential but did we have,
+p037:20| did we know anybody that owned a stun gun.
+p037:21| That is the first I heard about it. But
+p037:22| that was probably in '97.
+p037:23| MR. WICKMAN: Yeah.
+p037:24| Q. (By Mr. Levin) And since your
+p037:25| interviews in '98, there has been a passage
+=== p038 [printed, web transcription] ===
+p038:01| of a significant period of time, have you
+p038:02| come up with names of people you know that
+p038:03| have, that you were associated with, which
+p038:04| you know owned stun guns that were unfamiliar
+p038:05| with --
+p038:06| A. Not the -- I mean, my answer to
+p038:07| that back then was I don't know of anybody
+p038:08| that I know that owns a stun gun, and I
+p038:09| still don't. I mean, we have come up with
+p038:10| guys like Helgoth who we know owned the
+p038:11| brand that was a suspect, but --
+p038:12| MR. KANE: Let me follow up on
+p038:13| that.
+p038:14| Q. (By Mr. Kane) have you talked to
+p038:15| Lou Schmidt about the stun gun after he
+p038:16| resigned from the case?
+p038:17| MR. WOOD: After he resigned from
+p038:18| the case would have been?
+p038:19| MR. KANE: Would have been
+p038:20| September of 1998.
+p038:21| MR. LEVIN: '99?
+p038:22| MR. WOOD: '98.
+p038:23| MR. KANE: '98.
+p038:24| MR. LEVIN: '98.
+p038:25| THE WITNESS: Only, I think, that
+=== p039 [printed, web transcription] ===
+p039:01| he still believes it's very significant.
+p039:02| Q. (By Mr. Kane) Now, you said that
+p039:03| you hadn't talked to any of the experts that
+p039:04| had looked at it. What information did you
+p039:05| get, if any, from these people?
+p039:06| A. I think the most significant piece
+p039:07| of information, that they felt that the blow
+p039:08| to the head was after she had died or near
+p039:09| death.
+p039:10| Q. I am now talking about the stun
+p039:11| gun.
+p039:12| A. Oh, about the stun gun?
+p039:13| Q. Yes.
+p039:14| A. I don't remember that they told
+p039:15| me anything about the stun gun that I didn't
+p039:16| already know, I mean, that I was aware of.
+p039:17| Q. What are you aware of, I guess,
+p039:18| is the question, about the stun gun?
+p039:19| A. Well, I was aware that it was
+p039:20| highly likely that one was used, which is a
+p039:21| very distressing fact. I learned, and I
+p039:22| think I heard this in the media, it might
+p039:23| have been Carol McCane, I don't remember,
+p039:24| said something about there were burn marks on
+p039:25| the tape. I don't know if that is true or
+=== p040 [printed, web transcription] ===
+p040:01| not.
+p040:02| Q. But you don't know of any experts
+p040:03| that say that?
+p040:04| THE WITNESS: No, I don't.
+p040:05| MR. WOOD: Because of what's
+p040:06| obviously of interest on your all's part, I
+p040:07| take it you would all be receptive with
+p040:08| meeting with them now? Are you interested
+p040:09| in hearing what they want to say? I assume
+p040:10| you would want us to arrange that, Bruce?
+p040:11| MR. LEVIN: I think that is
+p040:12| something we can talk about. There are
+p040:13| issues are surrounding those people that
+p040:14| isn't germane to our talking to Mr. Ramsey
+p040:15| at this time that maybe you and I can talk
+p040:16| about in the future.
+p040:17| Q. (By Mr. Kane) You started to say
+p040:18| about the most significant thing was the blow
+p040:19| to the head preceded the strangulation. Was
+p040:20| that, have you talked to any particular
+p040:21| expert about that?
+p040:22| A. I haven't talked directly to any
+p040:23| particular expert about that. That was the
+p040:24| analysis I got back through Pat Burke, I
+p040:25| believe.
+=== p041 [printed, web transcription] ===
+p041:01| A. And do you know who --
+p041:02| MR. WOOD: Just so it is clear,
+p041:03| I think you said preceded strangulation. I
+p041:04| think you misspoke.
+p041:05| MR. KANE: If the blow, no I
+p041:06| think that's what you said. You said, I am
+p041:07| sorry.
+p041:08| MR. WOOD: Hold on. Let's make
+p041:09| sure. He said precisely, the most
+p041:10| significant piece of information was that
+p041:11| they felt was the blow to the death was
+p041:12| after the death, and your question, I think
+p041:13| inadvertently you said preceded the
+p041:14| strangulation, which is not what he said.
+p041:15| MR. KANE: You are right. That's
+p041:16| not what I meant. Okay.
+p041:17| Q. (By Mr. Kane) But you got this
+p041:18| information through Pat Burke. Have you ever
+p041:19| sought to talk to the people that he got the
+p041:20| information from?
+p041:21| A. No, because I wanted to stay
+p041:22| independent of them. The objective was, when
+p041:23| we presented these people up in January, was
+p041:24| to present highly qualified experts that
+p041:25| would help provide information to find the
+=== p042 [printed, web transcription] ===
+p042:01| killer.
+p042:02| Q. But there are people in addition
+p042:03| to Kris Sperry?
+p042:04| A. Yes. I don't remember their
+p042:05| names, but it seems to me there were
+p042:06| several.
+p042:07| Q. But you could get access to who
+p042:08| they were and provide us with those?
+p042:09| A. As far as I know, yes.
+p042:10| Q. (By Mr. Levin) Mr. Ramsey, I know
+p042:11| that you were asked questions about a black
+p042:12| metal flashlight that was found in the house.
+p042:13| We have developed, since '98, some
+p042:14| information about that flashlight I would
+p042:15| like to ask you just a little bit about.
+p042:16| Is that the flashlight that you
+p042:17| habitually used, say for example, if your
+p042:18| power went out and you had candles lit in
+p042:19| your house? Do you know?
+p042:20| A. Not necessarily. And I don't
+p042:21| know that that was my flashlight. The
+p042:22| picture I saw, and I think I commented at
+p042:23| the time, was that that one was very dirty.
+p042:24| My flashlight, while it looked to be the
+p042:25| same size, mine was clean. And my son gave
+=== p043 [printed, web transcription] ===
+p043:01| it to me for a present. So that was the
+p043:02| issue that I saw. It kind of looks like
+p043:03| mine, but it's certainly filthy.
+p043:04| Q. May not be?
+p043:05| A. Yeah.
+p043:06| Q. Let's talk about, I want to ask
+p043:07| this so it is clear for you. The flashlight
+p043:08| your son gave you, whether the light in the
+p043:09| picture is that or not, but that flashlight,
+p043:10| the one you received as a gift from your
+p043:11| son, was that the light that, if you had
+p043:12| power failures, routinely, that is the first
+p043:13| thing you would grab?
+p043:14| A. No, not necessarily.
+p043:15| Q. Not necessarily?
+p043:16| A. Because we kept it -- it was a
+p043:17| big flashlight. We kept it, I believe,
+p043:18| normally in the drawer down that little sink
+p043:19| area in the back hall. I don't even
+p043:20| remember if I had a flashlight by my bedside
+p043:21| or not.
+p043:22| Q. (By Mr. Kane) The documentary that
+p043:23| was done by Michael Tracy in 1998 sometime,
+p043:24| did you have any say in any aspect of that
+p043:25| documentary?
+=== p044 [printed, web transcription] ===
+p044:01| A. No.
+p044:02| Q. I think previously you said the
+p044:03| one thing you did was you insisted that it
+p044:04| wouldn't be shown before --
+p044:05| A. Well, there was an issue about,
+p044:06| if it was, if the grand jury was in session
+p044:07| or convened or something that we had the
+p044:08| right to tell them not to put it on. That
+p044:09| was the only thing, I believe, that we --
+p044:10| Q. Did you have any discussions with
+p044:11| anybody about when it was aired just a
+p044:12| couple of weeks before the grand jury
+p044:13| started?
+p044:14| A. Did I have discussions? No, not
+p044:15| that I remember.
+p044:16| Q. (By Mr. Levin) Mr. Ramsey, one of
+p044:17| the things that you were asked about during
+p044:18| your interview in 1998 I would like to
+p044:19| follow up on is some new information, are
+p044:20| some questions about a Santa Bear that was
+p044:21| found on your daughter's bed. Do you
+p044:22| remember that?
+p044:23| A. Uh-huh (affirmative).
+p044:24| Q. Do you remember the bear?
+p044:25| A. (Witness nodded head
+=== p045 [printed, web transcription] ===
+p045:01| affirmatively).
+p045:02| Q. At the time you were interviewed,
+p045:03| you stated to the effect that you did not
+p045:04| recognize it?
+p045:05| A. Correct.
+p045:06| Q. And I am wondering, we have
+p045:07| identified the source, we know how it got to
+p045:08| JonBenet through a pageant on December 14.
+p045:09| MR. WOOD: Well, you say that,
+p045:10| but we're not -- we haven't seen the
+p045:11| photographs or video.
+p045:12| MR. LEVIN: I understand that.
+p045:13| Q. (By Mr. Levin) It is our belief.
+p045:14| Are you comfortable with that
+p045:15| phrasing?
+p045:16| MR. WOOD: I would be more
+p045:17| comfortable if you are going to question him
+p045:18| about something that you give him the right
+p045:19| to look at it yourself, but, you know, since
+p045:20| you, for whatever reason, choose not to do
+p045:21| so, I accept you state that is your belief.
+p045:22| Q. (By Mr. Levin) It is my belief,
+p045:23| Mr. Ramsey, that she received that as a
+p045:24| prize in a pageant on December 14, 1996.
+p045:25| And I am wondering if, do you recall being,
+=== p046 [printed, web transcription] ===
+p046:01| first of all, were you at her last pageant
+p046:02| in December? Do you remember?
+p046:03| A. I got there late. I usually
+p046:04| would try to go for the talent portion. And
+p046:05| they were running early. I was late. I
+p046:06| got there after it was over. So I was
+p046:07| there, but not for very long.
+p046:08| Q. And the follow-up question to that
+p046:09| would be, if my belief is correct that you
+p046:10| received that bear at that pageant, does that
+p046:11| maybe jog your memory as to the origin of
+p046:12| it?
+p046:13| A. No.
+p046:14| MR. WOOD: I don't think you
+p046:15| meant to say that he received it.
+p046:16| THE WITNESS: We have no idea
+p046:17| whether that was significant or not, that
+p046:18| bear. I mean, you know, it was, when I was
+p046:19| shown those photos, we were looking for
+p046:20| anything that looked out of the ordinary.
+p046:21| I mean, we had fully expected
+p046:22| that, if someone had given it to her, that
+p046:23| they would come forward and say, oh, yes, I
+p046:24| gave that to JonBenet. That explains that.
+p046:25| Q. (By Mr. Levin) And you understand
+=== p047 [printed, web transcription] ===
+p047:01| of course, that anything you found
+p047:02| significant or out of the ordinary became
+p047:03| significant to us, obviously?
+p047:04| A. That's right. Yeah.
+p047:05| MR. WOOD: You did misspeak, just
+p047:06| for the record. You meant to say JonBenet
+p047:07| received it, not that John received it.
+p047:08| MR. LEVIN: That's correct. I
+p047:09| don't think John won a Little Miss Christmas
+p047:10| pageant.
+p047:11| THE WITNESS: I don't remember
+p047:12| that.
+p047:13| MR. WOOD: No, and it's
+p047:14| unfortunate what you asked him in the
+p047:15| question says that he did.
+p047:16| MR. LEVIN: Michael?
+p047:17| Q. (By Mr. Kane) Mr. Ramsey, at the
+p047:18| present time, how much money is in the
+p047:19| JonBenet Ramsey Foundation?
+p047:20| A. I believe that is public record,
+p047:21| but I think there is about $7,000 in there.
+p047:22| Q. What is the highest balance that
+p047:23| you know of that it has been?
+p047:24| A. I don't know.
+p047:25| Q. Have you done any fundraisers to
+=== p048 [printed, web transcription] ===
+p048:01| fund it?
+p048:02| A. No. It wasn't our intention to
+p048:03| raise public money. I set up a foundation
+p048:04| for my other daughter, which still exists, by
+p048:05| the way. We were desperate to honor our
+p048:06| daughter in some way, and that was our
+p048:07| attempt to do it, and why we have been
+p048:08| criticized for that, I don't know.
+p048:09| Q. You put out a press release that
+p048:10| gave an address for contributions to be made
+p048:11| to the foundation.
+p048:12| A. I don't remember ever asking for
+p048:13| contributions.
+p048:14| MR. WOOD: Do you have a copy of
+p048:15| the press release?
+p048:16| MR. KANE: Yes. As a matter of
+p048:17| fact, I do.
+p048:18| MR. WOOD: Why don't you let him
+p048:19| see it.
+p048:20| THE WITNESS: I would like to see
+p048:21| it.
+p048:22| MR. KANE: I have what the Denver
+p048:23| Post has published as coming from your press
+p048:24| release.
+p048:25| MR. LEVIN: While he gets booted
+=== p049 [printed, web transcription] ===
+p049:01| up on that just so that we don't waste time,
+p049:02| how about if I ask him questions on another
+p049:03| matter? Does that work for you procedurally?
+p049:04| MR. WOOD: Sure.
+p049:05| THE WITNESS: Can I respond to
+p049:06| that though?
+p049:07| MR. WOOD: Go ahead, John.
+p049:08| THE WITNESS: I am offended, and
+p049:09| I have been offended. I have been offended
+p049:10| that you investigated that foundation during
+p049:11| the grand jury. I have a mind to disband
+p049:12| it and treat it just as a private -- we
+p049:13| want to honor our daughter, and we have
+p049:14| received nothing but grief from you folks,
+p049:15| from the media over that attempt, and I am
+p049:16| baffled by that.
+p049:17| Q. (By Mr. Kane) I'll get it, but
+p049:18| I want to follow up on that, you made an
+p049:19| application for it to be a 503(C) charitable
+p049:20| foundation, haven't you?
+p049:21| A. Yes.
+p049:22| MR. WOOD: I think it actually
+p049:23| has been so designated.
+p049:24| MR. KANE: Has it been? That
+p049:25| was what I was going to ask you.
+=== p050 [printed, web transcription] ===
+p050:01| THE WITNESS: Yes.
+p050:02| MR. WOOD: There was a mistake in
+p050:03| the book jacket cover that indicated an
+p050:04| application had been made. An application
+p050:05| for tax exempt status has been submitted, and
+p050:06| I remember someone called it to the attention
+p050:07| of the publisher that, in fact, it had been
+p050:08| granted. I don't sit here and represent
+p050:09| that I have seen it, but I do know that
+p050:10| information.
+p050:11| Q. (By Mr. Kane) Has any, to your
+p050:12| knowledge, any of the money that ever has
+p050:13| been in that foundation ever been given to
+p050:14| any charitable --
+p050:15| A. Yeah.
+p050:16| Q. -- or social --
+p050:17| A. Not to the level we would have
+p050:18| hoped. I mean, our original plan was that we
+p050:19| were going to sue the hell out of the
+p050:20| tabloids and donate it all to the foundation
+p050:21| and do some very significant things. That
+p050:22| has been a tough process.
+p050:23| So we have not been able to do
+p050:24| with it what we hoped, but I hope some day
+p050:25| we can.
+=== p051 [printed, web transcription] ===
+p051:01| Q. You did get money from the
+p051:02| public, though, that came in?
+p051:03| A. Very, very little. I got -- the
+p051:04| most significant donations I got were from
+p051:05| two friends. One was the president of
+p051:06| Lockheed-Martin, sent $1,000, and my boss
+p051:07| sent $1,000. We probably received a few
+p051:08| very small checks.
+p051:09| Q. (By Mr. Levin) While Mr. Kane is
+p051:10| looking for that on his computer, Mr. Ramsey,
+p051:11| I am interested, and this is concerning
+p051:12| events, obviously, that precede 1998, but it
+p051:13| is based on information developed after the
+p051:14| grand jury was convened. I am interested,
+p051:15| if you would, please tell us what types, if
+p051:16| any, work gloves you own, whether you kept
+p051:17| them in the house, on the plane, in the car,
+p051:18| it doesn't matter, but just identify them by
+p051:19| their location.
+p051:20| A. I don't remember that I owned any
+p051:21| work gloves. I don't normally wear work
+p051:22| gloves.
+p051:23| Q. So just to clarify, you are
+p051:24| saying that your recollection is that you did
+p051:25| not or you are just unsure because of the
+=== p052 [printed, web transcription] ===
+p052:01| passage of time?
+p052:02| A. I don't remember. I mean, I
+p052:03| don't normally wear work gloves. I've had
+p052:04| work gloves from time to time, but I
+p052:05| don't -- I can't specifically remember that I
+p052:06| had any then or if I did what they were
+p052:07| like.
+p052:08| I had a pair here that were gray,
+p052:09| and I bought those at Home Depot, and God
+p052:10| knows where they are now. So they kind of
+p052:11| come and go.
+p052:12| Q. So it wasn't your routine habit
+p052:13| or practice to keep a pair of work gloves in
+p052:14| your cars if you needed to change a tire
+p052:15| or --
+p052:16| A. (Witness shook head negatively).
+p052:17| Q. -- or on your plane if you needed
+p052:18| to do something where you would kind of get
+p052:19| dirtied up?
+p052:20| A. No. I am not qualified to work
+p052:21| on my airplane, my former airplane.
+p052:22| MR. WOOD: Do you have the PR
+p052:23| statement, Mr. Kane?
+p052:24| MR. KANE: No. It's still
+p052:25| booting up.
+=== p053 [printed, web transcription] ===
+p053:01| MR. WOOD: Okay.
+p053:02| Q. (By Mr. Levin) Mr. Ramsey, during
+p053:03| the evening of December 25th, was there a
+p053:04| time when either, after JonBenet got dressed
+p053:05| to leave for the White's house or while she
+p053:06| was at the White's house or after you came
+p053:07| home from the White's house, she had any
+p053:08| problems going to the bathroom or problems
+p053:09| with her clothes that you may have helped
+p053:10| her with?
+p053:11| A. I don't remember. I really do
+p053:12| not.
+p053:13| Q. If I may follow --
+p053:14| A. It is possible. I don't know.
+p053:15| Q. If I can follow it up just to
+p053:16| clarify, when you say you don't remember,
+p053:17| does that mean, as you sit here today, your
+p053:18| best recollection is no or you don't know
+p053:19| yes or no?
+p053:20| A. I don't remember. It was three
+p053:21| and a half years ago.
+p053:22| Q. I understand that. I was just
+p053:23| trying to clarify your answer.
+p053:24| A. I don't know. I just don't
+p053:25| remember.
+=== p054 [printed, web transcription] ===
+p054:01| Q. One way or the other?
+p054:02| A. One way or the other.
+p054:03| MR. LEVIN: Mike, do you have
+p054:04| other questions while your computer is
+p054:05| humming?
+p054:06| MR. KANE: No.
+p054:07| Q. (By Mr. Levin) I've got some
+p054:08| questions, Mr. Ramsey, that deal with fiber
+p054:09| evidence, and this is probably going to be
+p054:10| questions that your lawyer is going to advise
+p054:11| you not to answer, but I would like to pose
+p054:12| them to you.
+p054:13| MR. WOOD: Is this what we
+p054:14| discussed yesterday with Patsy?
+p054:15| MR. LEVIN: Different fibers
+p054:16| associated directly with --
+p054:17| MR. WOOD: I think the position
+p054:18| is, to save some time, if you want to
+p054:19| question Mr. Ramsey about test results, that
+p054:20| it is absolutely fair that we be allowed to
+p054:21| see the result ourselves before we answer
+p054:22| questions so that we are not dealing with
+p054:23| speculation and hypotheticals that are not
+p054:24| supported by the facts as you might represent
+p054:25| them.
+=== p055 [printed, web transcription] ===
+p055:01| We couldn't get yesterday what I
+p055:02| discerned to be a consistent response from
+p055:03| any of you all about the test results that
+p055:04| you discussed on the red fiber. That just
+p055:05| tells me that, to try to go into this area
+p055:06| without being privy to the actual result, is
+p055:07| not something I am comfortable with in terms
+p055:08| of fundamental fairness. If you are willing
+p055:09| to disclose to us what you claim the result
+p055:10| to be, it makes absolutely no sense to me
+p055:11| that you would not share the actual result
+p055:12| with us. I do not see how that can in any
+p055:13| justified way impede your investigation or
+p055:14| prevent you from going forward with your
+p055:15| investigation.
+p055:16| So we are not comfortable with
+p055:17| your characterization of any test results
+p055:18| forensically. We will reconsider at the
+p055:19| appropriate time if we get there whether we
+p055:20| will answer those questions if you will
+p055:21| provide us with the actual result itself.
+p055:22| So that's our position yesterday. That's our
+p055:23| position today. That will be our position
+p055:24| tomorrow.
+p055:25| But if you will give us the
+=== p056 [printed, web transcription] ===
+p056:01| results, we will look at them and we will
+p056:02| consider whether or not we can answer
+p056:03| questions based on those results.
+p056:04| Fair enough?
+p056:05| MR. LEVIN: I understand. And,
+p056:06| of course, and I believe you feel I am
+p056:07| entitled to at least pose the questions,
+p056:08| understanding your position, so they are part
+p056:09| of the record so this is an accurate --
+p056:10| MR. WOOD: Well, you can pose
+p056:11| them if you want to make a record, and I
+p056:12| think I understand pretty clearly why you
+p056:13| want to make that record based on what you
+p056:14| said yesterday.
+p056:15| I said yesterday I thought it was
+p056:16| an injustice for you to make those kinds of
+p056:17| representations through your questions or
+p056:18| statements.
+p056:19| If you are going to make
+p056:20| statements that contain some form of innuendo
+p056:21| that an article of clothing might possibly be
+p056:22| connected to some portion of the crime scene
+p056:23| or this man's daughter's body, I think you
+p056:24| have an obligation, not only to him but to
+p056:25| whoever reads that report and this
+=== p057 [printed, web transcription] ===
+p057:01| transcript, to be candid and give full
+p057:02| disclosure, show the people what the results
+p057:03| are, show the people what you also had in
+p057:04| terms of fiber evidence.
+p057:05| We are told there are hundreds of
+p057:06| fibers, for example, on the duct tape. And
+p057:07| I think you have a fundamental right,
+p057:08| fundamental fairness requires that you
+p057:09| disclose that information and not single out
+p057:10| some hypothetical innuendo that unfairly casts
+p057:11| perhaps in someone's mind that reads this
+p057:12| some finger of blame at John or Patsy
+p057:13| Ramsey. I think it is totally inappropriate
+p057:14| for you to do so, but if you want to go
+p057:15| ahead and make a record for whatever reason,
+p057:16| I certainly am not here to stop you. You
+p057:17| have the right.
+p057:18| MR. LEVIN: Thank you, Mr. Wood.
+p057:19| I appreciate the opportunity.
+p057:20| MR. WOOD: Thank you.
+p057:21| Q. (By Mr. Levin) Mr. Ramsey, it is
+p057:22| our belief based on forensic evidence that
+p057:23| there are hairs that are associated, that the
+p057:24| source is the collared black shirt that you
+p057:25| sent us that are found in your daughter's
+=== p058 [printed, web transcription] ===
+p058:01| underpants, and I wondered if you --
+p058:02| A. Bullshit. I don't believe that.
+p058:03| I don't buy it. If you are trying to
+p058:04| disgrace my relationship with my daughter --
+p058:05| Q. Mr. Ramsey, I am not trying to
+p058:06| disgrace --
+p058:07| A. Well, I don't believe it. I
+p058:08| think you are. That's disgusting.
+p058:09| MR. WOOD: I think you --
+p058:10| MR. LEVIN: I am not.
+p058:11| MR. WOOD: Yes, you are.
+p058:12| MR. LEVIN: And the follow-up
+p058:13| question would be --
+p058:14| MR. WOOD: Posing the question in
+p058:15| light of what I said to you yesterday is
+p058:16| nothing more than an attempt to make a
+p058:17| record that unfairly, unjustly, and in a
+p058:18| disgusting fashion points what you might
+p058:19| consider to be some finger of blame at this
+p058:20| man regarding his daughter, and you ought to
+p058:21| be ashamed of yourself for doing it, Bruce.
+p058:22| You knew we weren't going to
+p058:23| answer the question. Why don't you just
+p058:24| give us the report, and we'll put it out
+p058:25| there for someone to look at and tell us
+=== p059 [printed, web transcription] ===
+p059:01| what it says and see how fair and accurate
+p059:02| you have been.
+p059:03| I know why you said what you said
+p059:04| yesterday about Patsy and the fibers and John
+p059:05| and the fibers. And you know why you did
+p059:06| it, Bruce. Because you want this somehow to
+p059:07| get out and then people will read that and
+p059:08| be prejudiced even further against this
+p059:09| family.
+p059:10| I just don't know why you want to
+p059:11| do it, but I can't stop you.
+p059:12| MR. LEVIN: Mr. Wood, if you
+p059:13| would like to, I would challenge you to find
+p059:14| any article anywhere that I have been quoted
+p059:15| as giving an opinion or any statement to the
+p059:16| press concerning this case.
+p059:17| MR. WOOD: You don't have to be
+p059:18| quoted. You don't have to be quoted.
+p059:19| MR. LEVIN: Or any piece of
+p059:20| evidence that I have released.
+p059:21| MR. WOOD: You don't have to be
+p059:22| quoted. You do not have to be quoted.
+p059:23| MR. LEVIN: This is a murder
+p059:24| investigation, and I am trying to get an
+p059:25| explanation, which can be an innocent
+=== p060 [printed, web transcription] ===
+p060:01| explanation.
+p060:02| MR. WOOD: It could be, but you
+p060:03| pose your question as if it's not not.
+p060:04| That's what's unfair. Why don't you let us
+p060:05| see the report so we can know exactly what's
+p060:06| going on, exactly what other fibers were
+p060:07| found in that area so that you don't
+p060:08| unfairly cast an aspersion through innuendo
+p060:09| or suggestion toward this man and his
+p060:10| daughter.
+p060:11| It seems to me that you should
+p060:12| look over and go look, Mr. Wood, we want
+p060:13| your client's help, we will give you the
+p060:14| test results if it will help get this
+p060:15| answered, if it is so important, we'll tell
+p060:16| you whether there was another fiber or fibers
+p060:17| found that we doen't know where they came
+p060:18| from and maybe he can help you with that
+p060:19| information, but that is not what you are
+p060:20| doing. You are focusing on what you believe
+p060:21| is one specific area. And you are doing it
+p060:22| in a way that I think is just unfair.
+p060:23| Let me just answer your question
+p060:24| about you being quoted. Look, John and
+p060:25| Patsy Ramsey sat around for three years and
+=== p061 [printed, web transcription] ===
+p061:01| did not go public with this case, even
+p061:02| though your people were talking to tabloids
+p061:03| and writing books and appearing on
+p061:04| television. Linda Arndt, Steve Thomas, Alex
+p061:05| Hunter.
+p061:06| You want to go through the litany
+p061:07| of how your people have publicly prosecuted
+p061:08| and persecuted this family, and now they
+p061:09| decided enough is enough and they tried to
+p061:10| go out with me, yes, sir, and them and try
+p061:11| to refute some of the absolute lies that
+p061:12| have been told about them. Do you have a
+p061:13| problem with that?
+p061:14| MR. LEVIN: Mr. Wood.
+p061:15| MR. WOOD: Because your people
+p061:16| have been saying it. I am not calling your
+p061:17| name. I don't know who it is linked to.
+p061:18| I don't know who gave the ransom note to
+p061:19| Vanity Fair. I'm not suggesting it is you.
+p061:20| But don't sit here and tell me that because
+p061:21| Bruce Levin hasn't been quoted that this
+p061:22| investigation from the Boulder Police
+p061:23| Department and the district attorney's office
+p061:24| is a lily white when it comes to talking
+p061:25| about this case in the media because that is
+=== p062 [printed, web transcription] ===
+p062:01| false, and you know it.
+p062:02| MR. LEVIN: Now, Mr. Wood, if I
+p062:03| can just respond very briefly, and I want
+p062:04| Mr. Ramsey to listen to this because it's
+p062:05| important, the suggestion is that I am
+p062:06| suggesting that the only explanation for that
+p062:07| question is sinister. I am a part of a
+p062:08| team conducting an investigation into your
+p062:09| daughter's death, and an innocent explanation
+p062:10| that would help us further that investigation
+p062:11| is very welcome. I am not looking for a
+p062:12| sinister answer or innocent answer.
+p062:13| MR. WOOD: If you are looking for
+p062:14| that, then give us the test result and let
+p062:15| us know what it says.
+p062:16| MR. LEVIN: Mr. Wood, the fact
+p062:17| of --
+p062:18| MR. WOOD: No, Bruce. If you
+p062:19| wanted the answer so badly, you would give
+p062:20| us the test result instead of representing
+p062:21| what the test result is. I, for the life
+p062:22| of me, do not understand the logic.
+p062:23| You say we can tell you what the
+p062:24| test result is, but we can't show you the
+p062:25| test result. So trust us, Mr. Ramsey, and
+=== p063 [printed, web transcription] ===
+p063:01| answer this hypothetical question.
+p063:02| If that information means that
+p063:03| much to this investigation, Bruce, you would
+p063:04| not hesitate to give us that report, period.
+p063:05| So let's move to something else.
+p063:06| MR. LEVIN: Let's move on to
+p063:07| another topic.
+p063:08| THE WITNESS: If the question is
+p063:09| how did fibers of your shirt get into your
+p063:10| daughter's underwear, I say that is not
+p063:11| possible. I don't believe it. That is
+p063:12| ridiculous.
+p063:13| THE VIDEOGRAPHER: I need to
+p063:14| change the audio cassette. It will take
+p063:15| just one moment.
+p063:16| MR. WOOD: Did we ever find it?
+p063:17| MR. KANE: No. I can't put my
+p063:18| finger on it. I will send it to you.
+p063:19| THE WITNESS: Well, we have
+p063:20| never, knowingly to me, ever solicited any
+p063:21| funds from the public.
+p063:22| It was not the intent and is not
+p063:23| the intent. In fact, we may even not accept
+p063:24| funds from the public because of the
+p063:25| innuendoes that seem to be cast upon that.
+=== p064 [printed, web transcription] ===
+p064:01| MR. WOOD: So that we are clear,
+p064:02| too, and Mr. Kane, you do not have this
+p064:03| alleged --
+p064:04| MR. KANE: I have --
+p064:05| MR. WOOD: Excuse me, let me
+p064:06| finish.
+p064:07| MR. KANE: Okay.
+p064:08| MR. WOOD: You do not have as
+p064:09| you represented or at least thought, you do
+p064:10| not have here today this public relations ad
+p064:11| or whatever you called it claiming that John
+p064:12| and Patsy were soliciting public funds? You
+p064:13| said you would look for it, and send it to
+p064:14| me.
+p064:15| MR. KANE: Yes. It is on my
+p064:16| computer somewhere, and I can't find it.
+p064:17| Q. (By Mr. Levin) Mr. Ramsey, when
+p064:18| you came home on the 25th, do you recall if
+p064:19| you threw your clothes down the chute to the
+p064:20| second floor where someone who might have
+p064:21| been in the house would have access to them?
+p064:22| Can you tell us who might have done that?
+p064:23| A. Who knows. I don't know.
+p064:24| Q. I understand it is tough.
+p064:25| A. I really don't. Yeah, I don't
+=== p065 [printed, web transcription] ===
+p065:01| know.
+p065:02| MR. WOOD: I mean, you asked for
+p065:03| his clothes in December of '97, you got them
+p065:04| in January of '98. Why, for the love of
+p065:05| common sense and logic, wouldn't you have
+p065:06| asked him about that in June of 1998 when
+p065:07| his memory was a lot more fresh, at least
+p065:08| fresher than it is now two plus years later?
+p065:09| But, you know, that's just a part of the
+p065:10| ongoing mystery of some of the aspects of
+p065:11| the case, I guess, in terms of the
+p065:12| investigation.
+p065:13| Q. (By Mr. Levin) Wool shirts, would
+p065:14| those normally go out to the cleaners or
+p065:15| would it depend? Even now, what is your
+p065:16| family practice?
+p065:17| A. Well, if it is a dry-cleaning
+p065:18| item, we'd normally send it directly to the
+p065:19| dry cleaners. Once in a while they get
+p065:20| thrown in by mistake, but particularly if it
+p065:21| is a shirt.
+p065:22| Q. Your dry-cleaning items, would you
+p065:23| just throw them down the chute and let Linda
+p065:24| sort them out, this is dry-cleaning, this
+p065:25| gets washed or would you separate them up
+=== p066 [printed, web transcription] ===
+p066:01| front and keep them in a separate place, if
+p066:02| you recall?
+p066:03| A. I don't -- I am trying to
+p066:04| remember where the laundry chute went to. I
+p066:05| mean, it probably -- I wasn't that organized
+p066:06| to separate things out like that as a normal
+p066:07| course of business.
+p066:08| MR. BECKNER: Did you ask what he
+p066:09| did on that particular night with the shirt?
+p066:10| I missed that.
+p066:11| THE WITNESS: Frankly, I don't
+p066:12| remember.
+p066:13| MR. LEVIN: I thought I had asked
+p066:14| you. I wasn't sure if that was clear.
+p066:15| THE WITNESS: I mean, typically
+p066:16| if it is a wool shirt, something that does
+p066:17| require dry-cleaning, I try to get several
+p066:18| cycles out of it, but I don't remember.
+p066:19| MR. BECKNER: What was your
+p066:20| normal routine?
+p066:21| THE WITNESS: Well, normally, I
+p066:22| would --
+p066:23| MR. WOOD: About dry-cleaning?
+p066:24| MR. BECKNER: No.
+p066:25| THE WITNESS: -- I would hang
+=== p067 [printed, web transcription] ===
+p067:01| onto it. If it was something I wanted to
+p067:02| wear again, I'd hang it, I'd try to, I'd
+p067:03| usually hang it up. Sometimes I would put
+p067:04| it on a chair. But I wasn't religious about
+p067:05| that. I would normally try to hang it up.
+p067:06| Q. (By Chief Beckner) Let me be
+p067:07| more specific. Would you throw your clothes
+p067:08| on the floor typically in a pile?
+p067:09| A. Well, no, not, not if I was, if
+p067:10| I was going to wear it again. If it was
+p067:11| headed for the laundry, you know, it could
+p067:12| end up on the floor before it ended up in
+p067:13| the laundry chute, but if I intend to wear
+p067:14| it again, if it was a suit or sweater, or
+p067:15| something like that, I normally wouldn't
+p067:16| throw it on the floor.
+p067:17| MR. WOOD: Have we finished that
+p067:18| area of questioning because it seemed like
+p067:19| maybe it is a good time to take a short
+p067:20| break.
+p067:21| MR. LEVIN: I am finished with
+p067:22| that area.
+p067:23| MR. WOOD: Is that okay for
+p067:24| everybody to take a short break?
+p067:25| MR. LEVIN: That is good.
+=== p068 [printed, web transcription] ===
+p068:01| MR. WOOD: Any guesstimate on
+p068:02| time?
+p068:03| MR. LEVIN: How about if we
+p068:04| discuss it during the break.
+p068:05| MR. WOOD: I am not looking to
+p068:06| force you to answer, but curious for lunch
+p068:07| plans.
+p068:08| MR. LEVIN: Certainly as a courtesy
+p068:09| we will tell you. Let us talk about it and
+p068:10| we will let you know.
+p068:11| (WHEREUPON, a brief recess was
+p068:12| taken.)
+p068:13| THE VIDEOGRAPHER: All ready.
+p068:14| MR. KANE: Shall I go? Okay.
+p068:15| Q. (By Mr. Kane) Mr. Ramsey, after
+p068:16| December 26, 1996, did you ever go back in
+p068:17| the house?
+p068:18| A. No.
+p068:19| Q. You never were in it after that?
+p068:20| A. No.
+p068:21| Q. Did you ever go back to the
+p068:22| house?
+p068:23| A. I think I drove by it, but I
+p068:24| never went back to the house.
+p068:25| Q. You mentioned Dorothy Allison
+=== p069 [printed, web transcription] ===
+p069:01| earlier. Is this Dorothy Allison the
+p069:02| psychic, she is now dead?
+p069:03| A. As far as I know. I heard she
+p069:04| is dead.
+p069:05| Q. Well, I said that. That wasn't a
+p069:06| question. Dorothy Allison is the Dorothy
+p069:07| Allison who was a psychic that's made
+p069:08| comments about this?
+p069:09| A. As far as I know. I never laid
+p069:10| eyes on Dorothy Allison, nor heard her. She
+p069:11| was on a television program about this case,
+p069:12| and we received information as a result of
+p069:13| some things she said in terms of leads.
+p069:14| Q. Okay. And that was part of that
+p069:15| packet you handed in there?
+p069:16| A. Uh-huh (affirmative).
+p069:17| Q. There was a sketch that was made
+p069:18| based on a description that she --
+p069:19| A. Right.
+p069:20| Q. -- created. Are you aware of
+p069:21| that, that sketch?
+p069:22| A. Yes.
+p069:23| Q. Have you gotten any leads as a
+p069:24| result of that sketch?
+p069:25| A. We have gotten -- I know the lead
+=== p070 [printed, web transcription] ===
+p070:01| level went up dramatically when we put that
+p070:02| out there, and I think the reason for
+p070:03| putting it out there was to keep things
+p070:04| stirred up. One of our objectives certainly
+p070:05| has been to keep this active in the public's
+p070:06| mind.
+p070:07| Q. So after that --
+p070:08| A. Yeah, we got a lot of leads after
+p070:09| that.
+p070:10| Q. When you say you put it out
+p070:11| there, what do you mean?
+p070:12| A. It was put on our website by the
+p070:13| investigators.
+p070:14| Q. Okay. And you say after that, it
+p070:15| got put on your website, you got a lot
+p070:16| of --
+p070:17| A. Yeah.
+p070:18| Q. And is that still on your
+p070:19| website?
+p070:20| A. I haven't looked, but I don't
+p070:21| believe so.
+p070:22| Q. Why is that?
+p070:23| A. We are trying to keep the website
+p070:24| active so people come back. The whole
+p070:25| objective here is to keep it stirred up,
+=== p071 [printed, web transcription] ===
+p071:01| keep it active.
+p071:02| Q. Is the ransom note on the
+p071:03| website?
+p071:04| A. It was -- well, the ransom note?
+p071:05| No, I don't think so. No, not that I know
+p071:06| of. I mean, I haven't seen it there.
+p071:07| Q. Was that a conscious decision not
+p071:08| to put it on?
+p071:09| A. I wasn't directly involved with
+p071:10| what went on that website from the beginning.
+p071:11| I don't know if it was a conscious decision
+p071:12| or not.
+p071:13| MR. WOOD: I think Ollie would
+p071:14| probably know.
+p071:15| THE WITNESS: I think it's on the
+p071:16| web in other places, I've been told.
+p071:17| Q. (By Mr. Kane) Have you been
+p071:18| involved in any efforts to publicize the
+p071:19| ransom note?
+p071:20| A. No. Not -- we wanted it released
+p071:21| early on based on strong recommendations that
+p071:22| that be done, but --
+p071:23| Q. But you haven't, yourself,
+p071:24| promoted that or anything?
+p071:25| A. Uh-uh (indicating negatively).
+=== p072 [printed, web transcription] ===
+p072:01| Q. Have you gotten anybody in the
+p072:02| last two years who has contacted you saying
+p072:03| they recognize the handwriting?
+p072:04| A. We have gotten, we have gotten
+p072:05| handwriting samples from people that say this
+p072:06| looks familiar. The woman that turned her
+p072:07| ex-husband in sent us a volume of his
+p072:08| handwriting samples.
+p072:09| Q. Well, she was dismissed on other
+p072:10| grounds, from what I understand?
+p072:11| A. Well, yes.
+p072:12| Q. Was there anybody else besides her
+p072:13| who submitted handwriting?
+p072:14| MR. WOOD: I told you about the
+p072:15| Fleet White package that I received.
+p072:16| MR. KANE: Yes. That is right.
+p072:17| Fleet White.
+p072:18| MR. LEVIN: If I can interrupt
+p072:19| for just a second, that's based on
+p072:20| linguistics, though, if I understood you?
+p072:21| MR. WOOD: To tell you the truth,
+p072:22| I haven't, other than to recognize what it
+p072:23| was, I did not try to study it. So I
+p072:24| wouldn't -- my impression was initially it
+p072:25| was linguistics, but it might be, it might
+=== p073 [printed, web transcription] ===
+p073:01| reference handwriting.
+p073:02| MR. KANE: Was that a handwritten
+p073:03| note or something of Fleet or --
+p073:04| MR. WOOD: No. It's about an
+p073:05| inch and a half thick report.
+p073:06| MR. KANE: Okay. But it's not
+p073:07| handwritten, I was talking about handwriting
+p073:08| here, was that in here?
+p073:09| MR. WOOD: That is what I was
+p073:10| telling Bruce. I didn't study it other than
+p073:11| to recognize that it was someone sending me
+p073:12| an analysis of Fleet White's writings. And
+p073:13| whether it is limited to linguistics or
+p073:14| whether it goes into the handwriting issue, I
+p073:15| wouldn't state on the record without being
+p073:16| certain, but I will get that to you all and
+p073:17| you will know exactly what it is.
+p073:18| Q. (By Mr. Kane) So, I'm sorry, YOU
+p073:19| were saying, you said the Allison woman.
+p073:20| Anybody else whose handwriting has been
+p073:21| submitted based on -- well, by anybody?
+p073:22| A. Well, we received a package that
+p073:23| was delivered anonymously, which I believe we
+p073:24| turned over to police a couple of years ago.
+p073:25| I don't know. It's been --
+=== p074 [printed, web transcription] ===
+p074:01| Q. I mean, to your recollection, has
+p074:02| there been any handwriting you received as a
+p074:03| result of the massive publicity about the
+p074:04| handwriting, or about the ransom note?
+p074:05| A. Is there any? Yeah, yeah.
+p074:06| Q. You received that or your
+p074:07| investigators have?
+p074:08| A. Yeah, as far as I know.
+p074:09| Q. Have you had any of that analyzed
+p074:10| by any experts?
+p074:11| A. I know early on we had Chris
+p074:12| Wolf's handwriting looked at. I know we had
+p074:13| them look at several.
+p074:14| Q. There have been others that have
+p074:15| been looked at by your experts?
+p074:16| A. As far as I know.
+p074:17| Q. Which experts are these now? I
+p074:18| am aware of Mr. Ryle and Mr. Cunningham.
+p074:19| A. As far as I know, that is who
+p074:20| looked at it.
+p074:21| Q. And when you say as far as you
+p074:22| know, I mean, have you talked to them about
+p074:23| their --
+p074:24| A. I've never talked to Ryle and
+p074:25| Cunningham directly.
+=== p075 [printed, web transcription] ===
+p075:01| Q. Have you received information
+p075:02| about them, because I am not aware that they
+p075:03| looked at any others when I asked them
+p075:04| besides Chris Wolf? Have you received
+p075:05| information that they have, in fact, looked
+p075:06| at those?
+p075:07| A. I have not received information.
+p075:08| It is my impression that they have, yes.
+p075:09| Q. What was that impression based
+p075:10| upon?
+p075:11| A. The thousands and thousands of
+p075:12| information bits that hit me every day from
+p075:13| everywhere.
+p075:14| I don't know. Ask them.
+p075:15| Q. (By Mr. Beckner) You mentioned
+p075:16| Chris Wolf. Did you know Chris Wolf prior
+p075:17| to the death of your daughter?
+p075:18| A. No.
+p075:19| Q. (By Chief Beckner) Had you ever
+p075:20| heard of Chris Wolf?
+p075:21| A. No.
+p075:22| MR. WOOD: There is some
+p075:23| connection between Wolf and the Colorado
+p075:24| University. Somebody has indicated that
+p075:25| there may have been.
+=== p076 [printed, web transcription] ===
+p076:01| MR. WICKMAN: I thought that he
+p076:02| had been to a class.
+p076:03| MR. KANE: I lost my place here.
+p076:04| Q. (By Mr. Kane) You are aware of
+p076:05| Jackie Dilson?
+p076:06| A. Uh-huh (affirmative).
+p076:07| Q. Have you ever spoken with Jackie
+p076:08| Dilson yourself?
+p076:09| A. Not directly, I don't believe.
+p076:10| We got a videotaped message from her months
+p076:11| ago, and that's the first time I had ever
+p076:12| seen her.
+p076:13| Q. So you never had an one-on-one
+p076:14| conversation with her?
+p076:15| A. No. Our investigators had, I
+p076:16| know, at some length.
+p076:17| Q. Do you recall, when you left
+p076:18| Jalleo, is that how you pronounce it?
+p076:19| A. Jalleo.
+p076:20| Q. Jalleo. Jim Marino was quoted in
+p076:21| the Denver papers about your leaving. Do
+p076:22| you remember that at all?
+p076:23| A. No, I don't remember the
+p076:24| quote.
+p076:25| MR. WOOD: Do you have a quote
+=== p077 [printed, web transcription] ===
+p077:01| you can put in front of him to look at to
+p077:02| refresh him?
+p077:03| MR. KANE: I just asked him if
+p077:04| he would remember it.
+p077:05| MR. WOOD: Why don't you tell him
+p077:06| what the quote was. Maybe he will remember.
+p077:07| (By Mr. Kane) Well, he said that
+p077:08| you had left Jalleo to concentrate on the
+p077:09| investigation, that he had spoken to you the
+p077:10| week before?
+p077:11| A. I left Jalleo because of the
+p077:12| tarnished reputation that had been laid upon
+p077:13| me was detrimental to the business.
+p077:14| Q. Okay. So it didn't have anything
+p077:15| to do with spending more time on the
+p077:16| investigation?
+p077:17| A. No.
+p077:18| Q. You also said that you had gotten
+p077:19| a lot of, maybe not a lot, but you got
+p077:20| experts to volunteer their time on the case.
+p077:21| Who are those people? I never heard a name,
+p077:22| but that statement.
+p077:23| A. Well, it was part of the group
+p077:24| that we asked to present to you in January.
+p077:25| John Douglas spent time on it. We have a
+=== p078 [printed, web transcription] ===
+p078:01| number of psychologists that have offered
+p078:02| their help.
+p078:03| Q. Do you know who they are?
+p078:04| A. Well, one of the letters I have
+p078:05| is in the file. We can certainly provide
+p078:06| that to you.
+p078:07| Q. I will be honest with you, when I
+p078:08| got the letter in January, the only person
+p078:09| who was mentioned in there was Kris Sperry.
+p078:10| A. My impression was that it was a
+p078:11| group of people who had looked at it. It
+p078:12| was being led by John -- wasn't Wardman. He
+p078:13| used to be a -- whether it is a prosecutor
+p078:14| in Denver or not, but I met with him a
+p078:15| couple of times.
+p078:16| Q. Was he the one from Oregon?
+p078:17| A. Yes. I cannot remember the name.
+p078:18| But he had a medical associate that was
+p078:19| involved with it, I know, out of New Mexico,
+p078:20| I think.
+p078:21| Q. What was that person's
+p078:22| involvement?
+p078:23| A. He was a, I believe -- I believe
+p078:24| he was a --
+p078:25| MR. LEVIN: Forensic pathologist?
+=== p079 [printed, web transcription] ===
+p079:01| That is Sperry. Out of New Mexico?
+p079:02| THE WITNESS: There is another
+p079:03| guy.
+p079:04| MR. RAMSEY: There are several --
+p079:05| MR. LEVIN: Sperry worked in New
+p079:06| Mexico on an Indian reservation to pay off
+p079:07| his student loans many years ago.
+p079:08| THE WITNESS: No. This is a guy
+p079:09| who I believe currently lives in New Mexico.
+p079:10| It's not Sperry. I can get you their names.
+p079:11| I just don't remember off the top of my
+p079:12| head. This was a year ago.
+p079:13| Q. (By Mr. Kane) Why did you write
+p079:14| the book?
+p079:15| A. Needed the money. First of all,
+p079:16| we wanted to tell our story. We had been
+p079:17| lied about in the press for three years. We
+p079:18| wanted to address every one of the media
+p079:19| myths that were out there. We wanted one
+p079:20| place that the truth was encapsulated. And
+p079:21| we wanted to find the killer of our
+p079:22| daughter.
+p079:23| Q. So by publicizing information, you
+p079:24| thought it would generate --
+p079:25| A. Yeah.
+=== p080 [printed, web transcription] ===
+p080:01| Q. Okay. Why did you decline to put
+p080:02| in anything about your own investigation?
+p080:03| A. One of the problems we had with
+p080:04| the book is it got way too big. I know
+p080:05| that. And we had to cut a lot.
+p080:06| Q. Why did you decide to cut that?
+p080:07| A. I don't know that we cut that at
+p080:08| all. I don't remember if it was in there
+p080:09| to start with.
+p080:10| Q. Well, you made a statement about
+p080:11| it.
+p080:12| MR. WOOD: What page?
+p080:13| THE WITNESS: What's the point?
+p080:14| MR. KANE: On page, it's 373.
+p080:15| Q. (By Mr. Kane) You say to avoid an
+p080:16| accusation of grand standing from the media,
+p080:17| not much will be said outside of a close
+p080:18| circle about our own efforts to find the
+p080:19| killer.
+p080:20| A. And not much has been said about
+p080:21| it.
+p080:22| MR. WOOD: Doesn't that answer
+p080:23| your question then?
+p080:24| Q. (By Mr. Kane) Well, was that, I
+p080:25| mean, was that the reason --
+=== p081 [printed, web transcription] ===
+p081:01| A. Yes.
+p081:02| Q. -- because you didn't want to be
+p081:03| accused of grand standing?
+p081:04| A. We have been in a position, and
+p081:05| we have been for the past three and a half
+p081:06| years, where we are damned if we do, damned
+p081:07| if we don't. And that was our position.
+p081:08| Q. Do you still consider Priscilla
+p081:09| White to be a suspect?
+p081:10| A. I never considered either of the
+p081:11| Whites to be a suspect. Their behavior
+p081:12| post-December '96 was very, very strange.
+p081:13| And that -- we were frightened of it, pure
+p081:14| and simple.
+p081:15| MR. WOOD: Did they ever --
+p081:16| THE WITNESS: But I -- you know,
+p081:17| we were at their home that evening, they
+p081:18| were in good spirits, they had relatives
+p081:19| there, I had no reason to consider them
+p081:20| suspects.
+p081:21| MR. WOOD: All of their letters,
+p081:22| you made mention of this, and it now has
+p081:23| struck that cord with me on handwriting, it
+p081:24| seems that all of Fleet's and Priscilla's
+p081:25| joint letters have been typed. Do you all
+=== p082 [printed, web transcription] ===
+p082:01| have handwriting on Fleet White?
+p082:02| MR. KANE: I am sure we do. I
+p082:03| know we do.
+p082:04| (By Mr. Kane) Maybe the word
+p082:05| suspect then needs to be defined. Do you
+p082:06| today think there is a possibility that
+p082:07| Priscilla White killed your daughter?
+p082:08| A. We have not eliminated anyone in
+p082:09| our minds. We have become suspicious of
+p082:10| everyone. And that's how I feel.
+p082:11| Q. Is there anything, other than what
+p082:12| you described on several occasions about what
+p082:13| happened down in Atlanta around the time of
+p082:14| the funeral, is there anything other than
+p082:15| that that would suggest --
+p082:16| A. Yeah. God, he is in the paper
+p082:17| every few months with some 20 page letter.
+p082:18| I just think that -- I don't understand it.
+p082:19| I can't explain it. I don't know if he --
+p082:20| I mean, it was a traumatic event. They were
+p082:21| there. I don't know. But our feeling was
+p082:22| that their behavior was frightening.
+p082:23| MR. WOOD: You all are aware that
+p082:24| there is a problem exists between the libel
+p082:25| charges and all of the background behind
+=== p083 [printed, web transcription] ===
+p083:01| that?
+p083:02| MR. KANE: Yes.
+p083:03| MR. WOOD: So all of that, for
+p083:04| whatever reason, is bizarre.
+p083:05| THE WITNESS: But it makes no
+p083:06| sense.
+p083:07| MR. WOOD: Or for whatever
+p083:08| reason. I am not suggesting bizarre to any
+p083:09| individual, but the whole thing is bizarre.
+p083:10| Q. (By Mr. Levin) Mr. Ramsey, I
+p083:11| don't know for a fact it has been answered,
+p083:12| so if the question sounds kind of naive,
+p083:13| bear with me. Neither Priscilla nor Fleet,
+p083:14| since '98, have made any attempts to contact
+p083:15| you, reconcile, restore your friendship, have
+p083:16| they?
+p083:17| A. Well, they -- we were staying at
+p083:18| the Stein's, and they apparently, I learned
+p083:19| later, approached Susan, asked to meet with
+p083:20| us. And she refused. I wasn't aware of
+p083:21| that at the time. There would have been no
+p083:22| reason to do that. But maybe that added
+p083:23| fuel to the fire. I don't know. From
+p083:24| their perspective.
+p083:25| But I had written Fleet. I had
+=== p084 [printed, web transcription] ===
+p084:01| a sail off of a sailboard that belonged to
+p084:02| him that got packed inadvertently. And I
+p084:03| sent it back to him with a note, don't
+p084:04| believe what you've read in the media.
+p084:05| He burst in on me one day when I
+p084:06| was meeting with our minister, and I talked
+p084:07| to him then. But other than that --
+p084:08| Q. But nothing in '99 or since June
+p084:09| of '98 --
+p084:10| A. No.
+p084:11| Q. -- no attempts or no letters from
+p084:12| them to renew --
+p084:13| A. No.
+p084:14| Q. -- your friendship?
+p084:15| A. No.
+p084:16| Q. (By Mr. Kane) Have you been
+p084:17| critical of the Boulder police for not
+p084:18| interviewing everyone who was around the
+p084:19| neighborhood?
+p084:20| A. I have been told that that wasn't
+p084:21| done at the beginning, and I had been
+p084:22| critical of that, yes.
+p084:23| Q. The people who were not
+p084:24| interviewed, have your investigators
+p084:25| interviewed them?
+=== p085 [printed, web transcription] ===
+p085:01| MR. WOOD: Hold on one second.
+p085:02| I think you are comparing apples and oranges,
+p085:03| slightly. If I understood your question, you
+p085:04| are asking, was he critical of the fact they
+p085:05| weren't interviewed.
+p085:06| MR. KANE: Yeah.
+p085:07| MR. WOOD: And I think his answer
+p085:08| was, yes, that they weren't interviewed early
+p085:09| on. And obviously the opportunity for his
+p085:10| investigators to interview them early on, you
+p085:11| know, is lost.
+p085:12| THE WITNESS: My understanding is
+p085:13| the information we sent to Chief Beckner was
+p085:14| a list of people that we were aware of that
+p085:15| hadn't been talked to, and I believe the
+p085:16| Chief said he had, that that had been done.
+p085:17| So --
+p085:18| Q. (By Mr. Kane) Have any of your
+p085:19| investigators interviewed any of those people
+p085:20| themselves?
+p085:21| A. I know they have interviewed a
+p085:22| number of people. I don't know if they have
+p085:23| interviewed all of them. I mean, ask our
+p085:24| investigator.
+p085:25| Q. Mr. Ramsey, to follow up on the
+=== p086 [printed, web transcription] ===
+p086:01| neighborhood, it was brought to my
+p086:02| attention --
+p086:03| THE WITNESS: Do we want an
+p086:04| answer to that question or not?
+p086:05| MR. WOOD: If you all make your
+p086:06| list, add that to the list when all is said
+p086:07| and done, and I will consider it and get you
+p086:08| an answer if it is appropriate. It probably
+p086:09| will be.
+p086:10| Q. (By Mr. Levin) It was brought to
+p086:11| my attention fairly recently that a woman I
+p086:12| believe named Jean Fortier, F-o-r-t-i-e-r, for
+p086:13| the reporter, who are the parents of some
+p086:14| children who were over your house on
+p086:15| Christmas, and they, they, she, excuse me,
+p086:16| said that her children reported to her at
+p086:17| Christmas day when they went over to play,
+p086:18| they played with Burke but that JonBenet did
+p086:19| not play because she was sick. I hadn't
+p086:20| heard that before. Is that nonsense?
+p086:21| A. Absolutely. I don't know who
+p086:22| that is, but we had a whole parcel of kids
+p086:23| there all day.
+p086:24| MR. KANE: I have to bolt.
+p086:25| MR. LEVIN: Do you have anything
+=== p087 [printed, web transcription] ===
+p087:01| left?
+p087:02| MR. KANE: No.
+p087:03| MR. LEVIN: Mike's got to catch a
+p087:04| plane.
+p087:05| (WHEREUPON, Mr. Kane left the
+p087:06| interview.)
+p087:07| Q. (By Chief Beckner) What about
+p087:08| your relationship with John and Barbara
+p087:09| Furnham --
+p087:10| A. It was -- they were good friends.
+p087:11| We spent a fair amount of time together.
+p087:12| They were good family friends.
+p087:13| Q. Are they still good friends?
+p087:14| A. Well, we certainly consider them
+p087:15| friends. Barbara had some emotional problems
+p087:16| before this all happened, and John wrote us,
+p087:17| I don't know, I guess months later and said
+p087:18| that Barbara is having difficulty dealing
+p087:19| with this and please ask Patsy not to write
+p087:20| her or respond to her.
+p087:21| I have talked to John a few
+p087:22| times, but not, not recently.
+p087:23| Q. Since June of '98, have you
+p087:24| talked to John?
+p087:25| A. Possibly. I don't remember
+=== p088 [printed, web transcription] ===
+p088:01| specifically, but I have talked to him
+p088:02| probably twice, I guess.
+p088:03| Q. By telephone?
+p088:04| A. By telephone.
+p088:05| Q. (By Mr. Wickman) John, I asked
+p088:06| this of Patsy earlier this morning. Since
+p088:07| you relocated to Atlanta, have there been any
+p088:08| threats to you, to her, or to Burke?
+p088:09| A. There have been. In fact, I just
+p088:10| got one last night on the internet. The guy
+p088:11| was in New York and said if I ever came to
+p088:12| New York, I was done for.
+p088:13| We've had people come to our
+p088:14| door -- I mean to our home. We put a gate
+p088:15| up. But what has been uplifting for us is
+p088:16| that, in the last three and a half years,
+p088:17| virtually everyone who has approached us has
+p088:18| been kind and sympathetic.
+p088:19| But we would get occasional hate
+p088:20| letters. We haven't gotten many, haven't
+p088:21| gotten too many recently other than the one
+p088:22| last night.
+p088:23| Q. I was in discussion with an
+p088:24| Atlanta detective probably a year and a half
+p088:25| ago about some guy beating on your door in
+=== p089 [printed, web transcription] ===
+p089:01| order to meet somebody -- I don't know if it
+p089:02| was you or Patsy -- at the club or
+p089:03| something. Do you remember that?
+p089:04| A. Yeah. Yeah. I remember that.
+p089:05| That was one of the, he rang our doorbell
+p089:06| basically at 2:00 in the morning and said, I
+p089:07| saw the lights were on so I figured we were
+p089:08| up. We had an intercom system. He said I
+p089:09| have got critical information. Well, it's
+p089:10| 2:00, we will meet you. I think he said
+p089:11| yes to that and we called the Atlanta police
+p089:12| and I guess they contacted you.
+p089:13| Q. Yeah, and I don't remember, but I
+p089:14| don't think it panned out.
+p089:15| A. No. The Atlanta police came back
+p089:16| that afternoon and said the guy was
+p089:17| certifiable, and we never heard from him
+p089:18| again.
+p089:19| Q. (By Mr. Levin) Mr. Ramsey, your
+p089:20| wife told us that there was a college
+p089:21| student that was staying with the Steins, I
+p089:22| believe, named Nathan Inouwe?
+p089:23| MR. WOOD: It was a reference in
+p089:24| the book.
+p089:25| Q. (By Mr. Levin) Okay. Had you,
+=== p090 [printed, web transcription] ===
+p090:01| prior to the murder of your daughter, had
+p090:02| you had any contact with him?
+p090:03| A. Yeah. We would see him at their
+p090:04| house. He would drive the kids to school
+p090:05| occasionally in a carpool, Patsy would take
+p090:06| them, sometimes, Susan would sometimes or
+p090:07| Nathan would take them.
+p090:08| Q. Was there anything unusual about
+p090:09| his conduct -- and I am asking for your
+p090:10| contemporaneous impression, and then I'm going
+p090:11| to ask you about the post-murder impression.
+p090:12| Your contemporaneous impression of Mr. Inouwe
+p090:13| I assume was favorable if you let him drive
+p090:14| your kids to school?
+p090:15| A. Yes. He was a very, very kind,
+p090:16| nice person.
+p090:17| Q. Keeping in mind that you told us
+p090:18| that you are suspicious of everyone, is there
+p090:19| anything in particular about Mr. Inouwe,
+p090:20| using the power of hindsight, that causes you
+p090:21| today to be particularly suspicious of him?
+p090:22| A. Nothing specifically in terms of
+p090:23| his actions or what he said. Have I
+p090:24| eliminated him? No, I haven't. I thought
+p090:25| about that from time to time, but I don't
+=== p091 [printed, web transcription] ===
+p091:01| consider him of strong, strong interest.
+p091:02| Q. We asked Mrs. Ramsey about the
+p091:03| Bloomi's underpants that JonBenet was wearing
+p091:04| when she was found murdered, and we are
+p091:05| trying to kind of track those from purchase
+p091:06| to her. And again, I suspect you probably
+p091:07| don't have detailed information --
+p091:08| A. No.
+p091:09| Q. -- about your child's underwear,
+p091:10| but you can see why I need to ask the
+p091:11| questions; right?
+p091:12| A. Right.
+p091:13| Q. We believe that they were
+p091:14| purchased in November of 1996. Were you
+p091:15| aware of their existence before JonBenet's
+p091:16| death?
+p091:17| A. No, but I wouldn't have been.
+p091:18| But I mean, I -- what I know is what was
+p091:19| asked of Patsy when she said, you know, we
+p091:20| were on a trip to New York. She bought
+p091:21| them and I think had planned to give them to
+p091:22| her niece, who is older than JonBenet, and
+p091:23| then they, for some reason, decided that
+p091:24| JonBenet would have them. I don't know if
+p091:25| she wanted them or if Patsy gave them to
+=== p092 [printed, web transcription] ===
+p092:01| her, but --
+p092:02| Q. The niece that they were purchased
+p092:03| for, I think, was Jenny Davis?
+p092:04| A. Uh-huh (affirmative).
+p092:05| Q. Do you recall approximately how
+p092:06| big she was in 1996? I know it is a tough
+p092:07| question.
+p092:08| A. She's either a junior or a senior
+p092:09| in high school now. And she's fairly
+p092:10| stocky.
+p092:11| Q. Was there anything about the
+p092:12| Bloomi's underwear that was particularly,
+p092:13| other than the fact that they come from
+p092:14| Bloomingdale's, fascinating that caused them
+p092:15| to be, you know, JonBenet would talk about
+p092:16| them or something, like I have these cool
+p092:17| panties that have the days of the week,
+p092:18| anything that would direct your attention to
+p092:19| them?
+p092:20| A. No, no.
+p092:21| Q. As far as the size, they were for
+p092:22| an 85-pound girl. Were you aware she was
+p092:23| wearing these real big panties?
+p092:24| A. Only after the fact.
+p092:25| Q. After the fact?
+=== p093 [printed, web transcription] ===
+p093:01| A. Yeah.
+p093:02| Q. Our information that we developed
+p093:03| from the grand, well -- after the grand
+p093:04| jury, actually, were you unaware of any
+p093:05| incident where JonBenet had any accidents at
+p093:06| school where she would have to go into the
+p093:07| extra panty box that most grammar schools
+p093:08| keep for young kids? Do you have a memory
+p093:09| of an incident that is contrary to that?
+p093:10| A. At school?
+p093:11| Q. Yes.
+p093:12| A. No.
+p093:13| Q. (By Chief Beckner) Did you, the
+p093:14| night of the 25th, did you help undress
+p093:15| JonBenet?
+p093:16| A. I did. I think I was asked that
+p093:17| before, but I don't -- I mean, I at least
+p093:18| took her shoes off, I believe, later on. I
+p093:19| carried her upstairs, laid her in bed, took
+p093:20| her shoes off. I don't know if I took her
+p093:21| coat off.
+p093:22| Usually what I would do is try to
+p093:23| get her semi-ready for bed because it wasn't
+p093:24| infrequent she would fall to sleep when we
+p093:25| came home like that, before we got home.
+=== p094 [printed, web transcription] ===
+p094:01| Patsy would come in, get her in bed totally.
+p094:02| Q. I guess what I mean is, did you
+p094:03| notice at that time whether she was or was
+p094:04| not wearing underwear?
+p094:05| A. I mean, I think I would have
+p094:06| noticed if she wasn't. But I don't
+p094:07| remember. I really don't.
+p094:08| Q. Do you recall if you took her
+p094:09| underwear off?
+p094:10| A. No, I'm sure I did not.
+p094:11| MR. LEVIN: Mr. Wickman?
+p094:12| Questions?
+p094:13| MS. HARMER: Nothing.
+p094:14| MR. LEVIN: I think we are done.
+p094:15| MR. WOOD: All right.
+p094:16| MR. LEVIN: Thank you for talking
+p094:17| to us.
+p094:18| MR. BECKNER: Thank you for your
+p094:19| time.
+p094:20| THE WITNESS: You are welcome.
+p094:21| Thanks for coming out.
+p094:22| (Whereupon, the interview of JOHN
+p094:23| RAMSEY was concluded.)
+p094:24| .
+p094:25| .
+=== p095 [printed, web transcription] ===
+p095:01| .STATE OF GEORGIA:
+p095:02| COUNTY OF FULTON:
+p095:03| I hereby certify that the foregoing
+p095:04| transcript was reported, as stated in the
+p095:05| caption, and the questions and answers
+p095:06| thereto were reduced to typewriting under my
+p095:07| direction; that the foregoing pages represent
+p095:08| a true, complete, and correct transcript of
+p095:09| the evidence given upon said hearing, and I
+p095:10| further certify that I am not of kin or
+p095:11| counsel to the parties in the case; am not
+p095:12| in the employ of counsel for any of said
+p095:13| parties; nor am I in anywise interested in
+p095:14| the result of said case.
+p095:15| .
+p095:16| .
+p095:19| ALEXANDER J. GALLO, CCR-B-1332
+p095:20| My commission expires on the
+p095:21| 17th day of March, 2001.
+p095:22| .
+p095:23| .
+p095:24| .
+p095:25| .

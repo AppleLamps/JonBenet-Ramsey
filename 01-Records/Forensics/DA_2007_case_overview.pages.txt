@@ -1,0 +1,253 @@
+# DERIVED TEXT, NOT A SOURCE. Verify every quotation against the PDF page image.
+# source file: DA_2007_case_overview.pdf
+# source sha256: 895df17c68f46884faef84e0c7e4cb08b09f0f3bf07373047e6df8e3b00cbb32 | builder 2
+# built: 2026-12-04 | pages: 7 | OCRed pages: 0
+# layer = text layer supplied inside the PDF. ocr = Tesseract at 300 DPI, with mean word confidence.
+=== p001 [layer] ===
+p001| DISTRICT ATTORNEY'S OFFICE
+p001| TWENTIETH JUDICIAL DISTRICT
+p001| MARY T LACY, DISTRICT ATTORNEY
+p001| November 7, 2007
+p001| Shannon Evenstad
+p001| The BODE Technology Group
+p001| 10430 Furnace Rd. Suite 107
+p001| Lorton, VA 22079
+p001| RE: JonBenet Ramsey Death Investigation
+p001| Boulder District Attorney's Office Case Report 96DA21871
+p001| The purpose of this letter is to address the evidentiary items submitted to The BODE
+p001| Technology Group for DNA Analysis, regarding the investigation into the First degree
+p001| Murder of JonBenet Ramsey:
+p001| CASE OVERVIEW:
+p001| JonBenet Ramsey DOB/08-06-1990, Caucasian Female, resided at 755 151h Street,
+p001| Boulder, Boulder County, Colorado. JonBenet resided at the Ramsey residence with her
+p001| Mother- Patricia (Patsy) Ramsey (deceased), her Father- John Bennett Ramsey
+p001| DOB/12-07-1943 and Brother- Burke Hamilton Ramsey DOB/01-27-1987.
+p001| John Ramsey was the President of Access Graphics- a local subsidiary of Lockheed.
+p001| Access Graphics was featured in a newspaper article (Boulder Daily Camera) on
+p001| December 21, 1996 for exceeding $1 billion dollars in sales.
+p001| On the evening of Wednesday, December 25, 1996- Christmas- the Ramsey family
+p001| visited with their close friends for a dinner party. The friends were identified as: Fleet
+p001| White DOB/05-19-49, his wife Priscilla DOB/11-26-52, their son- Fleet White Jr
+p001| DOB/04-19-89 and other friends.
+p001| Following the dinner party at the White's home, JonBenet and her family departed the
+p001| White's residence at approximately 9:30PM and delivered Christmas presented to close
+p001| friends.
+p001| The Ramseys arrived at their home about 10:00 PM on Christmas night, 1996. Mr.
+p001| Ramsey parked the family car in the attached garage and carried J onBenet (she was
+p001| asleep) from the car to her second level bedroom. JonBenet was placed in her bed
+p001| between 10:00 PM and 10:15 PM according to John and Patsy Ramsey.
+p001| Boulder Office: Justice Center • 1777 6"' Street • Boulder, Colorado 80302 • (303) 441-3700 • Fax: (303) 441-4703
+p001| Longmont Office: 1035 Kimbark • Longmont, Colorado 80501 • (303) 441-3700 • Fax: (303) 682-6711
+p001| IDD/V (303) 441·4774 • Internet: http:/www.co.boulder.co.us/da • E-mail: boulder.da@co.boulder.co.us
+p001| lDA11.0342 l
+=== p002 [layer] ===
+p002| John Ramsey and his wife Patsy retired to their third level bedroom and their son Burke
+p002| retired to his second level bedroom.
+p002| About 5:45 AM on the following morning of December 26th, (Thursday) Patsy Ramsey
+p002| awoke and discovered her daughter - JonBenet was missing from her bedroom. Patsy
+p002| discovered a 3-page hand written note, atop the bottom stair of a spiral staircase. The
+p002| pages were discovered lying side by side. (See Exhibit A). The ransom note called for
+p002| $118,000 for the return of JonBenet. The writer(s) of the note mentioned they would
+p002| contact the J obn Ramsey at 10:00 AM. They never called.
+p002| Patsy called 911 at 5:52AM on December 26th reporting her daughter was missing and
+p002| she discovered the Ransom note.
+p002| At 5:55AM, the first officer -Rick French- Boulder Police Department- arrived on the
+p002| scene.
+p002| Between 5:55AM-6:10AM friends of the Ramsey family arrive, including Fleet and
+p002| Priscilla White, John and Barbara Fernie. Later, Reverend Rolland Haverstock and other
+p002| friends arrived in the Ramsey home. Persons roamed in and out of the home.
+p002| Mr. Ramsey and Fleet White were directed by a detective about 1 :00 PM to re-search the
+p002| home for JonBenet. John Ramsey ultimately discovered his daughter's body in a seldom-
+p002| used basement level storage room. The door to the storage room was closed and secured
+p002| with a wooden block attached to the exterior door frame (facing the inside of the
+p002| basement) with a single nail, thus allowing the block to be twisted and securing the door
+p002| in place from the outside.
+p002| John Ramsey discovered JonBenet lying on the floor of the storage room. She was attired
+p002| in the same pajamas she wore from the previous night. JonBenet was found lying atop a
+p002| white colored blanket that had previously been in her bedroom. She was in a supine
+p002| position with her hands were over her head. John Ramsey found his daughter with a
+p002| garrote tied around her neck and a ligature around her wrists. No ligature was found
+p002| on her ankles or legs. A piece of black duct tape was affixed to the mouth of JonBenet.
+p002| Mr. Ramsey left the garrote in place. The garrote caused a deep furrow in the neck/throat
+p002| area of the victim. The furrow was in a horizontal plane. He removed the ligature from
+p002| JonBenet's left wrist. This ligature remained attached to JonBenet's right wrist. Mr.
+p002| Ramsey carried his daughter upstairs and placed her on a rug adjacent to the front door. A
+p002| detective with the Boulder Police department picked up the body and carried the
+p002| deceased to the living room and placed the body on a rug. The victim bore a single rust
+p002| colored irregular shaped mark on her right cheek (3/8 inch by Y4 inch) and a rust colored
+p002| irregular shaped mark on the right side ofher chin {3/16 inch by 1/8 inch). The marks
+p002| measured about 3.5 centimeters apart. The victim did not display any additional signs of
+p002| trauma. A rope was found in the guest bedroom, atop a chair. Ramsey family members
+p002| did not recognize the rope as belonging to them.
+p002| 2
+p002| IDA11-0343 I
+=== p003 [layer] ===
+p003| Numerous persons that had gathered in the Ramsey residence entered into the living
+p003| room and stood over the body. Reverend Rolland Haverstock led the group in prayer.
+p003| John Ramsey held the deceased, stroked her hair, lay beside her, put his arm around her
+p003| and hugged her.
+p003| DNA was collected from the victim and all family members and analyzed by the
+p003| Colorado Bureau of Investigation (CBI) through the Polymerase Chain Reaction (PCR)
+p003| format and subsequently through the Short Tandem Repeat (STR) format. A mixture of
+p003| the victim's DNA (blood) and DNA of an unknown male, from an unidentified origin,
+p003| was found on the crotch area and leg band area of the underwear worn by JonBenet. The
+p003| DNA was analyzed through the STR format and has been entered into CODIS. The
+p003| Boulder DA Office has not been provided the sequencing of the STR analysis of DNA
+p003| obtained from the Ramsey family members.
+p003| The DNA obtained from the underwear is identified as Colorado Bureau of Investigation
+p003| (CBI) Specimen Nwnber GSLDPD99178617. The specimen consists ofthe following
+p003| Loci and Alleles.
+p003| Victim's Underwear - Bloodstain #2
+p003| Distal Portion
+p003| S'IRFormat
+p003| LOCUS: ALLELE 1: ALLELE 2:
+p003| D3S1358 15 16
+p003| VWA 18 19
+p003| FGA 22 26
+p003| D8Sl179 13 14
+p003| D21Sll 29 31.2
+p003| D18S51 11 16
+p003| D5S818 10 12
+p003| D13S517 11
+p003| D7S820 12+
+p003| D16S539 11+
+p003| THOl 7 9
+p003| TPOX 8
+p003| CSFlPO 12+
+p003| 3
+p003| IDA11-0344 I
+=== p004 [layer] ===
+p004| DNA from the victim - JonBenet Ramsey was analyzed using the STR format and
+p004| revealed the following:
+p004| JonBenet Ramsey - DNA
+p004| STRFormat
+p004| LOCUS: ALLELEl: ALLELE2:
+p004| D3Sl358 16 17
+p004| VWA 16 16
+p004| FGA 20 23
+p004| D8S1179 12 13
+p004| D21Sll 29 32.2
+p004| Dl8S51 14 14
+p004| DSS818 11 12
+p004| Dl3S517 11 12
+p004| D7S820 8 10
+p004| Dl6S539 9 12
+p004| THOl 9.3 9.3
+p004| TPOX 8 9
+p004| CSFIPO 10 13
+p004| Amelogenin X
+p004| HISTORY OF ITEMS SUBMITTED FOR DNA ANALYSIS:
+p004| Garrote: Composed of white colored cord, Olefin (polypropylene) braided, wrapped 6
+p004| times around a paintbrush handle (about 4 Y2 inches in length) to form a lmot. This knot
+p004| was located at the back of the victim's head. The end of the cord attached to the
+p004| paintbrush handle was singed. The opposite end was formed by making a loop then tying
+p004| an overhand knot with a left hand chilarity. The loop could then be tightened by pulling
+p004| on the standing part, thus forming a loop that encircled the neck/throat of JonBenet. The
+p004| knot holding the broken paintbrush in place was about 17" from the knot forming the
+p004| loop encircling the victim's neck/throat area. Head hair matching the victim's head hair,
+p004| was found entwined in the knot at the back ofthe victim's head or the 1mot affixing the
+p004| broken paintbrush handle to the garrote. A knot expert with the Royal Canadian Mounted
+p004| Police analyzed the formation of the knot. Two (2) areas of stain on the cord were cut out
+p004| and the Colorado Bureau of Investigation analyzed the cuttings for DNA. The DNA
+p004| from the 2 stains matched the victim's DNA. Other than the 2 cuttings, no other
+p004| portion of the garrote cord has been analyzed for DNA. The cord did not match any
+p004| similar cord located in the Ramsey home. John Ramsey carried his daughter up a flight of
+p004| 4
+p004| IDA11~345 l
+=== p005 [layer] ===
+p005| stairs after discovering her body. John Ramsey may have touched the garrote. Persons
+p005| standing over the deceased were crying. No one was wearing gloves. The CBI declined to
+p005| conduct further DNA analysis of the garrote due to a high probability of a DNA mixture
+p005| being present on the garrote as a result of all persons who have handled the item from the
+p005| point of manufacture to present.
+p005| Paintbrush Handle: The paintbrush handle used in the formation of the garrote, was
+p005| broken on either end. Tills section of paintbrush handle measured about 4 Yz inches in
+p005| length. Portions of a broken paintbrush handle were found in a paint tray in the basement
+p005| area of the Ramsey home. The broken portions of the paintbrush handle fotmd in the
+p005| paint tray matched the broken paintbrush handle fotmd in the garrote. The paintbrush
+p005| handle and broken pieces also had paint spatter on them, consistent with paint spatter in
+p005| the paint tray. The paint tray and contents belonged to the Ramsey's. Patsy enjoyed
+p005| painting as a hobby. No blood was indicated on the paintbrush handle. No fingerprints
+p005| suitable for identification purposes were developed from the paintbrush handle. No DNA
+p005| was developed from this item. ·
+p005| Ligature from Wrists: Composed of white colored cord, Olefin (polypropylene)
+p005| braided, similar in size and construction with the cord used in forming the garrote. When
+p005| her father found JonBenet Ramsey, a ligature was attached to each of her wrists. Both
+p005| ends of the wrist ligature were frayed. John Ramsey removed the ligature encircling his
+p005| daughter's left wrist. The ligature encircling JonBenet's right wrist was loosely tied. Both
+p005| knots remained intact. The knot encircling the victim's right wrist was tied loosely over
+p005| her long sleeve white pajamas. Distance between the two loops measured about 15 Yz
+p005| inches. The knot attached to JonBenet's right wrist was a larks head knot also !mown as a
+p005| cow hitch or a capsized reef knot or more commonly a square knot. The knot that had
+p005| been removed from the victim's left wrist by Mr. Ramsey was a "Z" noose with the
+p005| standing part pulled through the center of the noose knot, which allowed the pulling
+p005| together of the wrists. No DNA was developed from this item.
+p005| Black Piece of Duct Tape: The duct tape affixed to the mouth of JonBenet, was black in
+p005| color and torn at each end. The duct tape did not match other black duct tape recovered
+p005| from the Ramsey home. Black duct tape found on the back of wall mounted paintings,
+p005| differed in thread count and a difference in the color of adhesive. John Ramsey removed
+p005| the duct tape from JonBenet Ramsey's mouth. He placed the duct tape on the white
+p005| colored blanket that JonBenet was lying on. Fleet White, Jr. entered into the basement
+p005| level storage room after the victim was found. Fleet White Jr. picked up the piece of
+p005| black colored duct tape from the white colored blanket then placed the piece of duct tape
+p005| back onto the blanket. Neither Fleet White Jr. nor John Ramsey wore gloves. The black
+p005| piece of duct tape removed from the mouth of JonBenet Ramsey tested positive for
+p005| human blood. The blood was analyzed by the Colorado Bureau of Investigation; DNA
+p005| from the blood matched the victim's DNA profile.
+p005| 5
+p005| IDA11..0346I
+=== p006 [layer] ===
+p006| Long Underwear - Bottom Portion, white in color with an elastic waistband. Evidence
+p006| at the Crime Scene indicated the perpetrator removed or pulled down the long underwear
+p006| (Bottom) worn by J onBenet. The assault occurred. The underwear was then pulled back
+p006| up to the original position. John Ramsey would have touched the long und~ear when
+p006| he carried his daughter from the family vehicle and placed her into her bed. John Ramsey
+p006| also touched the long underwear after he discovered his daughter in the basement and
+p006| carried her upstairs. Not previously examined for DNA.
+p006| Rope from Guest Bedroom, found on a bag on a chair: The rope located atop a chair
+p006| in the guest bedroom was not identified as belonging to any member of the Ramsey
+p006| family. The item has not been examJned for DNA nor has the item been examined for
+p006| any morphological evidence (hairs/fibers).
+p006| An autopsy was conducted on JonBenet Ramsey by Dr. John Meyer, Forensic Pathologist
+p006| with the Boulder County Coroner's office. The Forensic Pathologist did not identify any
+p006| scalp trauma during the external exam at autopsy. Photographs verify there are no sign of
+p006| head trauma. The internal examination revealed "an extensive area of scalp hemorrhage
+p006| along the right temporoparietal area" measuring approximately 7 inches by 3 inches. "At
+p006| the superior extension of this area of hemorrhage is a linear to comminuted skull fracture
+p006| which extends from the right occipital to posteroparietal area forward to the right frontal
+p006| area across the parietal portion of the skull." This fracture measured about 7 inches in
+p006| length. A rectangular shaped displaced fragment of skull is noted in the posteroparietal
+p006| area and measured about 1 o/4 inched by Y2 inch. Microscopic examination revealed some
+p006| cerebral edema.
+p006| For additional information, I have prepared a PowerPoint Presentation that provides an
+p006| overview of the case.
+p006| Please contact me at 303-441-4708, or E-mail at Ahorita@co.boulder.co.us, if you have
+p006| any questions or if! can be of further assistance.
+p006| Sincerely,
+p006| AndyHorita
+p006| Investigator
+p006| 6
+p006| JDA11-0347 J
+=== p007 [layer] ===
+p007| Horita, Andy
+p007| From: Bennett, Tom
+p007| Sent: Friday, November 30, 2007 10:04 AM
+p007| To: Lacy, Mary; Maguire, Pete; Horita, Andy
+p007| Subject: BODE Technology Update
+p007| Mary, Pete, Andy;
+p007| This morning I spoke with Shannon Evenstad, technical services manager for BODE Technology. All is set for Pete and
+p007| Andy's presentation on Monday morning, Dec 3rd.
+p007| Shannon has received the BODE Technology Case Submission Form and a 6 page case overview explaining the history
+p007| of each item submitted. Additionally, Shannon, Case Worker Angela Williamson and the Forensic Analyst Amy
+p007| Jeanguenat are aware of the Powerpoint Presentation prepared by Andy and are looking forward to meeting Andy and
+p007| Pete.
+p007| The BODE Technology Evidence Section has been advised of the arrival of Andy and Pete and will be prepared to keep
+p007| the chain of custody of the evidence submitted intact.
+p007| Also, Sgt Tom Trujillo of BPD advised all of the requested items of evidence requested have been pulled and are ready for
+p007| Andy to pickup. Additionally, per our requests, the CBI notes from Agent Joe Clayton in serology and Agent Kathy Dressel
+p007| fro DNA were copied and ready for pickup.
+p007| Please contact me if you have any questions.
+p007| Thanks,
+p007| Tom
+p007| 1
+p007| IDA11-0349 1
