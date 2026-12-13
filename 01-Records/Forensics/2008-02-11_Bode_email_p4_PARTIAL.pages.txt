@@ -1,0 +1,54 @@
+# DERIVED TEXT, NOT A SOURCE. Verify all names, sample IDs, chart labels, numbers and quotations against the PDF page image.
+# source file: 2008-02-11_Bode_email_p4_PARTIAL.pdf
+# source sha256: 9c7889f391b9cb508119486dc31fb7df9130829afc1d58a85d68b3d15499a104
+# built: 2026-12-13 | pages: 1 | SOURCE_PDF
+# layer = embedded search layer. ocr = Tesseract on rendered pages. Graphics may have no legible OCR.
+=== p001 [layer] ===
+p001| RE: Any news?
+p001| 3/19/2008
+p001| To: Amy Jeanguenat
+p001| Cc: Angela Williamson
+p001| SUbject:RE:Anyne~?
+p001| Hi Amy and Angela,
+p001| Thanks for the update. Just to confirm, you used the ldentifiler kit on the
+p001| extraction from the three combined cuttings and found only the victim's profile.
+p001| So, running Minifiler would not be likely to produce additional alleles, right?
+p001| Since there was no indication of a male contributor, Y -filer would probably not
+p001| be useful at this point, right?
+p001| The Denver PO lab used a concentrated sample of an original extraction to
+p001| develop the male profile. Would a higher concentration of the new extraction
+p001| sample be useful? Would it be useful to re-run the concentration that Denver
+p001| PO used to try to amplify the larger alleles with Minifiler (I believe he retained
+p001| the reagent blank)?
+p001| I created a diagram (attached) showing the original cuttings and added labels
+p001| "A" and "B" to try to identify and distinguish the areas that have been sampled.
+p001| Was area "A" one of the areas you used? Based on the photos, it looks like
+p001| there were three remaining areas of suspected blood staining (two in area A,
+p001| and one in area B), is that correct? Were those the locations from which the
+p001| latest extraction was made?
+p001| We'd like to proceed with the long johns testing next Since there has not been
+p001| information developed regarding penetration with anything other than (possibly)
+p001| the paintbrush, I think that the anal and vaginal swab testing should be
+p001| secondary to the long johns.
+p001| Thanks again for your work!
+p001| Andy
+p001| ----Original Message----
+p001| From: Amy Jeanguenat [mailto:Amy.Jeanguenat@bodetech.com]
+p001| Sent: Monday, February 11, 2008 7:06AM
+p001| To: Horita, Andy
+p001| Cc: Angela Williamson
+p001| Subject: RE: Any news?
+p001| Hi Andy,
+p001| I have completed testing of the cuttings from the crotch. At this
+p001| point I was not able to reproduce the mixture profile; I only have
+p001| data consistent with Jon Benet with no Indication of a mixture.
+p001| From here we could go back to the actual underpants. It appears
+p001| the area where the mixture DNA profile was obtained from was on
+p001| the edge of the cutting from the crotch. We could match up the
+p001| cutting and determine a larger area from the underwear to cut.
+p001| Going forward what would you like the next step(s) to be:
+p001| Test vaginal/anal swabs
+p001| Test long johns
+p001| Resample underwear
+p001| -Amy
+p001| Page 4 of8

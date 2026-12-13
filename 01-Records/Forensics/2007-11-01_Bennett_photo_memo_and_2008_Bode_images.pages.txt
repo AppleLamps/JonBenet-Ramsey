@@ -1,0 +1,65 @@
+# DERIVED TEXT, NOT A SOURCE. Verify all names, sample IDs, chart labels, numbers and quotations against the PDF page image.
+# source file: 2007-11-01_Bennett_photo_memo_and_2008_Bode_images.pdf
+# source sha256: ac07f01ea346a77961b642c9767669d1d121a67405543aef03eb6d66dcbfb4ae
+# built: 2026-12-13 | pages: 11 | SOURCE_PDF
+# layer = embedded search layer. ocr = Tesseract on rendered pages. Graphics may have no legible OCR.
+=== p001 [ocr] ===
+p001| [No text recognized.]
+=== p002 [ocr] ===
+p002| [No text recognized.]
+=== p003 [ocr] ===
+p003| [No text recognized.]
+=== p004 [ocr] ===
+p004| [No text recognized.]
+=== p005 [ocr] ===
+p005| 2S507-101-06 fabric
+p005| AMJ 03-21-08
+=== p006 [ocr] ===
+p006| ~2807-101-06
+p006| ae
+p006| bd07-101-06
+p006| AM ofri0y
+=== p007 [ocr] ===
+p007| 2S07-101-05
+p007| “front” and “back”
+p007| AMJ 03-21-08
+=== p008 [ocr] ===
+p008| 2507-101-05A close-ups
+p008| showing area “A” exterior right side
+p008| “front’ and “back”
+p008| AMJ 03-21-08
+=== p009 [ocr] ===
+p009| 2S07-101-05B close-ups
+p009| showing area “B” exterior left side
+p009| “front” and “back”
+p009| AM. 03-21-08
+=== p010 [ocr] ===
+p010| 2S07-101-05C close-ups
+p010| showing area “C” interior right side
+p010| “front” and “back”
+p010| AMJ 03-21-08
+=== p011 [ocr] ===
+p011| District Attorney
+p011| Memo
+p011| To: Inv. Andy Horita
+p011| From: Tom Bennett
+p011| Chief Investigator
+p011| Date: November 1, 2007
+p011| Re: PHOTOGRAPHS — JonBenet Ramsey Investigatio
+p011| I preparation of a planned trip to the BODE Technology DNA Labs located in Lorton, VA; I
+p011| would like the following photographs copied — in color.
+p011| BOOK: PHOTOG! H#
+p011| Coroner/Autopsy/Crime Scene 4-6, 4-7, 4-8, 4-10, 4-11, 5-9, 5-15, 5-20, 5-
+p011| 21, 25-22,
+p011| 5-26, 5-27, 5-28, 5-39, 5-43, 5-48, 5-54, 5-57,
+p011| 5-69, 5-92, 5-97, 5-98, 5-99, 5-101, 640, 668,
+p011| 671, 675,
+p011| Crime Scene 145, 146, 151, 154, 155, 156, 157, 170, 173,
+p011| 186, 189, 190
+p011| Photos 126 - 412
+p011| Each of the above-mentioned photographs has been individually marked in their respective
+p011| notebooks.
+p011| Ihave prepared a Case Submission Form for Bode Technology.
+p011| A copy of the Autopsy Report has been prepared along with a copy of Bill Nagel’s Case
+p011| Summary, for inclusion in our packet of information to be provided to Bode Technology.
+p011| Thank you for your assistance.

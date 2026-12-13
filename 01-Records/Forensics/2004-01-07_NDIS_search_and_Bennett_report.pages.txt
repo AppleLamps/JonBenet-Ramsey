@@ -1,0 +1,299 @@
+# DERIVED TEXT, NOT A SOURCE. Verify all names, sample IDs, chart labels, numbers and quotations against the PDF page image.
+# source file: 2004-01-07_NDIS_search_and_Bennett_report.pdf
+# source sha256: 71110c9c1d60298c9a88d19bfb1b26c839bdac0f7445a60d7d82032a1e703f7c
+# built: 2026-12-13 | pages: 6 | SOURCE_PDF
+# layer = embedded search layer. ocr = Tesseract on rendered pages. Graphics may have no legible OCR.
+=== p001 [layer] ===
+p001| Inv. Tom Bennett
+p001| Boulder District Attorney's Office
+p001| Investigative Report
+p001| Report No. DA 96-21871
+p001| DNA EXAMINATION RESULTS
+p001| NATIONAL DNA INDEX SYSTEM (NDIS)
+p001| JANUARY 7, 2004
+p001| On January 29, 2004 (Thursday) at 1029 hrs, I (Inv. Tom Bennett) of the Boulder County
+p001| District Attorney's Office, was contacted by Greggory LaBerge, Forensic Scientist with
+p001| the Denver Police Department, Crime Laboratory Bureau, DNA Section, address: 1331
+p001| Cherokee St., Room 648, Denver, CO. 80204, Phone: 720-913-6015. Mr. LaBerge
+p001| informed me he had received a Laboratory Report from the Federal Bureau of
+p001| Investigation addressing the results of a comparison of the DNA deposited on a pair of
+p001| underwear worn by murder victim: JonBenet Ramsey, DOB/08-06-90. The crime
+p001| occurred on 12-26-96.
+p001| The specific evidentiary item Mr. LaBerge is referring to is:
+p001| Boulder Police Department Evidence Item # 021 TET.
+p001| The Colorado Bureau of Investigation Item number assigned to the DNA stain on
+p001| the underwear is 007-2 Distal. CBI Lab case Number D96-4153 addresses the
+p001| initial analysis.
+p001| The DNA was compared to the known Offender and Forensic DNA Database maintained
+p001| through the Combined DNA Index System (COD IS), administrated by the FBI.
+p001| There were no matches.
+p001| I requested a copy of the FBI Laboratory Report be forwarded to my attention. I received
+p001| the requested Lab Report on the same date of01-28-04 at 1437 hrs. A review of this
+p001| report revealed the following.
+p001| The Laboratory Report addresses CBI Specimen Number GSLDPD99178617. A
+p001| Keyboard Search was performed at the National DNA Index System (NDIS) on January
+p001| 7, 2004. The Report was prepared by :
+p001| Thomas F. Callaghan, PhD
+p001| Chief, CODIS Unit
+p001| NDIS Custodian
+p001| Laboratory Division
+p001| The Keyboard Search targeted the known CBI Specimen Number GSLDPD99178617.
+p001| The specimen consists of the following Loci and Alleles.
+p001| 1
+=== p002 [layer] ===
+p002| Inv. Tom Bennett
+p002| LOCUS:
+p002| D3SI358
+p002| VWA
+p002| FGA
+p002| D8S1179
+p002| D21Sll
+p002| D18S51
+p002| D5S818
+p002| D13S517
+p002| D7S820
+p002| D16S539
+p002| TH01
+p002| TPOX
+p002| CSF1PO
+p002| Boulder District Attorney's Office
+p002| Investigative Report
+p002| ALLELE 1:
+p002| 15
+p002| 18
+p002| 22
+p002| 13
+p002| 29
+p002| 11
+p002| 10
+p002| 11
+p002| 12+
+p002| 11+
+p002| 7
+p002| 8
+p002| 12+
+p002| Report No. DA 96-21871
+p002| ALLELE 2:
+p002| 16
+p002| 19
+p002| 26
+p002| 14
+p002| 31.2
+p002| 16
+p002| 12
+p002| 9
+p002| As previously mentioned, the DNA was compared to the entire known Offender and
+p002| Forensic Short Tandem Repeat {STR) Database maintained by the FBI through COD IS,
+p002| which consists of the following:
+p002| INDEX:
+p002| Forensic STR
+p002| Offender STR
+p002| TOTAL:
+p002| TOTAL SEARCHED:
+p002| 79,021
+p002| 1,594,279
+p002| 1,673,300
+p002| A copy of the Laboratory Report and a copy of this Supplemental Report will be placed
+p002| into the Boulder District Attorney's Office master Case File DA96-21871, Volume 24A,
+p002| designated ''New DA Reports."
+p002| Case Status:
+p002| Open-Active Investigation.
+p002| ~~
+p002| Date
+p002| Investigator
+p002| 2
+=== p003 [layer] ===
+p003| To:
+p003| Denv.er Police Department
+p003| Crime Laboratory Bureau
+p003| 1331 Cherokee Street, Room 648
+p003| Denver, Colorado ·80204 ... 2787
+p003| Phone:
+p003| (720) 913-6015
+p003| Fax:
+p003| (720) 913-7015
+p003| From: _
+p003| ...
+p003| &f!J14[.J!!!!!~~E!l!!!a.!/l~~:...liit._~ _
+p003| __;__ __
+p003| _
+p003| .
+p003| Date: ______,t:A~-.29~"~.,!:....___
+p003| Time : --~~F-
+p003| -&-.Ja:J/-=...:~~~_..;:';......S.
+p003| · _
+p003| >lumbar of J>a~~· (I.nc1udin~ Covu Sheet)' ?
+p003| Comments:
+p003| L£=v~
+p003| voo~ 6l u~r
+p003| S10L-£16-G~L:X~~
+p003| ffifl 3WI~J
+p003| :·
+=== p004 [layer] ===
+p004| Ms. Pamela S~haner
+p004| Colorado Bureau of Investigation
+p004| 690 Kiplin£ Suite 4000
+p004| Denver. Colorado 8021 S
+p004| U.S. Department or Justice
+p004| Federal Bllmlu of In~cstiption
+p004| Wuhiqom, D. C. :20335·0001
+p004| January Hi. 2004
+p004| Re: Your Speeime11 Numb ... ; GSLDPD99178617
+p004| Dear Ms. Schaner:
+p004| .
+p004| 'Ibis letter is to advise you that we performed a keyboard search at the National
+p004| DNA Index System (NDIS). on January 7 t 20CI4 for data n:fcrenced above.
+p004| .
+p004| Enclosed is the match ~ort results for the above specimen, as provided by
+p004| SAIC. Tha'e were no matches. This profile will not be searched again.
+p004| Please contact me at (703) 632·830l ifyau have any questions or would like
+p004| additional iDformation.
+p004| Enclosure
+p004| Sincerely,
+p004| 91~M4--- ·
+p004| . Thoma F. Callaghan, PhD
+p004| Chief. CODIS Unit
+p004| NDIS Custodian
+p004| Laborataey Division .
+p004| atn 3!AII~J
+p004| i l,.
+p004| i '
+=== p005 [layer] ===
+p005| National Match Detail Report
+p005| Match Date: 01/0712004 15:57
+p005| Match ID: DC00000366ll
+p005| Tqet
+p005| COCBIOOOl
+p005| ~P~178617
+p005| KEYBOARD
+p005| Lowt
+p005| DlS135& ·
+p005| 15. 16
+p005| vWA
+p005| 11. J9
+p005| FGA
+p005| 22,26
+p005| D8Sl179
+p005| 13. 14
+p005| D21Sll
+p005| 29,31.2
+p005| DliS.Sl
+p005| 11. 115
+p005| D,SS818
+p005| 10, 12
+p005| Dl3S317
+p005| ll. 13
+p005| ·-
+p005| ·-····
+p005| D7S820
+p005| 12+
+p005| Dl6SS39
+p005| 11+
+p005| nlOl
+p005| 7, 9
+p005| TPOX
+p005| a
+p005| CSFlPO
+p005| 12.+
+p005| Sourcem:
+p005| N/A
+p005| Partial Praftle:
+p005| No
+p005| Diaporition:
+p005| IDvcatiptive lllfonnatian
+p005| .nveat. Aided:
+p005| 0
+p005| Matcb Summary:
+p005| Total Candidatu:
+p005| 0
+p005| Matcb Details:
+p005| March Strinpau:y: Nat a·matcb
+p005| Sean:h Pragrm;.: Sean::hcr
+p005| Minimmn numbw of loci requiJ~ to report a match: I 0
+p005| Jnc:lude Canclidate ..-cnn.na that match on aU lnat 0 loci.
+p005| Ma:-.imum nllmber of candidates ta retum from aearc:h: D
+p005| ·-
+p005| Index
+p005| Total Searched
+p005| Forensic: ST1t
+p005| :
+p005| 79.02]
+p005| Offender STR.
+p005| 1,,94,279
+p005| Totals
+p005| 1,673,300
+p005| Printed 'Dy: JOHN J. BEHtJlll ~:~n 01/07/2004
+p005| 170"d
+p005| sroL-£t6-o~:XBj
+p005| Snn:bcr Ver 5.7
+p005| ffif1 31--!I~J
+=== p006 [layer] ===
+p006| Target
+p006| COCBI0003
+p006| GSLDPD99178617
+p006| KEYBOARD
+p006| Loeue
+p006| D3S13S8
+p006| 1.5, lli
+p006| vWA
+p006| 18, 19
+p006| FGA
+p006| 22.26
+p006| DISll?J
+p006| 13, 14
+p006| D21Sll
+p006| 29.31.2
+p006| D11S51
+p006| 11. 16
+p006| DSSI18
+p006| 10, 12
+p006| 0139317
+p006| n. ll
+p006| D7S820
+p006| 12
+p006| Dl6S'3'
+p006| ll
+p006| THO I
+p006| 7,'
+p006| TPOX
+p006| 8
+p006| CSFlPO
+p006| 12
+p006| Soun:c ID~
+p006| NIA
+p006| Partial Profile!
+p006| No
+p006| Di~Oiitian:
+p006| Inveatisative Information
+p006| nvest. Aided:
+p006| 0
+p006| Match Summary:
+p006| Total Candidates:
+p006| Match Detalb:
+p006| M&tcb $trinpacy: Nat a match
+p006| Search~: Sfarcher .
+p006| 0
+p006| National Match Detail Report
+p006| Match Date: 01/07/2004 16:04
+p006| Match ID: DC0000036612
+p006| ·······-
+p006| ·-
+p006| Minimum numller of loci ~uind to IWJ'ort a match: 10
+p006| Include Candidate apec:irnent that matc:h 011 all but 0 loc:t.
+p006| Maximum numb« of CMdidatcs tct rwmm from se~rch; 0
+p006| Index
+p006| Total Searched
+p006| Forensic:STR
+p006| ,,t02l
+p006| Offilndcr STll
+p006| 1,594,279
+p006| Totala
+p006| 1,673.300
+p006| Printed by: JOHN J. BEHUN an 01/0712004
+p006| 90"d
+p006| StoL-£!6-0C:L:XBj
+p006| San;hur Vcr 5. i
+p006| atn 3WI?JJ
+p006| r
+p006| I
+p006| '

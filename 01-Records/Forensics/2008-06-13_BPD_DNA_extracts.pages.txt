@@ -1,0 +1,37 @@
+# DERIVED TEXT, NOT A SOURCE. Verify all names, sample IDs, chart labels, numbers and quotations against the PDF page image.
+# source file: 2008-06-13_BPD_DNA_extracts.pdf
+# source sha256: 734848b1dbd8cfdcb803d064db4fcb441df7441e92fb5804301c9c43ee323200
+# built: 2026-12-13 | pages: 1 | SOURCE_PDF
+# layer = embedded search layer. ocr = Tesseract on rendered pages. Graphics may have no legible OCR.
+=== p001 [layer] ===
+p001| TO:
+p001| FROM:
+p001| DATE:
+p001| REF:
+p001| BOULDER POLICE DEPARTMENT
+p001| DETECTIVE DMSION
+p001| MEMORANDUM
+p001| Andy Horita
+p001| Sergeant Trujillo
+p001| June 13,2008
+p001| DNA evidence
+p001| The DNA extract that you have requested for further testing has been located and pulled.
+p001| They are available for checkout from the Property and Evidence Section. The requested
+p001| two extract samples are contained with a sealed DNA packet that contains multiple
+p001| samples from various subjects. The packet was not opened to recover the two specific
+p001| DNA extracts you requested. This memorandum wil1 explain which item number
+p001| corresponds with the with requested DNA extract.
+p001| BPD item number
+p001| 62TET
+p001| 63TET
+p001| CBI number
+p001| 14L
+p001| 14M
+p001| Item description
+p001| DNA extract from right hand
+p001| fingernail clipping
+p001| DNA extract from left hand
+p001| fmgemail clipping
+p001| If you have further question please do not hesitate to call me.
+p001| IDA1 0~584
+p001| I

@@ -1,0 +1,210 @@
+# DERIVED TEXT, NOT A SOURCE. Verify all names, sample IDs, chart labels, numbers and quotations against the PDF page image.
+# source file: 2003-10-21_Bennett_questions_for_CBI.pdf
+# source sha256: 08bfe47b86bae1ff091829be21e3b869a5e091cd29cc99b93dbd2b56237d2d1f
+# built: 2026-12-13 | pages: 5 | SOURCE_PDF
+# layer = embedded search layer. ocr = Tesseract on rendered pages. Graphics may have no legible OCR.
+=== p001 [layer] ===
+p001| Memo
+p001| Date1
+p001| October21 , 2003
+p001| To:
+p001| ADA Bill Nagel
+p001| From:
+p001| Tom Bennett
+p001| RE:
+p001| Meeting with CBI Regarding DNA Evidence
+p001| CBI Case No. D96-4153
+p001| MEETING OBJECTIVE:
+p001| 1. To glean an in-depth and up to date understanding of the myriad ofDNA analyses
+p001| that has been conducted on evidentiary items submitted regarding the First Degree
+p001| Murder of JonBenet Ramsey.
+p001| 2.
+p001| Obtain information on the advancements in DNA Technology.
+p001| 3.
+p001| Determine if specific items of evidence should be re-submitted for DNA analysis.
+p001| 4.
+p001| Set forth future logistics of the continuing investigation and delegation of
+p001| assignments.
+p001| REASONS JUSTIFYING THE MEETING:
+p001| The sbeer volwne of evidentiary items submitted for analysis, creates confusion in
+p001| clearly understanding the specific conclusion of forensic testing conducted on the
+p001| items submitted. Literally hundreds of items have been submitted for DNA
+p001| analysis over a period of several years. New DNA technology exists that was not
+p001| available at the onset of the criminal investigation. The different DNA analysis
+p001| methods being applied to the evidence at different times, has given rise to the
+p001| question of value of the first DNA testing applied to the evidence submitted.
+p001| Confidential
+p001| Page 1
+p001| 10/2112003
+p001| IDA09..0320 I
+=== p002 [layer] ===
+p002| J
+p002| PROPOSED PARTICIPANTS:
+p002| NAME:
+p002| Ron Arndt
+p002| Joe Clayton
+p002| Kathy Dressel
+p002| KatyLabato
+p002| Greg Leberge
+p002| Pam Schaner
+p002| Sgt. Tom Trujillo
+p002| Officer Dave Spraggs
+p002| Ass't DA Bill Nagel
+p002| Inv. Andy Horita
+p002| Inv. Tom Bennett
+p002| AGENCY:
+p002| CBI
+p002| CBI
+p002| Formerly of CBI
+p002| CBI
+p002| Denver PD Crime Lab
+p002| CODIS Administrator
+p002| Boulder Police Dept.
+p002| Boulder Police Dept.
+p002| Boulder DA Office
+p002| Boulder DA Office
+p002| Boulder DA Office
+p002| Additionally, any other analyst of the Colorado Bureau of Investigation who has
+p002| information they wish to share with this project.
+p002| TOPICS FOR DISCUSSION:
+p002| • A Review of the Polymerase Chain Reaction (PCR) format used in the initial
+p002| examination of evidence submitted.
+p002| • Review of the Short Tandem Repeat (STR) format currently utilized in the
+p002| examination process.
+p002| •
+p002| Explanation of the process of examining the article, specifically the clothing
+p002| articles, that bear DNA evidence.
+p002| •
+p002| Explanation of how the actual stain or DNA sample is obtained for the
+p002| examination process.
+p002| •
+p002| A systematic review of the evidentiary items submitted thus far coupled with the
+p002| method of the examination performed.
+p002| •
+p002| Concerns of the CBI regarding the on-going investigation and requests for
+p002| additional DNA analysis.
+p002| SPECIFIC CONCERNS:
+p002| Explanation of the DNA examination process used and the examination results of the
+p002| following items.
+p002| Confidential
+p002| Page2
+p002| 10/21/2003
+p002| IDA09~321I
+=== p003 [layer] ===
+p003| )
+p003| CBIITEMNo.
+p003| Celhnark I CBI Item# CMOl
+p003| Celhnark I CBI Item# CM02
+p003| Celhnark I CBI Item # CM03
+p003| CBI Item# 004
+p003| Cellmark I CBI Item #CM04
+p003| CBI Item# 005
+p003| Cellmark I CBI Item# CMOS
+p003| CBI Item # 006
+p003| CBI Item # 007
+p003| CBI Item# 7-2 Distal
+p003| CBI Item # 008
+p003| CBI Item# 010
+p003| CBI Item# 014
+p003| CBI Item# 015
+p003| CBI Item# 016
+p003| CBI Item# 017
+p003| CBI Item# 027
+p003| CBIItem # 166
+p003| CBI Item # 178
+p003| CBI Items# 317,397, 398,399,
+p003| 400,401,402,403
+p003| CBI Item # 404
+p003| CBI Item # 405
+p003| ITEM DESCRIPTION
+p003| Right Fingernail Scrapings
+p003| Left Fingernail Scrapings
+p003| DNA Extract from Victim's Panties
+p003| Trace Evidence from the neck ligature.
+p003| Pubic Hair found on white blanket.
+p003| White long sleeve knit shirt.
+p003| Head hair from white blanket
+p003| White long underwear- bottoms
+p003| "Wednesday'' white floral panties
+p003| "Wednesday'' white floral panties
+p003| Ligature with wooden stick
+p003| Trace evidence from victim's vagina
+p003| Victim Sexual Assault Kit
+p003| Black Duct Tape
+p003| White Blanket wl Debris
+p003| Pink Barbie Nightgown
+p003| Broken section of paint brush
+p003| White cord from victim's right wrist
+p003| Blue suitcase with book, sham and duvet
+p003| JonBenet Underwear from various areas
+p003| Barbie Doll from front victim's front yard
+p003| Barbie Doll from victim's front yard
+p003| Explanation of any other item examined for the presence of DNA that the analyst
+p003| believes should be addressed.
+p003| CONCERNS:
+p003| Should any of the above listed items - or any other item, examined with the PCR
+p003| format be re-submitted for examination through the STR process?
+p003| Was the waistband of the panties (CBI item# 007) and the long underwear (CBI Item
+p003| # 006) examined for the presence of DNA? A theory exists that the petpetrator may
+p003| have pulled down these garments prior to murder and re-clothed the victim following
+p003| her death.
+p003| What other areas of the clothing, do you believe should be examined for the presence
+p003| of DNA?
+p003| Were the knots of the either ligature (CBI Item# 008 and 166) examined for DNA?
+p003| Explain the process used in examining this type of ligature for DNA analysis.
+p003| Confidential
+p003| Page3
+p003| 1012112003
+p003| IDA09-0322 I
+=== p004 [layer] ===
+p004| In your expert opinion, are there any persons that cannot be eliminated as a depositor
+p004| of the foreign DNA found on the victim's panties (CBI Item# 7-2 Distal)?
+p004| In your expert opinion, what is the significance that foreign DNA was found on CBI
+p004| Item# 7-2 Distal (panties) and not on the body of the victim?
+p004| In general terms, what percentages of cases results in foreign DNA being found on
+p004| the victim's clothing and not on her body?
+p004| In general terms, what percentages of cases reveals foreign DNA being found on the
+p004| victim's body but not on the victim's clothing?
+p004| In general terms, what percentage of cases reveals foreign DNA being found on both
+p004| the victim's body and clothing?
+p004| What can your lab do to provide a solid tenth marker from CBI Item# 7-2 Distal
+p004| (Panties)?
+p004| Would destructive testing be beneficial in this process?
+p004| Who should perform the destructive testing? What sample is most likely to provide a
+p004| 1oth marker?
+p004| Do you have any information on the Texas DNA laboratory that has claimed their
+p004| process of analysis can reveal the race ofthe depositor?
+p004| Explain what you know about the access to the military DNA database.
+p004| POINT OF PRODUCTION:
+p004| Describe the factual basis for the theory that the source of DNA on CBI Item# 7-2
+p004| Distal (Panties) is from the point of production.
+p004| If CBI Item# 7-2 (Panties) were laundered, how would that fact effect the
+p004| examination for DNA?
+p004| Have all of the other underwear associated with JonBenet been examined for the
+p004| presence of DNA?
+p004| Do any of the examinations reveal the presence of DNA matching the DNA found in
+p004| CBI Item# 7-2 Distal (Panties?)?
+p004| Confidential
+p004| Page4
+p004| 10/21/2003
+p004| IDA09.{)323I
+=== p005 [layer] ===
+p005| QUESTIONS:
+p005| Are portions of the stains utilized for DNA testing, still available for further analysis?
+p005| Describe the stains.
+p005| Are any stains available for DNA testing that were not analyzed in the initial
+p005| processes?
+p005| What exactly is the foreign DNA found on CBI Item# 7-2 Distal (Panties) being
+p005| compared to presently?
+p005| What are the DNA Teclmology Projections for the near future?
+p005| Explain the projected growth of the CODIS database.
+p005| Do you anticipate DNA laboratory procedures to become largely automated and/or
+p005| computerized databases to be the norm?
+p005| Are new forms of DNA analysis on the horizon? How will these new methods of
+p005| DNA analysis, affect this case. Whether in a positive or negative format?
+p005| Are there current court rulings that have a negative impact on the scientific
+p005| evidentiary value ofDNA Testing?
+p005| Confidential
+p005| PageS
+p005| 10/21/2003
+p005| IDA09~324I

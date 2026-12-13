@@ -1,0 +1,14 @@
+bpd_id,packet_as_printed,police_cbi_item,report_item,material_or_parent,lab_outcome,comparison_profile,police_source_p1,lab_source,lab_inventory_page,lab_result_page,notes
+62TET,,14L,14L,right hand fingernail extract,not_analyzed_insufficient_sample,,2008-06-13_BPD_DNA_extracts.pdf,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,Memo states that police did not open the sealed packet to recover these extracts.
+63TET,,14M,14M,left hand fingernail extract,not_analyzed_insufficient_sample,,2008-06-13_BPD_DNA_extracts.pdf,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,Memo states that police did not open the sealed packet to recover these extracts.
+244TET,1/38,587,587,buccal swab extract,no_match,GSLDPD99178617,2008-05-16_BPD_serology_packets_REDACTED.pdf,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,
+244TET,2/38,618,618,buccal swab extract,no_match,GSLDPD99178617,2008-05-16_BPD_serology_packets_REDACTED.pdf,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,
+244TET,3/38,512,512,buccal swab extract,no_match,GSLDPD99178617,2008-05-16_BPD_serology_packets_REDACTED.pdf,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,
+244TET,4/48,548,548,buccal swab extract,no_match,GSLDPD99178617,2008-05-16_BPD_serology_packets_REDACTED.pdf,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,Memo describes 38 envelopes but prints 4/48.
+244TET,5/38,390,390A-2,bloodstain standard extract,no_match,GSLDPD99178617,2008-05-16_BPD_serology_packets_REDACTED.pdf,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,Possible correspondence only. Police list 390 without the suffix. The outcome applies to 390A-2.
+,,,653-1,buccal swabs,no_match,GSLDPD99178617,,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,Page 2 lists samples from 653 in DNA Packet G.
+,,,654-1,head hair packet,no_match,GSLDPD99178617,,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,Page 2 lists samples from 654 in DNA Packet G.
+,,,655-1,buccal swabs,no_match,GSLDPD99178617,,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,Page 2 lists samples from 655 in DNA Packet G.
+,,,656C-1,DNA pack (item 656),no_match,GSLDPD99178617,,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,Page 2 lists samples from 656C in DNA Packet G.
+,,,656A,DNA pack (item 656),not_analyzed_reason_unspecified,,,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,
+,,,656B,DNA pack (item 656),not_analyzed_reason_unspecified,,,2008-06-26_CBI_Biological_Sciences_REDACTED.pdf,1,2,

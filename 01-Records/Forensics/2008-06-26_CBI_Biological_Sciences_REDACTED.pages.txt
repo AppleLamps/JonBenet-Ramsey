@@ -1,0 +1,90 @@
+# DERIVED TEXT, NOT A SOURCE. Verify all names, sample IDs, chart labels, numbers and quotations against the PDF page image.
+# source file: 2008-06-26_CBI_Biological_Sciences_REDACTED.pdf
+# source sha256: 00a596a5133e64d429c2141cfbb217b63371c7959af7e19b3d42a3e9d2749edf
+# built: 2026-12-13 | pages: 3 | REDACTED_COPY
+# layer = embedded search layer. ocr = Tesseract on rendered pages. Graphics may have no legible OCR.
+=== p001 [ocr, redacted image] ===
+p001| RECELVED JUL 7 7008
+p001| COLORADO BUREAU OF INVESTIGATION
+p001| Denver Lab Montrose Lab Pueblo Lab Northem Lab Annex Durango Lab Annex
+p001| 690 Kipling St 301S Nevada Ave 3416 N Elizabeth St P.O, Box 410 160 Rockpolnt Drive,
+p001| Denver, CO 80215 Montrose,CO 81401  Pueblo,CO81008 Greeley, CO 80832 Suite B
+p001| (303) 238-4303 (970) 249-8621 (719) 642-1133 (970) 392-4620 Durango, CO 81301
+p001| Robert C. Cantwell FAX (303) 239-9859 FAX (970) 249-6308 FAX (719) 542-6411 FAX (970) 336-7258 (970) 375-1646 An ASCLO/LAB
+p001| Director FAX (970) 537-1619 Accredited Laboratory
+p001| since 2003
+p001| Peter B. Mang
+p001| Deputy Director
+p001| Forensic Laboratory Examination Report
+p001| LabCase#: 096-4153 Agency Case #: DA96-21871
+p001| Agency: D A 20TH JUDICIAL DISTRICT - Investigated by: Andy Horita
+p001| BOULDER COUNTY Submitted by: Andy Horita
+p001| Date of Submission: May 2, 2008, May 16, 2008, June Date Reported: June 26, 2008
+p001| 13, 2008, June 23, 2008
+p001| Reporting Section: Biological Sciences Offense Code: 0999
+p001| Nature of Offense: HOMICIDE
+p001| | Item #: Description of Evidence:
+p001| | Item 653 buccal swabs from
+p001| | Item 654 Head hair packe’
+p001| Item 655 buccal swabs fro’ —_
+p001| Item 656 DNA pack containing 217TET _
+p001| Container DNA A DNA Packet A
+p001| Item 512 extract of buccal swab iii
+p001| Container DNA B DNA Packet B
+p001| item 548 extract of buccal swab - iii
+p001| : Container DNA C DNA Packet C
+p001| item 587 extract of buccal SW) - I
+p001| | Container DNA D DNA Packet D __ i
+p001| { item 390A-2 extract of bloodstain stand
+p001| | Container DNA E DNA Packet E
+p001| | __tem618 extract of buccal swab - [Inn
+p001| | Container DNA F | DNA Packet F i
+p001| | Item 14L | extract of right hand fingernail clippings - JonBenet Ramsey ; j
+p001| i item 14M extract of left hand fingernail clippings - JonBenet Ramsey _ |
+p001| Results/Opinions and Interpretations:
+=== p002 [layer] ===
+p002| CBI Forensic Laboratory Report:
+p002| Lab Case#:
+p002| D964153
+p002| Reporting Section: Biological Sciences
+p002| Date of Report:
+p002| June 26, 2008
+p002| Date of Release: June 26, 2008
+p002| Samples collected from items 653, 654, 655 and 656C were placed in DNA Packet G.
+p002| Items 656A, 6568: Not Analyzed.
+p002| DNA analysis was conducted on Items 390A-2, 512, 548, 587, 618, 653-1, 654-1, 655-1 and 656C-1 at the Profiler
+p002| Plus and COfller loci.
+p002| The DNA profiles developed from Items 390A-2, 512, 548, 587, 618, 653·1 , 654-1 , 655-1 and 656C-1 did not match
+p002| the DNA profile developed by Denver PO (GSLDPD99178617).
+p002| Items 14l and 14M: Not Analyzed due to insufficient sample remaining.
+p002| Evidence Disposition:
+p002| The DNA packet containing the Items submitted for DNA analysis and the extracted DNA may be preserved frozen
+p002| at the CBI Laboratory for up to one year from the original submittal date. All other items will be retum.ed to the
+p002| submitting agency.
+p002| Remarks:
+p002| DNA (deoxyribonucleic acid) analysis utilizes polymerase chain reaction technology (PCR) to analyze short tandem
+p002| repeats (STRs). It may also be used to analyze 5TRs on theY chromosome (Y5TRs).
+p002| For partial profiles, only the loci used in the statistical calculation are listed. The remaining loci were either
+p002| inconclusive or provided no results. Statistically inconclusive loci may still be used for interpretation purposes.
+p002| Amelogenin is not utilized In statistical calculations.
+p002| Applied Biosystems Profiler Plus/COfilerm Amelogenin, C5F1PO, 0135317, D165539, 018S51, D21511,
+p002| D3S1358, 055818, 075820, 0851179, FGA, TH01, TPOX, and vWA
+p002| Examined by:
+p002| Page2
+p002| JDA10~591J
+=== p003 [layer] ===
+p003| )
+p003| ·est ForensiC LabOratory Repo·rt:
+p003| SHeri L. MUrphy
+p003| Laboratory Agent/Criminalist
+p003| Biological Sciences
+p003| SLM/slm
+p003| Page3
+p003| Lao Case '#: 0964'153
+p003| Reporting Section:
+p003| Biological Sciences
+p003| Date of Report:
+p003| June 26, 2008
+p003| Date of Release:
+p003| June 26, 2008
+p003| IDA10.0692I

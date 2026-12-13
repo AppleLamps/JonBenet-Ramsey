@@ -22,3 +22,7 @@ Secondary items, including contemporaneous reporting and source citations, are i
 - [Colorado Springs newspaper search](02-Media/1996_Colorado_Springs_newspaper_search.md) documents a separate case and the limits of the 1996 archive search. No link to the Boulder cases was established.
 
 The [source manifest](MANIFEST_sources_2026-12-13.csv) lists the records behind these notes. Existing reports and scans remain in their original folders.
+
+## Laboratory and court records added December 13, 2026
+
+The [records guide](01-Records/2026-12-13_records_guide.md) traces the fingernail extracts, the January 2004 FBI search and the June 2008 CBI comparisons. It also indexes the 99-page Bode packet and three court records. See the [evidence table](01-Records/Forensics/2008_evidence_crosswalk.csv) for police and laboratory item numbers and the [acquisition manifest](MANIFEST_records_2026-12-13.csv) for sources and file hashes.

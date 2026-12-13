@@ -1,0 +1,1134 @@
+# DERIVED TEXT, NOT A SOURCE. Verify all names, sample IDs, chart labels, numbers and quotations against the PDF page image.
+# source file: 2008_Bode_2S07-101_lab_packet.pdf
+# source sha256: 35e44920375dae16b1533e96c345fe95a4958cdb2285f8dda7ba61208ded3238
+# built: 2026-12-13 | pages: 99 | SOURCE_PDF
+# layer = embedded search layer. ocr = Tesseract on rendered pages. Graphics may have no legible OCR.
+=== p001 [ocr] ===
+p001| 30 Bile Cwy
+p001| Inventory Case Notes
+p001| Bode Technology, Inc.
+p001| Case Number: 2807-101-04 Date: 01-18-08 Analyst: AMS
+p001| OUTER PACKAGING: Plastic bag- previously opened by ALW on 12-3-07
+p001| CONTAINS: 6x items- see below for details
+p001| 2807-101-04A: 1x Plastic bag sealed with evidence tape/clear tape w/ stapled;
+p001| labeled in part “waist band from original item of evidence”,
+p001| CONTAINS: 1x white envelope sealed with evidence tape labeled in part “panty waistband”
+p001| CONTAINS: 1x plastic bag previously opened by ALW on 12-3-07; labeled in part “waistband”
+p001| item was stapled to inside of white envelope; removed from staples
+p001| (not processed at this time)
+p001| 2S07-101-04B: 1x plastic bag sealed with evidence tape/clear tape/heat seal; no label
+p001| CONTAINS: 1x pair of underwear wrapper in tissue paper
+p001| (not processed at this time)
+p001| 2807-101-04C: 1x plastic bag sealed with evidence tape/yellow tape/heat seal; labeled in part “96-21871"
+p001| CONTAINS: 1x plastic bag sealed with evidence tape/ heat seal; labeled in part “D96-4153 #7"
+p001| CONTAINS: 1x brown bag previously opened by ALW on 12-3-07;
+p001| jabeled in part “underwear white w/flower print”
+p001| Item empty- no further processing
+p001| 1x brown box- empty/no labeling; not assigned Bode item #
+p001| 1x brown paper- empty; not assigned Bode item #
+p001| NOTES:
+p001| items were opened to examine packaging seals/ contents; no testing occurred at this time.
+p001| See photodocumentation for additional details on description of evidence
+=== p002 [ocr] ===
+p002| Inventory Case Notes
+p002| Bode Technology, Inc.
+p002| Case Number: 2S07-101 Date: 02-04-08 Analyst: AMJ
+p002| OUTER PACKAGING: Fed Ex Envelope sealed with evidence tape
+p002| CONTAINS: Manila envelope not sealed but clasp closed; labeled “P96-21871”"
+p002| CONTAINS: Manila envelope sealed with evidence tape; labeled “crotch cutting from item#21TET’™
+p002| CONTAINS: Heat seal bag sealed with heat seal/date/initials
+p002| CONTAINS: 1x piece of cloth with floral print; part of the cloth is double layers; some red/brown staining
+p002| present
+p002| 2S07-101-06
+p002| QUANTITY QUANTITY
+p002| BODE ITEM NAME SUBMITTED ANALYST NOTES CONSUMED
+p002| 7 * _ Cutfrom top layer beginning at one edge; staining 2
+p002| 2807-101-06A1 1 avoided tem
+p002| 2507-101-06A2 4 o Cut from top layer edge opposite -06A1; staining tom?
+p002| avoided
+p002| 2807-101-06A3 1 * Cut from bottom layer edge similar to -06A1; staining tom?
+p002| avoided
+p002| NOTES:
+p002| See photodocumentation for additional details on description of evidence
+p002| Page 1 of 1 &,
+p002| g Document: BTF00245 - Inventory Notes w/out Serology (CCW WS)
+p002| : Revision: 2 a
+p002| gZ Effective: Wednesday, January 30, 2008 2:06:20 PM. ‘
+p002| &
+p002| Bo
+p002| b0s0-Liwa
+=== p003 [ocr] ===
+p003| QIAGEN: Procedure C
+p003| Extraction Worksheet
+p003| Page 1 of 1
+p003| ITEM SOURCE LOT NUMBER
+p003| ATL. QIAGEN VLA S2140
+p003| Proteinase K (20mg/ml|) INVITROGEN BUS
+p003| AL QIAGEN 1271131937
+p003| Carrier RNA BODE OMSOSLACL-1
+p003| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p004 [ocr] ===
+p004| $on02d cw
+p004| Zoso-t1WG)
+p004| sodeQuant LCN Sample Sheet & Plate Set-up Analyst AMJ Date: 2/6/2008
+p004| Protocol: BT 00241 ~
+p004| CASE #: —2S08-002,2807-055, 2S07-101, 205-167, 2508-015
+p004| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p005 [ocr] ===
+p005| BODEQUANT LCN QUANT
+p005| TRAY ID: LCN_020608AMJ ~ Analyst: AMS
+p005| CASE #: 2508-002, 2507-055, 2507-101, 2505-167, 2508-015 Date: 02/06/08
+p005| BODEQUANT LCN STANDARD CURVE] >
+p005| 35
+p005| y = -3.3806x + 17.785
+p005| = R? = 0.9996
+p005| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p006 [ocr] ===
+p006| BODEQUANT LCN QUANT
+p006| ® traf Lon, o205080M
+p006| CASE#: 2S08-002, 2507-055, 2S07-101, 2805-167, 2808-018
+p006| Analyst; —  AMJ
+p006| Date: 02/06/08
+p006| Y¥éliow:. Concentration = Zero; Below limit of detection of assay.
+p006| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p007 [ocr] ===
+p007| Microcon Purification of DNA Extracts
+p007| Item Source Lot#
+p007| Microcon-100 Amicon RIMNTI SDH
+p007| TE-4 Buffer BODE Os 2707 Me
+p007| Approximate Volume | Approximate Final
+p007| Tube # Sample Recovered (ul) Votume (ul) Comments
+p007| 2807-101-06A1,
+p007| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p008 [ocr] ===
+p008| °
+p008| AmpF/ STR Identifiler
+p008| Amplification Worksheet (251 Volume Reaction)
+p008| Page 2 of 2
+p008| Protocol: BT 00429
+p008| AMPLIFICATION NOTES;
+p008| CASE# 2S05-167-AMP 17
+p008| “Sample Number of {Final Vol
+p008| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p009 [ocr] ===
+p009| °
+p009| AmpF/ STR Identifiler
+p009| Amplification Worksheet (25p! Volume Reaction)
+p009| Page 1 of 2
+p009| See amplification notes for reagents, lot numbers, and pipettor numbers
+p009| Tray Sample
+p009| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p010 [ocr] ===
+p010| Loso-b bv)
+p010| $0¢0£0 Only
+p010| 0}
+p010| Inventory Case Notes
+p010| Bade Technology, Inc.
+p010| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p011 [ocr] ===
+p011| QIAGEN: Procedure C
+p011| Extraction Worksheet i
+p011| Page 1 of 1 |
+p011| ITEM SOURCE LOT NUMBER H
+p011| ATL QIAGEN (213210 |
+p011| Proteinase K (20mg/ml) Invitrogen Bas {
+p011| AL QIAGEN (DAA '
+p011| Carrier RNA BODE OVsogL Me
+p011| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p012 [ocr] ===
+p012| 66ro- L1G]
+p012| 2 Zowr10 BAY
+p012| BodeQuant LCN Sample Sheet & Plate Set-up
+p012| Protocol: BT 00241
+p012| CASE #;
+p012| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p013 [ocr] ===
+p013| BODEQUANT LCN QUANT
+p013| TRAY ID: LCN_022908AMJ Analyst:
+p013| Date: 2/20/2008
+p013| |BODEQUANT LCN STANDARD CURVE] ©
+p013| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p014 [ocr] ===
+p014| BODEQUANT LCN quan ®
+p014| Tray ID:
+p014| Analyst:
+p014| Date:
+p014| Yellow: Concentration = Zero; Below limit of detection of assay.
+p014| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p015 [ocr] ===
+p015| ® @
+p015| AmpF/ STR Identifiler
+p015| Amplification Worksheet (25! Volume Reaction)
+p015| Page 1 of 1
+p015| See amplification notes for reagents, lot numbers, and pipettor numbers ,
+p015| Tray Sample
+p015| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p016 [ocr] ===
+p016| Microcon Purification of DNA Extracts
+p016| item Source Lot #
+p016| Microcon-100 Amicon 2IPV2 229
+p016| TE Buffer BODE 14790 7LMO
+p016| Approximate Volume | Approximate Final
+p016| Tube # Sample Recovered (ul) Volume (ul) Comments
+p016| 1 2807-101-05A1 7) 20
+p016| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p017 [ocr] ===
+p017| AmpF/ STR Identifiler
+p017| Amplification Worksheet (25p! Volume Reaction)
+p017| Page 1 of 4
+p017| See amplification notes for reagents. lot numbers, and pipettor numbers
+p017| Tray Samole
+p017| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p018 [ocr] ===
+p018| ‘Sy Applied
+p018| AS Bibeystems
+p018| GeneMapper ID v3.2
+p018| 6 ant cones 2507.40 snus
+p018| Samplo Fite Sample Name
+p018| 1_020808-AMJ1,_ F02_2S07-101-RB1.1_12.fsa 2S07-101-RB1.4
+p018| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p019 [ocr] ===
+p019| ASABE
+p019| A Biosystems GMID11_020808-AMJ1_2S07-101_AMJ_lI
+p019| SeneMapper ID v3.2
+p019| ample File Sample Namo
+p019| 1_020808-AMJ1_F01_2S07-101-RB1.1_11.fs2 2S07-101-RB1.1
+p019| 70 140 240 280 . 360 420
+p019| 100+:
+p019| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p020 [ocr] ===
+p020| BS Bekystems
+p020| @ GMID11_020808-AMJ1_2S07-1 oa i
+p020| SeneMapper ID v3.2
+p020| ample Filo Sample Neme
+p020| 1.020808-AMJ1_H02_2S07-101-NEG1_16.fsa 2$07-101-NEG1
+p020| 70 140 210 260 350 420
+p020| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p021 [ocr] ===
+p021| ‘<y. Applied
+p021| BS. depict as
+p021| 3eneMapper ID v3.2
+p021| e@ GMID11_020808-AMJ1_2S07-101 rr.)
+p021| ample Filo Sample Name
+p021| 1.020808-AMJ1_H01_2S07-101-NEG1 15.fsa 2507-101-NEG1
+p021| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p022 [ocr] ===
+p022| && Applied
+p022| <2 Biosystems GMID11_020808-AMJ1_2S07-101_AMJ_I
+p022| GeneMapper ID v3.2
+p022| jample File. Sample Namo.
+p022| 4_020808-AMJ1_G02_2S07-101-POS1_14.fsa 2S07-101-POS1
+p022| 70 140 210 280 350 420
+p022| 3200
+p022| 0 AA i h
+p022| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p023 [ocr] ===
+p023| ASR. Applied
+p023| BSS BEES ons
+p023| GeneMapper ID v3.2
+p023| @ GMID11_020808-AMJ1. -2so7-101_am aD
+p023| Sample File le Name
+p023| 1,.020808-AMJ1,_G01_2S07-101-POS1, 13.fsa 2807-101-POS1
+p023| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p024 [ocr] ===
+p024| ‘<2. Applied
+p024| BS Biosystems e GMID1 +_o2080s-amu1_2807-101_ams MD
+p024| SeneMapper !D v3.2
+p024| Sample File ‘Sample Name
+p024| 1_020808-AMJ1_G03_Ladder ID. 13.fsa Ladder ID.
+p024| No Sizing Data: 1_020808-AMJ1_G03_Ladder_ID_13.fsa
+p024| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p025 [ocr] ===
+p025| Ve Applied
+p025| ASS Bees ns
+p025| ‘SeneMapper ID v3.2
+p025| e@ can 14_020808-aMy1_2807-101 Ams QD
+p025| le File Sat Namo
+p025| 1_020808-AMJ1_HO3 Ladder ID_15.fsa Ladder ID
+p025| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p026 [ocr] ===
+p026| & Applied <
+p026| e mo1_o2080s.amst_2807-101_Aws_ MD
+p026| SeneMapper ID v3.2
+p026| ample File Sample Heme.
+p026| 4020808-AMJ1_G04_Ladder 1D_14.fsa Cadder_ ID
+p026| 210 420
+p026| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p027 [ocr] ===
+p027| BS BEE Stems
+p027| GeneMapper ID v3.2
+p027| e@ GMID11_020808-AMJ1_2S07-1 o ams >
+p027| jampte File = Sample Name.
+p027| ¥020808-AMJ1_ G04 Ladder ID. 14.fsa ‘Ladder (D
+p027| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p028 [ocr] ===
+p028| lied
+p028| AR AEE,
+p028| @ GMID11_020808-AMJ1_2S07-101_AMJ_ @
+p028| systems
+p028| GeneMapper ID v3.2
+p028| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p029 [ocr] ===
+p029| CE GMID Editing Sheet - 1D
+p029| Tray ID:020 $08 -find!
+p029| Analyst:
+p029| Aamo
+p029| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p030 [ocr] ===
+p030| Tray ID:
+p030| Analyst:
+p030| GMID Pi
+p030| CE GMID Editing Sheet - ID
+p030| 020808-AMJ1
+p030| LNM
+p030| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p031 [ocr] ===
+p031| CE Set-up Sheet
+p031| ‘2805-187 (AMP 17), 2507-101 (AMP 1), 2507-065 (AMP 1),
+p031| 2008-D03¥ (AMI? 7 veloudt)
+p031| TRAY ID: — 020806-AMJ1_— Amp. Tray:
+p031| Analyst: __aMy __——Date:_02.08.08
+p031| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p032 [ocr] ===
+p032| ‘<> Applied 6 &
+p032| ES Biosystems GMID11_030408-AMJ1_2S07-101_AMJ_I
+p032| ‘SeneMapper ID v3.2
+p032| ample File Sample Name
+p032| 1_030408-AMJ1 E06_2S07-101-RB2.1_10.fsa 2S07-101-RB2.14
+p032| 105 178 245 315 385 485
+p032| 16 .
+p032| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p033 [ocr] ===
+p033| ASS BEE ySems
+p033| ® GMID11_030408-AMJ1_2S07-101_AMJ_I #&
+p033| GeneMapper ID v3.2
+p033| ‘ample Fil ‘Sample Name
+p033| 1030408-AMJ1_E05_2S07-101-RB2.1_09.fsa 2S07-101-RB2.1
+p033| 105 175 245 315 365 485
+p033| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p034 [ocr] ===
+p034| é 7
+p034| Applied
+p034| AS Biobystems @ GMID1 +_osoaoe.amt_2807-101,am)
+p034| SeneMapper ID v3.2
+p034| ample File ‘Sample Namo : :
+p034| 1_030408-AMJ1_G05_2S07-101-NEG2_13.fsa 2$07-101-NEG2 be
+p034| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p035 [ocr] ===
+p035| \> Applied
+p035| | AS Applstns
+p035| SeneMapper ID v3.2
+p035| e GMID1 1 oso4oe.ams1_2507-101_am aD
+p035| 0
+p035| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p036 [ocr] ===
+p036| BS Be8/Sems
+p036| SeneMapper ID v3.2
+p036| @ cunt _oso4oe-am_2807-101 amy
+p036| L
+p036| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p037 [ocr] ===
+p037| t
+p037| BS Be Sees
+p037| GeneMapper ID v3.2
+p037| @ Gauri osome-aut fesorsitn Aut OO
+p037| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p038 [ocr] ===
+p038| ASS Bee Sams
+p038| @ cot _oso4os-ant_2807-101_anu_ aD
+p038| * GeneMapper ID v3.2
+p038| jample Fite ‘Semple Name
+p038| 1, 030408-AMJ1_H06 Ladder_|D_16.isa Ladder ID
+p038| 70 140 210 280 360 420
+p038| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p039 [ocr] ===
+p039| (se, Applied r )
+p039| AS Bibeystems @ GMID11_030408-AMJ1_2S07-101_AMJ_I
+p039| GeneMapper ID v3.2 .
+p039| jample File ‘Sample Namo.
+p039| 1030408-AMJ1_HO5 Ladder ID_15.fsa Ladder ID
+p039| 70 140 210 280 350 420
+p039| 800. y
+p039| ; LAL I
+p039| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p040 [ocr] ===
+p040| Tray 1D:0 3040% - fv) /
+p040| Analyst &mN>
+p040| GMID Panel: Identifiler_v1
+p040| CE GMID Editing Sheet —ID
+p040| Shipment or Case #: 2801-1
+p040| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p041 [ocr] ===
+p041| Tray ID:
+p041| Analyst:
+p041| GMID Panel: Identifiler_v1
+p041| CE GMID Editing Sheet — 1D
+p041| 0704 0% -—Avws \
+p041| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p042 [ocr] ===
+p042| 6990-11)
+p042| CE Set-up Sheet
+p042| TRAY (0: _030408-AMJ1
+p042| Amp. Tray: 2804-114 (AMP $5 and 16), 2507-101 (AMP 2)
+p042| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p043 [ocr] ===
+p043| t
+p043| Ve Applied
+p043| BD BEES ems
+p043| SeneMapper ID v3.2
+p043| e cmip10_og0s0e-aNut_2s07-101_aMs gD
+p043| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p044 [ocr] ===
+p044| BS Applied ®
+p044| @ Biosystems GMID10_030508-AMJ1_2S07-101_AMdJ_!
+p044| SeneMapper ID v3.2
+p044| j ample File Sample Name
+p044| 4030508-AMJ1_F01,2S07-101-POS2_11.fsa 2507-101-POSZ,
+p044| 105 175 245 315 385 465
+p044| 2400.
+p044| 0 Lh Lt
+p044| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p045 [ocr] ===
+p045| ye Applied
+p045| AS Biosystems @ @mioto_psosce-auast_2507-101 aus
+p045| GeneMapper ID v3.2
+p045| Sample Name_
+p045| 1030508-AMJ1_G02_Ladder_ID_14.fsa Ladder ID
+p045| 70 140 210 280 360 420
+p045| 800- ;
+p045| Eas all ALU L Aaddduadsa allah
+p045| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p046 [ocr] ===
+p046| AS BEE Stems
+p046| eneMapper ID v3.2
+p046| @ GMID10_030508-AMJ1_2S07-101 aw
+p046| le File Sample Name
+p046| 4030508-AMJ1_G01_Ladder ID_13.fsa Ladder ID
+p046| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p047 [ocr] ===
+p047| Tray ID: ©30 S08 -fro!
+p047| Analyst, #W>
+p047| GMID Panel: Identifiler_v1
+p047| CE GMID Editing Sheet — ID
+p047| Shipment or Case #: 2 $o7-fol
+p047| Date: 03 05-0 8
+p047| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p048 [ocr] ===
+p048| Tray ID: 030596 A}
+p048| Analyst:
+p048| GMID Panel: Identifiler_v1
+p048| CE GMID Editing Sheet — ID
+p048| Shipment or Case #: “255% ~ Co |
+p048| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p049 [ocr] ===
+p049| CE Set-up Sheet
+p049| TRAY (0: 030508-AMJ1 Amp. Tray: 2304-114 {AMP 15 and 18 reloads), 2907-101 (AMP 2 reoads) Analyst: AMS Date: __03-05-08
+p049| 4 2 2 4 & 2 2 2 2
+p049| TR TERBIS [Rare ink cag iene [Baar stone cory
+p049| alors ise
+p049| = FAPOSE |Siak (a3 ae Tai sia learn
+p049| 114 Tia Rate [Bian Bank [Biank [Blank [Geri
+p049| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p050 [ocr] ===
+p050| YS Applied
+p050| BS Bee ee ns
+p050| SeneMapper ID v3.2
+p050| @ GMID11_031908-AMJ 4_2807-101_aws aD
+p050| jample File
+p050| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p051 [ocr] ===
+p051| ‘> Applied
+p051| ASS Applic @ GMID11_031908-AMJ1_2S07-101 ra
+p051| SeneMapper ID v3.2
+p051| ample File Sample Namo
+p051| 1.031908-AMJ1_E01_2S07-101-RB2.2_09.fsa 2S07-101-RB2.2
+p051| 105 175 2s 315 385
+p051| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p052 [ocr] ===
+p052| BS Applied
+p052| @ camprt_csreoe-nust_po0rs01_ pai
+p052| Biosystems
+p052| “SeneMapper ID v3.2
+p052| ample File Name
+p052| 1.031908-AMJ1_G02_2S07-101-NEG3_14.fsa 2$07-101-NEG3_
+p052| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p053 [ocr] ===
+p053| Y=» Applied
+p053| BS Bee eems
+p053| ‘SeneMapper ID v3.2
+p053| e@ camo _cst908-amut_2s07-101_amy_ MD
+p053| ample File ‘Sample Name
+p053| 1.031908-AMJ1_G01_2S07-101-NEG3_13.fsa 2S07-101-NEG3
+p053| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p054 [ocr] ===
+p054| eneMapper ID v3.2
+p054| & Applied . r }
+p054| ‘52 Biosystems GMID11_031908-AMJ1_2S07-101_AMJ_I
+p054| File Sample Name,
+p054| 1_031908-AMJ1_F02_2S07-101-POS3_12.fsa S07-101-POS3
+p054| 105 175 245 315 385 455
+p054| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p055 [ocr] ===
+p055| (oe Applied
+p055| ASS Bese ns
+p055| SeneMapper ID v3.2
+p055| @ amg eatsoe-anrt_za07-io1_ams_MD
+p055| ample File = Samples Name
+p055| 1_031908-AMJ1_FO1_2S07-101-POS3_11.fsa 2807-101-
+p055| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p056 [ocr] ===
+p056| As tani r
+p056| =) Biosystems GMID11_031908-AMJ1_2807-101_AMJ_!
+p056| “eneMapper ID v3.2
+p056| jample File Sample Name
+p056| 1_031908-AMJ1_HO2 Ladder ID_16.fsa Ladder ID
+p056| 105 175 245 318 385
+p056| ‘ I
+p056| ° ALLL | WHAM
+p056| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p057 [ocr] ===
+p057| BS be Sems
+p057| @ Caachi (ose esor0n oan
+p057| eneMapper ID v3.2
+p057| ample File Sample Namo
+p057| 4.031908-AMJ1_H01 Ladder iD_15.fsa Ladder 1D
+p057| 70 140 210 280 . 350 420
+p057| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p058 [ocr] ===
+p058| Tray ID: 93/903 - Amy/
+p058| Analyst: Ams
+p058| GMID Panel: Identifiler_v1
+p058| CE GMID Editing Sheet - 1D
+p058| Shipmen'
+p058| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p059 [ocr] ===
+p059| Tray ID:
+p059| Analyst:
+p059| DB 1908-BHT |
+p059| ia
+p059| CE GMID Editing Sheet — 1D
+p059| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p060 [ocr] ===
+p060| CE Set-up Sheet
+p060| TRAY ID: —031908-AMJ1_ Amp. Tray: 2807-401 AMP 3 Analyst: __AMJ
+p060| 2
+p060| arioTaeT2 [Be
+p060| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p061 [ocr] ===
+p061| AR BehyStems
+p061| GeneMapper ID v3.2
+p061| @ GMIp1 5 aoROe AAT ge sn RE
+p061| jample Fite Sample Name
+p061| 7, 020808-AMJ1_E01_2507-101-06X1.1_09.fsa 2S07-101-06X1,1
+p061| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p062 [ocr] ===
+p062| AS Bppligd nas
+p062| GeneMapper ID v3.2
+p062| @ GMID11_020808-AMJ1_2S07-101 sD
+p062| Sample File ‘Sample Name
+p062| 4_020808-AMJ1_F02_ 2507-101-06X1.1_10.fsa 2S07-101-06X1.1
+p062| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p063 [ocr] ===
+p063| (2 Applied
+p063| AR, BEE Stems
+p063| SeneMapper ID v3.2
+p063| @ GMID1 + oosoeava_2s07-101 an) SOD
+p063| Sampie File Sample Name
+p063| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p064 [ocr] ===
+p064| L
+p064| 2 Applied
+p064| SS Bibbystems
+p064| ‘eneMapper ID v3.2
+p064| @ Cove ocsoe anata seater ua siiee
+p064| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p065 [ocr] ===
+p065| \@> Applied @ f i
+p065| KS Biosystems GMID11_030408-AMJ1_2S07-101_AMJ_| 7 9
+p065| SeneMapper ID v3.2
+p065| iample File Sample Name H
+p065| 4°030408-AMJT_D05_.2S07-101-08D1.1_07.fsa 2S07-101-05D1.1 \
+p065| 70 140 210 “280 380 420 |
+p065| 0. U doAd in $
+p065| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p066 [ocr] ===
+p066| | ARB Applic’ ns
+p066| “JeneMapper ID v3.2
+p066| ] GMID11_030408-AMJ1_2S07-1  )
+p066| jample File | Sample Name
+p066| 1.030408-AMJ1_D05_2S07-101-05D1.1_07.fsa [2S07-101-05D1.1
+p066| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p067 [ocr] ===
+p067| YS Applied
+p067| AS bpelise as
+p067| GeneMapper ID v3.2
+p067| @ GMID11_031908-AMJ1_2S07-1! oa
+p067| jample File | Sampie Name
+p067| 1031908-AMJ1_D01_2S07-101-05D1.2_07.fsa -2807-101-05D1.2
+p067| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p068 [ocr] ===
+p068| (<2, Applied
+p068| ASS Beso ns
+p068| GeneMapper ID v3.2
+p068| @ Gmio1 1_psteoe-aaut_2so7-t01_ams
+p068| Sample Fite Sample Name
+p068| 1_031908-AMJ1_D01, 2S07-101-05D1.2_07.fsa 2807-101-05D1.2
+p068| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p069 [ocr] ===
+p069| i> Applied @ c )
+p069| £ applied GMID11_031908-AMJ1_2S07-101_AMJ_I
+p069| ‘SeneMapper ID v3.2
+p069| Sample File Sample Namo
+p069| 4_031908-AMJ1_D02_2S07-101-05D1.2_08.fsa 2S07-101-05D1.2 yi
+p069| 105 175 245 315 388 i
+p069| 280:
+p069| 0. 4 ont
+p069| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p070 [ocr] ===
+p070| ie Appili
+p070| AS Bee liss ns
+p070| ‘SeneMapper ID v3.2
+p070| ] GMID1 «cato0e anus, 2607-101 AMO
+p070| Sample File. ie Name
+p070| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p071 [ocr] ===
+p071| Tue Mar 04,2008 06:01PM, EST
+p071| AS bepise e saad
+p071| SP Biosystems GMID11_030408-AMJ1_2S07-101_AMJ_1!
+p071| ‘SeneMapper ID v3.2
+p071| ample File Sample Name.
+p071| 1030408-AMJ1_C06_2S07-101-05C1.1_06.fsa 2S07-101-05C1.1
+p071| 105 175 245 318 385 455
+p071| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p072 [ocr] ===
+p072| ye» Applied
+p072| AS Biosystems
+p072| SeneMapper ID v3.2
+p072| @ GMID1 Te ee
+p072| amp Filo Sampio Namo
+p072| 4_030408-AMJ1_CO5_2S07-101-05C1.1_05.fsa 2$07-101-05C1.1
+p072| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p073 [ocr] ===
+p073| ; lied
+p073| ES Applied as
+p073| 3eneMapper ID v3.2
+p073| @ GMID1 1_0a1008-amy1_2s07-101_ami_ Me
+p073| jampie File Sample Namo
+p073| 1.031908-AMJ1_CO1_2S07-101-05C1.2 06.fsa 2S07-101-05C1.2
+p073| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p074 [ocr] ===
+p074| ASS Arsiss
+p074| ‘5 Biosystems GMID11_031908-AMJ1_2S07-101_AMJ_|D
+p074| eneMapper ID v3.2
+p074| sample File A Sample Namo.
+p074| 1.1.031908-AMJ1_CO1_2S07-101-05C1.2_05.fsa 2807-101-05C1.2
+p074| 105 175 245 316 385
+p074| 90:
+p074| ©. AL
+p074| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p075 [ocr] ===
+p075| (S Applied | @
+p075| AS Biosystems GMID11_031908-AMJ1_2S07-101_AMJ_ID
+p075| SeneMapper ID v3.2
+p075| iample File 7 Sample Name
+p075| 1031908-AMJ1_C02_2S07-101-05C1.2_ 06.fsa | 2S07-101-05C1.2
+p075| 485
+p075| H
+p075| t
+p075| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p076 [ocr] ===
+p076| ‘> Applied @
+p076| AS Biosystems @ GMID11_031908-AMJ1_2S07-101_AMJ_I
+p076| GeneMapper ID v3.2
+p076| Sample File Sample Name
+p076| [.1031908-AMJ1_C02_2S07-101-05C1.2_06.fsa 2807-101-05C1.2 ;
+p076| 105 175 245 315 365 455
+p076| 100
+p076| 0. | AA
+p076| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p077 [ocr] ===
+p077| ¥&3. Applied
+p077| ES Bibbystems e GMID1 5 Oma Seema Au A
+p077| GeneMapper ID v3.2
+p077| File Sample Name
+p077| 1.030408-AMJ1_ B06_2S07-101-05B1.1_04.fsa 2807-101-05B1.1
+p077| No Sizing Data: 1_030408-AMJ1_B06_2S07-101-0581.1_04.fsa
+p077| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p078 [ocr] ===
+p078| BS BeiSems
+p078| SeneMapper ID v3.2
+p078| @ GMID11_030408-AMJ1_2S07-101 as AD
+p078| Ne File
+p078| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p079 [ocr] ===
+p079| 7S% Applied
+p079| BS BlbEystems
+p079| ‘SeneMapper ID v3.2
+p079| @ ceurp10_ososce.ast_2507-101_Awss Mg
+p079| Sample File Sample Name
+p079| 1030508-AMJ1_E01_2S07-101-05B1.1_09.fsa 2$07-101-0581.1
+p079| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p080 [ocr] ===
+p080| BS Be8Stems
+p080| GeneMapper ID v3.2
+p080| @ GMID10_030508-AMJ1_2S07-1 or ams
+p080| Jample File. Sample Name
+p080| 1_030508-AMJ1_E01_2S07-101-0581.1_ 09.fsa 2S07-101-05B1.1
+p080| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p081 [ocr] ===
+p081| Vey Applied  }
+p081| AS Biobystems e@ GMID10_030508-AMJ1_2S07-101_AMJ_I
+p081| GeneMapper ID v3.2
+p081| ample File ee ES
+p081| 4030608-AMJ1_ E02 2S07-101-0561.1_ 10 fsa 2807-101-05B1.1
+p081| 70 210 420
+p081| 1
+p081| | ! |
+p081| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p082 [ocr] ===
+p082| i .
+p082| Applied f )
+p082| AR Biosystems GMID10_030508-AMJ1_2S07-101_AMJ_!
+p082| SeneMapper ID v3.2
+p082| jample File ‘Sample Name
+p082| 1_030508-AMJ1_E02_2S07-101-05B1.1_10.fsa 2S07-101-05B1.1
+p082| 70 140 210 280 ; 350 420
+p082| 200.
+p082| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p083 [ocr] ===
+p083| i pplied ‘
+p083| ES BeEyStams GMID11_031908-AMJ1_2S07-101_AMJ_lI ‘\
+p083| SeneMapper ID v3.2
+p083| le Fite . Sample Namo :
+p083| 7 031908-AMJ1_802_2S07-101-05B1.2 04.fsa 2807-101-0581.2 i
+p083| 70 140 210 230 F 360 420 ‘
+p083| 230-
+p083| im 44
+p083| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p084 [ocr] ===
+p084| ‘
+p084| ASS Be Eystems
+p084| @ cw 11_031908-aMu1_2807-101_any_ QD
+p084| SeneMapper ID v3.2
+p084| Sample File Sample Name
+p084| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p085 [ocr] ===
+p085| ie, Applied f )
+p085| AS Bibtystems ® GMID11_030408-AMJ1_2S07-101_AMJ_I
+p085| SeneMapper ID v3.2
+p085| ample Fite Sample Nemo
+p085| 1_030408-AMJ1_A06_2S07-101-05A1.1_02.fsa 2807-101-05A1.1
+p085| 70 140 210 260 360 420 ,
+p085| 280.
+p085| 75.0. 100.0: 139,0/160.0' 200.0 (246.63 300.0 [340.0 400.0 450.0
+p085| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p086 [ocr] ===
+p086| (Se, Applied  ] @
+p086| AS Biosystems GMID11_030408-AMJ1_2S07-101_AMJ_|
+p086| GeneMapper ID v3.2
+p086| saree ea “Sample Name
+p086| 030408-AMJ1_ AGS, 2507-101-05A1.1, 02 fsa 2S07-101-05A1.1
+p086| 70 140 210 280 350 420
+p086| 330: ‘
+p086| ‘ | 1
+p086| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p087 [ocr] ===
+p087| ‘ lied ; f
+p087| AB Bee ms GMID11_030408-AMJ1_2S07-101_AMJ_II
+p087| GeneMapper ID v3.2
+p087| jample File : ‘Sample Name
+p087| 1030408-AMJ1_A0S_2S07-101-05A1.1_01.fsa 2807-101-05A1.4
+p087| 105 176 315 385
+p087| . ]
+p087| |
+p087| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p088 [ocr] ===
+p088| ieee, Applied
+p088| AS aoe as
+p088| GeneMapper ID v3.2
+p088| @ GMID1 Cee ee
+p088| imple Fife ‘Sample Namo
+p088| 1_030408-AMJ1_A05_2S07-101-05A1.1_O1.fsa 2S07-101-05A1.1
+p088| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p089 [ocr] ===
+p089| | ASS Applica.
+p089| SeneMapper ID v3.2
+p089| ] cup t_oste08-ams1_zso7-101_anu_o
+p089| Wed Mar 19,2008 11:57AM, EST
+p089| L
+p089| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p090 [ocr] ===
+p090| AS besiss uM
+p090| a Biosystems GMID11_031908-AMJ1_2S07-101_AMJ_|
+p090| GeneMapper ID v3.2
+p090| 3ampls File Sample Name ?.
+p090| 4031908-AMJ1_A02_2S07-101-05A1.2_02.fsa '2807-101-05A1.2 :
+p090| 105 176 246 315 365
+p090| 380. |
+p090| 12
+p090| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p091 [ocr] ===
+p091| yee Applied
+p091| BS Bibeystems | @atott_031908-aMy1_2907-101_anas sO
+p091| SeneMapper ID v3.2
+p091| Jample File io Name
+p091| 1031908-AMJ1_ AO? 2S07-101-05A1.2_01.fsa 2S07-101-5A1.2
+p091| 108 175. 245 315
+p091| Ti |
+p091| ft i ft it i =e ii)
+p091| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p092 [ocr] ===
+p092| rez Applied @
+p092| AS Bibeystems SB GMID11_031908-AMJ1_2S07-101_AMJ_|
+p092| GeneMapper ID v3.2
+p092| ample File Semple Namo
+p092| 14_031908-AMJ1_A01_2S07-101-05A1.2_01.fsa 2S07-101-05A1.2
+p092| 105, 175 245 315 365
+p092| 440.
+p092| 0 wun sank
+p092| [Worksheet or graph. Only initial OCR lines retained for navigation. Consult the scan for all data.]
+=== p093 [ocr] ===
+p093| Case Submission Form Bode
+p093| re Cabs Oey
+p093| Bode Case No (To be fitted out byBode}: 2967-101
+p093| The Bode Technology Group
+p093| In order to process your DNA casework efficiently, these forms must be filled out and 10430 Furnace Rd. Suite 107
+p093| sent along with the evidence. Prior to submitting a case, please call Customer Services Lorton, VA 22079
+p093| 1-866-BODE-4-ID (866-263-3443). Phone: 703-646-9740
+p093| Fax: 703-646-9742
+p093| www.bodetech.com
+p093| Submitting Agency Reference/Case No: 96DA21871
+p093| Case Background:
+p093| The body of JonBenet Ramsey, a 6 year-old Caucasian female, was discovered by her father in a seldom-used basement-level
+p093| room of their Boulder, Colorado home on December 26, 1996. Rigor mortis was set at the time of discovery of the body. The child
+p093| was found with a garotte encircling her neck, causing a deep furrow. The opposite end of the garotte was tied around a broken
+p093| paintbrush handle, JonBenet’s right wrist was loosely bound with a rope of a type similar to that of the garotte. JonBenet also
+p093| suffered a large fracture to the right side of her skull with subarachnoid and subdural hemorrhages. Foreign male DNA was found
+p093| in the crotch and leg band areas of her underwear.
+p093| Please specify platform (AB/Hitachi), kit {Co/Pro+, ID, PP16, PP16BIO, PPY), and software (GS/GT, GMID) preference, if desired:
+p093| DNA Testing Requested (STR, Y-STR, mtDNA, Permission to
+p093| List Evidence Items: Blood Pre-Screen, Semen Pre-Screen, Saliva Consume
+p093| Pre-Screen, Hair Examination) (if necessary)
+p093| 1, Ligature from neck, BPD# 022TET, CBH 008 sTR By ves [] No
+p093| 2. Broken paintbrush handle (attached to #1 above) STR ] Yes (] No
+p093| 3. Ligature from right wrist. BPD# 018TET, CBI# 166 STR J Yes [J No
+p093| 4. "Wednesday" panties. BPD#021TET, CBI# 7 STR —X] Yes [J No
+p093| 5. White tong underwear bottoms. BPDO2OTET, CBI 6 STR Yes [J] No
+p093| ( Yes [] No
+p093| OO Yes [] No
+p093| O Yes [J No
+p093| Please specify any special evidence storage requirements:
+p093| Inereby certify that the information provided above on Pages 1 and 2 of the Case Submission Form is accurate to the best of my knowledge. | understand that!
+p093| will be charged for services according to the fee schedule that f have received,
+p093| Print Name Signature
+p093| Please submit this completed form with the evidence. All evidence items must be shipped to the address below via overnight delivery using & aceable carrier (i.
+p093| e. FedEx, UPS, DHL, Priority Mall), The evidence should be shipped to:
+p093| ATTN: EVIDENCE DEPARTMENT
+p093| _ Bode Technology
+p093| 10430 Furnace Rd. Suite 107
+p093| Lorton, VA 22079
+p093| Toll Free: 866-Bode-4-ID, Local: 703-646-9740 asd7-fol
+p093| nr 0908 = 93
+=== p094 [ocr] ===
+p094| Case Submission Form
+p094| 2803-10!
+p094| Bode Case No (To be filled out by Bode):
+p094| In order to process your DNA casework efficiently, these forms must be filled out and
+p094| sent along with the evidence. Prior to submitting a case, please call Customer Services
+p094| 1-866-BODE-41D (866-263-3443).
+p094| Submitting Agency: Boulder District Attorney's Office
+p094| Name: inv. Andy Horita
+p094| Select the type of Submission:
+p094| The Bode Technology Group
+p094| 10430 Furnace Rd. Suite 107
+p094| Lorton, VA 22079
+p094| Phone: 703-646-9740
+p094| Fax: 703-646-9742
+p094| DateDec 3, 2007 www.bodetech.com
+p094| Phone Number; 303-441-4708 2
+p094| (X] mitial Evidence Submission [[] Additional Evidence Submission (Please fill in Bode Case number at the top of the page)
+p094| Select the type of Service:
+p094| Standard Service - Our standard service provides
+p094| Critical Investigation Service - This is the fastest service offered.
+p094| (&] complete analysis of your samples when rush services [_] Please contact Customer Service for tum-around-time (Additional
+p094| are not required, charge per sample).
+p094| Authorized Point(s) of Contact:
+p094| Name: Andy Horita Name: Bill Nage!
+p094| Agency: Boulder District Attomey’s Office Agency: Boulder District Attomey's Office
+p094| Title: Investigator Title: Assistant District Attorney
+p094| Phone Number: 303-441-4708 Phone Number: 303-441-4772 c
+p094| FaxNumber, 303-441-4770 FaxNumber: 303-441-4703
+p094| Cell Phone/Pager.
+p094| Email Address: ahorita@co.boulder.co.us
+p094| Mailing Address (Where The Report Should be Sent):
+p094| Name: Inv. Andy Horita
+p094| Agency: Boulder District Attomey's Office
+p094| Address: 1777 6th Street
+p094| City/State/Zip: Boulder, CO 80302
+p094| Phone Number: 303-441-4708
+p094| FaxNumber: 303-441-4770
+p094| Email Address: ahorita@co.boulder.co.us
+p094| Evidence Return Address:
+p094| Name; Inv. Andy Horita
+p094| Agency: Boulder District Attorney's Office
+p094| Address: 1777 6th Street
+p094| City/State/Zip: Boulder. CO 80302
+p094| Phone Number: 303-441-4708
+p094| Email Address: ahorita@co.boulder.co.us
+p094| Cell Phone/Pager:
+p094| Email Address:
+p094| bnagel@co.boulder.co.us
+p094| Billing Address:
+p094| Name: Susan ingraham
+p094| Agency: Boulder District Attorney's Office
+p094| Address: PO Box 471
+p094| City/State/Zip: Boulder, CO 80306
+p094| Phone Number: 303-441-3774
+p094| Fax Number:
+p094| Email Address:
+p094| 303-441-4703
+p094| singraham@co.boulder.co.us
+p094| Select type of Evidence Return:
+p094| Evidence should be returned upon delivery of the case
+p094| & report.
+p094| Evidence should be returned upan written request from
+p094| oO the Authorized Point of Contact(s}.
+p094| ASOT (0!
+p094| fry ozp008 94
+=== p095 [ocr] ===
+p095| e CHAIN OF CUSTODY
+p095| The Bode Technology Group, Inc.
+p095| Agency D Number: 96DA21871
+p095| Submitting Agency Information
+p095| Name Boulder District Attomey’s Office
+p095| Address 1777 6th Street
+p095| Boulder, CO 80302
+p095| Case Number: 2807-101
+p095| Method of Delivery to Bode Hand to Hand Condition Good (Sealed)
+p095| Date Delivered 12/3/2007 Time:
+p095| Delivered By Hon'fr Signature _ (UAL.
+p095| DefiveredTo /0fnn TeHACIO , QM Signatur —
+p095| fe SA
+p095| BI. Po [Saari Fitacio ty ims comm, Lo oan
+p095| B3 01-05 A. 77, Exaregrahon wil i
+p095| ifts a iP Zin TACO pai
+p095| Ct = SS) nat ee,
+p095| = Pra ra meth? SEANQVEN arly Si
+p095| Mpgor pre [ams ST eansyenat pale A TWACIORr emg TO
+p095| 32279m pres . ~~ Stuay,
+p095| = 1 -“—_ [Sera SS J
+p095| buwo i [FINAL DISPOSITION
+p095| Evidence Inventory
+p095| Bode Case # Agency item ID Agency Description
+p095| 2807-01-01 Labeled as from neck. BPD# 022TET, CBU 008"
+p095| Zsor-401-02 Cael as Besken pariinost handle (atached wt bow]
+p095| 101 Labeled as from right wrist BPD O16TET. CB 1
+p095| Zarr01 Cabsad se “Wednesday” paves BPORIOTTET. CO
+p095| BarAOt Tabata oe Whi long tntorwes: bole. GEDOITET, Cee ————
+p095| Storage of Evidence: Secure evidence room
+p095| Form COC1 Rev 2.0 9/25/2006
+p095| AM, 032/03
+p095| cory
+p095| ‘The Bode Technology Group, inc.
+p095| 7S
+=== p096 [ocr] ===
+p096| FedEx | Track
+p096| Page | of 1
+p096| Track Shipments/FedEx Kinko's Orders ® ovick aia
+p096| Detailed Results
+p096| Tracking number
+p096| Signed for by
+p096| Ship date
+p096| Delivery date
+p096| Status
+p096| Signature Image
+p096| avallable
+p096| Date/Time
+p096| Jan 23,2008: 9:37 AM
+p096| 8:13 AM
+p096| 7:10 AM
+p096| 6:14 AM
+p096| 3:50 AM
+p096| 12:59 AM
+p096| Jan 22, 2008 7:22 PM
+p096| 4:23 PM
+p096| http://www.fedex.com/Tracking/Detail?ftc_start_url=&totalPieceNum=&backTo=&temp!
+p096| 829701123022 Delivered to Shipping/Receiving
+p096| S.HALAS. Service type Priority Pak
+p096| Jan 22, 2008 Weight 1.0 Ibs.
+p096| Jan 23, 2008 9:37 AM
+p096| Delivered
+p096| Yes
+p096| Activity Location Detaits
+p096| Delivered
+p096| On FedEx vehicle for delivery WEST SPRINGFIELD, VA
+p096| At local FedEx facility WEST SPRINGFIELD, VA
+p096| At dest sort facility DULLES, VA
+p096| Departed FedEx location MEMPHIS, TN
+p096| Arrived at FedEx location MEMPHIS, TN.
+p096| Left origin BOULDER, CO
+p096| Picked up BOULDER, CO
+p096| Subscribe to tracking updates (optional)
+p096| ‘E-mail address Language ere aad
+p096| a “"lEngisn il 8
+p096| . | &
+p096| inglis! &
+p096| _ English u a
+p096| Solect format: © HTML @ Text © wireless
+p096| Add personal message: f-"7~ = — = ag
+p096| Not available for Wireless or ee
+p096| non-English characters. foes re cae cree aan a &
+p096| ral By selecting this check box and the Submit button, | agree to these Terms and LPR RT
+p096| Conditions -
+p096| 2807-10!
+p096| Avtz 03200K
+p096| 1/23/2008
+p096| 1b
+=== p097 [ocr] ===
+p097| Case Submission Form Botle€ Technology.
+p097| Parte absipfeme Groen,
+p097| Bode Case No (Tobe filled out by Bode}: 2507-101
+p097| The Bode Technology Group
+p097| In order to process your DNA casework efficiently, these forms must be filled out and 10430 Furnace Rd. Suite 107
+p097| sent along with the evidence. Prior to submitting a case, please call Customer Services Lorton, VA 22079
+p097| 1-866-BODE-4-ID (866-263-3443). Phone: 703-646-9740
+p097| Fax: 703-646-9742
+p097| www.badetech.com
+p097| Submitting Agency Reference/Case No: 96DA21871
+p097| (Case Background:
+p097| |See original case submission form.
+p097| Please specify platform (AB/Hitachi), kit (Co/Pro+, ID, PP16, PP16BIO, PPY), and software (GS/GT, GMID) preference, if desired:
+p097| DNA Testing Requested (STR, Y-STR, mtDNA, Permission to
+p097| List Evidence Items: Blood Pre-Screen, Semen Pre-Screen, Saliva Consume
+p097| Pre-Screen, Hair Examination) (if necessary)
+p097| 1. Cutting from crotch of underwear. BPD# 110KKY " STR [XK] Yes [) No
+p097| J Yes [J No
+p097| Yes (J No
+p097| () Yes [J No
+p097| ) Yes [[] No
+p097| C Yes (J No
+p097| © Yes (] No
+p097| 1 Yes [J No
+p097| Please specify any special evidence storage requirements:
+p097| \hereby certify that the Information provided above on Pages 1 and 2 of the Case Submission Form Is of my knowledge. 1understand that
+p097| will be changed for: ‘to the fee schedule that ! have received.
+p097| Print Name i Signature
+p097| Please submit this completed form with the evidence. All evidence items must be shipped to the address below via overnight delivery using a traceable carrier (L
+p097| €. FedEx; UPS, DHL, Priority Mail). The evidence should be shipped to:
+p097| ATTN: EVIDENCE DEPARTMENT
+p097| 7 Bode Technology
+p097| 10430 Fumace Rd. Suite 107
+p097| Lorton, VA 22079
+p097| Toll Free: 866-Bode-4-ID, Local: 703-646-9740 asov-tol
+p097| RMy 0372008 97
+=== p098 [ocr] ===
+p098| Case Submission Form
+p098| Bode Case No (To be filled out by Bode}; 2507-101
+p098| 1-866-BODE-¢-!D (866-263-3443).
+p098| Submitting Agency: Boulder District Attommey’s Office
+p098| In order to process your DNA casework efficiently, these forms must be filled out and
+p098| sent along with the evidence. Prior to submitting a case, please call Customer Services
+p098| Name: Inv. Andy Horita
+p098| Select the type of Submission:
+p098| Select the type of Service:
+p098| Standard Service - Our standard service provides
+p098| j Authorized Point{s) of Contact:
+p098| Name: Andy Horita
+p098| | [X] complete analysis of your samptes when rush services [7]
+p098| are not required. ~
+p098| Agency: Boulder District Attomey’s Office
+p098| Title: investigator
+p098| Phone Number: 393-441-4708
+p098| FaxNumber. 303-441-4770
+p098| Cell Phone/Pager:
+p098| Email Address: ahorita@co.boulder.co.us
+p098| Mailing Address (Where The Report Should be Sent):
+p098| Name: Inv. Andy Horita
+p098| Agency: Boulder District Attomey’s Office
+p098| Address: 1777 6th Street
+p098| City/State/Zip: Boulder, CO 80302
+p098| Phone Number: 393-441-4708.
+p098| FaxNumber: — 303-441-4770
+p098| Email Address: ahorita@co.boulder.co.us
+p098| Evidence Return Address:
+p098| Name: Inv. Andy Horita
+p098| Agency: Boulder District Attomey’s Office
+p098| Address: 1777 6th Street
+p098| City/State/Zip: Boulder, CO 80302
+p098| Phone Number: 393-441-4708
+p098| Email Address: ahorita@co.boulder.co.us
+p098| The Bode Technology Group
+p098| 10430 Furnace Rd. Suite 107
+p098| Lorton, VA 22079
+p098| Phone: 703-646-9740
+p098| Fax: 703-646-9742
+p098| Date:Dec 3, 2007 www bodetech.com
+p098| Phone Number: 303-441-4708
+p098| (D initial Evidence Submission [X] Additional Evidence Submission (Please fill in Bode Case number at the top of the page)
+p098| Critical Investigation Service - This is the fastest service offered.
+p098| Please contact Customer Service for turn-around-time (Additional
+p098| charge per sample).
+p098| Name: Bill Nagel
+p098| Agency: __ Boulder District Attomey's Office
+p098| Title: Assistant District Attorney
+p098| -Phone Number: 303-441-4772
+p098| FaxNumber: 303-441-4703
+p098| Cell Phone/Pager:
+p098| Email Address: pnagel@co.boulder.co.us
+p098| Billing Address:
+p098| Name: ‘Susan Ingraham
+p098| Boulder District Attomey's Office
+p098| Address: PO Box 471
+p098| City/State/Zip: Boulder, CO 80306
+p098| Phone Number: 303-441-3774
+p098| FaxNumber. 303-441-4703
+p098| Emaif Address: —singraham@co.boulder.co.us
+p098| Agency:,
+p098| Select type of Evidence Return:
+p098| Evidence should be returned upon delivery of the case
+p098| Bl report.
+p098| Evidence should be returned upon written request from
+p098| Oo the Authorized Point of Contact(s).
+p098| ASOT~lof
+p098| AMy 03700 ¥
+p098| 1%
+=== p099 [ocr] ===
+p099| @ CHAIN OF CUSTODY L
+p099| The Bode Technology Group, Inc.
+p099| Agency ID Number: S6DA21871
+p099| Submitting Agency Information
+p099| Name Boulder District Attomey's Office Victim
+p099| Suspect
+p099| Address 1777 6th Street
+p099| Boulder, CO 80302
+p099| Case Number: 2507-101
+p099| Phone Number 303-441-4708
+p099| Contact/Attomey Inv. Andy Horita
+p099| Additional Authorized Contacts. ADABIll Mead Phone Number 303-441-4772
+p099| ___ Custody Reon
+p099| Method of Delivery to Bode Fed Ex Condition Good (Sealed)
+p099| Date Delivered 1/23/2008 Time: ___ 937 AM
+p099| DeliveredBy Fed Ex Signature TRK #8297)0112
+p099| Delivered To Shirley Salas ” Signature
+p099| [Purpose of change:
+p099| [Date 1723108 [item No. [Released by gary Sipey Salles gan Topacto, for EMS
+p099| fitessan | i
+p099| yy] 06 Sea |Accessioning/Siurage
+p099| = sceaelea
+p099| leant fas el Sere ot Td ¢
+p099| OG ZIENGSIS
+p099| item No. [Released Tul Pxpose of change:
+p099| oo eer —— seruge
+p099| om No. [Released by gern) >i ag Purpose of change:
+p099| Fi [FNAL DISPOSITION
+p099| Freeing Na.
+p099| Evidence Inventory
+p099| Bode Case # Agency Item ID Agency Description
+p099| 2807-101-06 Labeled as “Cutting from crotch of underwear. BPD# 1 10KKY"
+p099| Storage of Evidence: Secure evidence room freezer
+p099| 7wend Form COC1 Rev 2.0 9/25/2006
+p099| le Technology Group, Inc.
+p099| —me Ag. 032108
+p099| Copy
+p099| 4
+p099| IDA11-0412

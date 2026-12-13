@@ -1,0 +1,22 @@
+# DERIVED TEXT, NOT A SOURCE. Verify all names, sample IDs, chart labels, numbers and quotations against the PDF page image.
+# source file: 2003-01-13_Horita_CODIS_followup.pdf
+# source sha256: f0bcf2e6a0c6ae7cbd677eaa0e7a775690985ec49aed54f031ef626369297544
+# built: 2026-12-13 | pages: 1 | SOURCE_PDF
+# layer = embedded search layer. ocr = Tesseract on rendered pages. Graphics may have no legible OCR.
+=== p001 [layer] ===
+p001| }
+p001| )
+p001| January 13, 2003
+p001| To: Joe DeAngelo/
+p001| CC: Mary Keenan
+p001| From: Andy Horita ~
+p001| UPDATE
+p001| Re: Notes from phone conversation with Pam Schaner, CBI
+p001| On 1/13/03, I spoke with Pam Schaner at CBI, regarding the status of the Denver profiles (as
+p001| delegated to me at the case planning meeting on 1/7/03). Schaner informed me that it was
+p001| improper for me to contact her directly-regarding the specifics relating to a profile, and that "I
+p001| really need to speak to Denver about that". I further clarified with her that the process was for
+p001| her to contact labs directly and for the labs to contact the investigators ifthere is anything to
+p001| report.
+p001| End
+p001| IDA 11.()303 I

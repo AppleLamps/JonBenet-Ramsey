@@ -1,0 +1,638 @@
+# DERIVED TEXT, NOT A SOURCE. Verify all names, sample IDs, chart labels, numbers and quotations against the PDF page image.
+# source file: 1997-02-18_DA_brief_to_extend_warrant_sealing.pdf
+# source sha256: e2e969e839ff64f98755ab299f8b7f5f9b1bac93196bde577a4c0d826de0a3da
+# built: 2026-12-13 | pages: 14 | SOURCE_PDF
+# layer = embedded search layer. ocr = Tesseract on rendered pages. Graphics may have no legible OCR.
+=== p001 [ocr] ===
+p001| ITEM : SEARCH WARRANT, DECEMBER 26, 1996
+p001| DECEMBER 27, 1996
+p001| DECEMBER 29, 1996
+p001| COUNTY COURT, COUNTY OF BOULDER, STATE OF COLORADO
+p001| Search Warrants of 755 15th Street, City and County of Boulder,
+p001| State of Colorado including the premises, a 1995 Jaguar 4 door with
+p001| Colorado license plates #MAN8301 which is located in attached
+p001| garage, a 1996 Jeep Cherokee utility vehicle with Colorado license
+p001| plate #MAN5615 which is located in the attached garage, and the
+p001| curtilage of the premises.
+p001| BRIEF IN SUPPORT OF MOTION FOR EXTENSION OF THE ORDER SEALING
+p001| WARRANTS, AFFIDAVITS, RETURNS, INVENTORIES, AND OTHER DOCUMENTS
+p001| SUBMITTED IN SUPPORT OF THE WARRANT
+p001| PEOPLE OF THE STATE OF COLORADO,
+p001| Plaintiff
+p001| vs.
+p001| 755 15TH STREET, CITY AND COUNTY OF BOULDER, COLORADO,
+p001| Defendant
+p001| The People, through ALEXANDER M. HUNTER, DISTRICT ATTORNEY FOR
+p001| THE TWENTIETH JUDICIAL DISTRICT, COLORADO, submit this brief in
+p001| support of their motions for extension of the order sealing the
+p001| warrants, affidavits, returns, inventories, motion for extension of
+p001| time to return warrant, affidavit in support of motion to seal, and
+p001| other documents submitted to this Court.
+p001| I. FACTUAL BACKGROUND
+p001| These motions involve documents associated with three search
+p001| warrants issued in connection with the murder investigation of six
+p001| year old Jonbenet Ramsey on December 26, 27, and 29, 1996. These
+p001| search warrants have been executed and returns made. The documents
+p001| associated with these warrants have been sealed at the request of
+p001| the People, but the Court has scheduled a review on whether to
+p001| extend the stay. The documents associated with these warrants
+p001| contain much of the same supporting material and information.
+p001| This investigation is still in progress. Much of the evidence
+p001| seized during the various searches is still being tested, examined,
+p001| analyzed, and evaluated. No arrests have been made and no criminal
+p001| prosecution has yet been initiated. The owners of the property
+p001| subject to these searches have not been eliminated from suspicion.
+p001| This case has drawn unprecedented local, national, and even
+p001| international media interest and attention. It is the position of
+p001| the Chief of the Boulder Police Department, who is responsible for
+p001| this investigation, and the District Attorney, who will be
+p001| responsible for any prosecution, that there should be no public
+=== p002 [ocr] ===
+p002| disclosure of the documents associated with these search warrants.
+p002| Such disclosure would adversely impact the ongoing investigation
+p002| and prematurely impact the privacy of people involved, and could
+p002| pose a risk to the trial itself. The issue here is not whether
+p002| these documents should ever be released to the press; rather the
+p002| issue is when they should be released, and, more particularly,
+p002| whether they should be released at this early investigatory Stage.
+p002| Faegre & Benson LLP, on behalf of Boulder Publishing Company,
+p002| Inc. (publisher of The Boulder Daily Camera) and the Denver Post
+p002| Corporation (publisher of The Denver Post), submitted a petition
+p002| for access to these warrants. Their arguments and authorities in
+p002| Support of public access submitted to this Court in their petition
+p002| will be answered in this brief.
+p002| The documents associated with these warrants deal with a law
+p002| enforcement investigation of the most serious kind. A little girl
+p002| was killed and an intensive effort has been underway since to find,
+p002| arrest, prosecute, and convict the person or persons responsible.
+p002| Because this crime occurred in Boulder, the Boulder Police
+p002| Department is responsible for this investigation, and the Boulder
+p002| District Attorney will be responsible for any prosecution.
+p002| This Court has been called upon to assist in that
+p002| investigation by reviewing applications for search warrants.
+p002| Judicial review to determine the adequacy of the grounds for search
+p002| warrants is part of our criminal justice system and serves the
+p002| public purpose of placing the independent magistrate between the
+p002| police, who are responsible for ferreting out crime, and the
+p002| Privacy interests of those who might be sources of information
+p002| relevant to crime. The fact that the Court serves that role and
+p002| the fact that documents related to that role are returned to the
+p002| Court do not change the investigatory posture of this case. The
+p002| Court does not serve an adjudicatory role, comparable to presiding
+p002| at trial, in reviewing the affidavit, approving the warrant, or
+p002| receiving the return.
+p002| executed, an arrest is forthcoming or the investigation is quickly
+p002| terminated,! Also, it is rarely the case that there is intense
+p002| The two local district court orders unsealing such records,
+p002| attached to the petition of the Daily Camera and the Post, are not
+p002| On point here because neither involves an ongoing investigation.
+p002| Smika was a case in which no charges were being considered and it
+p002| was the suspect who sought to seal the records to protect his
+p002| privacy, not the prosecution to protect an ongoing investigation.
+p002| In King, the defendant had been charged and the investigation was
+p002| for practical purposes complete. The Court acknowledged that the
+p002| documents "may be sealed to protect ongoing investigations." King,
+p002| 19 Media L. Rptr. at 1248. ‘The concern after charges had been
+p002| 2
+=== p003 [ocr] ===
+p003| media attention focused on the normal search warrant situation. As
+p003| a result, there is usually no need to seal the documents associated
+p003| with search warrants because there is usually little danger to an
+p003| ongoing investigation resulting from filing with the Court the
+p003| documents associated with warrants.? The fact that this case does
+p003| not meet these normal experiences does not mean that there is no
+p003| reason to seal the documents related to the searches involved here,
+p003| nor does it mean that the burden for sealing such records is unduly
+p003| great; it merely confirms the greater sensitivity and complexity of
+p003| this case in comparison with less drawn out and less publicized
+p003| investigations, and therefore the greater need to seal.
+p003| II. THE CRIMINAL JUSTICE RECORDS ACT
+p003| The right to access public criminal justice records has been
+p003| codified in Colorado. §24-72-301, et seq. In particular, §24-72-
+p003| 305 (1) & (5), C.R.S. expressly provide that the custodian of
+p003| criminal justice records may decline access to such records
+p003| "fo]n the ground that disclosure would be contrary to the
+p003| public interest, and unless otherwise provided by law,
+p003| the custodian may deny access to records of
+p003| investigations conducted by or of intelligence
+p003| information or security procedures of any sheriff,
+p003| district attorney, or police department or any criminal
+p003| justice investigatory files compiled for any other law
+p003| enforcement purpose."
+p003| "Criminal justice records" are defined to mean "all books,
+p003| papers, cards, photographs, tapes, recordings, or other documentary
+p003| materials, regardless of form or characteristics, which are made,
+p003| maintained, or kept by any criminal justice agency in the state for
+p003| use in the exercise of functions required or authorized by law or
+p003| administrative rule.” §24-72-302(4), C.R.S. The documents
+p003| involved here are easily within this definition, and there is no
+p003| provision of law which requires their disclosure.
+p003| filed was protecting the fairness of the trial, which the Court
+p003| believed could be accomplished through other means besides sealing
+p003| search warrant documents. King 19 Media L. Rptr. at 1250. Other
+p003| means are not available to protect an ongoing investigation.
+p003| ? The more common concern once charges are filed or the
+p003| investigation is discontinued is the effect of public disclosure on
+p003| the privacy of the people whose property is involved and of the
+p003| people who are mentioned in the affidavits as targets or as
+p003| witnesses and the effect of disclosure on the fairness of the
+p003| trial. These interests are also present during the investigatory
+p003| stage, but so too is the integrity of the investigation itself,
+p003| which may no longer be so vulnerable at later stages after charges
+p003| have been filed, when the major investigation is usually completed.
+p003| 3
+=== p004 [ocr] ===
+p004| "Criminal justice agency" is defined to include “any court
+p004| with criminal jurisdiction" in addition to any agencies which
+p004| "perform any activity directly relating to the detection or
+p004| investigation of crime; the apprehension, ... [or] prosecution" of
+p004| "accused persons or criminal offenders." §24-72-302(3), C.R.S.
+p004| This definition includes both the court and the police department.
+p004| It is important to bear in mind that this Court is within this
+p004| definition in two Capacities: as @ criminal court, but also as an
+p004| agency performing an activity directly relating to the detection or
+p004| investigation of crime. This court’s role to date has been in the
+p004| review and approval of the warrants requested by the police in
+p004| pursuit of its criminal investigation, not in any adjudicatory
+p004| function.? In addition, it is important to bear in mind that all
+p004| of the documents submitted to this Court were prepared by the
+p004| police as part of its investigation. To the extent those documents
+p004| or the records from which those documents were prepared are still
+p004| in the control of the police department, neither the public nor the
+p004| press has access to them.‘ :
+p004| The Court of Appeals has said, "Section 24-72-305(5), C.R.S.
+p004| {] expressly exempts disclosure of police intelligence information
+p004| or police investigatory files." Based on that exemption, the Court
+p004| upheld the district court finding that "the police had a legitimate
+p004| interest in avoiding disclosure of investigations of potential
+p004| criminal conduct not ripe for prosecution." Prestash v. City of
+p004| Leadville, 715 Pp. 2q 1272, 1273 (Colo. App. 1985) (cert.
+p004| denied) (upholding denial of portions of police records to the
+p004| individual involved in the ongoing investigation).
+p004| Based on this explicit Statutory exemption to the generally
+p004| applicable right of public access, these criminal justice records
+p004| should remain sealed because of the on-going investigation into
+p004| this serious homicide, the decision of the Boulder Police
+p004| Department and the District Attorney that the public interest in
+p004| > This is not meant to denigrate the significance of the
+p004| Court’s role in warrant approval; it is merely meant to distinguish
+p004| that role from the more formal and more public role normally played
+p004| by the Court in adjudicating disputes based on testimony and
+p004| documents submitted as evidence in open court.
+p004| * Once again, this is not meant to denigrate the importance
+p004| of submitting a return along with the warrant and other associated
+p004| documents to the court; it is merely meant to emphasize that when
+p004| the source of information is keeping that information confidential
+p004| for reasons deemed Significant in the exercise of its professional
+p004| expertise, the recipient of that information should et least give
+p004| serious deference to that judgement when requested to preserve that
+p004| confidentiality, especially when the investigation is not complete.
+p004| bd
+=== p005 [ocr] ===
+p005| this investigation requires confidentiality, and the limited,
+p005| albeit significant, role of the Court with these investigatory
+p005| documents.
+p005| III. ACCESS TO COURT PROCEEDINGS AND RECORDS
+p005| UNDER THE FIRST AMENDMENT AND THE COMMON LAW.
+p005| The United States Supreme Court has decided a number of cases
+p005| addressing the right of the press and public to court proceedings
+p005| and documents. It has not yet applied the principles from these
+p005| cases to documents associated with search warrants, although. many
+p005| lower courts have.5 A brief review of these Supreme Court cases is.
+p005| important for the proper application of the principles and to fully
+p005| understand the cases dealing with search warrant documents. In
+p005| addition, such a review is important because several of these cases
+p005| were cited in a cursory way, suggesting broader holdings than were
+p005| in fact handed down, in the petition filed by counsel for the Dailv
+p005| Camera and the Post.
+p005| ; In Nixon v. Warner Communications, Inc., 435 U.S. 589, 98
+p005| S.Ct. 1306 (1978) the Court recognized a qualified common law right
+p005| to inspect and copy judicial records and documents in the context
+p005| of a press request for audio tapes of conversations of President
+p005| Nixon which had been introduced in. criminal trials of his former
+p005| advisers. The petitioners wanted to copy the tapes for
+p005| broadcasting and sale to the public. The trial court denied the
+p005| request, in part because of the risk of mass merchandising to the
+p005| defendants’ rights on appeal. The Supreme Court upheld that denial
+p005| of access.
+p005| The Court recognized a common law right of access to judicial
+p005| records based on the public interest in the workings of public
+p005| agencies and the operation of government. The Court also
+p005| recognized, however, that the right of access is not absolute and
+p005| access could be denied when court files might become a vehicle for
+p005| improper purposes. Nixon, 98 S.Ct. at 1312. The decision on
+p005| access was "best left to the sound discretion of the trial court,
+p005| a discretion to be exercised in the light of the relevant facts and
+p005| 5 In reviewing this background material, the Court might keep
+p005| in mind the- recent comment of a federal district court in its
+p005| decision denying the petition of the New York Times, NBC, and the
+p005| Denver Post to unseal search warrant documents in the Unabomber
+p005| case. Despite the legal firepower of these great representatives
+p005| of the news media, the Court said, "It is instructive to note that
+p005| in every case relied upon by the Petitioners, the ultimate result
+p005| of the case was that the search warrant materials remained sealed
+p005| during the early stage of criminal investigations." In Re
+p005| Documents Relating to Kaczynski, 24 Media L. Rptr. 1700 (U.S. Dist.
+p005| Ct. Montana, April 10 1996) ("Kaczynski") (attached to Court’s copy
+p005| at tab 1).
+=== p006 [ocr] ===
+p006| circumstances of the particular case." id. The Court also
+p006| concluded that neither the First Amendment nor the Sixth Amendment
+p006| required access to the tapes themselves, as opposed to requiring
+p006| access to the trial. Nixon, 98 S.Ct. at 1317-18.
+p006| In Gannett Co, Inc. v. DePasquale, 443 U.S. 368, 99 S.Ct. 2898
+p006| (1979), the Court upheld a trial court ruling closing the hearing
+p006| on a motion to suppress. The Court emphasized the risk to a fair
+p006| trial posed by adverse publicity. "To safeguard the due process
+p006| rights of the accused, a trial judge has an affirmative
+p006| constitutional duty to minimize the effects of prejudicial pretrial
+p006| publicity." Gannett, 99 S.Ct. at 2904, citing Sheppard v. Maxwell,
+p006| 384 U.S. 333 86 §.Ct. 1507 (1966). The Court also said that
+p006| "because of the Constitution’s pervasive concern for these due
+p006| process rights, a trial judge may surely take protective measures
+p006| even when they are not strictly and inescapably necessary." Id.
+p006| The Court noted the "special risks of unfairness" presented by
+p006| pretrial suppression hearings. The whole purpose of such hearings
+p006| is "to screen out unreliable or illegally obtained evidence and
+p006| insure that this evidence does not become known to the jury" and
+p006| [p]ublicity concerning the proceedings at a pretrial hearing,
+p006| ‘however, could influence public opinion against a defendant and
+p006| inform potential jurors of inculpatory information wholly
+p006| inadmissible at the actual trial." Gannett, 99 S.Ct. at 2905.
+p006| The Court said the danger of publicity at such a pretrial stage "is
+p006| particularly acute, because it may be difficult to measure with any
+p006| degree of certainty the effects of such publicity on the fairness
+p006| of the trial." Id. This was because steps which are possible to
+p006| protect fairness during the trial itself, such as sequestration,
+p006| are not available or effective at a pretrial setting.® "Closure of
+p006| pretrial proceedings is often one of the most effective methods
+p006| that a trial judge can employ to attempt to insure that the
+p006| fairness of a trial will not be jeopardized by the dissemination of
+p006| such information throughout the community before the trial itself
+p006| has even begun." Id.
+p006| The Court held that the Sixth Amendment right to a public
+p006| trial only protected the defendant, not the public or the press.
+p006| Despite the public interests served by open court procedures, other
+p006| public interests also were important: "The pubic, for example, has
+p006| a definite and concrete interest in seeing that justice is swiftly
+p006| and fairly administered." id. The Court said that any First
+p006| Amendment right of the press and public to attend the proceeding
+p006| were satisfied because the trial court considered their interests
+p006| and based denial of access on competing societal interests and
+p006| because the closure to access was only temporary in that a
+p006| transcript was made available once the danger to a fair trial had
+p006| $ Such measures are even less available during the
+p006| investigatory phase, before Charges have even been filed.
+p006| 6
+=== p007 [ocr] ===
+p007| dissipated. Gannett, 99 S.Ct. at 2911-12.
+p007| In contrast, in Richmond Newspapers. Inc. v. Virginia, 448
+p007| U.S. 555, 100 S.ct. 2814 (1980), the Court held in a series of
+p007| concurrences that absent overriding interests articulated in
+p007| findings, the First Amendment protected the right of the public and
+p007| the press to attend criminal trials. The plurality opinion only
+p007| addressed "overriding interests" to point out that the trial court
+p007| had not considered the availability of alternative means of
+p007| protecting the fairness of the trial, such as sequestering
+p007| witnesses or the jury, or the right of the public to attend.
+p007| Richmond, 100 S.Ct. at 2829.
+p007| For like reasons, in Globe Newspaper Company v. Superior
+p007| Court, 457 U.S. 596, 102 S.ct. 2613 (1982), the Court held that a
+p007| statute which provided for the exclusion of the public from the
+p007| trial during the testimony of child victims of sexual assault
+p007| violated the First Amendment. This right of access to the trial
+p007| was based on the history of open trials and based on the
+p007| particularly significant role in the functioning of the judicial
+p007| process and the government as a whole played by access to the
+p007| trial. Globe, 102 S.Ct. at 2619. However, the Court said that the
+p007| right of access even to the trial is not absolute. Access to the
+p007| trial itself can still be barred, despite the First Amendment
+p007| interests involved, when necessitated by a compelling governmental
+p007| interest and when narrowly tailored to serve that interest. Globe,
+p007| 102 S.Ct. at 2620. The Court found the state interest in
+p007| protecting the minor victim from further trauma and embarrassment
+p007| to be compelling, but held that a mandatory closure for such
+p007| testimony in all trials was not justified. Globe, 102 $.Ct. at
+p007| 2620-21. As the issue presented by Justice Brennan for the Court,
+p007| Globe, 102 S.Ct. at 2615, and the concurrence of Justice O’Conner,
+p007| Globe, 102 S.Ct: at 2622, both demonstrate, the holding effected
+p007| only access to the criminal trial itself. See, also, Press-
+p007| Enterprise Company v. Superior Court, 464 U.S. 501, 104 §.ct. 819,
+p007| 824 (1984) ("Press-Enterprise I") {treating voir dire as the
+p007| beginning of the trial so "the presumption of openness can only be
+p007| overcome by an overriding interest based on findings that closure
+p007| is essential to preserve higher values and is narrowly tailored to
+p007| serve that interest.")
+p007| Finally, in Press-Enterprise Company v. Superior Court, 478
+p007| U.S. 1, 106 S.Ct. 2735 (1986) ("Press-Enterprise II"), the Court
+p007| reversed the order denying press access to transcripts of the
+p007| preliminary hearing’ in a criminal prosecution. The 41 day
+p007| proceeding had been closed at defendant’s request as necessary to
+p007| Protect his right to a fair and impartial trial. The Court
+p007| concluded from its prior cases on the right of access to criminal
+p007| proceedings ‘that two considerations were necessary to deciding
+p007| whether the qualified First Amendment right attached to a
+p007| Particular part of the criminal process: (1) "whether the place
+p007| and process have historically been open to the press and general
+p007| 7
+=== p008 [ocr] ===
+p008| public" and (2) "whether public access plays a significant positive
+p008| role in the functioning of the particular process in question."
+p008| Press-Enterprise II, 106 S.Ct. at 2740. These considerations led
+p008| the Court to conclude that the qualified First Amendment right of
+p008| access applied to the preliminary hearing.
+p008| These cases demonstrate two very distinct lines of analysis
+p008| with regard to judicial records and procedures. In those
+p008| circumstances subject to the common law approach of Nixon, the
+p008| trial court has discretion to deny access through balancing the
+p008| competing interests.”? In those circumstances subject to the First
+p008| Amendment right of access, openness is presumed, but access can be
+p008| denied under the compelling interest\narrowly tailored analysis.
+p008| The determination of which approach applies is made through the two
+p008| considerations from Press-Enterprise II.
+p008| IV. APPLICATION OF THESE PRINCIPLES TO SEARCE
+p008| WARRANTS AND ASSOCIATED DOCUMENTS IN THE PRE-
+p008| INDICTMENT, INVESTIGATORY STAGE
+p008| Most courts which have applied the Press-Enterprise ITI test,
+p008| including one circuit court and three state Supreme Courts, have
+p008| concluded that there is no First Amendment right of access to such
+p008| documents at the investigatory stage because, historically, search
+p008| warrants have been handled in secret and because the investigation
+p008| would be hindered, not assisted, by public access to the
+p008| information associated with the warrant, but that there is a common
+p008| law right of access. E.g., Baltimore Sun Company v. Goetz, 886 F2d
+p008| 60 (4th Cir. 1989) (tab 2); Seattle Times v. Eberharter, 713 P. 2d
+p008| 710 (Wash. 1986)* (tab 3); Newspavers of New England v. Clerk-
+p008| Magistrate, 531 N.E. 2d 1261 (Mass. 1988)° (tab 4); State v.
+p008| 7 In Colorado, the "common law" has been superseded by the
+p008| Criminal Justice Records Act. The common law and statutory
+p008| approaches may often be the same; however, the Act expressly.
+p008| exempts disclosure of police intelligence information or police
+p008| investigatory files because of the legitimate interest in avoiding
+p008| disclosure of investigations of potential criminal conduct not ripe
+p008| for prosecution. §24-72-305(5); Prestash, 715 P. 2d at 1273. This
+p008| exemption at least shows a strong legislative recognition in favor
+p008| of denying access of records which have their source in a criminal
+p008| investigation which is not yet completed, especially when the
+p008| responsible law enforcement agency objects to disclosure.
+p008| § Seattle Times predates Press-Enterprise II but applies the
+p008| same test by deriving it from Justice Brennan’s concurrence in
+p008| Richmond Newspapers. Seattle Times, 713 P. 2d at 713.
+p008| ° The Massachusetts Court held that good cause existed for
+p008| impounding the affidavit prior to any suppression hearing as well
+p008| as prior to indictment.
+=== p009 [ocr] ===
+p009| Cummings, 546 N.W.2d 406 (Wis. (1996) (tab 5); In the matter of the
+p009| Search of Flower Aviation of Kansas, Inc., 789 F.Supp. 366 (D.Kan.
+p009| 1992) (tab 6); In re The Macom Telegraph Publishing Co., 900
+p009| F.Supp. 489 (M.D. Ga. 1995) (tab 7); In the Matter of the Search of
+p009| Eyecare Physicians of America, 910 F.Supp. 414 (N.D. Ill. 1996)
+p009| (tab 8), aff’d. 100 F.3d 514 (7th Cir. 1996); In the Matter of the
+p009| Search of Office Suites for World and Islam Studies Enterprise, 925
+p009| F.Supp. 738 (M.D. Fla 1996) (tab 9). One circuit court has
+p009| concluded. that there is neither a First Amendment right. nor a
+p009| common law right of access. Times Mirror Company v. United States,
+p009| 873 F.2d 1210 (9th Cir. 1989) (tab 10). Finally, one circuit court
+p009| concluded that there is a First Amendment right of access, but the
+p009| compelling interest of the investigation justified sealing. In Re
+p009| Search Warrant for Secretarial Area Outside Office of Gunn, 855
+p009| F.2d 569 (8th Cir. 1988) ("Gunn") (tab 11)
+p009| Regardless of the approach adopted, however, the published
+p009| decisions which have considered the right to access to search
+p009| warrant documents returned to the court while the investigation is
+p009| continuing and where the prosecution objects have uniformly denied
+p009| access." See, e.g., Kaczynski, (in which the Court noted the
+p009| © It is instructive that the Denver Post and the Boulder
+p009| Camera only cited one of these three influential circuit court
+p009| opinions -- Gunn -- and then only for the holding that the First
+p009| Amendment applied and they do not mention the more significant
+p009| holding that sealing was proper despite the application of the
+p009| First Amendment because of the compelling state interest in the
+p009| integrity of the ongoing investigation, which could not be met by
+p009| any other means than keeping the documents confidential. Gunn, 855
+p009| F.2d at 574.
+p009| "The Daily Camera and the Post cited several cases in their
+p009| string cite on page 3 of their petition in support of the lengthy
+p009| quotation from Gunn concerning the First Amendment right of access.
+p009| None of these cases supports release of these records. Gunn
+p009| resulted in sealing the records and will be discussed below. In Re
+p009| New York Times was post arrest, and therefore not in the
+p009| investigatory stage, and the defendant, not the prosecutor, wanted
+p009| the documents sealed. in Re Search Warrants Issued on June 11,
+p009| 1988, the Court ordered those portions of the documents sealed
+p009| which the prosecution requested be sealed based on compelling
+p009| interests in the ongoing investigation and privacy rights of
+p009| individuals. In Re Search Warrant for Second Floor Bedroom was a
+p009| 1980 case which predated, and therefore did not apply the analysis
+p009| required by, Press-Enterprise II. Fenstermaker involved a request
+p009| for arrest warrant affidavits after charges had been filed, so the
+p009| investigatory phase was over; nonetheless the Court recognized the
+p009| discretion of the trial court to seal in order to protect the
+p009| fairness of the trial. Schaefer also involved a request for arrest
+p009| warrants after the defendant had been arrested and arraigned, so
+p009| 9
+=== p010 [ocr] ===
+p010| uniformity with which the ultimate result was sealing such
+p010| documents prior to indictment.) The case law is consistent with
+p010| the legislative determination in the Criminal Justice Records Act
+p010| in exempting these records of ongoing law enforcement
+p010| investigations from public access. This conclusion is also
+p010| consistent with the admonition of the Supreme Court in another
+p010| context that "[t]he right to speak and publish does not carry with
+p010| it the unrestrained right to gather information." Zemel v. Rusk,
+p010| 381 U.S. 1, 17, 85 S.Ct. 1271, 1281 (1965) quoted in Eberharter,
+p010| 713 P. 2d at 712.
+p010| in Gunn, the Eighth Circuit linked the search warrant process
+p010| to trial because returns are filed with the court, because of the
+p010| importance of public understanding of the judicial process and the
+p010| criminal justice system, and because search warrant are integral to
+p010| the trial because suppression issues are often crucial.”
+p010| Nonetheless, the court held that sealing such records met the
+p010| compelling state interest/least restrictive means test of the First
+p010| Amendment. It stated:
+p010| The government has demonstrated that restricting public
+p010| access to these documents is necessitated by a compelling
+p010| government interest -- the ongoing investigation. These
+p010| documents describe in considerable detail the nature,
+p010| scope and direction of the government’s investigation and
+p010| the individuals and specific projects involved. .
+p010| There is a substantial probability that the government’s
+p010| on-going investigation would be severely compromised if
+p010| the sealed documents were released.
+p010| Gunn, ass 2d at 575. The decision in Gunn is that such
+p010| documents may have to be released as they become relevant to filed
+p010| charges and the trial, but they do not have to be released during
+p010| the investigation because of the compelling state interest in the
+p010| the interest for sealing was the fairness of the trial, not
+p010| protecting the investigation. Cowles Publishing, a 1981 case,
+p010| adopted procedures for application of the common law approach,
+p010| recognizing that "indiscriminate disclosure of these records may
+p010| unnecessarily embarrass the subject of an unfruitful search, may
+p010| allow a suspect to escape or destroy evidence, and may discourage
+p010| informants from providing information or for fear for their safety
+p010| and well-being" and that "in some cases justice will not be served
+p010| by public access." None of these cases is authority for the
+p010| application of current doctrine for the sealing of search warrant
+p010| documents during the ongoing investigation.
+p010| This reasoning in Gunn has been rejected by the two
+p010| circuits and the state high courts which have addressed the issue
+p010| since. Most if not all published district court decisions also
+p010| reject Gunn’s approach.
+p010| 10
+=== p011 [ocr] ===
+p011| investigation itself. As shown by. subsequent decisions of other
+p011| courts, the Eighth Circuit did’ not properly distinguish the
+p011| investigatory phase from later trial proceedings for purposes of
+p011| deciding whether the First Amendment right of access applied at
+p011| all. It did, however, give proper weight to the Significance of
+p011| the public interest in confidentiality during the investigation.
+p011| The Fourth Circuit in Baltimore sun and the Ninth Circuit in
+p011| Times Mirror rejected the reasoning on the First Amendment in Gunn,
+p011| and both held that "the press does not have a First Amendment right
+p011| of access to an affidavit for a search warrant." Baltimore .Sun,
+p011| 886 F.2d at 64-65. Both courts relied on prior Supreme Court
+p011| decisions recognizing "that proceedings for the issuance Of search ~
+p011| warrants are not open," but are rather "necessarily ex parte, since
+p011| the subject of the search cannot be tipped off to the application
+p011| for a warrant lest he destroy or remove the evidence" and a
+p011| "warrant application involves no public or adversary proceeding."
+p011| Id; Times Mirror, 873 F.2d at 1214.8 The Court reasoned that such
+p011| documents "may describe continuing investigations, disclose
+p011| information gleaned from wiretaps that have not yet been
+p011| terminated, or reveal the identity of informers whose lives would
+p011| be endangered." Id.¥
+p011| The Ninth Circuit also emphasized U.S. Supreme Court authority
+p011| for the fact that "[t]he investigation of criminal activity has
+p011| long involved imparting sensitive information to judicial officers
+p011| who have respected the confidentialities involved." Times Mirror,
+p011| 873 F.2d at 1214, quoting United States v. District Court, 407 U.§s.
+p011| 297, 320-321, $2 S.Ct. 2125, 2138 (1972). The Court said:
+p011| The process of disclosing information to a neutral
+p011| Magistrate to obtain a search warrant, therefore, has
+p011| always been considered an extension of the criminal
+p011| investigation itself. It follows that the information
+p011| disclosed to the magistrate in support of the warrant
+p011| request is entitled to the same confidentiality accorded
+p011| other aspects of the criminal investigation. Both the
+p011| magistrate in granting the original sealing order and the
+p011| 8 Both courts also acknowledged that the fact that in many
+p011| cases warrant materials may not be sealed does not mean that this
+p011| is demanded by the First Amendment or that they can never be
+p011| sealed. Baltimore Sun, 886 F.2d at 64; Times Mirror, 873 P. 2d at
+p011| 1214 & 1217 ("[T]he-’ fact that search warrants and supporting
+p011| affidavits are often filed with the district court without seal --
+p011| merely describes a practice in cases where the government
+p011| presumably believes secrecy is unnecessary."
+p011| “ The Fourth Circuit also acknowledged that "the need for
+p011| sealing affidavits may remain after execution and in some instances
+p011| even after indictment." Baltimore Sun, 886 F.2d at 64,
+p011| 11
+=== p012 [ocr] ===
+p012| district court in reviewing such orders have necessarily
+p012| been highly deferential to the government’s determination
+p012| that a given investigation requires secrecy and that
+p012| warrant material be kept under seal.
+p012| Times Mirror, 873 F.2d at 1214. The Court also noted in this
+p012| regard the trial court’s finding "that the government’s interest in
+p012| completing its criminal investigation far outweighed the public’s
+p012| interest in obtaining the warrant materials while the investigation
+p012| was ongoing." Id. at n.6.
+p012| The Ninth Circuit also found the request for access to fail
+p012| under the second prong of Press-Enterprise II. [It said that any
+p012| legitimate interests ijn public access "are more than outweighed by
+p012| the damage to the criminal investigatory process that could result
+p012| from open warrant proceedings. In our view, public access would
+p012| hinder, rather than facilitate, the warrant process and the
+p012| government’s ability to conduct criminal investigations." Times
+p012| Mirror, 873 F.2d at 1215. The Court concluded that secrecy is
+p012| necessary to avoid jeopardizing the criminal investigation because
+p012| if "the supporting affidavits were made public when the
+p012| investigation was still ongoing, persons identified as being under
+p012| suspicion of criminal activity might destroy evidence, coordinate
+p012| their stories before testifying, or even flee the jurisdiction."
+p012| id. For like reasons, the Ninth Circuit held that "the ends of
+p012| justice would be frustrated, not served, if the public were allowed
+p012| access to warrant materials in the midst of a pre-indictment
+p012| investigation into Suspected criminal activity," thereby rejecting
+p012| the claim of a common law right of access as well. Times Mirror
+p012| 873 F.2d at 1219.3
+p012| Different courts have listed different ways in which premature
+p012| release of the information associated with search warrants could
+p012| negatively impact the effort to find and convict the perpetrator.
+p012| The cases cited above have mentioned risks such as: (1) destruction
+p012| of evidence; (2) tailoring statements based on the information
+p012| revealed; (3) revealing witnesses and thereby placing them in
+p012| danger or discouraging further cooperation; (4) identifying
+p012| targets; (5) Gisclosing the scope, direction, or methods of
+p012| investigation; (6) flight; (7) revealing evidence known by police;
+p012| (8) revealing information which may be mistaken, untrue,
+p012| irrelevant, or inadmissible: and (9) unnecessarily or prematurely
+p012| embarrassing the subject of an unfruitful search. The courts have
+p012| recognized that various combinations of such risks could compromise
+p012| the investigation, undercut successful prosecution, and lead to
+p012| The Court also said that finding no qualified right of
+p012| access "relieves the government of the considerable burden of
+p012| responding on a case-by-case basis to actions such as these brought
+p012| during the middle of an ongoing investigation." Time Mirror, 873
+p012| F.2d at 1217 n.8.
+p012| 12
+=== p013 [ocr] ===
+p013| unfairness to either innocent people or to the trial itself.
+p013| The following lessons can be drawn from the published cases:
+p013| (1) that the search warrant process is different from other court
+p013| procedures more directly connected to the trial; (2) that that
+p013| process has historically been secret, like the rest of the police
+p013| investigation; (3) that the investigation could be negatively
+p013| impacted in many ways if forced into the public eye; (4) that the
+p013| preliminary nature of the probable cause determination raises risks
+p013| to the fairness of the trial in that evidence appropriate to
+p013| Support a warrant or the evidence found as a result of the warrant
+p013| may not be admissible at trial, but could improperly influence the
+p013| fact-finder if published prematurely, and that such a risk should
+p013| be avoided at least until a defendant is charged and can defend
+p013| his/her interests; (5) that alternatives such as sequestration,
+p013| voir dire, or change of venue may protect the fairness of the trial
+p013| for disclosure during trial, but that such alternatives are not
+p013| necessarily available or effective at earlier stages, particularly
+p013| during the investigation itself; and (6) that sealing of search
+p013| warrant documents, especially during the phase prior to charging
+p013| and perhaps thereafter, is a temporary, not a permanent, step which
+p013| is appropriate to protect the investigation itself, and that the
+p013| public interest in having the information in order to oversee the
+p013| criminal justice system does not require immediate access to such
+p013| information but will be satisfied in due time.
+p013| V. CONCLUSION
+p013| The professional opinion of the Boulder Police and the
+p013| District Attorney, the exception for records dealing with law
+p013| enforcement investigations in the Criminal Justice Records Act, the
+p013| court created doctrine on access to such records, the holdings of
+p013| the relevant cases, and the unique circumstances of this serious
+p013| investigation all support continuing to seal all the documents
+p013| associated with the search warrants in this case.
+p013| It is respectfully requested that the Court seal all documents
+p013| associated with the search warrants in this case for the pendency
+p013| of the investigation or until the matter can be reviewed after
+p013| charges are filed.
+p013| 13
+=== p014 [ocr] ===
+p014| Dated: February 18, 1997
+p014| Respectfully Submitted,
+p014| ALEXANDER M. HUNTER, DISTRICT ATTORNEY
+p014| TWENTIETH JUDICIAL DISTRICT
+p014| By: A Me 2 Yao!
+p014| William F.-Nagel, No. 10,625
+p014| Appellate Chief Deputy District Attorney
+p014| P.O. Box 471 :
+p014| Boulder, CO 80306
+p014| (303) 441-4772
+p014| CERTIFICATE OF MAILING
+p014| I hereby certify that on February 18, 1997, a true and
+p014| accurate copy of this BRIEF IN SUPPORT OF MOTION TO SEAL SEARCH
+p014| WARRANT DOCUMENTS was placed in the U.S. Mail, postage prepaid,
+p014| addressed to:
+p014| Thomas B. Kelly
+p014| FAEGRE & BENSON LLP
+p014| 2500 Republic Plaza
+p014| 370 Seventeenth Street
+p014| Denver, CO 80202-4004 WI, . Zé hed
+p014| V4
