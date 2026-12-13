@@ -26,3 +26,7 @@ The [source manifest](MANIFEST_sources_2026-12-13.csv) lists the records behind 
 ## Laboratory and court records added December 13, 2026
 
 The [records guide](01-Records/2026-12-13_records_guide.md) traces the fingernail extracts, the January 2004 FBI search and the June 2008 CBI comparisons. It also indexes the 99-page Bode packet and three court records. See the [evidence table](01-Records/Forensics/2008_evidence_crosswalk.csv) for police and laboratory item numbers and the [acquisition manifest](MANIFEST_records_2026-12-13.csv) for sources and file hashes.
+
+## Interviews and transcripts added December 13, 2026
+
+The [interview guide](02-Media/Broadcast_Transcripts/INTERVIEWS.md) connects the Christmas dinner timeline to Susan Stine’s account and both hours of the Whites’ radio interview. It also compares accounts of the next morning. The [passage index](02-Media/Broadcast_Transcripts/interview_passages.csv) points to 29 exchanges across 14 files. The [interview manifest](MANIFEST_interviews_2026-12-13.csv) distinguishes broadcast transcripts, unofficial copies, excerpts and automatic captions.
