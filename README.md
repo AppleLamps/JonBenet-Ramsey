@@ -13,3 +13,12 @@ Case documents relating to the death of JonBenet Ramsey in Boulder, Colorado, on
 - **03-Suspects_and_Theories** — Documents relating to persons investigated and theories advanced, including the Gary Oliva warrant and affidavit and Lou Smit's intruder presentation.
 
 Secondary items, including contemporaneous reporting and source citations, are included where they carry the record of an official act or statement, and are labeled as reporting in their filenames. Acquisition manifests at the root (MANIFEST.csv and MANIFEST_acquisition_2026-12-06.csv) record the source and status of the December 2026 additions.
+
+## Source notes added December 13, 2026
+
+- [Boulder police review of the September 1997 assault](02-Media/1997-09-14_Boulder_assault_comparison_reporting.md) distinguishes the public statements about the palm prints from the findings in the civil record.
+- [CBI Exhibit 446](01-Records/Forensics/1998-04-01_CBI_Exhibit_446_sources.md) identifies the cigarette samples, the screening result and the dates on the original report.
+- [December 8 joint statement](01-Records/Official_Statements/2026-12-08_Boulder_DA_and_Police_Chief_source.md) summarizes the district attorney and police chief's update.
+- [Colorado Springs newspaper search](02-Media/1996_Colorado_Springs_newspaper_search.md) documents a separate case and the limits of the 1996 archive search. No link to the Boulder cases was established.
+
+The [source manifest](MANIFEST_sources_2026-12-13.csv) lists the records behind these notes. Existing reports and scans remain in their original folders.
