@@ -1,0 +1,42 @@
+# Search text checked against the redacted images. Time stamps follow the printout as displayed.
+# Source: 2007-12-13_Bode_Horita_correspondence_pp1-2_REDACTED.pdf
+# Source SHA-256: 46dc575be3f11006ca6f912e1342b2b9ceaf1f7cc6c81737d5ba107776d01ae8
+=== p001 [source packet p. 70, DA11-0363] ===
+p001| Horita, Andy
+p001| From: Angela Williamson [redacted]   Sent: Thu 12/13/2007 2:01 PM
+p001| To: Horita, Andy
+p001| Cc:
+p001| Subject: RE: JonBenet Case
+p001| Attachments:
+p001| Hi Andy,
+p001| That's fine. Please take as long as you need to get everything sorted from your end. Amy and I are just keen to get started to see what we can find but we have plenty of other work to keep us busy in the meantime!
+p001| Cheers
+p001| Angela
+p001| From: Horita, Andy [redacted]
+p001| Sent: Thursday, December 13, 2007 3:44 PM
+p001| To: Angela Williamson
+p001| Subject: RE: JonBenet Case
+p001| Hello Angela,
+p001| I am still in the process of rounding up the additional items of evidence and haven't had a chance to thoroughly brief the decisionmakers on our end regarding the kits we'd like you to use. My guess is that our preference would be to use the kits with the best supporting case law and published scientific support first. And, I need to tread carefully to avoid any hard feelings from the analysits who have already done some work/ interpretation.
+p001| Also, I was thinking that your lab would not be able to get to the evidence items you have until after Christmas. But I'll get on it and let you know ASAP (or at least let you know where we are in a couple of weeks).
+p001| And yes, the trip to DC was enjoyable. We especially appreciated your time, cosultation, and ideas about the best items to test (like the brush end).
+=== p002 [source packet p. 71, DA11-0364] ===
+p002| Andy
+p002| -----Original Message-----
+p002| From: Angela Williamson [redacted]
+p002| Sent: Thursday, December 13, 2007 7:37 AM
+p002| To: Horita, Andy
+p002| Subject: JonBenet Case
+p002| Hi Andy,
+p002| I hope you enjoyed the rest of your stay in DC and had a safe trip home. Amy and I are ready to start examination on the evidence next week but we need some clarification on several issues before we can commence. Could you please address the following questions when you have time:
+p002| • Can we use ID or Powerplex 16?
+p002| • Can we use minifiler if deemed necessary?
+p002| • Will you be submitting the missing cutting from JonBenet’s underpants? We need to know this before we start testing the underpants.
+p002| • Will you be submitting the brush end of the paint brush?
+p002| • Can you please submit a copy of the STR profiles from ref samples related to the case?- top priority is immediate family members
+p002| • Can you please submit raw data related to mixed DNA profile uploaded to CODIS?
+p002| Thanks a lot for your assistance.
+p002| Angela
+p002| Angela L. Williamson, PhD
+p002| Supervisor, Forensic Casework
+p002| Bode Technology

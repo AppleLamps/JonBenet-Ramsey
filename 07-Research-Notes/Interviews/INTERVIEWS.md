@@ -2,6 +2,8 @@
 
 [Find a speaker or topic in 29 passages](interview_passages.csv) · [Check sources and file hashes](../Manifests/MANIFEST_interviews_2026-12-13.csv)
 
+[March 2000 Couric interview series and related records](../Source_Notes/2026-12-14_Firecrawl.md) · [Arrival and bedtime](../../04-Public-Interviews/Unofficial_Transcripts/2000-03-20_NBC_Today_Couric_Ramseys_part_1_of_5.txt#L50-L66) · [Clothing and the bedroom door](../../04-Public-Interviews/Unofficial_Transcripts/2000-03-20_NBC_Today_Couric_Ramseys_part_1_of_5.txt#L86-L106)
+
 ## When did the Ramseys leave the Whites’ dinner?
 
 In the [1998 documentary](../../04-Public-Interviews/Broadcast_Transcripts/1998_JonBenets_America_Susan_Stine_and_Ramseys.txt#L63-L68), Susan Stine estimates she spoke to Patsy for **10–15 minutes**. The narrator places the gift deliveries around 9 p.m. Stine describes waving goodbye as the family drove away. She gives no clock time for leaving the Whites’ house and does not say she spoke to JonBenét or checked whether she was awake.
