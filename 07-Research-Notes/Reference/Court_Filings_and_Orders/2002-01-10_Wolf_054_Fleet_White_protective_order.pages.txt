@@ -1,0 +1,117 @@
+# Derived OCR for searching. Verify names and quotations against the accompanying PDF.
+# Source: 2002-01-10_Wolf_054_Fleet_White_protective_order.pdf
+# Source SHA-256: defbcb2ce26fc648ec280154772954e45d0fc43938b8ec55dd33dd56e1045d62
+=== p001 [source PDF page 1, OCR] ===
+p001| Case 1:00-cv-01187-JEC Document54 _ Filed 01/10/02 Pagei1of5
+p001| ORIGINAL Mf ox.
+p001| IN THE UNITED STATES DISTRICT COURT
+p001| FOR THE NORTHERN DISTRICT OF GEORGIA
+p001| ATLANTA DIVISION
+p001| ROBERT CHRISTIAN WOLF,
+p001| CIVIL ACTION NO. 00-CIV-1187
+p001| Plaintiff,
+p001| Vv.
+p001| JOHN BENNETT RAMSEY & PATRICIA
+p001| PAUGH RAMSEY,
+p001| Defendants.
+p001| CONSENT PROTECTIVE ORDER REGARDING DEPOSITION
+p001| OF NON-PARTY WITNESS, FLEET WHITE, JR.
+p001| WHEREAS, Plaintiff, Chris Wolf (“Wolf’), has served a deposition
+p001| subpoena on non-party witness Fleet White, Jr. (“Mr. White”) for a deposition to
+p001| be conducted in Boulder, Colorado;
+p001| WHEREAS, Wolf and the Defendants, for their convenience and to
+p001| minimize their expense, wish to take Mr. White’s deposition in Atlanta, Georgia on
+p001| January 11, 2002 rather than in Boulder, Colorado;
+p001| WHEREAS, Mr. White has a strong desire to maintain the confidentiality of
+p001| his deposition testimony and any transcription or video recordings of his deposition
+p001| testimony;
+p001| WHEREAS, Mr. White, subject to the terms of this Consent Protective
+p001| Order and to accommodate the parties, is willing to be deposed in Atlanta, Georgia
+p001| ATLANTA:4375494.] “Y
+=== p002 [source PDF page 2, OCR] ===
+p002| Case a ‘ae Document 54 _ Filed 01/10/02. Page2of5
+p002| on January 11, 2002 at the offices of his counsel, Long Aldridge & Norman LLP,
+p002| 303 Peachtree Street, Suite 5300, Atlanta, Georgia 30308;
+p002| WHEREAS, with the consent of the parties, the Court entered a Stipulation
+p002| and Protective Order (Docket Entry #35) on May 25, 2001 (the “Stipulation and
+p002| Protective Order”);
+p002| WHEREAS, the parties and Mr. White agree to abide by the terms of the
+p002| Stipulation and Protective Order as modified by this Consent Protective Order;
+p002| THEREFORE, the parties and Mr. White stipulate and the Court ORDERS
+p002| as follows:
+p002| 1. Agreement to Abide by Stipulation and Protective Order.
+p002| The parties and Mr. White agree that, subject to the terms of this Consent
+p002| Protective Order, they shall be governed by and act in accordance with the terms of
+p002| the Stipulation and Protective Order.
+p002| 2. Designation of Material or Deposition Testimony as Confidential.
+p002| In addition to the grounds for designating material or deposition testimony
+p002| as “Confidential” pursuant to paragraphs 1 and 2 of the Stipulation and Protective
+p002| Order, the parties and Mr. White agree that Mr. White may designate any material
+p002| or testimony he provides in this case as “Confidential” to protect Mr. White from
+p002| annoyance, embarrassment, oppression, or undue burden or expense as provided in
+p002| F.R.C.P. 26(c). The parties and Mr. White further agree that in the event Mr.
+p002| 2 ATLANTA:4375494.1
+=== p003 [source PDF page 3, OCR] ===
+p003| Case 1:00-cv-01187-JEC Document54 _ Filed 01/10/02 Page 3of5
+p003| White designates any portion of his testimony or materials as “Confidential” and
+p003| any party seeks to challenge such designation by Mr. White, and the parties are
+p003| unable to resolve a dispute regarding such designation, Mr. White, in seeking a
+p003| protective order pursuant to the procedures set forth in paragraph 8 of the
+p003| Stipulation and Protective Order, may seek a protective order on any of the
+p003| grounds set forth in paragraphs 1| or 2 of the Stipulation and Protective Order as
+p003| well as any of the grounds set forth in the first sentence of this paragraph 2.
+p003| 3. Confidentiality of Videotaped Testimony.
+p003| The parties agree that notwithstanding any potential challenges to any
+p003| confidentiality designations made by Mr. White, the parties shall treat any and all
+p003| videotaped recordings (and all copies thereof) of Mr. White’s deposition testimony
+p003| as “Confidential” pursuant to the Stipulation and Protective Order and agree that,
+p003| except as provided herein, they will not challenge the “Confidential” designation
+p003| of any videotape of Mr. White’s deposition testimony and, notwithstanding the
+p003| provisions of paragraph 5 of the Stipulation and Protective Order, will refrain from
+p003| disclosing any portion of the original, copy or rebroadcast of any videotape of Mr.
+p003| White’s deposition testimony to any person not described in paragraph 5A, 5B, or
+p003| 5D of the Stipulation and Protective Order. If, and only if Mr. White participates
+p003| in a televised interview in which he discusses the issue of culpability for the death
+p003| of JonBenet Ramsey, in such event, and only in such event, any party to this
+p003| 3 ATLANTA:4375494,. 1
+=== p004 [source PDF page 4, OCR] ===
+p004| Case 1:00-cv-01187-JEC Document54 _ Filed 01/10/02 Page4of5
+p004| Consent Protective Order may move the Court to unseal Mr. White’s videotaped
+p004| deposition, the moving party bearing the burden of showing that good cause exists
+p004| to unseal the videotape.
+p004| IT IS SO ORDERED, this ‘___ day of January, 2002.
+p004| 4 a
+p004| / Aulie E. Carnes, Judge
+p004| United States District Court
+p004| for the Northern District of Georgia
+p004| Consented to by:
+p004| Daruey Heth Choy Buel) Balser vf egy
+p004| Damay Hoffman mea sf Yisste)
+p004| 210 W. 70th St.
+p004| New York, NY 10023-4363
+p004| Attorney for Plaintiff; Robert Christian Wolf
+p004| Expr atthe Wm Paul Boba | eae)
+p004| Evan M. Altman
+p004| 590-C Peachtree Dunwoody Road #495
+p004| Atlanta, GA 30328
+p004| L. Lin Wood
+p004| The Equitable puilding
+p004| 100 Peachtree Street, Suite 2140
+p004| Atlanta, GA 30303
+p004| 4 ATLANTA :4375494.1
+=== p005 [source PDF page 5, OCR] ===
+p005| Case 1:00-cv-01187-JEC Document54 _ Filed a” Page 5 of 5
+p005| @
+p005| Janus C. Rawle (ny Derk Bloc ull C4 aon
+p005| James C. Rawls
+p005| Powell, Goldstein, Frazer & Murphy LLP
+p005| Sixteenth Floor
+p005| 191 Peachtree Street, N.E.
+p005| Atlanta, GA 30303
+p005| Attorneys for Defendants, John Ramsey and Patricia Paugh Ramsey
+p005| —_ alser BS
+p005| Long Aldridge & Norman LLP
+p005| 303 Peachtree Street, Suite 5300
+p005| Atlanta, GA 30308
+p005| Attorney for Non-Party Witness, Fleet White, Jr.
+p005| 5 ATLANTA:4375494.1

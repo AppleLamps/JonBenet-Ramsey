@@ -1,0 +1,139 @@
+# Derived OCR for searching. Verify names and quotations against the accompanying PDF.
+# Source: 2003-07-02_Bennett_DA_meeting_24A_REDACTED.pdf
+# Source SHA-256: a3ddc4fbef924df72a13a646c554184b591ddeff789306ba6b1715571c65be2d
+=== p001 [source PDF page 1, OCR] ===
+p001| Boulder District Attorney’s Office
+p001| Investigative Report
+p001| Inv. Tom Bennett Case Report DA 96-21871
+p001| Date: July 2, 2003 Victim: JonBenet Ramsey
+p001| Defendant: Unknown
+p001| MEETING WITH ATTORNEYS
+p001| and
+p001| PRIVATE INVESTIGATORS
+p001| On July 2, 2003 (Wednesday) at approximately 0900, a prescheduled meeting regarding
+p001| the investigation into the death of victim — JonBenet Ramsey, took place at the Boulder
+p001| District Attorney’s Office. In attendance were personnel from the Boulder DA Office
+p001| along with attorneys and investigators from the private sector that had represented John
+p001| and Patsy Ramsey, The meeting was not audiotape recorded. The following individuals
+p001| attended the meeting.
+p001| Representatives of the Boulder District Attorney’s Office:
+p001| District Attorney — Mary Keenan
+p001| Assistance DA Bill Nagel
+p001| Inv. Lou Smit (Retired Volunteer)
+p001| Inv. Andy Horita
+p001| Myself - Inv. Tom Bennett.
+p001| Representatives of the Private Sector:
+p001| Attorney Bryan Morgan
+p001| Attomey Jennifer L. Gedde
+p001| Investigator J. Ron Foster
+p001| Investigator David L. Williams
+p001| John St. Augustine El Paso County Sheriff's Office
+=== p002 [source PDF page 2, OCR] ===
+p002| Boulder District Attorney’s Office
+p002| Investigative Report
+p002| Inv. Tom Bennett Case Report DA 96-21871
+p002| Date: July 2, 2003 Victim: JonBenet Ramsey
+p002| Defendant: Unknown
+p002| Investigator Ollie Gray Intergrated Network Inc.
+p002| Investigator H. Ellis Armistead H. Ellis Armistead and Associates Inc.
+p002| Legal Investigators
+p002| The purpose of the meeting was to reacquaint all personnel with the roles each
+p002| respective individual performed during their involvement into the investigation of the
+p002| death of JonBenet Ramsey and/or the representation of Ramsey family members,
+p002| Additionally, each member from the private sector was requested to share information i
+p002| with representatives of the Boulder District Attorney’s Office, regarding potential leads
+p002| that they had uncovered or developed. This information exchange was requested in part;
+p002| due to the fact the Boulder District Attomey’s Office is now responsible for the
+p002| investigation into the murder of JonBenet Ramsey.
+p002| DA Mary Keenan advised the persons in attendance her office would be
+p002| reviewing correspondence including letters, E-mails and faxes along with Telephone tips H
+p002| received during the first six (6) months of the investigation. It should be noted however,
+p002| this office continues to receive a large volume of correspondence and Telephone Tips on
+p002| a daily basis from numerous citizens who desire to voice their theories on the person or
+p002| persons responsible for the death of JonBenet Ramsey.
+p002| Additionally, Ms. Keenan said her office was investigating a lead centering on 3
+p002| Party DNA (Male Depositor) found on the underwear of Jonbenet Ramsey, from the
+p002| night of the murder.
+p002| Furthermore Attorney Bryan Morgan mentioned, “Lawyers have changed and five
+p002| (5) years of files have been shipped back and forth.” Mr. Morgan added he was pleased
+p002| with the “Open minded attitude” displayed by the Boulder DA Office in researching that
+p002| an intruder may be responsible for the death of JonBenet Ramsey.
+p002| Members of the private sector then explained his or her original role in the case
+p002| investigation. The initial information that they shared has previously been documented
+p002| within numerous prior supplemental reports and/or letters or memos that are contained in
+p002| various case files.
+p002| DA09-0041
+=== p003 [source PDF page 3, OCR] ===
+p003| Boulder District Attorney’s Office
+p003| Investigative Report
+p003| Inv. Tom Bennett Case Report DA 96-21871
+p003| Date: July 2, 2003 Victim: JonBenet Ramsey
+p003| Defendant: Unknown
+p003| The following represents a list of topics that the Attorneys or Private Investigators
+p003| said they had researched and will share with the Boulder DA Office.
+p003| i,
+p003| 2
+p003| 10,
+p003| 11,
+p003| 12.
+p003| 13.
+p003| 14,
+p003| 15.
+p003| 16.
+p003| 17.
+p003| The discovery of two (2) “Barbie Dolls” found wrapped in grey duct tape on the
+p003| Ramsey residential home property in May and June 1997. Per Atty Jennifer
+p003| Gedde.
+p003| Background of witness Scott Gibbons re-finding the Barbie Dolls.
+p003| Background of the “Espirit News Article” on John Ramsey and other
+p003| entrepreneurials. Mr. Ramsey had a heart drawn over his photo while other
+p003| persons in the news article had an “X” drawn over their photos. The news article
+p003| was found in the Ramsey home on a bookshelf.
+p003| Background of Jay Olowski (Pasta Jay.)
+p003| Background of Pasta Jay’s employee “Gardineer.”
+p003| Background of Sandra Henderson-former employee of Access Graphics who was
+p003| terminated after stealing funds from Access Graphics. She was charged and was
+p003| sentenced to imprisonment on a conviction of Felony Theft. Ms. Henderson also
+p003| lost her house, was divorced and filed for Bankruptcy. She had to pay
+p003| $100,000.00 on the Bankruptcy and still owed $18,000.00 for a total of
+p003| $118,000.00, the same amount as appears on the Ramsey ransom note.
+p003| Background of Susan Stine- close Ramsey family friend.
+p003| Background of “Otto Vodonner” convicted of Sexual Assault on a Child and
+p003| resided one (1) block from the Ramsey home in 1996.
+p003| Background of Burglaries and Sexual Assaults occurring in the general area of the
+p003| Ramsey Home (755 16" Street) during December 1996.
+p003| Background of Beauty Pageants that JonBenet Ramsey competed in as well as
+p003| other child beauty pageants,
+p003| Location, analysis results and photographs of the basement “elevator door” that
+p003| had been removed from the Ramsey home when Mike Bynan was examining the
+p003| residence. The door was determined to have been “Cut into thirds” for removal
+p003| from the basement.
+p003| Background of unusual, harassing or hang up phone calls received at the Ramsey
+p003| home just prior to the murder of JonBenet Ramsey on 12-26-96,
+p003| Background of “SBTC” license plate database reports.
+p003| Background of a “Blue bag” and rope adjacent to the bag. Both items were
+p003| observed in CSI photos near a chair in the guest bedroom (Bedroom of John
+p003| Andrew Ramsey.)
+p003| Long Distance phone bills from the Ramsey Charlevoix home.
+p003| Background of contractors and sub-contractors involved in the remodeling of the
+p003| Ramsey home as well as the preparation for the “Parade of Homes.”
+p003| Background of the examination of the knots/ligatures,
+=== p004 [source PDF page 4, OCR] ===
+p004| Boulder District Attorney’s Office
+p004| Investigative Report
+p004| Inv. Tom Bennett Case Report DA 96-21871
+p004| Date: July 2, 2003 Victim: JonBenet Ramsey
+p004| Defendant: Unknown
+p004| Each member from the private sector said they would forward information to the Boulder
+p004| DA Office on subject matter they were responsible for. This process will most probably
+p004| take several weeks if not longer.
+p004| The meeting commenced at 0900 hrs, and concluded at 1400 hours, on the same date of
+p004| 07-02-03.
+p004| Following the meeting, a debriefing commenced with ADA Bill Nagle, Inv. Lou Smit,
+p004| Inv. Andy Horita and I in attendance.
+p004| A copy of this report will be placed into Boulder DA Investigative Volume 24A,
+p004| designated “New DA Reports.”
+p004| —é te July 3, 2003
+p004| Thomas @. Bennett Date
+p004| Investigato:
+p004| IDA09-0043

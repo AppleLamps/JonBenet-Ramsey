@@ -1,2 +1,5 @@
 # Source files are preserved byte for byte: no line-ending conversion.
 * -text
+
+# Scanned PDFs can look like text to Git when their first objects are ASCII.
+*.pdf -diff

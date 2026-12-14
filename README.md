@@ -4,7 +4,7 @@ Public copies of records, testimony and reporting concerning JonBenét Ramsey’
 
 ## Independent review
 
-The [first-pass manifest](07-Research-Notes/Manifests/review_scope.csv) selects 60 files from the first three collections. To give a researcher or AI just these documents, run the following from the repository root with Python 3.9 or later.
+The [first-pass manifest](07-Research-Notes/Manifests/review_scope.csv) selects 61 files from the first three collections. To give a researcher or AI just these documents, run the following from the repository root with Python 3.9 or later.
 
 ```sh
 python first_pass.py --export ../ramsey-first-pass
@@ -15,7 +15,7 @@ The command verifies SHA-256 hashes and creates a new folder outside the reposit
 | Collection | Contents | Files in first pass |
 | --- | --- | ---: |
 | [01 Primary evidence](01-Primary-Evidence/) | Autopsy, lab records, submitted photographs, ransom note images and 911 audio | 25 |
-| [02 Police records](02-Police-Records/) | Officer reports, warrants, investigative interviews and police or prosecutor memoranda | 25 |
+| [02 Police records](02-Police-Records/) | Officer reports, warrants, investigative interviews and police or prosecutor memoranda | 26 |
 | [03 Sworn testimony](03-Sworn-Testimony/) | Depositions, scanned excerpts and alternate transcriptions | 10 |
 | [04 Public interviews](04-Public-Interviews/) | Broadcast conversations, press conferences, public statements and edited excerpts | 0 |
 | [05 Secondary reporting](05-Secondary-Reporting/) | Newspapers, CNN archive, published scene media and third-party compilations | 0 |
@@ -26,6 +26,7 @@ The first pass favors page images, recordings and full interview copies where av
 
 ## Finding a record
 
+- [Interview and court records guide](07-Research-Notes/Source_Notes/2026-12-14_sources.md) locates the witness lists, DA meeting summary and 911 correspondence.
 - [Previous and current paths](07-Research-Notes/path_changes.csv) maps each relocated file. Earlier commit links still refer to the layout at that revision.
 - [Research directory](07-Research-Notes/README.md) links to the guides, manifests and overlap checks.
 - [Court filings and orders](07-Research-Notes/Reference/Court_Filings_and_Orders/) include civil complaints, rulings and the released grand jury pages. These documents are separate from depositions.

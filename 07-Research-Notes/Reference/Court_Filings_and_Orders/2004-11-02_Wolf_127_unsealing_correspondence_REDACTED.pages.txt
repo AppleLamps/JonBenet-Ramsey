@@ -1,0 +1,60 @@
+# Derived OCR for searching. Verify names and quotations against the accompanying PDF.
+# Source: 2004-11-02_Wolf_127_unsealing_correspondence_REDACTED.pdf
+# Source SHA-256: b3764a06453aea9ad2d93f7b3910981c71b13678f1322cc2fbfba687aac1ad84
+=== p001 [source PDF page 1, OCR] ===
+p001| Case 1:00-cv-01187-JEC Document127 Filed 11/02/04 Page1of3
+p001| UNITED STATES DISTRICT COURT
+p001| NORTHERN DISTRICT OF GEORGIA
+p001| 2167 UNITED STATES COURTHOUSE
+p001| 735 SPRING STREET, S.W.
+p001| CHAMBERS OF ATLANTA, GEORGIA 30303-3309
+p001| JULIE E, CARNES
+p001| JUDGE
+p001| November 2, 2004
+p001| Mary McAuliffe
+p001| RE: WOLF v. RAMSEY
+p001| 1:00-CV-1187-JEC
+p001| Dear Ms. McAuliffe:
+p001| The Court has received your September 23, 2004 letter
+p001| requesting the Court to unseal the remaining depositions in the
+p001| above numbered action. In Order for this Court to unseal the
+p001| deposition in question, you will need to file a motion to that
+p001| effect, citing appropriate case authority. Mr. White and counsel
+p001| will be given an opportunity to respond.
+p001| Sincerely,
+p001| S/Kay =!
+p001| Court Deputy
+p001| 404/215-1514
+p001| cc: ALL COUNSEL (letter attached)
+p001| FLEET WHITE (letter attached)
+=== p002 [source PDF page 2, OCR] ===
+p002| i
+p002| Case 1:00-cv-01 jgg-JEC Document 127 Filed 11/@2/04 Page 2of3
+p002| Via Fax and U.S. Mail
+p002| September 23, 2004
+p002| Judge Julie E. Carnes, United States District Court
+p002| 2167 Richard B. Russell Federal Building
+p002| and United States Courthouse
+p002| 75 Spring Street, S.W.
+p002| Atlanta, GA 30303-3309
+p002| Dear Judge Carnes,
+p002| I post on the JonBenet Ramsey case at Cyberlsleuths.com. Our
+p002| posters are thankful to you for opening former Boulder Police
+p002| Detective Steve Thomas’s deposition in the Wolf v. Ramsey case you
+p002| presided over. I request per open records act and FOIA that you
+p002| unseal the rest of the depositions from that case, Wolf v. Ramsey, 1:00-
+p002| cv-01187-JEC, subject to “good cause” redactions, and have redacted
+p002| copies made available to us. Our readers are very interested in what
+p002| these case figures had to say under oath. This is a public murder case
+p002| that has not been solved.
+p002| Fleet White, a witness who was deposed, had been jailed for
+p002| contempt just 6 weeks prior to being deposed. He has made all sorts
+p002| of requests of law enforcement for records, yet he seeks to cover up his
+p002| deposition by way of a blanket protective order. This is not the
+p002| purpose of protective orders. We very much want to see what this
+p002| important witness had to say under oath.
+p002| Thank you Judge Carnes in advance, and thank you for opening Steve
+p002| Thomas’s deposition for public scrutiny.
+p002| Sincerely,
+=== p003 [source PDF page 3, OCR] ===
+p003| Case 1:00-cv-0igg/-JEC Document 127 Filed ‘ee Page 3 of 3

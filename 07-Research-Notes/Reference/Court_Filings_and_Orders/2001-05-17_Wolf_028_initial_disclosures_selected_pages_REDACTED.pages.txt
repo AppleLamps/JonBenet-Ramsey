@@ -1,0 +1,439 @@
+# Derived OCR for searching. Verify names and quotations against the accompanying PDF.
+# Source: 2001-05-17_Wolf_028_initial_disclosures_selected_pages_REDACTED.pdf
+# Source SHA-256: dae7fd40ae90d920d3433cc694edd8f3207412c6529d0378927a58171ff65ac5
+=== p001 [source PDF page 1, OCR] ===
+p001| Case a” ‘aa Document 28 Filed 05/17/01 Page 1 of 45
+p001| TA Tran OMA NT AM TAM AATIDm
+p001| AA 242 Ue a ea Ue
+p001| FOR THE NORTHERN DISTRICT OF GEORGIA eee wen Mat
+p001| :
+p001| AMT AAIMA NTT ATAR !
+p001| Sroawe A fea aaa =
+p001| vs.
+p001| JOHN BENNETT RAMSEY &
+p001| PATRICIA PAUGH RAMSEY
+p001| eee ree ee
+p001| Defendants.
+p001| DEFENDANTS’ INITIAL DISCLOSURES
+p001| NOW COME Defendants John Bennett Ramsey and Patricia Paugh
+p001| Ramsey (collectively, "Defendants" or "the Ramseys") pursuant
+p001| to Local Rule 26.1, NDGa, and submit the following initial
+p001| disclosures:
+p001| (1) If the defendant is improperly identified, state
+p001| defendant’s correct identification and state whether defendant
+p001| will accept service of an amended summons and complaint
+p001| reflecting the information furnished in this disclosure
+p001| response.
+p001| Response:
+p001| Defendants are properly identified.
+p001| (2) Provide the names of any parties whom defendant
+p001| contends are necessary parties to this action, but who have not
+p001| been named by plaintiff. If defendant contends that there is a
+p001| question of misjoinder of parties, provide the reasons for
+p001| defendant's contention.
+p001| Response:
+p001| None,
+p001| (3) Provide a detailed factual basis for the defense or
+p001| defenses and any counterclaims or crossclaims asserted by
+p001| defendant in the responsive pleading.
+p001| \)
+=== p002 [source PDF page 2, OCR] ===
+p002| Case 1:00-cv-01187-JEC Document 28 Filed 05/17/01 Page 2 of 45
+p002| Response:
+p002| anthorship of a book regarding the December 1996 murder of
+p002| JonBenét Ramsey in Boulder,
+p002| Patricia ("Patsy") Ramsey are the parents of JonBenét Ramsey.
+p002| Plaintiff's Amended Complaint claims that the Ramseys
+p002| made certain libelous statements in their book The Death of
+p002| Innocence: The Untold Story of JonBenét's Murder and How Its
+p002| Exploitation Compromised the Pursuit of Truth (the “Book”) and
+p002| on the March 24, 2000 broadcast of NBC's the “Today Show"
+p002| intended to create the impression that others, including
+p002| Plaintiff, should be investigated in the death of JonBenét
+p002| Ramsey. Plaintiff claims that this impression is false and
+p002| defamatory. The Amended Complaint alleges that Patsy Ramsey
+p002| murdered her child, her husband John helped cover it up, and
+p002| the Ramseys therefore could not subjectively believe that
+p002| Plaintiff is a legitimate suspect in JonBenét's death.
+p002| Plaintiff also asserts a claim for intentional infliction of
+p002| emotional distress, alleging the Ramseys caused private
+p002| investigators to implicate Plaintiff in the murder despite
+p002| knowledge that Plaintiff was not involved. Plaintiff also
+=== p003 [source PDF page 3, OCR] ===
+p003| Case b00-cv-0N arc Document 28 Filed 05/17/01 Page 3 of 45
+p003| hat vatew Ramaev wroare The KiGNaW rauset nove Louna in
+p003| the Pomacw harmo an Necember (4
+p003| Defendants deny these allegations. Neitner Patsy nor
+p003| at sat 4 1.
+p003| eaugnter, mettcner Knows cf
+p003| if
+p003| identity
+p003| of the killer, and neither wrote the kidnap ransom note found
+p003| in the Ramsey home. Abundant evidence supports the conclusion
+p003| that JonBenet Ramsey was murdered by an intruder. The alleged
+p003| "evidence" concerning the ransom note offered by Plaintiff is
+p003| inadmissible, inconsistent, inconclusive and contradicts
+p003| abundant evidence demonstrating that Patsy Ramsey did not, or
+p003| in the view of qualified experts, probably did not, write the
+p003| ransom note.
+p003| The Ramseys’ book The Death of Innocence is true. The
+p003| identified statements published in the Book, and made on NBC's
+p003| “The Today Show,” are non-actionable opinion and, to the
+p003| extent they are not opinion or otherwise privileged, they are
+p003| truthful and not defamatory. In both the Book and on the
+p003| “Today Show,” Plaintiff was portrayed by the Ramseys merely as
+p003| one of numerous possible leads in the search for the murderer
+p003| of JonBenét Ramsey, and not as a murderer. This portrayal was
+p003| true. Indeed, Plaintiff has voluntarily spoken on national
+p003| television about his experiences as a police suspect in
+p003| connection with the death of JonBenét Ramsey.
+=== p004 [source PDF page 4, OCR] ===
+p004| Case 200-0 a Document 28 Filed 05/17/01 Page 4 of 45
+p004| ata td ebAs Datase i : ict
+p004| “ Datoy nor .chn Pamsey sought £9 direcr suspicion
+p004| ates c hhesvcat& as himsalf AFftsny TanBondAt Pamcey wad
+p004| Awa bow Petre oO Bmesest TSONAI Ramsey was
+p004| murdered by an intruder, or intruders, who is or are still at
+p004| large, the Ramseys sought to learn initormation and evidence
+p004| which might serve to bring the guilty party or parties to
+p004| justice and to prepare a defense to possible criminal charges
+p004| being brought against them, however unfounded. The Ramseys'
+p004| hiring of private investigators was in lawful pursuit of these
+p004| objectives, and the Ramseys did not direct the investigators
+p004| to intentionally focus their attention on Plaintiff.
+p004| (4) Describe in detail all statutes, codes, regulations,
+p004| legal principles, standards and customs or usages, and
+p004| illustrative case law which defendant contends are applicable
+p004| to this action.
+p004| Response:
+p004| 1. New York Times v. Sullivan, 376 U.S. 254 (1964);
+p004| 2. Greenbelt Cooperative Publishing Assoc. v. Bresler, 398
+p004| U.S. 6 (1970);
+p004| 3. Gertz v. Robert Welch, Inc., 418 U.S. 323 (1974);
+p004| 4. Milkovich v. Lorain Journal Co., 497 U.S. 1 (1990);
+p004| 5. Hustler Magazine v. Falwell, 485 U.S. 46 (1988);
+p004| 6. Keller v. Miami Herald Publishing Co., 778 F.2d 711, 716
+p004| (11° Cir. 1985);
+p004| q. Raymen v. Doubleday Co., Inc., 615 F.2d 241 (5th Cir.
+p004| 1980);
+p004| 8. S&W Seafoods Co. v. Jacor Broadcasting of Atlanta, 194 Ga.
+p004| App. 233, 390 S.E.2d 228 (1989);
+p004| 9, Bergen v. Martindale-Hubbell, Inc., 176 Ga. App. 745, 337
+p004| S.E.2d 770 (1985);
+=== p005 [source PDF page 5, OCR] ===
+p005| Case b00-cv- ON aes Document 28 Filed 05/17/01 Page5 of 45
+p005| =
+p005| 10. Harcrow v. Struhar, 202 Ga. App. 587, 415 S.E.2d i6
+p005| (1992):
+p005| 11. Mead v. True Citizen, Inc., 203 Ga. App. 361, 417 S.E.2da
+p005| 16 (18992);
+p005| 12. Purvis v. Ballantine, 226 Ga.App. 246, 487 S.E.2d 14
+p005| (1997);
+p005| 13. Byers v. Southeastern Newspaper Corp., inc., i614 Ga.App.
+p005| 717, 288 S.E.2d 698 (1982);
+p005| 14. Savannah News-Press v. Whetsell, 149 Ga.App. 233, 254
+p005| S.E.2d 151 (1979);
+p005| 15. 0O.C.G.A. § 51-5-1;
+p005| 16. O.C.G.A. § 51-5-11.
+p005| (5) Provide the name and, if known, the address and
+p005| telephone number of each individual likely to have discoverable
+p005| information relevant to disputed facts alleged with
+p005| particularity in the pleadings, identifying the subjects of the
+p005| information. (Attach witness list to Responses to Initial
+p005| Disclosures as Attachment A.)
+p005| Response:
+p005| See Attachment A.
+p005| (6) Provide the name of any person who may be used at
+p005| trial to present evidence under Rules 702, 703, or 705 of the
+p005| Federal Rules of Evidence. For all experts described in
+p005| Fed.R.Civ.P. 26(a) (2) (B), provide a separate written report
+p005| Satisfying the provisions of that rule. (Attach expert witness
+p005| list and written reports to Responses to Initial Disclosures as
+p005| Attachment B.)
+p005| Response:
+p005| At this time, Defendants have not retained an expert
+p005| witness to testify at trial. Defendants will supplement and
+p005| amend this response to Disclosure No. 6 when appropriate.
+p005| (7) Provide a copy or description by category and
+p005| location of all documents, data compilations, and tangible
+p005| things in your possession, custody, or control that are
+p005| relevant to disputed facts alleged with particularity in the
+=== p006 [source PDF page 6, OCR] ===
+p006| Case 1:00-cv-01187-JEC Document 28 Filed 05/17/01 Page 6 of 45
+p006| wlenadinas fartach dom
+p006| ere ee VIS document ja
+p006| to Initial Disclosures as Attachment C.}
+p006| See Attachment C.
+p006| (8) In the space provided below, provide a computation of
+p006| any category of damages claimed by you. In addition, inciude a
+p006| copy or description by category and location of the documents
+p006| or other evidentiary material, not privileged or protected from
+p006| disclosure, on which such computation is based, including
+p006| materials bearing on the nature and extent of injuries
+p006| suffered, making such documents or evidentiary material
+p006| available for inspection and copying under Fed.R.Civ.P. 34.
+p006| (Attach any copies and descriptions to Responses to Initial
+p006| Disclosures as Attachment D.)
+p006| Response:
+p006| Defendants have not claimed damages.
+p006| (9) If defendant contends that some other person or legal
+p006| entity is, in whole or in part, liable to the plaintiff or
+p006| defendant in this matter, state the full name, address, and
+p006| telephone number of such person or entity and describe in
+p006| detail the basis of such liability.
+p006| Response:
+p006| Defendants do not so contend.
+p006| (10) Attach for inspection and copying as under
+p006| Fed.R.Civ.P. 34 any insurance agreement under which any person
+p006| carrying on an insurance business may be liable to satisfy part
+p006| or all of a judgment which may be entered in this action or to
+p006| indemnify or reimburse for payments to satisfy the judgment.
+p006| (Attach copy of insurance agreement to Responses to Mandatory
+p006| Disclosures as Attachment E.)
+p006| Response:
+p006| See Attachment E.
+=== p007 [source PDF page 7, OCR] ===
+p007| Case 1:00-cv-01187-JEC Document 28
+p007| Filed 05/17/01 Page 7 of 45
+p007| a 7
+p007| uw OLE @
+p007| a Aen ee ww
+p007| Ltt
+p007| if -
+p007| ' tr
+p007| woe
+p007| POWELL, GOLDSTEIN, FRAZER & MURPHY
+p007| Sixteenth Floor
+p007| 191 Peachtree Street, N.E.
+p007| Atlanta, Georgia 30303
+p007| (404) 572-6600
+p007| FAX: (404) 572~6999
+p007| The Equitable Building
+p007| Suite 2140
+p007| 100 Peachtree Street
+p007| Atlanta, Georgia 30303
+p007| (404) 522-1713
+p007| Attorneys for Defendants
+p007| sn ODMA\PCDOCSIATL\472426\1
+p007| {7 7
+p007| “dAmes Cc. Rawls
+p007| \
+p007| 1 A. wh
+p007| \ feeor gia
+p007| Bar No. 536050
+p007| Eric P. Schroeder
+p007| Georgia Bar No. 629880
+p007| S. Derek Bauer
+p007| Georgia Bar No. 042537
+p007| LLP
+p007| L. Lin Wood
+p007| Georgia Bar No. 774588
+=== p008 [source PDF page 8, OCR] ===
+p008| Case 1:00-cv-01187-JEC Document 28 Filed 05/17/01 Page 8 of 45
+p008| z
+p008| _ Lg
+p008| iN THE UNITED STATES DISTRICT COURT
+p008| POR THE NORTHERN DIemEToT OF CEOPCTA
+p008| ATLANTA DIVISION
+p008| ROBERT CHRISTIAN Wour
+p008| Plaintiff,
+p008| JOHN BENNETT RAMSEY &
+p008| PATRICIA PAUGH RAMSEY
+p008| ee ee ee ee
+p008| Defendants.
+p008| ATTACHMENT A
+p008| DEFENDANTS’ LIST OF INDIVIDUALS WITH
+p008| DISCOVERABLE INFORMATION
+p008| Defendants are currently aware of the following individuals
+p008| who are likely to have discoverable information relevant to
+p008| disputed facts alleged with particularity in the pleadings.
+p008| Defendants:
+p008| John Ramsey and Patsy Ramsey
+p008| Address: Withheld for privacy concerns (will be disclosed to
+p008| Plaintiff under protective order of confidentiality)
+p008| Telephone: Withheld for privacy concerns (will be disclosed to
+p008| Plaintiff under protective order of confidentiality)
+p008| Subject: Falsity; damages; all matters described in the books
+p008| Plaintiff:
+p008| Robert Christian Wolf (address known to Plaintiff)
+p008| Relatives and Friends of Plaintiff Robert Christian Wolf,
+p008| including:
+p008| Bo Wolf, Judy Wolf, Wendy Wolf, Chris Walker (addresses known to
+p008| Plaintiff)
+=== p009 [source PDF page 18, OCR] ===
+p009| Case 1:00-cv-01187-JEC Document 28 Filed 05/17/01 Page 18 of 45
+p009| achivess. Withheld for norivacy concerns (wili he arise losed Cu
+p009| Plaintiff under protective order of confidentiality)
+p009| wWelenhone: WMiitwetd fox nyivecsw cancerns (will be disclosed to
+p009| Plaintitt under protective oruer of contidentiality)
+p009| Subject: Matters described in the books
+p009| Jett and Peggy Ramsey
+p009| Address: Withheid for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Telephone: Withheld for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Subject: Matters described in the books
+p009| Paulette and Grant Davis
+p009| Address: Withheld for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Telephone: Withheld for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Subject: Matters described in the books
+p009| Pamela Paugh
+p009| Address: Withheld for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Telephone: Withheld for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Subject: Matters described in the books
+p009| Lucinda Johnson
+p009| Address: Withheld for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Telephone: Withheld for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Subject: Matters described in the books
+p009| Susan and Glen Stine
+p009| Address:
+p009| Telephone: Withheld for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Subject: Matters described in the books
+p009| Roxy and Stuart Walker
+p009| Address:
+p009| Telephone: Withheld for privacy concerns (will be disclosed to
+p009| Plaintiff under protective order of confidentiality)
+p009| Subject: Matters described in the books
+p009| 1]
+=== p010 [source PDF page 20, OCR] ===
+p010| Case 1:00-cv-01187-JEC Document 28 Filed 05/17/01 Page 20 of 45
+p010| Others:
+p010| John and Barbara Fernie
+p010| Subject: Matters described in the books
+p010| Jacqueline Diison
+p010| Address: Saratoga, Wyoming
+p010| Telephone: (I i _ 7 _ as
+p010| Subject: Status of Plaintiff as suspect
+p010| Marah Dilson
+p010| Address: Unknown
+p010| Subject: Status of Plaintiff as suspect
+p010| Mason and Ellen Yaffee
+p010| Address: Unknown
+p010| Subject: Status of Plaintiff as suspect
+p010| Barbara Harvey
+p010| Address: Colorado
+p010| Subject: Status of Plaintiff as suspect
+p010| Ricky Easley
+p010| Address: Unknown
+p010| Subject: Status of Plaintiff as suspect
+p010| Fleet and Priscilla White
+p010| Address:
+p010| Telephone:
+p010| Subject: Matters described in the books
+p010| Carol McKinley
+p010| Address: Fox News, Denver, Colorado
+p010| Telephone:
+p010| Subject: Matters described in the books,
+p010| as suspect
+p010| Lawrence Schiller
+p010| Address: California
+p010| Telephone:
+p010| Subject: Matters described in the books,
+p010| as suspect
+p010| Plaintiff's status
+p010| Plaintiff's status
+=== p011 [source PDF page 23, OCR] ===
+p011| Case P00 Oe Document 28 Filed 05/17/01 Page 23 of 45
+p011| = . 4
+p011| TA MUP UNTTE SmAMDS nremoTem coTipm
+p011| Aa aes e) WAT A ata ee ee 1 ht a Pe le Se — wate
+p011| FOR THE NORTHERN DISTRICT OF GEORGIA
+p011| ATLANTA DIVISION
+p011| eriAdiftillilil,
+p011| NO. QO-CIV-1187 (JEC)
+p011| JOHN BENNETT RAMSEY &
+p011| PATRICIA PAUGH RAMSEY
+p011| Defendants.
+p011| eee ee te ee
+p011| ATTACHMENT C
+p011| DEFENDANTS’ LIST OF DOCUMENTS
+p011| Defendants are currently aware of the following documents
+p011| in their possession which may be relevant to "disputed facts
+p011| alleged with particularity in the pleadings." Defendants
+p011| reserve the right to assert a claim of privilege and to
+p011| withhold from production any documents whether or not included
+p011| in the description below that are protected from discovery by
+p011| the attorney-client privilege, attorney work product
+p011| privilege, or any other privilege.
+p011| (1) Hardback and paperback copies of The Death of
+p011| Innocence;
+p011| (2) Handwriting exemplars of Defendant Patsy Ramsey
+p011| provided to Boulder law enforcement authorities;
+=== p012 [source PDF page 24, OCR with items 3–5 checked against scan] ===
+p012| Case 1:00-cv-01187-JEC Document 28 Filed 05/17/01 Page 24 of 45
+p012| (3) A copy of the ransom note found in Defendants’ home
+p012| on the morning of December 26, 1996;
+p012| (4) A copy of the June 18, 1997 letter authored by Don
+p012| Foster to Patsy Ramsey;
+p012| (5) Transcripts of August 2000 interview of Jacqueline
+p012| Dilson;
+p012| (6) Transcripts of interviews of Defendants by Boulder
+p012| Police officers in April 1997 and August 2000;
+p012| (7) Videotapes of interviews of Defendants by Boulder
+p012| Police officers in August 2000;
+p012| (8) Videotapes of interviews of Defendants by Boulder
+p012| District Attorney’s office in June 1998.
+p012| (9) Photographs of crime scene;
+p012| (10) Various books, articles, transcripts, written
+p012| publications and videotapes discussing the murder of
+p012| JonBenét Ramsey;
+p012| (11) Pleadings and other materials related to the
+p012| following civil lawsuit: Linda Hoffman-Pugh v.
+p012| Patricia Ramsey and John Ramsey, Civil Action File
+p012| No. 1:01 CvV-0630 (N.D. Ga. 2001);
+p012| (12) Copies of police reports provided to Defendants
+p012| before April 1997 police interviews of Defendants;
+p012| i)
+=== p013 [source PDF page 25, OCR] ===
+p013| Case 1:00-cv-01187-JEC Document 28 Filed 05/17/01 Page 25 of 45
+p013| (i3) Pile of unpriviieged documents Nneid by counsel
+p013| regarding Plaintiff Robert Christian Wolf and the
+p013| investigation into the murder ot JonBenet Ramsey;
+p013| an
+p013| ne
+p013| —
+p013| File of unprivileged documents held by counsel
+p013| reyarding Plainliff's counsel Darnay Hotiman and the
+p013| investigation into the murder of JonBenét Ramsey;
+p013| (15) Various photographs of Plaintiff Wolf;
+p013| (16) Copy of A Little Girl's Dream?, by Eleanor Van Duyke
+p013| with Dwight Wallington; and
+p013| (17) Copy of Perfect Murder, Perfect Town, by Lawrence
+p013| Schiller.
+p013| Copies of these documents are located at the law offices
+p013| of L. Lin Wood, P.C., Suite 2140, The Equitable Building, 100
+p013| Peachtree Street, Atlanta, Georgia 30303.
+p013| Defendants reserve the right to supplement or amend this
+p013| disclosure response as appropriate.
+=== p014 [source PDF page 45, OCR] ===
+p014| Case 1:00-cv-01187-JEC Document 28 Filed 05/17/01 Page 45 of 45
+p014| TAT MTT rarer amamma mnra
+p014| 2IN £4410) UINGE SOY DAALOoOD wiv
+p014| FOR THR NORTHERN DISTRICT OF
+p014| ATLANTA DIVISION
+p014| NRUDERWNG ChnRivirinv wour
+p014| JOHN BENNETT RAMSEY &
+p014| PATRICIA PAUGH RAMSEY
+p014| ee eee ee ee
+p014| Defendants.
+p014| CERTIFICATE OF SERVICE
+p014| This is to certify that I have this day served counsel of
+p014| record in the foregoing matter a copy of DEFENDANTS’ INITIAL
+p014| DISCLOSURES by United States Mail in a properly addressed
+p014| envelope with adequate postage thereon to:
+p014| Evan M. Altman
+p014| 5901-C Peachtree Dunwoody Road #495
+p014| Atlanta, Georgia 30328
+p014| Darnay Hoffman
+p014| 210 West 70°* Street
+p014| #209
+p014| New York, NY 10023
+p014| This f | day of May, 2001.
+p014| & es C. Rawls

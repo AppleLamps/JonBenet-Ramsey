@@ -1,0 +1,1847 @@
+# Derived OCR for searching. Verify names and quotations against the accompanying PDF.
+# Source: 2003-03_Wolf_110_911_brief_and_exhibits.pdf
+# Source SHA-256: 72228ac93363fe0e7d22871f30859966794ac119c4c6b444c869de52a38dc83e
+=== p001 [source PDF page 1, OCR] ===
+p001| ORIGINAL
+p001| IN THE UNITED STATES DISTRICT COURT DINCLEe es OFFIC
+p001| FOR THE NORTHERN DISTRICT OF GEORGIA USDES
+p001| ATLANTA DIVISION
+p001| LUTHER UO. Tp ipin Cir
+p001| crviL action Fite OF h
+p001| ( | Deputy Clerk
+p001| NO. O00-CIV~-1187 (JEC)
+p001| ROBERT CHRISTIAN WOLF,
+p001| PlaintifE,
+p001| VS.
+p001| JOHN BENNETT RAMSEY &
+p001| PATRICIA PAUGH RAMSEY,
+p001| Defendants.
+p001| we aes eee ee ee
+p001| MEMORANDUM OF LAW OF DEFENDANTS JOHN AND PATRICIA RAMSEY IN
+p001| OPPOSITION TO THE CITY OF BOULDER’S MOTION FOR PROTECTIVE ORDER
+p001| NOW COME Defendants John and Patricia Ramsey (“defendants”
+p001| or the “Ramseys”) and respectfully submit this memorandum of
+p001| law opposing the City of Boulder’s Motion for a Protective
+p001| Order.!
+p001| INTRODUCTION
+p001| The City of Boulder seeks to prevent disclosure of and
+p001| public comment on a December 1996 recording of a “911” call
+p001| (hereinafter, “911 Tape” or “Tape”) placed by Patsy Ramsey
+p001| after she discovered a ransom note for her daughter, JonBenet
+p001| Ramsey. Yet the contents of the Tape were disclosed by City
+p001| police officers to the media and public years ago, in a murder
+p001| investigation which the City no longer controls.
+p001| 1 The City’s Motion will be referred to as “City Br.” herein.
+p001| [/0
+=== p002 [source PDF page 2, OCR] ===
+p002| The City of Boulder’s motion fails at the outset: the City
+p002| has no “standing” to contest disclosure of the Tape because the
+p002| City ceded jurisdiction over the JonBenét Ramsey murder
+p002| investigation to the Boulder County District Attorney in
+p002| December 2002. Moreover, even if the City had standing here,
+p002| the Tape is not entitled to “CONFIDENTIAL” status because its
+p002| contents were made public years ago. The City’s reliance on
+p002| vague and conclusory claims of injury could not in any event
+p002| meet its burden of showing “good cause” for closure here.
+p002| THE CITY OF BOULDER’S ALLEGED GROUNDS FOR A PROTECTIVE ORDER
+p002| The City refuses to provide a copy of the Tape to the
+p002| Ramseys, and seeks to prevent public comment thereon, relying
+p002| on the following grounds:
+p002| 1. The Tape is not relevant to this case, City Br.
+p002| at 2-3 & 7;
+p002| 2. The Tape is protected by the express terms of
+p002| the Protective Order entered in this case, City
+p002| Br. at 4; and
+p002| 3. The Tape is protected by the law enforcement
+p002| privilege, City Br. at 5-6.
+p002| None of these claims for confidentiality has any basis in
+p002| fact or law.
+=== p003 [source PDF page 3, OCR] ===
+p003| FACTS
+p003| A. THE 911 TAPE IS RELEVANT TO PLAINTIFF’S THEORY OF MURDER
+p003| IN THIS CASE AND ITS CONTENTS HAVE BEEN PUBLIC KNOWLEDGE
+p003| FOR YEARS
+p003| 1. The Origin Of The Tape
+p003| On the morning of December 26, 1996, Defendants John and
+p003| Patsy Ramsey awoke to find that their daughter, JonBenét
+p003| Ramsey, was missing. Having found a ransom note informing them
+p003| that she was kidnapped, Patsy Ramsey immediately called “911.”
+p003| The 911 Tape at issue is an audio recording of Patsy Ramsey’s
+p003| call to the 911 operator.
+p003| 2. The 911 Tape Is Relevant To Claims Made In Mr. Wolf’s
+p003| Lawsuit
+p003| In 2000, the Ramseys were sued by Plaintiff Chris Wolf,
+p003| who alleged that the Ramseys’ book The Death of Innocence
+p003| libeled him because it labeled him one of the Ramseys’
+p003| potential “suspects” in the murder. Mr. Wolf claims he cannot
+p003| properly be called a suspect by the Ramseys because, he claims,
+p003| Patricia Ramsey murdered JonBenét Ramsey and John Ramsey
+p003| covered up the crime. He thus claims “actual malice” is proven
+p003| to support his defamation claim if he proves Patsy Ramsey
+p003| murdered her daughter.’ [See Plaintiff's Memorandum In
+p003| ° The Ramseys’ motion for summary judgment and motion in limine
+p003| are currently before the Court.
+=== p004 [source PDF page 4, OCR] ===
+p004| y
+p004| Opposition To Defendants’ Motion for Summary Judgment at 1-2.
+p004| [D.I. 87-1.]]
+p004| The 911 Tape is relevant to the claim of murder here
+p004| because Mr. Wolf incorporates wholesale former Boulder Police
+p004| Department Detective Steve Thomas’ theory that Patsy Ramsey
+p004| killed her daughter, including his account of the Tape’s
+p004| contents. [D.I. 87-1 at 6 & 21; Plaintiff's Statement Of
+p004| Material Facts To Which There Are No Genuine Issues To Be
+p004| Tried, ¢ 55 [D.I. 88-1].]?
+p004| Mr. Wolf thus claims an “enhancement” of the Tape reveals:
+p004| .the FBI and the US Secret Service could not lift
+p004| anything from the background noise on the tape. Asa
+p004| final effort several months later, we contacted the
+p004| electronics wizards at the Aerospace Corporation in
+p004| Los Angeles and asked them to try and decipher the
+p004| sounds behind the noise.
+p004| Their work produced a startling conclusion. Patsy
+p004| apparently had trouble hanging up the telephone, and
+p004| before it rested in the cradle she was heard to moan,
+p004| “Help me Jesus.” Her husband was heard to bark,
+p004| “We're not talking to you.” And in the background
+p004| was a young-sounding voice: “what did you find?” It
+p004| was JonBenét’s brother, Burke.
+p004| (ST Book Page 15.)4
+p004| And also this conflicting interpretation:
+p004| > Mr. Thomas’ murder theory is set forth in JonBenét: Inside
+p004| The Ramsey Murder Investigation (St. Martin’s Press 2000) (“ST
+p004| Book”).
+p004| * Copies of the relevant pages concerning the Tape, including a
+p004| word-by-word transcript, are attached at Tab A.
+=== p005 [source PDF page 5, OCR] ===
+p005| -Pete Hofstrom would later take the 911 tape
+p005| enhanced by the Aerospace Corporation to New Mexico
+p005| to let his brother-in-law, who worked in the Los
+p005| Alamos scientific complex, have a crack at analyzing
+p005| it. The brother-in-law apparently declared that he
+p005| heard a voice say, “I scream at you.” That
+p005| meaningless comment managed to cast doubt on the
+p005| Aerospace conclusion that Burke said, “What did you
+p005| find?” and was another gift to the defense lawyers.
+p005| They would now be able to point out that even the
+p005| prosecutor’s office and the police did not agree
+p005| about what was on the tape.
+p005| (ST Book at 334.)
+p005| The Ramseys vigorously contend there is no “third voice”
+p005| whatsoever on the Tape, but cannot document this fact because
+p005| the City refuses to produce it. Relevancy is clear.
+p005| 3. The Contents Of The 911 Tape Have Been Public Knowledge
+p005| For Years
+p005| In addition to Mr. Thomas’ book, the alleged “enhancement”
+p005| of the Tape is mentioned in Lawrence Schiller’s Perfect Murder,
+p005| Perfect Town (HarperCollins 1998).° Mr. Schiller’s book cites a
+p005| different Boulder Police Detective -- Melissa Hickman -- for
+p005| this information.
+p005| Not surprisingly, given the broad dissemination of its
+p005| contents, the Tape and its alleged “enhancement” have since
+p005| ° Copies of the relevant pages from the paperback version of Mr.
+p005| Schiller’s book are attached at Tab B.
+=== p006 [source PDF page 6, OCR] ===
+p006| been discussed many times in the tableid media, purportediy te
+p006| support claims of Patsy Ramsey’s guilt. Many of these stories
+p006| cite “unnamed police sources” as vouching for their accounts of
+p006| the Tape. Some examples of articles and transcripts from The
+p006| National Enquirer, The Globe, The Rocky Mountain News and ABC's
+p006| "20/20" concerning the Tape are attached at Tab C.
+p006| 4. The City Has Not Produced The Tape To The Ramseys.
+p006| In December 2002 the City of Boulder agreed to allow
+p006| Ramsey counsel L. Lin Wood to hear, but not record, the Tape.
+p006| (Tab D.) The Ramseys do not have a copy of the Tape, and thus
+p006| have not been allowed to publicly disclose or examine the
+p006| alleged “background noise” or “enhancement.”
+p006| THE CITY OF BOULDER NO LONGER HAS JURISDICTION OVER THE
+p006| JONBENET RAMSEY MURDER INVESTIGATION
+p006| In December 2002, City of Boulder Chief of Police Marc
+p006| Beckner announced that the Boulder Police would no longer be
+p006| investigating the JonBenét Ramsey murder, and that he was
+p006| handing the investigation to the Boulder County District
+p006| Attorney's Office. (Tab E.) Chief Beckner later commented:
+p006| "The investigation is theirs now," Beckner said.
+p006| "Their responsibility is to investigate it in the
+p006| Girection they see fit as the right way to go, and I
+p006| wish them the best of luck."
+p006| Ramseys aren’t focus of inquiry, letter hints, Owen S. Good,
+p006| Rocky Mountain News, December 24, 2002 (attached at Tab F).
+=== p007 [source PDF page 7, OCR] ===
+p007| Further, Boulder County Districr Attorney Mary Keenan, in
+p007| a December 2002 letter to Ramsey counsel L. Lin Wood, stated
+p007| that she was taking control of the investigation, and that
+p007| Chief Beckner “joins [her] in this decision and has agreed to
+p007| cooperate in our efforts.” (Tab G (Affidavit of L. Lin Wood) .)
+p007| Thus, it is the District Attorney's Office, and not the
+p007| City of Boulder, that currently controls the JonBenét Ramsey
+p007| murder investigation.®* And the Boulder County District
+p007| Attorneys Office is not a subdivision of the City of Boulder --
+p007| it is a political entity separate from the City of Boulder.
+p007| People of State of Colorado v. Losavio, 199 Colo. 212, 214, 606
+p007| P.2d 856, 857 (1980) (en banc) (district attorney is a state
+p007| officer and is not an agency for any county or city).
+p007| THE PROTECTIVE ORDER
+p007| The Protective Order entered by the Court in this case,
+p007| attached at Tab H, directs that information generated by law
+p007| enforcement investigation is generally considered confidential,
+p007| but “{n]o Discovery Material that prior to its production in
+p007| this litigation is known by the producing party to have been
+p007| Although it is clear that the Boulder County D.A. currently
+p007| controls the investigation and its strategy, the Ramseys do not
+p007| know whether the Boulder Police or the District Attorney is in
+p007| actual physical possession of the Tape. The Ramseys have been
+p007| informed that the District Attorney now controls release of the
+p007| Tape. (Tab G, II 7-8.)
+=== p008 [source PDF page 8, OCR] ===
+p008| available to the public shall be designated as ‘Confidential’”.
+p008| (Tab H, @ 1.)
+p008| LEGAL STANDARD
+p008| Rule 26(c) permits the Court to issue a protective
+p008| order requiring “that a trade secret or other confidential
+p008| research, development, or commercial information not be
+p008| revealed or be revealed only in a designated way.” Fed.
+p008| R. Civ. P. 26(c) (7). The movant at all times bears the
+p008| burden of justifying “good cause” for the protective
+p008| order. In re Alexander Grant & Co., Litigation, 820 F.2d
+p008| 352, 356 (llth Cir. 1987) (“the burden of proof justifying
+p008| the need for a protective order remains on the movant”);
+p008| Chicago Tribune Co. v. Bridgestone/Firestone, Inc., 263
+p008| F.3d 1304, 1312 (11th Cir. 2001) (“the prerequisite is a
+p008| showing of ‘good cause’ made by the party seeking
+p008| protection.”). Even if good cause is shown, the Eleventh
+p008| Circuit requires the district court to ge further and
+p008| balance the interests of those requesting and opposing the
+p008| order. Farnsworth v. Procter & Gamble, 758 F.2d 1545,
+p008| 1547 (11th Cir. 1985).
+p008| “Good cause” is not satisfied by generalized claims of
+p008| confidentiality -- the movant must specifically demonstrate
+p008| that disclosure will cause a clearly defined and serious
+=== p009 [source PDF page 9, OCR] ===
+p009| injury. E.g., Glenmede Trust Co. v. Thompson, 56 F.3d 476,
+p009| 4383-485 (3d Cir. 1995) (“Absent a showing that a defined and
+p009| serious injury will result from open proceedings, a protective
+p009| order should not issue.”) and Alexander, 820 F.2d at 356 (court
+p009| must consider “severity of harm” caused by disclosure).
+p009| In some cases, public interest in the information, alone,
+p009| may require disclosure. Pansy v. Borough of Stroudsbourg, 23
+p009| F.3d 772, 787-88 (3d Cir. 1994) (factor weighing against
+p009| confidentiality is that matter is of public concern).
+p009| ARGUMENT
+p009| A. The City Of Boulder Has No Standing To Assert
+p009| Confidentiality
+p009| The City of Boulder’s motion fails because it lacks any
+p009| “standing” to object to producing evidence in an investigation
+p009| which it no longer controls. In other words, the City of
+p009| Boulder cannot show any “good cause” for confidentiality here
+p009| because it cannot show any injury that it would incur if the
+p009| 911 Tape is released -- if there were harm to the
+p009| investigation, only the Boulder County District Attorney's
+p009| Office could suffer it.
+p009| Quite simply, the City of Boulder is not the correct party
+p009| to assert a claim of confidentiality now; instead, the Boulder
+p009| County D.A.’s Office, a separate entity, is the correct party.
+=== p010 [source PDF page 10, OCR] ===
+p010| To paraphrase Chief Beckner, “the investigation is [the Boulder
+p010| County District Attorney’s] now,” and it is the Boulder County
+p010| District Attorney’s “responsibility” to determine whether to
+p010| release the 911 Tape to the public. The City’s motion should
+p010| therefore be denied. See Warth v. Seldin, 422 U.S. 490, 499
+p010| (1975) (party cannot base claim for relief on the legal rights
+p010| of third parties) .’
+p010| B. Even If The City Had Standing, It Cannot Show “Good Cause”
+p010| For Withholding The Tape From The Ramseys
+p010| Even if the City of Boulder could be said to have standing
+p010| here, its motion for a protective order is meritless.
+p010| If standing were assumed, the City does not show the
+p010| required “good cause” needed for secrecy; instead, the City
+p010| asserts that the Ramseys must show why the 911 Tape should be
+p010| made public. This assertion merely attempts to reverse the
+p010| burden of proof, and has no merit.
+p010| 7 In the alternative, the motion is moot: the City no longer
+p010| has control over the investigation, and thus no longer has the
+p010| power to decide whether or not to release the Tape to the
+p010| public. Indeed, the City is asking the Court for a mere
+p010| advisory opinion as the Boulder County D.A. may decide to
+p010| release the 911 Tape to the public. See generally Golden v.
+p010| Zwickler, 394 U.S. 103 (1969) (mootness doctrine); Florida
+p010| Assoc. of Rehab. Facilities v. Fla. Dept. of Health & Rehab.
+p010| Sves., 225 F.3d 1208, 1217 (11th Cir. 20900) (if case mooted by
+p010| subsequent events, jurisdiction ceases to exist).
+p010| 10
+=== p011 [source PDF page 11, OCR] ===
+p011| As this Court ruled in September 2002 regarding similar
+p011| claims made by Steve Thomas, the City, not the Ramseys, bears
+p011| the burden of showing good cause why the materials should not
+p011| be made public. And here, there is no reason for secrecy: the
+p011| contents of the 911 Tape were made public years ago in numerous
+p011| publications and media.
+p011| The City’s claim that the Tape is not relevant to this
+p011| litigation is meritless. (City Br. at 2-3.) In this libel
+p011| litigation, Plaintiff accuses the Ramseys of murder, and the
+p011| Ramseys are entitled to defend themselves from all accusations
+p011| and scurrilous rumors -- as well as alleged “evidence” --
+p011| regarding same. As discussed above, Plaintiff has adopted the
+p011| factual claims of Mr. Thomas regarding the Tape, as well as
+p011| embracing factual theories offered by the tabloid media. On
+p011| summary judgment, and if this case were to go trial, the
+p011| Ramseys are entitled to defend these allegations. It is not
+p011| the City’s prerogative to determine what is relevant to the
+p011| Ramseys’ defense. E.g., Alexander v. F.B.I., 186 F.R.D. 54, 59
+p011| (D.D.C. 1998) (parties may not “arrogate to themselves the power
+p011| to determine” what is relevant) .°
+p011| 8 In their Rule 56 Statement of Facts, the Ramseys submitted
+p011| facts regarding Mr. Thomas’ media leaks to prove, in part, that
+p011| the Boulder Police attempted to use the media to manipulate
+p011| public opinion so as to try to coerce the Ramseys to (con’t.)
+p011| 11
+=== p012 [source PDF page 12, OCR] ===
+p012| Further, the City misreads the terms of the Protective
+p012| Order when it claims that the 911 Tape is protected law
+p012| enforcement investigative material. (City Br. at 4 citing Para.
+p012| l({e) of the Order.) The City omits the last sentence of Para.
+p012| 1, which states that “[n]o Discovery Material that prior to its
+p012| production in this litigation is known by the producing party
+p012| to have been available to the public shall be designated as
+p012| ‘Confidential’”. Here, as shown above, the contents of the
+p012| Tape were made public years before this litigation in a series
+p012| of best-selling books and in national tabloids such as the
+p012| National Enquirer.
+p012| Moreover, the City’s claim that release of the Tape will
+p012| hurt the murder investigation is meritless. The City of
+p012| Boulder has not made any particularized showing of how it or
+p012| the investigation would be harmed if the 911 Tape were made
+p012| public. Alexander, 352 F.2d at 356.
+p012| confess. The Ramseys believe that a mere review, or an
+p012| unbiased analysis, of the 911 Tape will unequivocally
+p012| contradict Mr. Thomas’ “enhancement” theory about the Tape, and
+p012| will support the fact that the media “whisper” campaign was
+p012| begun because the murder investigation lacked evidence of the
+p012| Ramseys’ culpability. {See D.I. 67-3 (Statement of Material
+p012| Facts) at qi 76-82. ]
+p012| 12
+=== p013 [source PDF page 13, OCR] ===
+p013| Indeed, the City has not shown how release of the Tape
+p013| will affect the investigation at all. It offers no affidavit
+p013| or other evidence showing how disclosure of the Tape could
+p013| possibly “hurt” the investigation, violating Local Rule 7.1.
+p013| Its bare, conclusory claim that public comment on the Tape
+p013| “could compromise” the investigation by “reveal[ing] potential
+p013| evidence and implicated persons,” City Br. at 7, is
+p013| insufficient -- the injury cited must be specific.’
+p013| Cc. Even If The City Had Standing, And Could Show “Good
+p013| Cause”, The Balance Of Interests Favors Public Disclosure
+p013| The Court need not “balance” any interests here because
+p013| no good cause has been shown by the movant. But the public
+p013| interest, and the City of Boulder’s “unclean hands” in allowing
+p013| the contents of the 911 Tape to be leaked to the press, clearly
+p013| warrant disclosure of the 911 Tape. See Chicago Tribune, 263
+p013| F.3d at 1313 (noting that if good cause is shown, court should
+p013| still balance interests before deeming information
+p013| confidential).
+p013| Indeed, even though the Ramseys are not required to prove
+p013| good cause for release of the Tape, such good cause exists.
+p013| ° The only conceivable harm to the investigation would be if
+p013| the Ramseys did not know of the Tape’s contents; but the City’s
+p013| purported theory of why this “evidence” is crucial -- that an
+p013| enhancement of the Tape may show John Ramsey speaking to Burke
+p013| Ramsey -- has already been publicly aired and is known to all.
+p013| 13
+=== p014 [source PDF page 14, OCR] ===
+p014| First, the Ramseys are entitled to their own copy of the
+p014| 911 Tape. Mr. Wolf relies on an interpretation of an
+p014| enhancement of the Tape. If the Ramseys are to adequately
+p014| investigate or combat this claim, they must be allowed to
+p014| examine the Tape, and have their own experts review it , and if
+p014| necessary, “enhance” any parts which allegedly contain a “third
+p014| voice”. The City’s claim that the Ramseys can rely on Mr.
+p014| Wood's one-time audio access to the Tape, City Br. at 7, and
+p014| have experts opine on its contents based on his memory and
+p014| impressions is unrealistic and patently unfair.
+p014| Second, once it is in their possession, the Ramseys have
+p014| every right to publicly comment on the contents of the Tape, as
+p014| well as the City of Boulder’s history of leaks regarding its
+p014| contents. See In re Agent Orange Product Liability Litigation,
+p014| 821 F.2d 139, 146 (2d Cir. 1987) (in absence of showing of good
+p014| cause for confidentiality, parties are free to disseminate
+p014| discovery materials to the public). Whether the tests run by
+p014| the Boulder Police are fair and credible is an issue of public
+p014| interest favoring public disclosure. See Pansy, 23 F.3d at
+p014| 787-88 (public has substantial interest in the integrity of
+p014| public officers).
+p014| The Boulder Police Department has allowed, whether tacitly
+p014| or through inaction, the so-called “enhanced” version of the
+p014| 14
+=== p015 [source PDF page 15, OCR] ===
+p015| Tape to be released publicly by numerous sources (including Mr.
+p015| Thomas, and various unnamed police sources). As a matter of
+p015| fairness and due process the Ramseys should have every right to
+p015| discuss what is heard (and what is not heard) on the Tape.‘
+p015| The arena of public opinion is not for control by the
+p015| government alone; the First Amendment ensures that citizens and
+p015| their attorneys, including former suspects, have the right, if
+p015| not the duty, to speak publicly in their own defense.!! Here
+p015| the City of Boulder has used the 911 Tape to falsely and
+p015| unfairly manipulate public opinion. The Ramseys have a need as
+p015| well as a right to respond. The City’s motion for a protective
+p015| order should be denied.
+p015| CONCLUSION
+p015| Defendants respectfully request that this Honorable Court
+p015| DENY the City of Boulder’s motion for a protective order.
+p015| This 11th day of March, 2003.
+p015| 10 In view of the numerous books, news articles and shows
+p015| mentioning the Tape, and the numerous sources cited for its
+p015| contents, the City’s claim, City Br. at 7, n.5, that it has
+p015| Kept the contents of the 911 Tape in strict confidence, lacks
+p015| any credibility.
+p015| ‘ Cf. Gentile v. State Bar of Nevada, 501 U.S. 1030, 1042
+p015| (1991) (attorney has duty to represent client in “court of
+p015| public opinion”; attorney may only be prevented from issuing
+p015| statements that have a “substantial likelihood of materially
+p015| prejudicing” adjudicative proceeding).
+p015| 15
+=== p016 [source PDF page 16, OCR] ===
+p016| F@ SQW
+p016| James C. Rawls L. Lin Wood
+p016| Georgia Bar No. 596050 Georgia Bar No. 77458
+p016| Eric P. Schroeder
+p016| Georgia Bar No. 629880 L. LIN WOOD P.C.
+p016| S. Derek Bauer The Equitable Building
+p016| Georgia Bar No. 042537 Suite 2140
+p016| 100 Peachtree Street
+p016| POWELL, GOLDSTEIN, FRAZER Atlanta, Georgia 30303
+p016| & MURPHY LLP TEL: (404) 522-1713
+p016| Sixteenth Floor
+p016| 191 Peachtree Street, N.E.
+p016| Atlanta, Georgia 30303
+p016| TEL: (404) 572-6600
+p016| FAX: (404) 572-6999
+p016| 16
+=== p017 [source PDF page 17, OCR] ===
+p017| IN THE UNITED STATES DISTRICT COURT
+p017| FOR THE NORTHERN DISTRICT OF GEORGIA
+p017| ATLANTA DIVISION
+p017| ROBERT CHRISTIAN WOLF,
+p017| Plaintiff, CIVIL ACTION FILE
+p017| vs.
+p017| NO. OO-CIV-1187 (JEC)
+p017| JOHN BENNETT RAMSEY &
+p017| PATRICIA PAUGH RAMSEY,
+p017| Defendants.
+p017| eee eae eee
+p017| CERTIFICATE OF SERVICE
+p017| This is to certify that I have this day served opposing
+p017| counsel in the foregoing matter with a copy of the MEMORANDUM
+p017| OF LAW OF DEFENDANTS JOHN AND PATRICIA RAMSEY IN OPPOSITION TO
+p017| THE CITY OF BOULDER’S MOTION FOR PROTECTIVE ORDER via United
+p017| States Mail:
+p017| Evan M. Altman, Esquire
+p017| 6085 Lake Forrest Drive
+p017| Suite 300-B
+p017| Atlanta, GA 30328
+p017| (770) 394-6466
+p017| Darnay Hoffman, Esquire
+p017| 210 West 70° Street, Suite 209
+p017| New York, New York 10023
+p017| Joe D. Whitley, Esquire
+p017| Alston & Bird LLP
+p017| One Atlantic Center
+p017| 1201 W. Peachtree Street
+p017| Atlanta, GA 30309
+p017| 17
+=== p018 [source PDF page 18, OCR] ===
+p018| This \O th day of March, 2003.
+p018| FC Ore SO
+p018| Eric P. Schroeder
+p018| 18
+=== p019 [source PDF page 19, OCR] ===
+p019| C EXHIBIT / ATTACHMENT
+p019| (To be scanned in place of tab)
+=== p020 [source PDF page 20, OCR] ===
+p020| JONBEWET
+p020| INSIDE THE RAMSEY MURDER INVESTIGATION
+p020| FROM A LEADING DETECTIVE ON THE CASE
+p020| STEVE THOMAS with pon davis
+=== p021 [source PDF page 21, OCR] ===
+p021| LITTLE MISS CHRISTMAS
+p021| 5 msSpATCHER: Pin... OK, Pm sending an otticer over, OK?
+p021| PATSY RAMSEY: Please.
+p021| da DISPATCHER: Du you know bow Jong she’s been gone?
+p021| rev PATSY RAMSEY: No, I don’t. Please, we just got up and she's not
+p021| use here. Oh my God, please.
+p021| her IISPATCHER: OR,
+p021| one PATSY RAMSEY: Please send somebody.
+p021| rious DISPATCHER: I am, honey.
+p021| PATSY RAMSEY: Please.
+p021| DISPATCHER: Take a deep breath (maudible).
+p021| PATSY RAMSEY: Hurry, hurry, hurry (inaudible).
+p021| DISPATCHER: Patsy? Patsy? Patsy? Patsy? Patsy?
+p021| Jer.
+p021| The telephone call gave us a cornerstone of evidence. not so much
+p021| for what was easily heard but for whac was found when experts washed
+p021| out the background noise. ft has been my experience as a police officer
+p021| that such emergency calls are vistually unchallengeable. They are tape-
+p021| recorded, and either something was said or it was not. Tapes can be so
+p021| powerful thar prosecutors regularly play them so a jury can hear the
+p021| actual voices and emotions of the participants.
+p021| In preliminary examinations, detectives thought they could hear
+p021| some more words being spoken between the time Patsy Ramsey said,
+p021| “Hurry, hurry, burry” and when the cal) was terminated. However,
+p021| the FBI and the U.S. Secret Service could not lift anything from the
+p021| hackground noise on the tape. As a final effort several months later. we
+p021| contacted the electronic wizards ar the Aerospace Corporation im Los
+p021| Angeles and asked them to try and decipher the sounds behind the
+p021| noise.
+p021| Their work produced a starthng conclusion. Patsy apparently had
+p021| trouble hanging up the telephone, and before it rested in the cradle
+p021| she was heard to moan, “Help me, Jesus. Help me, Jesus.” Her husband
+p021| was heard to bark, “We're not wiking to you.” And in the background
+p021| was a young-sounding voice: “What did you find?” It was JonBenct’s
+p021| brocher, Burke.
+p021| The Ramseys would repeatedly cell us that their son did not wake up
+p021| atany point throughout the night of the crime. We knew ditterently.
+=== p022 [source PDF page 22, OCR] ===
+p022| 298 JonBenel: Inside the Ramsey Murder Investigation
+p022| ment. This analysis by someone who, in my opinian, had hindered our
+p022| Investigation was the worst sort of Monday-morning quarterbacking,
+p022| The man who wouldn't sien search warrants, opposed polygraphs of
+p022| the Ramseys, and had come up with the incredible Five-Year Plan
+p022| seemed to think he had a erystal ball on what a jury would believe.
+p022| How do you prove the marks on her skin were noc caused by a stun
+p022| gun? How do you prove she did not seratch her killer? Did the work
+p022| hours spent developing other suspects rival the work hours spent on the
+p022| Ramseys? Did you fingerprint the Doctor Seuss book that was found in
+p022| the suitcase, and if not, why not? He atracked the FBE and CBU labs.
+p022| On and on and on. Before our eyes. his Five-Year Plan grew into a
+p022| Ten-Year Plan. “This is the most watched case in American jurispru-
+p022| dence. There will be no excuse tor not doing all these things I'm sug-
+p022| gesting,” he said.
+p022| Then DeMuth cniticized us for “shopping experts” until we got an
+p022| answer we liked. This was ironic, since his boss Pete Hofstrom would
+p022| later take the 911 tape enhanced by the Aerospace Corporation down to
+p022| New Menico to let his brother-in-law, who worked in the Los Alamos
+p022| scientific complex, have a crack at analyzing it. The brother-in-law ap-
+p022| parently declared that he heard a voice say, “I scream at you.”” That
+p022| mearingless comment managed to cast doubt on the Aerospace conclu-
+p022| sion that Burke said, “What did you find?” and was another gift to the
+p022| defense lawyers. They would now be able co point out to a jury that
+p022| even the prosecutor's office and the police did not agree about what
+p022| was on the tape.
+p022| DeMuth even cast doubt on Officer Rick French's version of what
+p022| happened in the Ramsey home that first moming, saying that the officer
+p022| could be mistaken and that John Ramsey might simply have “misspo-
+p022| ken” about his description of events.
+p022| DeMuth maintained that we had tull access to the FBI, yet at the
+p022| same time he was barring the further testing of the mysterious alleged
+p022| pubic hair.
+p022| When he completed his presentation, one detective noted wryly that
+p022| DeMuth “‘forgot to tell us to compare a fiber in the Ramsey attic to a
+p022| ‘
+p022| hate in che beard of General Ulysses S. Grant.”
+p022| We noted that DeMuth did not prove an intruder committed the
+p022| murder. He never mentioned chat we had identified Patsy as the writer
+p022| of the ransom note, nor did he address the contirmation of prior vaginal
+p022| trauma, and some of his evidentiary points were in error, DeMuth
+p022| threw a mass of little things at us, but { believed they were pebbles
+p022| bouncing against a steel wall, tor our macro-perspective overwhelmed
+p022| And Serge 4
+p022| I considered y
+p022| As if to underline that poit
+p022| had bezun direct communid
+p022| John Ramsey wrote Hunt
+p022| telephone call. The DA wo
+p022| on the telephone but would
+p022| The letter, however, gota
+p022| office for three weeks befo:
+p022| wrote that he resorted to th:
+p022| communicate through attort
+p022| Ramsey accused the Boul
+p022| a family member had killed J
+p022| his house on December 26.
+p022| he claimed, and the Ramsey
+p022| That was a rehash of lies,
+p022| invesgating the alleged kidi
+p022| mediately focused on the far
+p022| Was discovered. this case nvit
+p022| ayear and a halt Jater.
+=== p023 [source PDF page 23, OCR] ===
+p023| “Wk
+p023| BS cane
+p023| ie ede
+p023| @ Die <
+p023| EXHIBIT / ATTACHMENT
+p023| DB
+p023| (To be scanned in place of tab)
+=== p024 [source PDF page 24, OCR] ===
+p024| go ow)
+p024| NEW YORK TIMES Bestseller '
+p024| PERI C I
+p024| MOU RIDER |
+p024| TOWN
+p024| " THE UNCENSORED STORY —
+p024| OF THE
+p024| JONBENET MURDER
+p024| AND THE GRAND JURY’S SEARCH
+p024| FOR THE TRUTH
+=== p025 [source PDF page 25, OCR] ===
+p025| On April 23, Detective Melissa Hickman returned
+p025| Boulder from the Aerospace Corporation in El Sega
+p025| California. In addition to ts work for the government#
+p025| company did sound and photographic enhancement
+p025| nonprofit basis for Jaw enforcement agencies. using sta
+p025| of-the-art technology. Hickman had taken the audio
+p025| of Patsy Ramsey’s 911 call to the Southern California fram
+p025| The tape included a few additional seconds of sound aj
+p025| with Patsy's frantic cal! for help, sounds that may h :
+p025| been recorded when she replaced the headse! tmproperyaee
+p025| The police had been unable to decipher the additional
+p025| sounds.
+p025| In February. Detective Trujilla had sent a copy of th
+p025| the recording had not succeeded. Aerospace used a differg
+p025| ent technology. and voices in the background could now
+p025| heard more clearly.
+p025| Hickman listened to the tape and wrote down what shéeg
+p025| heard. :
+p025| “Help me Jesus, help me Jesus.” That was cea
+p025| Patsy’s voice. Then, in the distance, there was another voice,3:
+p025| which sounded like JonBenét’s brother. f
+p025| “Please, what do I do?” Burke said.
+p025| “We're not speaking to vou.” Hickman heard John Ram:
+p025| sey Say.
+p025| Patsy screamed again. “Help me Jesus. help me Jesus.”
+p025| And then. more clearly, Burke said.“ What did you find
+p025| This snippet of conversation was obviously important. v
+p025| Patsy and John had told the police. and CNN on January 1, ©
+p025| that when they found JonBenét missing, they checked
+p025| Burke's room for their daughter, who sometimes slept
+p025| there. They had never said what they found in Burke's
+p025| room. Later. Patsy said they did not awaken Burke until ¢
+=== p026 [source PDF page 26, OCR] ===
+p026| 373
+p026| about 7:00 A.M., when her husband roused hi .
+p026| .. taken to the Whites’ home. ™ to have him
+p026| in Boulder. Hickman and her colleagues debated th
+p026| scenarios. They couldn’t believe that John Ramsey would
+p026| have forgotten to mention to the police that his son had
+p026| gotten up and spoken to him and his wife thar mornin
+p026| after Patsy checked on him and before the police ative
+p026| Perhaps it was conceivable that she didn't temember
+p026| because she was so distraught. But on the tape, John had
+p026| directed a statement directly to Burke. How could he have
+p026| forgotten talking to his son? The Ramseys" creqibijit
+p026| now seriously in question. ¥ was
+p026| The police decided not to tell Hunter or anyone on his
+p026| staff what they had learned. They feared leaks of this valuable
+p026| evidence, The police also decided not to ask John or Pats
+p026| Ramsey about the 911 call in their scheduled interviews fon
+p026| fear of tipping their attorneys to what they had discovered
+p026| More than a year would elapse before the police told
+p026| Hunter's staff about the enhancement tape of the 914 cai
+p026| When Burke bad been interviewed on January 8 ‘he
+p026| was not questioned about his whereabouts that mornin
+p026| But even in that interview, the boy had not told the police
+p026| that he was asleep when the 911 call was made. The police
+p026| needed to know what he remembered about that morning
+p026| and if his memory differed from Patsy's, The detectives
+p026| would have to wait until June 10. 1998. when Burke was
+p026| interviewed again, to ask him. .
+p026| 5
+p026| lames Thompson, known to his friends as | T. Colfas
+p026| worked for M&M Transport in Denver. His job was to ick
+p026| up cadavers and deliver them to funeral homes, On so
+=== p027 [source PDF page 27, OCR] ===
+p027| “XHIBIT// ATTACHMENT
+p027| CU
+p027| (To be scanned in place of tab)
+=== p028 [source PDF page 28, OCR] ===
+p028| IN THE UNITED STATES DISTRICT COURT
+p028| FOR THE NORTHERN DISTRICT OF GEORGIA
+p028| ATLANTA DIVISION
+p028| ROBERT CHRISTIAN WOLF,
+p028| Plaintife, CIVIL ACTION FILE
+p028| vs.
+p028| NO. 0O0-CIV-1187 (JEC)
+p028| JOHN BENNETT RAMSEY &
+p028| PATRICIA PAUGH RAMSEY,
+p028| Defendants.
+p028| eee ees ees ee
+p028| AFFIDAVIT OF ERIC P. SCHROEDER
+p028| STATE OF GEORGIA,
+p028| COUNTY OF FULTON.
+p028| Personally appearing before the undersigned officer
+p028| duly authorized by law to administer oaths, ERIC P.
+p028| SCHROEDER, who being first duly sworn, deposed and said as
+p028| follows:
+p028| 1.
+p028| My name is Eric P. Schroeder. I am over twenty-one
+p028| (21) years of age and I am competent to make and give this
+p028| Affidavit, and do so from personal knowledge.
+p028| 2.
+p028| I am an associate attorney at Powell, Goldstein,
+p028| Frazer & Murphy LLP.
+=== p029 [source PDF page 29, OCR] ===
+p029| Attached at Tabs A and B to Defendants’ memorandum of
+p029| law in opposition to the City of Boulder’s motion for a
+p029| protective order are true and correct copies of pages from
+p029| JonBenet, Inside The Ramsey Murder Investigation, by Steve
+p029| Thomas, and Perfect Murder, Perfect Town, by Lawrence
+p029| Schiller.
+p029| Attached at Tab D is a true and correct copy of
+p029| correspondence between representatives of the City of
+p029| Boulder and counsel for John and Patsy Ramsey.
+p029| 5.
+p029| Attached at Tabs E and F to Defendants memorandum’ and
+p029| at Tabs 1, 2, 3 and 4 to this affidavit are: accurate
+p029| transcriptions of 1998 news articles appearing in The
+p029| National Enquirer (Tab 1 hereto) and The Globe (Tab 2
+p029| hereto) ; transcriptions and copies of news’ articles
+p029| appearing in The Rocky Mountain News (Tabs E, F and 3
+p029| hereto); and excerpts from a 1998 transcript reflecting a
+p029| portion of ABC’s "20/20" (Tab 4 hereto), all of which
+p029| relate to an alleged “enhancement” of the 911 call placed
+p029| by Patsy Ramsey on the morning of December 26, 1996.
+p029| -2-
+=== p030 [source PDF page 30, OCR] ===
+p030| FURTHER AFFIANT SAYETH NOT.
+p030| ZR Sree
+p030| Fric P. Schroeder
+p030| before me wot? res day
+p030| of _F72X ee
+=== p031 [source PDF page 31, OCR] ===
+p031| EXHIBIT / ATTACHMENT
+p031| Y
+p031| ————e
+p031| (To be scanned in place of tab)
+=== p032 [source PDF page 32, OCR] ===
+p032| Developments the week of September 8, 1998:
+p032| National Enquirer: 911 Call Nails Brother in Murder Cover-Up - and it’s on tape.
+p032| JonBenét 911 Call Breaks the case - Hysterical brother is caught on tape
+p032| Special Report by Don Gentile and David Wright.
+p032| The 911 call came in at 5:52 a. m., on Dec. 26, 1996. Patsy Ramsey, hysterical and weeping, was screaming
+p032| that her daughter JonBenét was missing. "Send help,” she shouted.
+p032| But Patsy had trouble hanging up the phone - and that has provided Boulder police with an astonishing
+p032| breakthrough.
+p032| In those fumbling seconds, the 911 tape captured the terrified voice of Burke Ramsey, at time his parents say he
+p032| was sleeping.
+p032| Cops suddenly had rock-solid proof to show John and Patsy Ramsey lied about the events surrounding the
+p032| horrible murder of their beauty queen daughter.
+p032| The ENQUIRER has learned exclusively that detectives achieved the major breakthrough in the case by
+p032| enhancing Patsy's 911 call with state-of-the-art equipment at a California lab.
+p032| “Burke is heard begging John and Patsy Ramsey to tell him what to do and asking what they found,” said an
+p032| insider. And a source close to the investigation told The ENQUIRER: "It's major evidence of a cover-up by the
+p032| Ramseys and proof they were lying from the earliest stages of the case.
+p032| From day one, cops felt that Burke, 9 at the time, could not have slept through the horror surrounding 6-year-old
+p032| JonBenét’s murder. “Not could this frantic mother not have awakened Burke after she discovered the fake
+p032| ransom note (at 5:30 a. m. ) and found JonBenét missing from her bedroom," said the source. "How could this
+p032| frantic mother not have awakened Burke to ask him if he'd seen his sister.”
+p032| But the Ramseys told the first cops on the scene that Burke slept the whole night and was still asleep. At 7 a.
+p032| m., an hour and eight minutes after the 911 call, it was John Ramsey who said it was time to wake Burke up, the
+p032| insider revealed. "By now, the house was filling with cops and family friends."
+p032| Fleet White Jr. -- who'd later discover JonBenét’s body with Ramsey on a basement search -- went with John to
+p032| Burke's room on the second floor of the sprawling Tudor home. White told authorities that Ramsey woke his
+p032| son by telling him, "Why don't you get up, buddy.”
+p032| "When John told Burke he was going to Fleet's house, the boy's only reaction was to say, "O. K.." the insider
+p032| revealed. "Burke dressed, grabbed a Nintendo game and followed his father quickly out of the house to Fleet's
+p032| car through a pack of uniformed officers.
+p032| "Cops noticed that Burke never asked why police officers were in the home. Fleet said Burke talked only about
+p032| Nintendo on the drive to his home a mile away.”
+p032| Despite their suspicions about Burke cops needed a break to prove it.
+p032| It came in pure Kodak moment in Apri] 1997, four months after the murder of JonBenét Ramsey. with the case
+p032| going nowhere. "A detective was listening to a tape of the 911 call from Patsy for the umpteenth time,” said the
+p032| source. "And suddenly, he thought he could faintly hear people speaking after Patsy stopped talking to the
+p032| dispatcher. "Someone had the brilliant idea of getting the tape enhanced-and bingo.”
+p032| The enhancement task fell to Boulder Det. Melissa Hickman. With a copy of the 911 call, she flew to
+p032| California on April 21 last year to meet with engineers at The Aerospace Corporation in Southern California.
+=== p033 [source PDF page 33, OCR] ===
+p033| The non-profit government supported firm does research and Development for the Air Force. And it has a
+p033| special division renowned for aiding law enforcement agencies throughout the country with the latest in high-
+p033| tech crime-fighting techniques.
+p033| Two engineers first listened to Patsy as she reports JonBenét missing to Boulder dispatchers Mary Hester and
+p033| Kim Archuletta.
+p033| "She screams to them that her daughter is missing and to send help," said the insider.” But then the engineers
+p033| heard Patsy fumbling to hand up the phone and muffled sound of people talking. “It's those second on the tape
+p033| that the two engineers were able to amplify and clarify.”
+p033| "Patsy is heard screaming, "Help me Jesus, help me Jesus, then suddenly the voice of Burke begs "Please what
+p033| do I do?"
+p033| "John Ramsey is then heard to say in an angry voice, "We're not speaking to you.”
+p033| “Patsy again screams, Help me Jesus, help me Jesus, And finally Burke's voice ts very clear and he says, "Well,
+p033| what DID you find?".
+p033| "Detective Hickman didn't know what the engineers picked up before she listened to the enhanced tape and
+p033| wrote down what she heard. What she wrote matched exactly with the words that the engineers had transcribed
+p033| from the enhancement.”
+p033| Asked to comment on the tape enhancement one of the engineers told The ENQUIRER." I can't comment on it."
+p033| The second engineer referred all questions to the firm’s public relations division.
+p033| But a highly placed Colorado law enforcement official confirmed that voices of John Patsy and Burke were
+p033| recovered from the enhanced 911 tape. The official said that enhancement work on the tape continues in the
+p033| hope that it may reveal even more dramatic secrets -- secrets that began unraveling when Patsy Ramsey fumbled
+p033| the phone. Said the insider, "It's a mishap that could help solve the murder of JonBenét.”
+=== p034 [source PDF page 34, OCR] ===
+p034| Developments the week of November 10, 1998:
+p034| National Enquirer - JonBenét's Brother Tells Cops: I Know What Happened
+p034| It was just 13 days after the murder of JonBenét Ramsey--and her 9-year-old brother Burke stunned a police
+p034| psychologist by snapping in an irritated voice: "] know what happened.
+p034| The boy's outburst came as Dr. Suzanne Bernhard, a specialist in child psychology. gently probed to find out
+p034| whether he knew about the brutal killing of the 6-year-old beauty queen.
+p034| "The doctor asked him what he thought had happened to his sister - and Burke became irritated for the first time
+p034| during the interview,” an insider revealed to the ENQUIRER.
+p034| "Then he blurted out, 'l know what happened. She was killed. Someone took her quietly and took her down in
+p034| the basement. . . . took a knife out . . . hit her on the head.”
+p034| Cops were stunned, a source close to the case told The Enquirer.
+p034| "They're particularly intrigued by Burke's mention of a knife at that early stage of the investigation.”
+p034| "In the basement where JonBenét was battered and strangied to death, police found a Swiss Army knife, which
+p034| her father John Ramsey had bought as a present for Burke during a trip to Switzerland.
+p034| "But John didn't mention seeing the knife when he found JonBenét's body. And the first time it was publicly
+p034| reported was nine months later when the police search warrants were released.”
+p034| So then how did Burke know about the knife, police in Boulder, Colo.. wondered.
+p034| "They're convinced Burke knows more than he's saying about the murder,” said the close source.
+p034| What particularly piqued the cops’ interest, the ENQUIRER has been told, is that the knife had vanished several
+p034| weeks before JonBenét's death.
+p034| "The Ramseys' housekeeper told police that she became irritated because Burke was continually whittling with
+p034| the knife and leaving wood shavings all over the carpet," another source revealed.
+p034| "Finally, in exasperation, the housekeeper took the knife and hid it at the bottom of a linen cupboard on a
+p034| landing outside JonBenét and Burke's bedrooms.
+p034| "This was several weeks before JonBenét was murdered. And the whittling never started again, indicating that
+p034| Burke never found the knife.
+p034| “But someone did--because it ended up near JonBenét’s body.”
+p034| Police now believe that Burke's knife was used to cut black duct tape that gagged JonBenét.
+p034| Burke's interview with Dr. Bernhard--arranged by the Boulder police department--took place on Jan. 8, 1997.
+p034| "Burke told Dr. Bernhard right away that he felt safe--which she thought was highly unusual,” said the insider.
+p034| "She told police that children who have a family member killed don't usually feel safe.
+p034| "Burke seemed to have difficulty in revealing his feelings about his family, and Dr. Bernhard reported to police
+p034| that this was common in children who felt there were things they shouldn't say.
+=== p035 [source PDF page 35, OCR] ===
+p035| EXHIBIT / ATTACHMENT
+p035| (To be scanned in place of tab)
+=== p036 [source PDF page 36, OCR] ===
+p036| Developments the week of October 13, 1998:
+p036| GLOBE: Stunning Grand Jury Evidence - Cops Catch Patsy in Damning New Lie -say sources
+p036| Investigators probing the JonBenét Ramsey murder have caught the tyke’s mom Patsy in an outrageous lie, and
+p036| the Grand Jury will soon be hearing all about it -along with a mountain of other damning evidence, sources
+p036| reveal.
+p036| On Dec. 26, 1996, the day JonBenét's battered, strangled body was found in the Ramsey's Boulder, Colo.. home,
+p036| Patsy made a frantic 911 call to police at 5:52 a. m.
+p036| She told cops that she woke up before 5:30 a. m. and discovered the sweet 6-year old- was missing.
+p036| But insiders say that at the time of the cat], Patsy was in full makeup and still wearing the red and black blazer,
+p036| red sweater and black trousers she wore at a Christmas Party the night before.
+p036| “It seems clear that she never went to bed", says a source. “Instead, she may have spent the night covering up
+p036| JonBenét's death.”
+p036| This new information from sources close to the investigation is a vital part of the case against John and Patsy
+p036| Ramsey now being presented toa GRAND JURY in Boulder after a 21-month investigation.
+p036| There is no single “smoking gun” that proves the Ramsey's were involved in the murder of their pageant
+p036| princess daughter. But police are convinced that the sheer weight of circumstantial evidence against them
+p036| proves that nobody else could possibly have done it.
+p036| Here is some of the crucial evidence investigators hope will persuade the Grand Jurors to indict the 53-year-old
+p036| computer tycoon and his 4)-year-old wife:
+p036| e The Ransom Note:
+p036| Patsy said she found it in their Boulder home. But cops believe she wrote it, say sources. Reports say Prof.
+p036| Donaid Foster, a linguistics expert at prestigious Vassar College, identified her as the author after comparing the
+p036| style, use of words and exclamation points with other examples of her writing.
+p036| Amazingly, although the Ramseys say they handled the note, sources say there were no fingerprints on it,
+p036| indicating that they wore gloves or wiped it clean.
+p036| e = The Blueprint:
+p036| Police believe that the Ramseys used ex-FBI profiler John Douglas’ book Mindhunter as a guide to cover-up,
+p036| say sources. The so-called ransom note began "Listen Carefully" - the very words used by the killer in a
+p036| message to his victim's family in a case that Dougias highlighted.
+p036| e ©The Scream:
+p036| As revealed by Globe, sources say a blood-curdling scream emanated from the Ramsey home around midnight
+p036| on Dec. 25, waking a neighbor across the street. But John and Patsy say they never heard it.
+p036| e The Lights:
+p036| Another neighbor saw strange lights in the Ramseys' kitchen and heard the grating of metal on concrete late on
+p036| Christmas night. Again John and Patsy denied all knowledge of the lights and noises.
+p036| e = The Telltale Tape:
+p036| Patsy told cops that when she found JonBenét missing the tot's 9-year-old brother Burke was asleep. But when
+p036| experts enhanced the 911 tape, Burke could be heard in the background asking,” what did you find?"
+=== p037 [source PDF page 37, OCR] ===
+p037| EXHIBIT / ATTACHMENT
+p037| ~3
+p037| (To be scanned in place of tab)
+=== p038 [source PDF page 38, OCR] ===
+p038| Ramsey case still producing surprises
+p038| Two years after crime, two defense attorneys see opposite outcomes if parents put on trial
+p038| By Charlie Brennan Rocky Mountain News Staff Writer December 20, 1998
+p038| Two of America's most prominent criminal defense attorneys clash over whether JonBenét Ramsey's killer will
+p038| ever be convicted.
+p038| Stephen Jones, who earned prominence through his failed defense of Oklahoma City bomber Timothy McVeigh,
+p038| and Gerry Spence, known as well for his buckskin jacket as his fiery defense of civil liberties, provide
+p038| conflicting forecasts in the notorious unsolved murder.
+p038| But, in doing so, both cast one or both of the child's parents as likely defendants.
+p038| “The conviction of these people has almost already been assured, and the reason is that there isn't a person in
+p038| America who doesn't believe they're not guilty,” said Spence, who bases his practice in Wyoming. “If they think
+p038| the mother is guilty, they'll probably think he is in it, too."
+p038| That's not the way Jones sees it.
+p038| "T just know that convicting parents of a child murder -- not the step-parents, not the live-in boyfriend, but the
+p038| biological parents -- is swimming upstream," Jones said.
+p038| "That's because it runs so counter to human expectations. The jurors don’t want proof beyond a reasonable
+p038| doubt. They want to know. Unless they have a confession or forensics -- and they don't have either -- you can't
+p038| go in on the theory that it was Christmas night, they're the only ones home. so who else but them? That will get
+p038| you thrown out on your backside.”
+p038| Saturday marks two years to the day since police were summoned to the upscale Boulder residence of John and
+p038| Patsy Ramsey. The 5:52 a.m. call to 911 came from Patsy Ramsey, who reported that their youngest child was
+p038| missing and that they had discovered a ransom note demanding $118,000 for her safe return.
+p038| Now, the parents are suspects in a continuing probe by a Boulder grand jury that might not conclude until
+p038| spring.
+p038| John and Patsy Ramsey have consistently maintained they are innocent.
+p038| The rambling 21/2-page ransom note, which Patsy told police she found on a bottom step of a spiral staircase
+p038| leading to the kitchen, said that a call with more instructions from the kidnappers would come between 8 and 10
+p038| a.m. Such a call never came.
+p038| Shortly after 1 p.m., Boulder police Detective Linda Arndt. the only officer in the house at the time, asked John
+p038| Ramsey to search the 15-room home. One officer had toured the house at 6:30 a.m. without noting anything
+p038| significant.
+p038| John Ramsey and family friend Fleet White responded to Arndt’s request by heading straight for the basement,
+p038| according to a search warrant affidavit. where John Ramsey pushed open the door to a small windowless room
+p038| and found his daughter's body. She had a fractured skull and had been strangled by a garrote. Another cord was
+p038| found tied loosely around one wrist, and John Ramsey told police he removed a piece of duct tape from her
+p038| mouth.
+p038| An autopsy showed that JonBenét's cause of death was asphyxia by strangulation associated with craniocerebral
+p038| trauma. It also showed she had vaginal injuries consistent with sexual contact.
+=== p039 [source PDF page 39, OCR] ===
+p039| Within days, police established that the ransom note -- and the salutation "Mr. and Mrs. Ramsey” on what
+p039| appeared to be a second, aborted ransom note -- had been written on a pad of paper belonging to the Ramseys.
+p039| And, while Colorado Bureau of Investigation handwriting analysis ruled out John Ramsey as the note’s author,
+p039| the CBI found “indications that the writer was Patsy Ramsey.”
+p039| A number of details emerged in the first year -- as media from as far as Norway and Jupan covered the killing --
+p039| that stoked the public’s fascination with the case:
+p039| Not only was Patsy Ramsey a former Miss America contestant, representing her native state of West Virginia,
+p039| but JonBenét had starred in the world of child beauty pageants. Videotapes from her brief career ran endlessly
+p039| on television news programs, revealing a bizarre blend of adolescent charm, sequined glitz and nascent
+p039| sexuality.
+p039| The family promptly retained some of the best criminal defense lawyers in Colorado -- despite no charges
+p039| having been filed in the case -- and then reminded Americans of a right few realized they had: to refuse a police
+p039| interview. They didn't agree to an interrogation until four months after the murder.
+p039| The Ramseys' lawyers also hired a public relations adviser, an act that earned the family a negative public
+p039| relations backlash that persists to this day.
+p039| For the better part of a year, the case was enveloped in an air of taut anticipation, as mmors of an imminent
+p039| arrest -- and questions as to why one had not occurred -- kept everyone from Larry King to Peter Boyles to the
+p039| next-door neighbor talking.
+p039| During its second year, the case didn't lose its ability to surprise.
+p039| In January, it was revealed that Ramsey family friends Fleet and Priscilla White had gone to Gov. Roy Romer to
+p039| ask that he appoint a special prosecutor. They claimed that witnesses and police had tost all confidence in
+p039| Boulder District Attorney Alex Hunter's ability to professionally and impartially handle the case. A scathing
+p039| piece in the October 1997 Vanity Fair had portrayed Hunter and his staff as conciliatory and collegial. rather
+p039| than adversarial, toward the Ramseys and their lawyers.
+p039| Romer, however, voiced faith in Hunter's office and denied the Whites’ request.
+p039| Hunter soon started to concede that a resolution to the case might be best achieved through the grand jury
+p039| process.
+p039| The Ramseys' lawyers said in a statement that they welcomed such a move, if it meant “this investigation will at
+p039| last be in the hands of competent and unbiased professionals." They added, "We have lost all confidence that the
+p039| police can be either fair or objective."
+p039| On March 12, police officially called for a grand jury investigation of the case. Hunter answered by saying a
+p039| decision to take it to the grand jury would only be made after a thorough presentation of the case by police to his
+p039| office.
+p039| Nevertheless, twelve jurors and five alternates were selected on April 22 for one year's grand jury service. It
+p039| would be four more months before a decision would be announced as to whether they would hear the Ramsey
+p039| case.
+p039| On June | and 2, police laid out their case for Hunter, key members of his staff and numerous consultants,
+p039| including noted criminalist Henry Lee and nationally known attorney and DNA expert Barry Scheck.
+=== p040 [source PDF page 40, OCR] ===
+p040| Afterward, Boulder Police Commander Mark Beckner, who has since become police chief, shared a few
+p040| statistics: The investigative file now numbered 30,000 pages: 1,058 items were logged into evidence: 590 people
+p040| were formally interviewed: 68 people were investigated as possible suspects.
+p040| Beckner was asked if there was a viable suspect or suspects: "J have an idea who did it, yes," he said. He would
+p040| give no names.
+p040| John, Patsy and Burke Ramsey were interviewed over several days that month by prosecutors and police
+p040| working under Alex Hunter. If those videotaped sessions resulted in any bombshells, the information wasnt
+p040| released.
+p040| But people around the world got to hear from John and Patsy themselves. Who Killed JonBenét?, a documentary
+p040| co-produced by University of Colorado journalism professor Michael Tracey, aired in England July 9 and in
+p040| Colorado Aug. 5, featuring extensive interviews with JonBenét's parents, plus other relatives and friends.
+p040| The Ramseys spoke as one voice, saying they are innocent targets of a botched police investigation and a media
+p040| witch hunt.
+p040| Then, on Aug. 6, on what would have been JonBenét's eighth birthday, Boulder police Detective Steve Thomas
+p040| gave ABC News his resignation letter. It exposed the raw nerve that had plagued the investigation since its
+p040| inception.
+p040| Ever since Assistant Boulder District Attorney Bill Wise openly criticized the police department in February
+p040| 1997, it was common knowledge that police and prosecutors had clashed during the case. Never, however, had
+p040| the seriousness of the rancor been revealed in such detail.
+p040| On five, single-spaced pages. Thomas unloaded 18 months worth of frustration over the criminal justice
+p040| system's failure to bring JonBenét's killer to justice.
+p040| He saved his most biting criticism for Hunter's office.
+p040| "I believe the district attorney's office is thoroughly compromised,” Thomas said. He claimed that police viewed
+p040| some in Hunter's office as "defense witnesses” because of their chumminess with Ramsey lawyers.
+p040| Thomas wrote that in Boulder, "a criminal justice system designed to deal with such an event was not in place.
+p040| Instead, we had an institution that, when needed most, buckled.”
+p040| Thomas charged that Hunter's office had “effectively crippled this case," and claimed that only the appointment
+p040| of a special prosecutor could save it.
+p040| Thomas’ letter hit while Hunter was vacationing in Alaska. By the time he returned to Colorado four days later,
+p040| Romer had met with the four metro-area district attorneys with whom Hunter had consulted in the case for 18
+p040| months.
+p040| They told Romer there was no cause to replace Hunter and that there was no merit in refuting Thomas’ letter in
+p040| public.
+p040| On Aug. 12, Romer and those four prosecutors announced that prosecutorial assistance would be brought in
+p040| under Hunter -- and that the case would go to a grand jury on Sept. 15.
+p040| But that didn't stop a flood of fiery and passionate letters in the next few weeks further attacking Hunter -- and
+p040| another resignation letter from a key player.
+=== p041 [source PDF page 41, OCR] ===
+p041| Respected veteran homicide investigator Lou Smit, who came out of retirement to work the case for Hunter,
+p041| resigned Sept. 20. While Thomas’ letter had bemoaned Hunter's failure to prosecute, Smit expressed dismay
+p041| over Hunter's apparent targeting of people he thought to be innocent: the Ramseys.
+p041| "The case tells me there is substantial, credible evidence of an intruder,” Smit wrote in a 21/2-page letter.
+p041| And as summer gave way to fall, the new season seemed to usher in a new wave of leaks about evidence in the
+p041| case.
+p041| The National Enquirer reported that a laboratory-enhanced copy of Patsy Ramsey’s 911 call at 5:52 a.m. about
+p041| JonBenét's disappearance appeared to reveal the questioning voice in the background of her brother, Burke. John
+p041| and Patsy Ramsey have maintained that he had slept soundly until 7 a.m.
+p041| Newsweek then reported that some within the prosecution ranks weren't sure what they were hearing on the
+p041| enhanced tape.
+p041| And, as the grand jury carried on quietly with its work, other leaks seeped out. An ABC News report in
+p041| September, citing unnamed sources, said that Vassar College professor Donald Foster, a textual and linguistic
+p041| analyst, had concluded that Patsy Ramsey had authored the ransom note.
+p041| But the only opinions that matter now are those of the grand jurors.
+p041| The grand jury has met only 18 times since it convened Sept. 15, and is not scheduled to meet again until the
+p041| first week of January.
+p041| Witnesses have been limited to police and forensic experts. It is expected that Ramsey family members, friends
+p041| and other civilians will be called.
+p041| The greatest anticipation among those following the case has centered around the testimony of John and Patsy
+p041| Ramsey. But not everyone assumes they will even be called.
+p041| "I don't think it's a foregone conctusion at all," said Christopher Mueller, a professor at the University of
+p041| Colorado School of Law.
+p041| "If the focus of the proceedings remains the parents, then it's very unlikely that either one of them would say
+p041| anything that would in any way indicate that they did anything wrong.
+p041| "Also," he said, "much of what the Ramseys have had to say before is available in other forms."
+p041| The grand jury is expected to continue meeting on the case at least through February. Only nine jurors would
+p041| have to agree to return a true bill, which becomes an indictment once it is signed by a prosecutor.
+p041| What if grand jurors are convinced that Patsy Ramsey wrote the 21/2-page ransom demand -- but feel no other
+p041| charge is supported by the evidence?
+p041| Adams District Attorney Bob Grant, a consultant to Alex Hunter on the case, says Colorado law allows for
+p041| indictment on accessory charges in a felony even if no second person has been charged with the central act --
+p041| providing prosecutors can prove the accessory knows the second person's identity.
+p041| “Conceptually, I believe you could do that,” Grant said. "As a practical matter, I don't recall it being done."
+p041| If a Ramsey family member is indicted. Wyoming attorney Spence can't imagine finding an impartial jury in
+p041| Colorado.
+=== p042 [source PDF page 42, OCR] ===
+p042| EXHIBIT / ATTACHMENT
+p042| 4
+p042| (To be scanned in place of tab)
+=== p043 [source PDF page 43, OCR] ===
+p043| ABC 20/20 Investigates: Transcript, September 27, 1998
+p043| (Excerpts)
+p043| DIANE SAWYER: Good evening, and welcome to 20/20 Sunday. Let's us say at the outset that we've all seen a
+p043| lot of stories about the JonBenét Ramsey case. But tonight, we have new details. new information.
+p043| BARBARA WALTERS: Isn't it amazing, Diane, that it’s been two years and we are still fascinated by this case?
+p043| DIANE SAWYER: And two years in which no charges have been brought, no indictment has been brought.
+p043| And we can’t emphasize enough that the Ramseys are presumed innocent under the law and evidence ts still
+p043| being gathered. But tonight, we have provocative new information that sources tell us comes from the police
+p043| investigation.
+p043| BARBARA WALTERS: We also have the first interview ever with one of the lead detectives who served on the
+p043| case from the beginning, and who recently resigned in protest. You will find out why. A grand jury in Colorado
+p043| was just beginning to review the murder evidence in secret now. But, tonight, Elizabeth Vargas has the JonBenét
+p043| Ramsey story with brand new revelations.
+p043| ANCHOR: Frantic family members began searching the Ramsey home. They found JonBenét’s body inside a
+p043| rarely used room in the basement. She had been strangled. Duct tape covered her mouth.
+p043| ELIZABETH VARGAS: It is clearly a new chapter in the case of JonBenét. a bright, blonde 6-year-old the
+p043| world knows best through the distorting lens of the beauty pageant cameras, and the spotlight of a bizarre crime
+p043| scene. Around 9:00 pm on Christmas Day 1996, the Ramseys say they came home from dinner with friends and
+p043| carried a sleeping JonBenét upstairs to bed. They say it was the last time they saw her alive.
+p043| | year. 8 months and 21 days after the murder of JonBenét Ramsey, grand jurors assembled here in Boulder to
+p043| begin reviewing evidence in the case. Sources say much of it implicates her parents. The proceedings here are
+p043| secret. And unlike witnesses in federal grand juries, witnesses here cannot even reveal they testified.
+p043| Now, we don't know exactly what the district attorney is presenting to those grand jurors, but sources have told
+p043| us some of the key evidence Boulder police have collected. Last June Ist and 2nd, Boulder detectives made a
+p043| preparation to the DA. That presentation included evidence, sources say, suggesting that one or both of the
+p043| Ramseys were involved in or had guilty knowledge of the crime.
+p043| BECKNER (from back in June): We also discussed and identified and articulated 30 specific reasons that we
+p043| believe a grand jury is necessary in this case and why we think it will be helpful in moving us forward.
+p043| ELIZABETH VARGAS: Our information of what was said in that meeting comes from well-placed sources in
+p043| various law enforcement agencies. We emphasize there may be evidence to the contrary not available to us or
+p043| different conclusions that might be drawn. And a reminder-in law, and in fairness, all people are considered
+p043| innocent unul proven guilty.
+p043| The 911 Call
+p043| Experts were hired to enhance the 911 call placed by Patsy Ramsey at 5:52 am the morning of the crime.
+p043| Sources report the enhancement appears to reveal the voice of 9-year-old Burke, the Ramseys' son, asking his
+p043| parents "what did you find?" Jn that June presentation, the suggestion was the Ramseys were not being truthful
+p043| when they told the police that Burke was asleep until after the police arnved.
+=== p044 [source PDF page 44, OCR] ===
+p044| ~ “ing
+p044| EXHIBIT / ATTACHMENT
+p044| D
+p044| (To be scanned in place of tab)
+=== p045 [source PDF page 45, OCR] ===
+p045| LEBOEUF, LAMB, GREENE & MACRAE
+p045| L.L.P
+p045| A LIMITED LIABILITY PARTNERSHIP INCLUDING PROFESSIONAL CORPORATION S
+p045| 633 SEVENTEENTH STREET
+p045| NEWYORK LONDON
+p045| {A LONDON-BASED
+p045| WASHINGTON, OC. SUITE 2000 MULTINATIONAL PARTNERSHIF 1
+p045| ALBANY PARIS
+p045| BOSTON DENVER, CO 80202
+p045| OENVER BRUSSELS
+p045| HARRIS BURG
+p045| HARTFORD
+p045| HOUSTON
+p045| JACKSONVILLE
+p045| LOS ANGELES
+p045| NEWARK
+p045| PITTSBURGH
+p045| SALT LAKE CITY
+p045| SAN FRANCISCO
+p045| (303) 291-2600
+p045| FACSIMILE: (303) 297-0422
+p045| December 3, 2002
+p045| BY FACSIMILE AND FEDERAL EXPRESS
+p045| JOHANNESBURG
+p045| (PTY LTD
+p045| MOSCOW
+p045| RIYADH
+p045| LAF FILIATEO OFFICE}
+p045| TASHKENT
+p045| BISHKEK
+p045| ALMATY
+p045| BEIJING
+p045| L. Lin Wood, Esq.
+p045| The Equitable Building, Suite 2140
+p045| 100 Peachtree Street
+p045| Atlanta, Georgia 30303
+p045| Re: Robert Christian Wolf v. John Bennett Ramsey and Patricia Paugh Ramsey,
+p045| Case No. 00-CIV-1187 (JEC), U.S. District Court, Georgia
+p045| Dear Lin:
+p045| This letter will confirm our final agreement as to the terms under which you will be
+p045| allowed to review the original 911 audit tape pursuant to a subpoena issued to the Boulder Police
+p045| Department in connection with the above-referenced case. We agree to your proposed date of
+p045| Tuesday, December 17, 2002. Please go to the front desk at the Public Safety Building at 1805
+p045| 33rd Street in Boulder at 9:00 a.m. and ask for Sgt. Weiler. Given the short duration of the tape,
+p045| we agree to permit you a reasonable time, not to exceed one hour, to review the tape. We have
+p045| further agreed as follows:
+p045| (1) An officer of the Boulder Police Department will be present while you review the
+p045| tape;
+p045| (2) No one may accompany you while you review the tape;
+p045| (3) You may not copy or record the tape;
+p045| (4) You may not use your review of the tape as a basis to request subsequent
+p045| materials;
+p045| (5) The fact that you are being allowed to listen to the tape does not in any way waive
+p045| the confidentiality or privilege asserted by the Boulder Police Department; and
+p045| DN !195672.1 09497 00753
+=== p046 [source PDF page 46, OCR] ===
+p046| ll
+p046| ” Dace <
+p046| EXHIBIT / ATTACHMENT
+p046| E
+p046| (To be scanned in place of tab)
+=== p047 [source PDF page 47, OCR] ===
+p047| _Rocky Mountain News: State Page 1 of 2
+p047| Rocky Mountain News
+p047| To print this page, select File then Print from your browser
+p047| URL: http://www.rockymountainnews.com/drmn/state/article/0,1299, DRMN_21_1624402,00.htmt
+p047| Boulder DA takes lead in Ramsey case
+p047| By Charlie Brennan, Rocky Mountain News
+p047| December 21, 2002
+p047| BOULDER - Police Chief Mark Beckner announced Friday that District Attorney Mary Keenan is now taking
+p047| charge of following up all fresh leads in the JonBenet Ramsey murder case.
+p047| All new leads and information, he said, will be forwarded directly to the prosecutor's office for review and
+p047| investigation.
+p047| “Our interest here is to solve the case," said Beckner. "We don't care who, or how, it is solved. We're willing to
+p047| do what it takes to move this investigation forward."
+p047| Beckner said a key motivation for this decision is that the child's parents, John and Patsy Ramsey, have made
+p047| repeated statements that they have information they want to see investigated - but that they have lost faith
+p047| in the Boulder Police Department's willingness to handle leads in a fair and impartial manner.
+p047| "We had really not been moving forward here because we were not getting information that the Ramseys
+p047| had," said Beckner. "You can't investigate information that you don't have. We're not going to let our egos
+p047| stand in the way. This is the right thing to do at this time."
+p047| The Ramseys said that not only do they welcome this development, but they would agree to meet with
+p047| Keenan anytime, anywhere, to discuss their daughter's unsolved slaying on Christmas night 1996.
+p047| "If Mary Keenan makes a request of me that she be allowed, or the district attorney's office be allowed, the
+p047| Ramseys would quickly and unconditionally agree to speak with her, or a member of her staff," said their
+p047| Atlanta attorney, Lin Wood.
+p047| The Ramseys have submitted to interrogations by police and Boulder prosecutors on three separate occasions,
+p047| most recently in August 2000.
+p047| Wood first learned of Keenan's increased role in the case Thursday. But he said his clients, who vow they had
+p047| no involvement in JonBenet's slaying, welcome it.
+p047| "John and Patsy are elated by these reports, and so am I," said Wood.
+p047| Beckner's announcement came on the heels of revelations that Keenan has been meeting over recent weeks
+p047| with several area prosecutors and legal experts for detailed discussions about the child beauty queen's
+p047| murder.
+p047| Keenan has declined to discuss those meetings or any other aspect of the case, but Beckner said he met with
+p047| Keenan Friday morning, along with Boulder Sgt. Kurt Weiler, who is currently the department's point man on
+p047| the Ramsey case.
+p047| “We met this morning to go over these ideas and to talk about how would it work," Beckner said.
+p047| "And one of the things I made clear is that we did not want to be a filter for anything that they're going to do.
+p047| One of the things we want to eliminate here is the contention that we are somehow biased in this case. If we
+p047| get stuff, we're going to forward it as raw material."
+p047| http://rockymountainnews.com/cr/cda/article_print/1,1250,DRMN_21_16€.. 3/5/03
+=== p048 [source PDF page 48, OCR] ===
+p048| “Tipe ee
+p048| (To be scanned in place of tab)
+=== p049 [source PDF page 49, OCR] ===
+p049| Rocky Mountain News: Local
+p049| Pag
+p049| Enter we
+p049| Colorado Snow Expedition s
+p049| colorado
+p049| MARKETPLACE -
+p049| HOME
+p049| NEWS
+p049| "Local
+p049| » Weather
+p049| » Columbine
+p049| » JonBenet Ramsey
+p049| “State
+p049| “Nation
+p049| “World
+p049| "Election
+p049| “Legislature
+p049| "Education
+p049| "Census 2000
+p049| "Opinion
+p049| * Columnists
+p049| "Lottery
+p049| *Commuting
+p049| «Obituaries
+p049| "AP wire
+p049| AUTOS *:
+p049| NEWS SPORTS BUSINESS
+p049| AP awards
+p049| The Rocky Mountain
+p049| News won more awards
+p049| than any other major
+p049| Colorado newspaper,
+p049| including best Web site,
+p049| in the Colorado
+p049| Associated Press Editors
+p049| and Reporters annual
+p049| contest.
+p049| Click here.
+p049| Special reports
+p049| In-depth and
+p049| investigative reports
+p049| from the pages of the
+p049| Rocky Mountain News.
+p049| Click frere.
+p049| Multimedia
+p049| Video, 360-degree
+p049| photography and other
+p049| multimedia news
+p049| coverage.
+p049| Click here.
+p049| JOBS °- HOMES ~ ADSEARCH .
+p049| ENTERTAINMENT RECREATION LIFESTYLES OPINION
+p049| PRINT THIS STORY | E-MAIL THIS STORY
+p049| Ramseys aren’t focus of inquiry, letter hints
+p049| But Boulder DA says probe ‘will not exempt’ the couple
+p049| By Owen S. Good, Rocky Mountain News
+p049| December 24, 2002
+p049| A letter from Boulder District Attorney Mary Keenan to the lawyer for
+p049| John and Patsy Ramsey strongly implies that a renewed investigation
+p049| into the death of their daughter will not focus on them as suspects.
+p049| Keenan, in a Dec. 20 letter to L. Lin Wood of Atlanta, said that "the
+p049| Boulder Police Department has done an exhaustive and thorough
+p049| investigation of the Ramseys as potential suspects” in the Dec. 26,
+p049| 1996, slaying of their 6-year-old daughter, JonBenet.
+p049| That investigation effectively ended in October 1999, when a grand
+p049| jury refused to return an indictment against either parent.
+p049| Keenan's letter does not disclose any opinion about the Ramseys’
+p049| innocence or guilt and says the new investigation “will not exempt
+p049| the Ramseys."
+p049| But it states that Keenan's office will work with Lou Smit, a Colorado
+p049| Springs detective who continues to investigate leads he says points
+p049| to an intruder.
+p049| The decision to conduct an investigation led by Keenan's office “is
+p049| being made for one reason only," she wrote. "The fact that a violent
+p049| child murderer is at large.”
+p049| Keenan was not in her office Monday and could not be reached for
+p049| comment. But her letter said she would not "go to the press now or
+p049| in the future to publicize this decision."
+p049| Wood, reached Monday, said he believes Keenan's letter signals the
+p049| end of his clients' status as suspects.
+p049| "This is an effort to move this case forward, and it would never move
+p049| forward unless it could move beyond John and Patsy Ramsey (as
+p049| http://rockymountainnews.com/drmn/local/article/0,1299,DRMN_15_ 1629
+p049| elof5
+p049| |
+p049| —]
+p049| Al
+p049| Si
+p049| * 3/5/03
+=== p050 [source PDF page 50, OCR] ===
+p050| _Rocky Mountain News: Local
+p050| Databases
+p050| Learn more about your
+p050| neighborhood, city and
+p050| schools with our
+p050| searchable databases.
+p050| = Soft money
+p050| contributions
+p050| »® Pouce shootings
+p050| «Terrorist victims
+p050| "Election 2003
+p050| = 2000 Census
+p050| = CSAP results
+p050| = T-Rex construction
+p050| »®Crime comparisons
+p050| =» OPS ethnicity
+p050| = School report cards
+p050| Denver Squar
+p050| See Colorado ery
+p050| life through the &
+p050| pen of News Se
+p050| editorial :
+p050| cartoonist Ed Stein.
+p050| Click here. Stein also
+p050| draws "Stein's View" for
+p050| the opinion page. Click
+p050| here.
+p050| E-newsletters _
+p050| Sign up for ews
+p050| daily e-News el
+p050| updates and ¢ 8
+p050| receive the latest local
+p050| news.
+p050| Click here.
+p050| Columbine
+p050| Read the latest on the
+p050| Columbine investigation
+p050| and the community's
+p050| recovery. Click here.
+p050| Ramsey
+p050| Coverage of Boulder's 6-
+p050| year-old beauty queen
+p050| staying includes
+p050| extensive archives and
+p050| Photo galleries. Click
+p050| here.
+p050| AP awards
+p050| The Rocky Mountain
+p050| News won more awards
+p050| than any other major
+p050| Colorado newspaper,
+p050| including best Web site,
+p050| in the Colorado
+p050| Associated Press Editors
+p050| and Reporters annual
+p050| contest.
+p050| Click here.
+p050| http://rockymountainnews.com/drmn/local/article/0,1299,DRMN_15_ 162...
+p050| suspects)," Wood said.
+p050| "While the Ramseys will not be exempt from the investigation, the
+p050| truth is, this is not about going back and reinvestigating John and
+p050| Patsy Ramsey."
+p050| Wood said Boulder police "gave the theory of John and Patsy
+p050| Ramsey its best shot, and it just didn’t fly because the evidence is
+p050| not there.”
+p050| Boulder Police Chief Mark Beckner demurred when asked what
+p050| direction Keenan's investigation will take.
+p050| "The investigation is theirs now," Beckner said. “Their responsibility
+p050| is to investigate it in the direction they see fit as the right way to go,
+p050| and I wish them the best of luck.”
+p050| Although Keenan said in her letter that the Ramsey case "has
+p050| weighed heavily on my mind” since taking office in January 2001,
+p050| her decision to enter the investigation conflicts with a two-year
+p050| stance that, at least publicly, was to maintain a distance from the
+p050| case.
+p050| Keenan, on taking office, vowed not to become a "talking head” for
+p050| the case. Last year, she said she was glad to have been minimally
+p050| involved with the case during her career as a deputy prosecutor.
+p050| Granting Wood's request for an investigation that doesn't involve
+p050| Boulder police also conflicts with previous stances. In June 2001,
+p050| Wood made the same demand in a letter to Keenan.
+p050| She refused to respond then, saying, "I am not going to be baited by
+p050| the Ramseys' attorney.”
+p050| Wood said he believes Keenan is confronting the case out of
+p050| professional commitment, not because he has threatened to file a
+p050| civil rights suit against the Boulder police for what he called a
+p050| campaign to smear the Ramseys and sweat out a confession.
+p050| "If it is believed this was a dea! for Mary Keenan to take the
+p050| investigation and cut a deal with Lin Wood to avoid being sued, it
+p050| just didn’t happen," Wood said. "I say that even though I made it
+p050| very clear to Mary Keenan that we would be willing to forgo the
+p050| lawsuit if she transferred the case."
+p050| Wood said he already has given Keenan some items of physical
+p050| evidence related to the case, without elaborating, and has asked
+p050| Smit and Ramsey private investigator Ollie Gray to forward their tips
+p050| and leads.
+p050| Smit, who worked for Keenan's predecessor, Alex Hunter, and left
+p050| the investigation in 1998, said Thursday that he is stil! working on
+p050| “numerous leads."
+p050| "I'm assembling information on these leads continually," he said.
+p050| "Certain priorities will be put on certain leads.
+p050| Page 2 of 5
+p050| 3/5/03
+=== p051 [source PDF page 51, OCR] ===
+p051| _Rocky Mountain News: Local Page 3 of 5
+p051| “It'll be Mary's job to take the information and run with it."
+p051| goodo@RockyMountainNews.com or (303)442-8729
+p051| ABOUT US 2GU8 2 Tae 248. Secgps Cs. w=
+p051| CONTACT US SITEMAP SUBSCRIBE PRIVACY POLICY end USER AGREEMENT aly
+p051| ARCHIVES PHOTO REPRINTS FAQ Giesoons? Copimets ' TALK TO US
+p051| http://rockymountainnews.com/drmn/local/article/0,1299,DRMN_15_ 162... 3/5/03
+=== p052 [source PDF page 52, OCR] ===
+p052| EXHIBIT / ATTACHMENT
+p052| Ss
+p052| (To be scanned in place of tab)
+=== p053 [source PDF page 53, OCR] ===
+p053| IN THE UNITED STATES DISTRICT COURT
+p053| FOR THE NORTHERN DISTRICT OF GEORGIA
+p053| ATLANTA DIVISION
+p053| ROBERT CHRISTIAN WOLF,
+p053| Plaintiff, CIVIL ACTION FILE
+p053| vs.
+p053| NO. O00O-CIV-1187 (JEC)
+p053| JOHN BENNETT RAMSEY &
+p053| PATRICIA PAUGH RAMSEY,
+p053| Defendants.
+p053| eee ee ee ees
+p053| AFFIDAVIT OF L. LIN WOOD
+p053| STATE OF GEORGIA,
+p053| COUNTY OF FULTON.
+p053| Personally appeared before the undersigned officer
+p053| duly authorized by law to administer oaths, L. LIN WOOD,
+p053| who being first duly sworn, deposed and said as follows:
+p053| 1.
+p053| My name is L. Lin Wood. I am over twenty-one (21)
+p053| years of age and I am competent to make and give this
+p053| Affidavit, and do so from personal knowledge.
+p053| 2.
+p053| I am an attorney duly licensed to practice law in the
+p053| State of Georgia. I was admitted to the State Bar of
+p053| Georgia in June 1977 and I have remained an active member
+p053| of the State Bar of Georgia in good standing since
+p053| admission.
+=== p054 [source PDF page 54, OCR] ===
+p054| 3.
+p054| I am co-counsel in this case for Defendants John and
+p054| Patsy Ramsey.
+p054| 4.
+p054| I am submitting this affidavit in support of
+p054| defendants’ opposition to The City of Boulder’s Motion for
+p054| a Protective Order. This affidavit is made on the basis of
+p054| my own personal knowledge.
+p054| 5.
+p054| On December 17, 2002, pursuant to an agreement
+p054| designed to avoid or delay the necessity for the filing of
+p054| a motion to quash a subpoena served upon it in this case,
+p054| the Boulder Police Department granted me one-time audio
+p054| access to the “911” tape at the police department in
+p054| Boulder, Colorado. I was not allowed to record its
+p054| contents. To date, the City of Boulder has not produced the
+p054| tape to the Ramseys and through its counsel, has informed
+p054| me of its position that I am prohibited from publicly
+p054| discussing my impressions of the tape and from publicly
+p054| disclosing what I heard (or did not hear) on the tape.
+p054| 6.
+p054| Prior to my December review of the 911 tape, in
+p054| November of 2002, I met with Boulder County District
+p054| Attorney Mary Keenan in Boulder, Colorado. During our
+=== p055 [source PDF page 55, OCR] ===
+p055| meeting, District Attorney Keenan indicated that the Boulder
+p055| County District Attorney’s Office was seriously considering
+p055| assuming jurisdiction over the investigation into the
+p055| murder of JonBenét Ramsey.
+p055| 7.
+p055| Attached at Tab 1 is a true and correct copy of the
+p055| December 20, 2002 letter I subsequently received from
+p055| District Attorney Keenan informing me that the Boulder
+p055| County District Attorney’s Office as of that date would be
+p055| conducting the investigation into JonBenét Ramsey’s death.
+p055| Since that date, based on further discussions with members
+p055| of the District Attorney’s Office, including discussions
+p055| with District Attorney Keenan, it is my understanding that
+p055| District Attorney Keenan is now in fact in total control of
+p055| the murder investigation and the Boulder Police Department
+p055| is not. It is my understanding the Boulder Police
+p055| Department’s only role in the investigation is to cooperate
+p055| with any requests for assistance made to it by the District
+p055| Attorney's Office and to pass to the District Attorney’s
+p055| Office any new tips or leads received by it.
+p055| 8.
+p055| In recent weeks, I have been involved in ongoing
+p055| discussions with counsel for the Boulder Police Department
+p055| and the District Attorney’s Office in an effort to reach an
+=== p056 [source PDF page 56, OCR] ===
+p056| agreement with respect to the release of the 911 tape to my
+p056| clients. On February 28, 2003, I received a voice mail
+p056| message from Walter Fricke, Assistant City Attorney for
+p056| Boulder, informing me that the District Attorney's Office
+p056| would be “calling the shots” with respect to the release of
+p056| the 911 tape.
+p056| FURTHER AFFIANT SAYETH NOT.
+p056| how)
+p056| L. Lin Wood
+p056| Sworn to and subscribed
+p056| before me this nes) day
+p056| of Maule
+=== p057 [source PDF page 57, OCR] ===
+p057| EXHIBIT / ATTACHMENT
+p057| [
+p057| (To be scanned in place of tab)
+=== p058 [source PDF page 58, OCR] ===
+p058| Mar-O5-03 11:23A L LIN WOOD P.C. 404 522 1716 P.02
+p058| DISTRICT ATTORNEY’S OFFICE
+p058| TWENTIETH JUDICIAL DISTRICT
+p058| MARY T. KEENAN, DISTRICT ATTORNEY
+p058| December 20, 2002
+p058| Dear Mr. Wood:
+p058| Since I took office in January of 2001, the Ramsey case has weighed heavily on my
+p058| mind. [ assigned Bill Nagel to review the file. Bill and I have discussed at length the
+p058| history and the status of this investigation.
+p058| In early October, shortly after much of our review had been completed, you sent me a
+p058| letter outlining a request from Mr. and Mrs. Ramsey that an independent investigation of
+p058| this case be initiated. I discussed your letter with Chief Beckner and I let both of you
+p058| know that I would consider that request seriously and thoughtfully before responding.
+p058| In deciding how to proceed at this point in time, I met with you and Chief Beckner to
+p058| discuss your request. I have consulted extensively with my senior staff. I have also
+p058| conferred with many of my metro area colleagues individually and with the Attomey
+p058| General and the prosecutors who assisted with the Grand Jury. In short, I believe I have
+p058| been thorough in my consideration of the options.
+p058| There are overriding principles that dictate my approach to this request:
+p058| 1 My oath of office to uphold the Constitution and the law;
+p058| 2 My obligation to seek to ensure that the Ramseys be afforded the protection of
+p058| the Constitution in that they are presumed innocent until proven guilty beyond
+p058| a reasonable doubt in a court of law;
+p058| 3 My belief that this case can benefit from additional investigation by fresh
+p058| eyes;
+p058| 4 My belief that the Boulder Police Department has done an exhaustive and
+p058| thorough investigation of the Ramseys as potcatial suspects.
+p058| Based on the above and after consultation with Chief Beckner, I have made a decision to
+p058| conduct further investigation from within my office, using our investigative resources.
+p058| Our efforts will focus on following up on leads which have not previously been
+p058| investigated or that are brought to our attention in the future. We will not exempt the
+p058| Ramseys from this investigation. We will work cooperatively with Lou Smit, the
+p058| Ramseys, and the Boulder Police Department. I will make every effort to communicate
+p058| openly with you. I will not go to the press now or in the future to publicize this decision.
+p058| J will act in good faith in all matters and of course will continue to keep and protect the
+p058| secrecy of the Grand Jury proceedings.
+p058| Please understand that this decision is being made for one reason only, the fact that a
+p058| violent child murderer is at large.
+p058| Boulder Office: Justice Center * 1777 6" Street * Boulder, Colorado 80302 * (303) 441-3700 * Fax: (303) 441-4703
+p058| Longmont Office: 1035 Kimbark « Longmont, Colorado 80501 © (303) 441-3700 * Fax: (303) 682-6711
+p058| TDD/V (303) 441-4774 ¢ Internet: htrp:Avww.co.boulder.co.us/da * E-mail: boulder.da@co.boulder.co.us
+=== p059 [source PDF page 59, OCR] ===
+p059| Mar-0O5-03 11:24A L LIN WOOD P.C. 404 522 1716
+p059| I believe that we can move forward in this matter in a spirit of good faith and
+p059| cooperation. [ cannot expend unlimited resources in this case. However, I will use what
+p059| resources I can to pursue the investigation until the case is brought to justice in a court of
+p059| law or until | believe that no further forward progress can be made.
+p059| I met again with Chief Beckner today. He joins me in this decision and has agreed to
+p059| cooperate in our efforts.
+p059| Please feel free to contact me to discuss this matter at any time.
+p059| District Attorney
+p059| Twentieth Judicial District
+p059| -O3
+=== p060 [source PDF page 60, OCR] ===
+p060| | |
+p060| (To be scanned in place of tab)
+=== p061 [source PDF page 61, OCR] ===
+p061| ORIGINAL
+p061| IN THE UNITED STATES DISTRICT COURT
+p061| FOR THE NORTHERN DISTRICT OF GEORGIA ? aa ah
+p061| ATLANTA DIVISION S or
+p061| sab elo.
+p061| ty: | ea
+p061| ROBERT CHRISTIAN WOLF,
+p061| Lrnqeetes Mes 7t
+p061| Plaintiff, CIVIL ACTION FILE
+p061| vs.
+p061| NO. 00-CIV-1187 (JEC)
+p061| JOHN BENNETT RAMSEY &
+p061| PATRICIA PAUGH RAMSEY,
+p061| Defendants.
+p061| STIPULATION AND PROTECTIVE ORDER
+p061| IT IS HEREBY STIPULATED, that in order to protect the
+p061| legitimate interests of the parties in maintaining the
+p061| confidentiality of certain sensitive private and/or
+p061| proprietary information that may be disclosed during the
+p061| course of these actions, the parties agree as follows:
+p061| 1. Designation of Material as Confidential. Any
+p061| party to the above-captioned actions that provides discovery
+p061| materials (whether by producing documents, answering
+p061| interrogatories, responding to requests for admissions,
+p061| providing testimony at a deposition or through some other
+p061| device) (hereinafter, “Discovery Material(s)”) may designate
+p061| such Discovery Materials as “Confidential.” Such a
+p061| designation shall constitute a representation by the party or
+p061| person and its counsel that they, in good faith, believe that
+p061| the material so designated contains or constitutes: {a)
+p061| sensitive private information the unauthorized disclosure of
+p061| which the producing party reasonably believes is prohibited by
+=== p062 [source PDF page 62, OCR] ===
+p062| federal or state statute or common law privacy rights;
+p062| (b) unpublished financial data, financial or investment
+p062| forecasts or strategies, or other information of a non-public
+p062| nature treated by the producing party or person = as
+p062| confidential and commercially or personally proprietary; (c)
+p062| information that is the subject matter of a confidentiality
+p062| agreement between plaintiffs or defendants or their respective
+p062| representatives and third parties; (d) information that a
+p062| party feels in good faith would expose plaintiffs or
+p062| defendants or their respective representatives to tort claims
+p062| by third parties; or (e) information generated by the law
+p062| enforcement investigation of the homicide of JonBenét Ramsey.
+p062| Material designated as “Confidential” shall be accorded the
+p062| protections set forth in paragraph 5 of this Stipulation and
+p062| Protective Order. No Discovery Material that prior to its
+p062| production in this litigation is known by the producing party
+p062| to have been available to the public shall be designated as
+p062| “Confidential.”
+p062| 2. Designation of Deposition Testimony as
+p062| Confidential. Any party or person may designate as
+p062| “Confidential” such portions of his/her deposition testimony
+p062| (including exhibits) as implicate “Confidential” information
+p062| of the type described in Paragraph 1 hereof by advising the
+p062| reporter and all parties of such fact on the record during the
+p062| deposition or within ten (10) days, not including weekends or
+p062| holidays, after the transcript of the deposition is received
+p062| by his or her counsel. Until the ten (10) day period expires,
+=== p063 [source PDF page 63, OCR] ===
+p063| all of the party’s testimony will be considered
+p063| *Confidential.” No person shall be present during any portion
+p063| of the deposition designated as “Confidential” unless that
+p063| person is an authorized recipient of Discovery Materials
+p063| containing such confidential information under the terms of
+p063| this Stipulation and Protective Order. Consistent with the
+p063| amendments to the Federal Rules of Civil Procedure (*Rules”)
+p063| which became effective December 1, 2000, the parties recognize
+p063| the right of parties’ counsel to issue appropriate
+p063| instructions to parties during their depositions in order to
+p063| Maintain the appropriate scope of discovery as defined in the
+p063| Rules.
+p063| 3. Designation of Documents and Other Discovery
+p063| Material As *Confidential”. Documents, portions of documents,
+p063| answers to interrogatories, responses to requests for
+p063| admission, and other Discovery Materials that meet the
+p063| *Confidential” criteria of Paragraph i hereof may be
+p063| designated as *confidential” by stamping or otherwise marking
+p063| the document, the portion of the document, or the Discovery
+p063| Material as “Confidential.” Documents need not be designated
+p063| as “Confidential” at the time they are made available for
+p063| inspection but may be so designated at the time copies are
+p063| produced, and information in such documents will be considered
+p063| “Confidential” until copies are produced.
+p063| 4, Subsequent Designation of Discovery as
+p063| “Confidential”. Any Discovery Material that is produced
+p063| without being designated as “Confidential” may be so
+=== p064 [source PDF page 64, OCR] ===
+p064| designated, with respect to future disclosure, by the
+p064| producing party or person by sending a letter making such
+p064| designation to each party who has received such material.
+p064| Disclosure of such material prior to its designation as
+p064| “Confidential” shall not violate the terms of this Stipulation
+p064| and Protective Order, provided, however, that a person
+p064| possessing material that is subsequently designated as
+p064| “Confidential” shall prevent further disclosure of such
+p064| material except as authorized in this Stipulation and
+p064| Protective Order.
+p064| 5. Restrictions on the Disclosure of Confidential
+p064| Discovery Material.
+p064| Discovery Material designated as ‘*Confidential” and
+p064| all information contained therein shall not be disclosed to or
+p064| discussed with any person except:
+p064| A. inside and outside counsel to the parties,
+p064| their insurer(s) and their staffs (including legal assistants
+p064| and other persons employed and supervised by such counsel as
+p064| reasonably necessary to assist such counsel in the conduct of
+p064| these litigations) ;
+p064| B. the parties and any agents of the parties
+p064| as reasonably necessary to assist counsel in the conduct of
+p064| these litigations;
+p064| Cc. witnesses, experts, consultants, and other
+p064| persons from whom counsel may seek to obtain evidence or
+p064| advice, to the extent deemed reasonably necessary by counsel
+p064| for the conduct of these litigations;
+=== p065 [source PDF page 65, OCR] ===
+p065| D. the Court (including the jury);
+p065| E. court reporters and deposition transcript
+p065| reporters; and,
+p065| EF. other persons only upon consent of the
+p065| designating party or person or if the Court, after reasonable
+p065| written notice to all affected parties, orders such
+p065| disclosure.
+p065| Persons having knowledge of Confidential Discovery
+p065| Material by virtue of their participation in the conduct of
+p065| these litigations shall use that Confidential Discovery
+p065| Material only in connection with the prosecution or appeal of
+p065| these litigations, and shall neither use such Confidential
+p065| Discovery Material for any other purpose nor disclose such
+p065| Confidential Discovery Material to any person who is not
+p065| listed in Paragraphs 5A-F of this Stipulation and Protective
+p065| Order.
+p065| 6. Compliance. Prior to the disclosure of
+p065| material which has been designated as “Confidential” to those
+p065| persons or entities authorized under paragraphs 5C and SF of
+p065| this Stipulation and Protective Order to receive such
+p065| material, any such individual or entity shall be provided with
+p065| a copy of this Stipulation and Protective Order, which he or
+p065| she shall read. Upon reading this Stipulation and Protective
+p065| Order, such person or entity shall sign a certification,
+p065| substantially in the form annexed hereto as Exhibit A,
+p065| acknowledging that he or she has read this Stipulation and
+p065| Protective Order and will abide by its terms. Copies of
+=== p066 [source PDF page 66, OCR] ===
+p066| signed certifications shall be retained by counsel for the
+p066| party obtaining them.
+p066| 7. Inadvertent Production. If information subject
+p066| to a claim of attorney-client privilege, attorney work
+p066| product, or any other ground on which production of such
+p066| information should not be made to any party is nevertheless
+p066| inadvertently produced to such party, such production shall in
+p066| no way prejudice or otherwise constitute a waiver of, or
+p066| estoppel as to, any claim of privilege, work product, or other
+p066| ground for withholding production to which the producing party
+p066| or other producing person would otherwise be entitled. If a
+p066| claim of inadvertent production is made, pursuant to this
+p066| Paragraph, with respect to information then in the custody of
+p066| another party, such party shall promptly return to the
+p066| claiming party or person that material as to which the claim
+p066| of inadvertent production has been made. The party returning
+p066| such material may then move the Court for an order compelling
+p066| production of the material, but said motion shall not assert
+p066| as a ground for entering such an order the fact or
+p066| circumstances of the inadvertent production.
+p066| 8. Resolution of Challenges to Designations.
+p066| Entering into, agreeing to and/or producing or receiving
+p066| materials, or otherwise complying with the terms of this
+p066| Stipulation and Protective Order shall not: (a) operate as an
+p066| admission by any party that any particular Discovery Material
+p066| contains or reflects proprietary or sensitive commercial or
+p066| personal information or other confidential matter; (b)
+=== p067 [source PDF page 67, OCR] ===
+p067| prejudice in any way the rights of any party to apply to the
+p067| Court for an order that information designated as
+p067| “Confidential” meed not be treated as confidential; (c)
+p067| prejudice in any way the rights of any producing party or
+p067| person to object to any discovery requests that seek
+p067| information or documents that it considers not subject to
+p067| discovery; or (d) prejudice in any way the rights of a party
+p067| to seek a determination of the Court that particular Discovery
+p067| Materials should be produced. No party to this action is
+p067| obliged to challenge the projected status of any Discovery
+p067| Material at the time of receipt, disclosure, or designation
+p067| thereof, and a failure to do so shall not preclude a
+p067| subsequent challenge thereto. In the event that a receiving
+p067| party seeks to challenge the appropriateness of the
+p067| “Confidential” designation of any Discovery Material, such
+p067| party shall consult in good faith with the designating party
+p067| or person in an effort to resolve the matter on an informal
+p067| basis. In the event no agreement is reached, the receiving
+p067| party shall give the producing party written notice
+p067| challenging the designation of specified Discovery Material
+p067| designated as ‘*Confidential.” The producing party shall have
+p067| ten (10) business days after receipt of the required written
+p067| notice within which to seek a protective order pursuant to
+p067| Rule 26(c) of the Federal Rules of Civil Procedure. Any
+p067| document, testimony or other material designated as
+p067| *Confidential” shall continue to be treated as confidential
+p067| until the Court rules on any motion concerning the
+=== p068 [source PDF page 68, OCR] ===
+p068| “Confidential” designation, or until such motion is otherwise
+p068| resolved.
+p068| 9. Filing of Confidential Material Under Seal. In
+p068| the event any material designated as “Confidential” is
+p068| included in, attached to, referred to, or is an exhibit to any
+p068| brief, memorandum, document, or transcript that is filed with
+p068| either the Court or the Clerk during the course of proceedings
+p068| arising out of either of these actions, the party using such
+p068| material shall file the same or submit it to the Court in a
+p068| sealed envelope bearing the following legend:
+p068| “CONFIDENTIAL MATERIAL SUBJECT TO PROTECTIVE ORDER.
+p068| NOT TO BE OPENED EXCEPT BY ORDER OF THE COURT.”
+p068| 10. Receipt of Subpoena. If any party in
+p068| possession of material designated as “Confidential” under this
+p068| Stipulation and Protective Order receives a subpoena or other
+p068| formal or written request seeking production or other
+p068| disclosure of such material, that party shall within two (2)
+p068| business days after receipt of such subpoena or request give
+p068| written notice to counsel for the party or person who
+p068| designated the materials as “Confidential,” and shall enclose
+p068| a copy of the subpoena or request in the required written
+p068| notice. The party in possession of such material shall not
+p068| incur any further obligation with respect to resisting such
+p068| compulsory process. Where possible, at least ten (10)
+p068| business days’ notice before production or other disclosure
+=== p069 [source PDF page 69, OCR] ===
+p069| shall be given to counsel for the party or person who
+p069| designated the materials as *Confidential.”
+p069| 11. Return Of Discovery Material Upon Termination
+p069| of This Action. Within forty-five (45) days after the final
+p069| conclusion of an action covered by this Stipulation and
+p069| Protective Order (including any appeals), and unless the Court
+p069| otherwise orders, any Discovery Material produced in that
+p069| action and any copies thereof which have been made shall be
+p069| returned to the producing party or person upon request or such
+p069| material shali be certified in writing to have been destroyed,
+p069| provided, however, that counsel shall be permitted to retain
+p069| such materials as constitute a part of the record file of the
+p069| litigation.
+p069| 12. Modification of Order. A party or non-party
+p069| may at any time apply to the Court for modification of this
+p069| Order pursuant to a regularly noticed motion.
+p069| 13. Non-parties. Any person or entity not a party
+p069| that provides Discovery Materials in the above-captioned
+p069| matter, may, through his, her or its counsel, choose to become
+p069| subject to this Stipulation and Protective Order for the
+p069| purposes of designating as “Confidential” Discovery Materials
+p069| provided by that person. Materials designated as
+p069| “Confidential” by any person or entity not a party that
+p069| chooses to become subject to this Stipulation and Protective
+p069| Order shall be accorded the protections set forth in Paragraph
+=== p070 [source PDF page 70, OCR] ===
+p070| 5 of this Order. Any person or entity not a party that
+p070| chooses to become subject to this Stipulation and Protective
+p070| Order may do so by signing a copy of this Stipulation and
+p070| Protective Order, having his, her or its counsel sign the
+p070| Stipulation and Protective Order, and sending a signed copy of
+p070| the same to counsel for each party.
+p070| 14. Court Approval. The parties agree
+p070| forthwith to submit this Stipulation and Protective Order to
+p070| the Court for approval, and further agree that, pending
+p070| approval by the Court, this Stipulation and Protective Order
+p070| shall be effective as if approved.
+p070| t—
+p070| SO STIPULATED this 2 day of MBG, 2001.
+p070| es C. Rawls
+p070| orgia Bar No. 596050
+p070| ric P. Schroeder
+p070| Georgia Bar No. 629880
+p070| S. Derek Bauer
+p070| Georgia Bar No. 042537
+p070| POWELL, GOLDSTEIN, FRAZER & MURPHY LLP
+p070| 191 Peachtree treet
+p070| Sixteenth Floor
+p070| Atlanta, Georgia 30303
+p070| (404) 572-6600
+p070| 10
+=== p071 [source PDF page 71, OCR] ===
+p071| L. Lin Wood
+p071| Georgia Bar No. 774588
+p071| The Equitable Building
+p071| Suite 2140
+p071| 100 Peachtree Street
+p071| Atlanta, Georgia 30303
+p071| (404) 522-1713
+p071| ATTORNEYS FOR DEFENDANTS
+p071| Evan M. Altman
+p071| Georgia Bar No. 014066
+p071| 5901-C Peachtree Dunwoody Rd.
+p071| Suite 495
+p071| Atlanta, Georgia 30328
+p071| (770) 394-6466
+p071| Darnay Hoffman
+p071| PRO HAC VICE
+p071| Law Office of Darnay Hoffman
+p071| 210 West 70° Street
+p071| Suite 209
+p071| New York, New York 10023
+p071| (212) 712-2766
+p071| ATTORNEYS FOR PLAINTIFF
+p071| I hereby certify that the foregoing STIPULATION AND
+p071| PROTECTIVE ORDER was prepared using Courier New 12 point type
+p071| face.
+p071| tho
+p071| s C. Rawls
+p071| rgia Bar No. 596050
+p071| 1]
+=== p072 [source PDF page 72, OCR] ===
+p072| EXHIBIT A
+p072| Wolf v. Ramsey, Case No. 00:CIV-1187 (JEC)
+p072| ACKNOWLEDGMENT
+p072| TI hereby acknowledge that I have read the Stipulation
+p072| and Protective Order entered by the Court in the above-
+p072| captioned action on May _, 2001, and understand the terms
+p072| thereof and agree to be bound thereby.
+p072| DATED:
+p072| Name (typed or printed)
+p072| Signature
+=== p073 [source PDF page 73, OCR] ===
+p073| ORDER
+p073| Based upon the foregoing Stipulation, IT IS SO ORDERED.
+p073| Dated: May 24, 2001 Qh /tepae
+p073| norable Julie E. Carnes
+p073| .S. District Court Judge
