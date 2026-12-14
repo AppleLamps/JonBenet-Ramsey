@@ -1,0 +1,72 @@
+# Bob Grant interviewed by Asha Blake • 1999-10-14
+# TalkLeft PDF reprint. Search text extracted with pdftotext. Check layout and speaker labels in the PDF.
+# Source: 1999-10-14_NBC_Later_Today_Bob_Grant.pdf
+# SHA-256: 788ebd5be85fd9bfe830d389f5de280047aa69d6d4821866c63a51094a139f3c
+# http://www.talkleft.com/media/bobgrantjbroct14.pdf
+
+p001| Reprinted by TalkLeft.com
+p001| Page 1
+p001|
+p001| 171 of 252 DOCUMENTS
+p001| Copyright 1999 National Broadcasting Co. Inc.
+p001| NBC News Transcripts
+p001| SHOW: LATER TODAY (9:00 AM ET)
+p001| October 14, 1999, Thursday
+p001| LENGTH: 634 words
+p001| HEADLINE: ADAMS COUNTY DISTRICT ATTORNEY BOB GRANT TALKS ABOUT THE JONBENET
+p001| RAMSEY MURDER CASE
+p001| ANCHORS: ASHA BLAKE
+p001| BODY:
+p001| ASHA BLAKE, co-host:
+p001| Bob Grant is a Colorado prosecutor and part of Alex Hunter's task force on the Ramsey case.
+p001| Bob, good morning.
+p001| Mr. BOB GRANT (Adams County District Attorney): Good morning, Asha. How are you?
+p001| BLAKE: Fine, thanks. I know that you have spoken to Alex Hunter and the other prosecutors. What are their
+p001| feelings this morning with regard to this case?
+p001| Mr. GRANT: Well, of course, nobody's happy, nobody's satisfied. It's a sad day, that this phase of the
+p001| investigation has not produced the results that everybody was hoping for.
+p001| BLAKE: Bob, I want to talk to you about something you said yesterday to one of our producers. You said 'Alex
+p001| Hunter is at peace with his decision, and the ultimate decision was made by him. Regardless of what the grand jurors
+p001| recommended or what his prosecutors recommended, it was his decision to make.' Now, is it possible that the grand jury
+p001| wanted to indict, but Alex Hunter felt that he couldn't get a conviction, so there was no indictment?
+p001| Mr. GRANT: Asha, you've correctly stated a possibility under the law, but let me be very clear. I cannot nor will
+p001| anyone who is privy to the information discuss what the grand jury did or did not do under penalty of law. I'm not
+p001| interested in going to jail, so I'm not going to talk about it. But you have, in fact, stated a possibility under the law.
+p001| BLAKE: All right. Let's move on, then, since we don't want you to go to jail. You may not want to place...
+p001| Mr. GRANT: Well, thank you.
+
+p002| Page 2
+p002| ADAMS COUNTY DISTRICT ATTORNEY BOB GRANT TALKS ABOUT THE JONBENET RAMSEY MURDER
+p002| CASE NBC News Transcripts October 14, 1999, Thursday
+p002| BLAKE: ...you may not want to place blame at this moment in--at time, but I think it's fair to ask what went wrong.
+p002| A little girl's dead, 30,000 pieces of evidence, three years, millions of dollars, what went wrong here?
+p002| Mr. GRANT: Well, you know, that question kind of implies that there is some absolute right way that will
+p002| necessarily result in a conviction out of a complex circumstantial investigation. And you just can't imply that.
+p002| Certainly, there were things that weren't done right in this case. You know, I've never been involved in a case in 22
+p002| years of prosecution where something hasn't gone wrong. But to point the finger and say any one thing has resulted in
+p002| this state of affairs today would simply be wrong.
+p002| BLAKE: But I think it's fair...
+p002| Mr. GRANT: The fact is it's a...
+p002| BLAKE: Go ahead.
+p002| Mr. GRANT: ...well, let me just say, the fact is that it's a complex investigation that requires a lot of things, and
+p002| one of them is a little luck to put it together. And we just haven't had either the luck, or the eyewitnesses, or the direct
+p002| evidence to be able to solve the case to this day.
+p002| BLAKE: Let's look at it this way, what do you wish had been done differently from the beginning with this
+p002| investigation?
+p002| Mr. GRANT: Well, you know, what a prosecutor wishes for is direct evidence. If, in fact, there were some
+p002| eyewitnesses, if, there in fact was somebody on the scene that comes forward and says, 'This is what happened,' you got
+p002| your smoking gun, you got your case. Absent that, you have to put together a tight case, brick by brick and piece by
+p002| piece. Everybody's been trying to do that for a long while, and they'll continue to try to do that until it's actually
+p002| accomplished.
+p002| BLAKE: Along the same lines, a lot of critics have said that the major problems with this case was that there was
+p002| inept police work and a lackluster DA. Your opinion on that?
+p002| Mr. GRANT: Well, I think that's--you know, people seem to have a need to find someone to blame. People seem
+p002| to have a need to in some way denigrate folks involved in this case. And I won't do that. I think the police work in this
+p002| case for the last year and a half or so has been excellent, dedicated, thorough. They're doing the best job that anyone
+p002| could do at this stage. The prosecution team brought in by Alex Hunter is also dedicated; is also--in fact, has worked
+p002| their hearts and souls on this case. And I won't denigrate their efforts by responding to those kinds of comments.
+p002| BLAKE: On that note, Bob Grant, thank you very much for your time this morning.
+p002| Mr. GRANT: Thank you, Asha.
+p002| BLAKE: Now back to you, Jodi.
+p002| APPLEGATE: Thank you, Asha.
+p002| LOAD-DATE: October 15, 1999

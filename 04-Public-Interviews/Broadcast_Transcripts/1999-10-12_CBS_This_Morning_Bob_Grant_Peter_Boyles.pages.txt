@@ -1,0 +1,126 @@
+# Bob Grant and Peter Boyles interviewed by Thalia Assuras • 1999-10-12
+# TalkLeft PDF reprint. Search text extracted with pdftotext. Check layout and speaker labels in the PDF.
+# Source: 1999-10-12_CBS_This_Morning_Bob_Grant_Peter_Boyles.pdf
+# SHA-256: 86dc9b323079e25e2a518f557d7d9ffc94650902efcdbe5114a49a6d0a010063
+# http://www.talkleft.com/media/grantboyles.pdf
+
+p001| Reprinted by TalkLeft.com
+p001| Page 1
+p001|
+p001| 66 of 134 DOCUMENTS
+p001| Copyright 1999 CBS Worldwide Inc.
+p001| All Rights Reserved
+p001| CBS News Transcripts
+p001| SHOW: CBS THIS MORNING (7:00 AM ET)
+p001| October 12, 1999, Tuesday
+p001| TYPE: Interview
+p001| LENGTH: 1342 words
+p001| HEADLINE: BOB GRANT, ADAMS COUNTY DISTRICT ATTORNEY, AND RADIO TALK SHOW HOST
+p001| PETER BOYLES DISCUSS THE GRAND JURY INVESTIGATION INTO JONBENET RAMSEY'S DEATH
+p001| ANCHORS: THALIA ASSURAS
+p001| BODY:
+p001| THALIA ASSURAS, co-host:
+p001| The grand jury investigating the JonBenet Ramsey murder is expected to reconvene in Boulder, Colorado, today.
+p001| The question this morning, and almost every morning since that murder, is whether the panel will hand up an indictment
+p001| or end without indicting anyone at all. Bob Grant is a district attorney for Adams County, Colorado, and an adviser to
+p001| the Boulder DA who is probing this case. And Mr. Grant is at KCNC-TV in Denver. Good morning to you, sir.
+p001| Mr. BOB GRANT (District Attorney, Adams County, Colorado): Good morning, Thalia.
+p001| ASSURAS: What stage is this grand jury at right now?
+p001| Mr. GRANT: Well, as I understand it, they stopped hearing evidence on Friday, and they're in deliberation mode.
+p001| They'll come back this morning and deliberate some more.
+p001| ASSURAS: Is there any indication at all about whether they will hand down an indictment?
+p001| Mr. GRANT: Well, you know, obviously, juries deliberate in secret. All we know is that they've taken some time
+p001| to discuss things. They'll take some more time this morning to discuss things. Nobody knows what they're going to do.
+p001| ASSURAS: But in terms of your bringing evidence to them or advice to the people that you are helping, where
+p001| does it look to you as it might be going?
+p001| Mr. GRANT: Well, you know, I--I've been in this business for 22 years, and I gave up predicting juries 21 of those
+p001| years ago. So I--there's no--no way to tell.
+
+p002| Page 2
+p002| BOB GRANT, ADAMS COUNTY DISTRICT ATTORNEY, AND RADIO TALK SHOW HOST PETER BOYLES
+p002| DISCUSS THE GRAND JURY INVESTIGATION INTO JONBENET RAMSEY'S DEATH CBS News Transcripts
+p002| October 12, 1999, Tuesday
+p002| ASSURAS: OK. Bob Grant, just hang on. We're going to get you back into this discussion, but I want to introduce
+p002| Peter Boyles. And Peter Boyles and his listeners have also been following this pla--case very closely. He's a radio talk
+p002| show host for KHOW. He is in his mobile studio at the Boulder, Colorado, Justice Building. And his listeners are
+p002| listening to this as well. Good morning to you.
+p002| Mr. PETER BOYLES (Radio Talk Show Host, KHOW): Good morning to you. Thanks for having us on.
+p002| ASSURAS: What are your callers saying to you about whether they believe that there will be an indictment handed
+p002| down or not?
+p002| Mr. BOYLES: A lot of people up and down the front range who have listened to KHOW through all of this and
+p002| certainly read the newspapers, watched the television shows, people have a pretty good opinion or a fixed opinion, if
+p002| you would, about what's happening and most people point to John and Patsy Ramsey as the--as--as certainly involved in
+p002| the murder of their daughter. Everyone sits on pins and needles and waits to see, as Bob Grant has said, what this grand
+p002| jury will do.
+p002| ASSURAS: After three years, are they really still sitting on pins and needles or have they been getting a little
+p002| frustrated or tired of this case?
+p002| Mr. BOYLES: I think, like most stories, it has its moments of peaks and it has its moments of valleys. There was a
+p002| tremendous amount of interest in it and sum--and it waned this summer. And with the grand jury coming back into
+p002| action and now when people thought the grand jury was going to end on Friday, but somehow something happened that
+p002| the grand jury turned on a dime, but this grand jury's now deliberating. As a matter of fact, when I spoke with the DA
+p002| last--Bob Grant on the line--there was even some talk going out this grand jury would even be allowed to vote. And, in
+p002| fact, I think they are going to vote. Now what will come from that, as Bob Grant says, no one knows.
+p002| ASSURAS: OK. Well, let's turn back to--to Bob Grant. Are they going to vote, be allowed to vote?
+p002| Mr. GRANT: Thalia, they do what they choose to do. It's--nobody allows them or doesn't allow them to do
+p002| anything. If they ask for a--a true bill to determine whether or not to find it exists or doesn't exist, that's what they'll get.
+p002| ASSURAS: So they could be...
+p002| Mr. BOYLES: I disagree with that.
+p002| ASSURAS: OK. Go ahead.
+p002| Mr. BOYLES: I disagree with that. I--I--I have been told that they will do what the--what Mike Kane, who was
+p002| the--the prosecutor in the grand jury, will say. If he says to them, 'We want to keep this as a continuing investigation,
+p002| don't vote, because there is not a proclivity to find guilt,' then they won't vote. I've been told that directly.
+p002| Mr. GRANT: That--that's just not the case, Peter. That's just not the case.
+p002| Mr. BOYLES: All right. Fine. Well, then what you to...
+p002| Mr. GRANT: Certainly--certainly, the prosecutors can advise and give their opinion, but the grand jury truly is in
+p002| charge of this case at this stage and at every stage. If they choose to vote, no matter what the DAs say, they will vote.
+p002| Mr. BOYLES: I--I--I hope you're right.
+p002| ASSURAS: Legally, what can they possibly do, though, Mr. Grant?
+p002| Mr. GRANT: They can return a true bill or return no true bill. They can issue a report or they can elect not to vote
+
+p003| Page 3
+p003| BOB GRANT, ADAMS COUNTY DISTRICT ATTORNEY, AND RADIO TALK SHOW HOST PETER BOYLES
+p003| DISCUSS THE GRAND JURY INVESTIGATION INTO JONBENET RAMSEY'S DEATH CBS News Transcripts
+p003| October 12, 1999, Tuesday
+p003| and simply disband. Those are their options.
+p003| ASSURAS: And true bill, once again, is?
+p003| Mr. GRANT: See, there's a difference between a true bill and an indictment. What the grand jury says is there is
+p003| probable cause to believe--that means more likely than not--that a crime has been committed and that this person or
+p003| these people committed the crime. It becomes an indictment when the DA signs it and presents it in court. There's a
+p003| different standard between indictment and true bill.
+p003| ASSURAS: And if they do issue a report, what could they possibly put in that report?
+p003| Mr. GRANT: Well, y--there's a legal requirement that the report be in the interest of justice. That's a definitional
+p003| term under law. And that means it--among other things, it can't negatively impact the ongoing investigation. If there's
+p003| no indictment, there will continue to be an investigation. Whatever report they write...
+p003| Mr. BOYLES: But what...
+p003| Mr. GRANT: ...would have to be fairly innocuous, in--in--in my view, in order not to impact the ongoing
+p003| investigation.
+p003| Mr. BOYLES: I--I would suspect there will never be--there won't--certainly this grand jury will not write a--not
+p003| write a report. This grand jury, if indictment does not come, will probably be gagged. And the reason it'll be gagged is
+p003| because they don't want grand jurors out there selling their stories, writing books or coming on radio and television
+p003| shows. There's not enough time to write a report. I've been told by a very good source it would take about nine months
+p003| to write a report on what this grand jury has done in the last year. So it's going to be one of two things. This is, again,
+p003| best bet--nothing or an indictment. And, again--and I would ask the DA this--suppose nine of these 12 grand jurors vote
+p003| that there's probable cause and Alex Hunter, the district attorney, doesn't believe that he has enough evidence to make
+p003| the case beyond a reasonable doubt in a courtroom. What would happen then, Bob?
+p003| Mr. GRANT: Well, his--his ethical and legal and professional obligation would be not to submit that true bill as an
+p003| indictment, if that's what he truly believes. See, the grand jury works on probable cause but also takes all inferences in
+p003| favor of the people. In other words, if there are credibility questions, they believe people. If there's forensic evidence
+p003| questions, they believe the forensic ana--ana--analysts. They--they work without the defense posture, so, you know, the
+p003| DA has to bring all the other stuff into play and say, 'Well, there's a reasonable likelihood of conviction or not.' Not just
+p003| probably somebody did it.
+p003| ASSURAS: Peter, last 20 seconds, last word to you then.
+p003| Mr. BOYLES: Well, I don't know. I--I--I'm--I'm like Bob. I think as the gr--as--so many people--media people
+p003| are gathered here, I know that people that have said for the longest time there will not be an indictment yesterday have
+p003| said there's going to be an indictment. So hang on. Let's see what happens.
+p003| ASSURAS: Exactly. We're going to have to see what happens. Bob Grant and Peter Boyles, thanks so much for
+p003| joining us this morning.
+p003| Mr. BOYLES: Thank you.
+p003| Mr. GRANT: Thank you, Thalia.
+p003| ASSURAS: I'm sure we'll speak again. We'll be back.
+p003| (Announcements)
+
+p004| Page 4
+p004| BOB GRANT, ADAMS COUNTY DISTRICT ATTORNEY, AND RADIO TALK SHOW HOST PETER BOYLES
+p004| DISCUSS THE GRAND JURY INVESTIGATION INTO JONBENET RAMSEY'S DEATH CBS News Transcripts
+p004| October 12, 1999, Tuesday
+p004| LOAD-DATE: October 13, 1999

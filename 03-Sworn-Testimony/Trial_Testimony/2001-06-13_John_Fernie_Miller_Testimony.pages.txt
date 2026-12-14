@@ -1,0 +1,55 @@
+# John Fernie sworn testimony in People v. Thomas C. Miller • 2001-06-13
+# All eight scan images from A Candy Rose in page order. Search aid covers pp. 4–7 only.
+# Source: 2001-06-13_John_Fernie_Miller_Testimony.pdf
+# SHA-256: e4eceeec21225186316353118586aaa08bc5dfa74ea3cc3c7440265050edef71
+# http://www.acandyrose.com/06132001fernietestimony.htm
+
+p004| Q (By Mr. Lozow) Mr. Fernie, did you have occasion to come to the Ramsey home in the early morning hours, I believe December 26th, at the behest of one of the members of the Ramsey family?
+p004| A Yes.
+p004| Q What happened when you first arrived?
+p004| A I drove my car into the -- up the alley and parked in the back of their house, and went around to the patio door, which was a glass door leading into the kitchen and back of the house, and didn't see anybody, but saw a piece of paper laying on the floor. Looked at that. It was facing the other direction. Read it. And after the first few lines realized something very strange was happening. And so I ran around to the front of the house and knocked on the door and was let in.
+p004| Q Okay. Now, the document that you picked up, did that prove to be what has been designated as the Ramsey kidnapping note, or the kidnapping note involved in this homicide investigation?
+p004| A Yeah. I didn't pick it up. It was inside the door and I was outside. The door was locked. I read it through the door.
+p004| Q You actually could read some of the language of the note?
+p004| A Yeah.
+
+p005| Q Now, how long were you at the Ramsey house on that day?
+p005| A Until -- it was a very chaotic day, so my recollection is it was probably until about two or three o'clock that afternoon.
+p005| Q Let me ask you, if I might, if you recall, who, other than police officers, or civilian people that you are familiar with, that came to the house at or about the time you arrived?
+p005| A Fleet and Pricilla White were there when I arrived. And my wife came shortly thereafter. And our -- Overstock, our priest came afterwards as well.
+p005| Q Now, during the course of that day, did you have occasion to look at this note briefly?
+p005| A My recollection is that later in the day, when we were waiting for phone calls from the supposed kidnappers, we were sitting in the back room with a detective and trying to figure out what the note meant. And there was a copy of the note. I don't know if it was the note or a copy of the note, actually.
+p005| Q And do you have a recollection of Mr. White being there and involved in that process?
+p005| A Uh-huh.
+p005| Q Do you have a recollection of Mrs. White being there in that process?
+
+p006| A I believe so.
+p006| Q Do you have a recollection of, is it Father Overstock?
+p006| A Overstock.
+p006| Q Overstock being there?
+p006| A I don't believe so.
+p006| Q Now, during the course of that tragic day, at least you, Mrs. White, yourself, had occasion to view and read the note and talk about some of the issues concerning it, is that correct?
+p006| A I believe so.
+p006| Q Did you receive -- were there police officers there that day?
+p006| A Yes.
+p006| Q And were you talking to police officers during the course of that day?
+p006| A Yes, occasionally.
+p006| Q Did you receive any admonition about commenting on that note?
+p006| A I don't recall that.
+p006| Q Did you receive any admonition from any police officer on scene that this note shouldn't be out there in the public?
+p006| A I don't recall a specific admonition.
+p006| Q Did it eventually come to your attention that the
+
+p007| note had gotten into kind of the media circus?
+p007| A Yeah. And it was, I don't recall when, I think it was some while later. I mean weeks or months. I really don't have a specific recollection.
+p007| MR. LOZOW: Nothing further.
+p007| THE COURT: Cross-examination, Mr. Hall?
+p007| CROSS-EXAMINATION
+p007| BY MR. HALL:
+p007| Q Good morning, Mr. Fernie. Mr. Fernie, you weren't given a copy of that note were you?
+p007| A No.
+p007| MR. HALL: Thank you, sir. Nothing further.
+p007| THE COURT: Redirect?
+p007| MR. LOZOW: No questions.
+p007| THE COURT: Thank you, Mr. Fernie. You may step down. Next witness, Mr. Lozow.
+p007| (End of excerpted proceedings.)

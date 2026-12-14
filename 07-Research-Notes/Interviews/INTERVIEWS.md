@@ -17,6 +17,10 @@ In the [1998 documentary](../../04-Public-Interviews/Broadcast_Transcripts/1998_
 
 The [Whites’ radio discussion of dinner](../../04-Public-Interviews/Broadcast_Transcripts/2014-12-18_Peter_Boyles_Whites_Prendergast_Hour_4_AUTOCAPTIONS.txt#L490-L502) concerns who was there and whether photographs existed. I found no departure time attributed to either of the Whites in the two caption tracks. The [accompanying Westword story](https://www.westword.com/news/jonbenet-ramsey-how-the-investigation-got-derailed-and-why-it-still-matters-6053856/) uses a rough ten-hour interval in its opening narrative. That does not supply a time spoken by the Whites.
 
+## Arrival order and the note
+
+[John Fernie’s testimony in the Miller trial](../../03-Sworn-Testimony/Trial_Testimony/2001-06-13_John_Fernie_Miller_Testimony.pdf) covers seeing the note through glass on page 4 and the arrival order on page 5. Compare [Patsy’s answers on pages 88–89](../../02-Police-Records/Investigative_Interviews/Patsy_Ramsey_1997_police_interview.pages.txt#L2495-L2518) and the [source guide](../Source_Notes/2026-12-14_Exa.md).
+
 ## Three accounts worth reading side by side
 
 - **Patsy’s clothes.** In the [April 1997 interview, p. 69](../../02-Police-Records/Investigative_Interviews/Patsy_Ramsey_1997_police_interview.pages.txt#L1925-L1932), Patsy recalled putting on the same pants and sweater. She described the clothes again on [p. 81](../../02-Police-Records/Investigative_Interviews/Patsy_Ramsey_1997_police_interview.pages.txt#L2297-L2301). [Detective Fred Patterson and reporter Charlie Brennan](../../04-Public-Interviews/Broadcast_Transcripts/2016-12-13_CNN_The_Murder_of_JonBenet_Barday_Patterson.txt#L168-L176) discuss the observation and the significance some observers attached to it. These statements alone cannot tell us whether she slept.
